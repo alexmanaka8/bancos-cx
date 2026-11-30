@@ -3,16 +3,28 @@
 import json, os, sys
 AQUI = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, AQUI)
+import importlib
 import profilaxis
+
+# Tratamiento por enfermedad: un archivo por grupo (se incluye si ya existe)
+GRUPOS_TRAT = [('trat_abdomen', 'Abdomen'), ('trat_hbp', 'Hígado, vía biliar y páncreas'),
+               ('trat_piel_trauma', 'Piel, partes blandas y trauma'), ('trat_otros', 'Otros cuadros')]
+temas_trat = []
+for mod, grupo in GRUPOS_TRAT:
+    if os.path.exists(os.path.join(AQUI, mod + '.py')):
+        for t in importlib.import_module(mod).TEMAS:
+            temas_trat.append({**t, 'grupo': grupo})
 
 PENDIENTES = [
  ('familias', 'Familias de antibióticos', '💊', 'Ficha de cada grupo: qué cubre, qué no cubre, para qué se usa en cirugía y sus efectos adversos.'),
  ('cobertura', 'Mapa de cobertura', '🗺️', 'Tabla de colores: qué antibiótico cubre gram positivos, gram negativos, anaerobios, MRSA, Pseudomonas y enterococo.'),
- ('tratamiento', 'Tratamiento por enfermedad', '🩺', 'Apendicitis, colecistitis, colangitis, pancreatitis, abscesos, peritonitis, piel y partes blandas, trauma y más.'),
  ('especiales', 'Situaciones especiales', '⚠️', 'Alergia a la penicilina, riñón que no funciona bien, embarazo y errores frecuentes.'),
  ('practicar', 'Practicar', '🎯', 'Preguntas tipo examen, tarjetas de memoria y mini casos.'),
 ]
-secciones = [profilaxis.SECCION] + [
+TRAT = {'id': 'tratamiento', 'titulo': 'Tratamiento por enfermedad', 'icono': '🩺',
+        'resumen': 'Qué antibiótico dar, por cuánto tiempo y cuándo no hace falta, en cada cuadro de cirugía general.',
+        'temas': temas_trat, 'pronto': not temas_trat}
+secciones = [profilaxis.SECCION, TRAT] + [
     {'id': i, 'titulo': t, 'icono': ic, 'resumen': r, 'pronto': True, 'temas': []} for i, t, ic, r in PENDIENTES]
 orden = ['familias', 'cobertura', 'profilaxis', 'tratamiento', 'especiales', 'practicar']
 secciones.sort(key=lambda s: orden.index(s['id']))
