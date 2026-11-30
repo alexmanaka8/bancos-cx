@@ -1,0 +1,211 @@
+[
+ {
+  "k": "1fde8ae0a6",
+  "estado": "nueva",
+  "stem": "¿Cuál de las siguientes lesiones quísticas pancreáticas se encuentra casi exclusivamente en mujeres jóvenes?",
+  "opts": [
+   "Cistadenoma seroso.",
+   "Neoplasia quística mucinosa.",
+   "IPMN de conductos secundarios.",
+   "IPMN del conducto principal.",
+   "Neoplasia epitelial sólida seudopapilar."
+  ],
+  "ans": 4,
+  "why": "La neoplasia epitelial sólida seudopapilar es un tumor raro que aparece casi exclusivamente en mujeres jóvenes, de bajo potencial maligno. El cistadenoma seroso es más frecuente en mujeres pero sin potencial maligno; la neoplasia mucinosa tiene predominio femenino (cuerpo/cola) pero no es exclusiva de jóvenes; los IPMN (conducto principal y secundario) no se describen como exclusivos de mujeres jóvenes.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p.91"
+  ],
+  "nota": "Sin clave original en el texto; la imagen del banco muestra marcada la misma opción que el libro.",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "29aa056313",
+  "estado": "nueva",
+  "stem": "Una mujer de 40 años con púrpura trombocitopénica inmunitaria (PTI) será sometida a una esplenectomía. Su recuento plaquetario preoperatorio es de 40 000/µL. ¿Cuál de las siguientes afirmaciones sobre las transfusiones perioperatorias de plaquetas en pacientes con PTI sometidos a esplenectomía es verdadera?",
+  "opts": [
+   "Transfundir dos unidades de plaquetas durante el traslado al quirófano.",
+   "Transfundir dos unidades de plaquetas en el posoperatorio, incluso si no hubo sangrado intraoperatorio.",
+   "Transfundir plaquetas al pinzar y ligar la vena esplénica, aunque no haya sangrado intraoperatorio.",
+   "Transfundir plaquetas después de ligar la arteria esplénica, aunque no haya sangrado intraoperatorio.",
+   "Transfundir plaquetas después de ligar la arteria esplénica si la paciente continúa presentando sangrado intraoperatorio."
+  ],
+  "ans": 4,
+  "why": "En la PTI la esplenectomía suele hacerse sin transfundir plaquetas. Transfundir antes no reduce los requerimientos intraoperatorios, y la transfusión es más eficaz después de ligar la arteria esplénica, porque las plaquetas nuevas ya no corren riesgo de secuestro. Si no hay sangrado se evita transfundir; la ligadura de la vena esplénica no previene el secuestro.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p.95-97"
+  ],
+  "nota": "Sin clave original en el texto; la imagen del banco muestra marcada la misma opción que el libro.",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "0b95bfa1dd",
+  "estado": "nueva",
+  "stem": "Un hombre de 29 años, sometido a una esplenectomía de emergencia por traumatismo abdominal cerrado, acude a urgencias tres semanas después por dolor progresivo en el cuadrante superior izquierdo y fiebre. Presenta temperatura de 38,5 °C, frecuencia cardíaca de 122 lpm y presión arterial de 112/68 mmHg. Los análisis muestran leucocitos de 21 000/µL y la tomografía computarizada revela una colección líquida de 7 cm en el cuadrante superior izquierdo. ¿Cuál es el diagnóstico más probable?",
+  "opts": [
+   "Perforación iatrogénica del colon.",
+   "Fístula pancreática.",
+   "Trombosis de la vena porta.",
+   "Sepsis fulminante posesplenectomía (OPSI).",
+   "Hemorragia posoperatoria."
+  ],
+  "ans": 1,
+  "why": "Fiebre, taquicardia, leucocitosis y una colección líquida en cuadrante superior izquierdo tras esplenectomía de urgencia sugieren fístula pancreática por lesión iatrogénica de la cola del páncreas (en el ligamento esplenorrenal). La trombosis portal no explicaría la colección; el OPSI es menos probable por la colección y el curso progresivo; la perforación de colon y la hemorragia aparecerían en el posoperatorio inmediato.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p.97"
+  ],
+  "nota": "Sin clave original en el texto; la imagen del banco muestra marcada la misma opción que el libro.",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "fa1568eb2f",
+  "estado": "nueva",
+  "stem": "Un niño de 12 años presenta equimosis y fiebre de 38,4 °C. Los análisis muestran plaquetas de 30 000/µL y hemoglobina de 8,2 g/dL. El frotis de sangre periférica muestra plaquetas grandes e inmaduras. Como antecedente, tuvo una infección de las vías respiratorias superiores tres semanas antes. Su madre refiere que la orina se ha observado rosada. Es el segundo ingreso hospitalario por este conjunto de síntomas. ¿Cuál de las siguientes afirmaciones sobre esta enfermedad es verdadera?",
+  "opts": [
+   "Los niños tienen mayor probabilidad de necesitar una esplenectomía que los adultos.",
+   "En los niños, la inmunoglobulina intravenosa es el tratamiento inicial.",
+   "El bazo suele ser palpable durante el examen abdominal.",
+   "Los niños con recuentos plaquetarios de 50 000/µL o menos deben ser hospitalizados.",
+   "En los niños, esta enfermedad suele estar precedida por una infección viral."
+  ],
+  "ans": 4,
+  "why": "Es una PTI infantil. En niños la enfermedad suele estar precedida por una enfermedad viral. El bazo habitualmente no está agrandado; la mayoría de los casos son leves y autolimitados (no requieren esplenectomía ni tratamiento médico inicial con inmunoglobulina), y los niños con más de 30 000 plaquetas/µL no deben hospitalizarse, así que la opción de 50 000 o menos es falsa.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p.95, 98"
+  ],
+  "nota": "Sin clave original en el texto; la imagen del banco muestra marcada la misma opción que el libro.",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "e75a8443bd",
+  "estado": "nueva",
+  "stem": "¿Cuál de las siguientes es la mejor indicación para realizar una esplenectomía?",
+  "opts": [
+   "Sarcoidosis.",
+   "Enfermedad de Gaucher.",
+   "Mielofibrosis.",
+   "Leucemia de células peludas con neutropenia.",
+   "Hiperesplenismo secundario en un paciente con cirrosis."
+  ],
+  "ans": 3,
+  "why": "La leucemia de células peludas con neutropenia: la esplenectomía sube los recuentos celulares y mejora el dolor y la saciedad precoz. No está indicada en sarcoidosis, Gaucher o mielofibrosis salvo que haya hiperesplenismo, ni en pacientes con hipertensión portal.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p.98"
+  ],
+  "nota": "Sin clave original en el texto; la imagen del banco muestra marcada la misma opción que el libro.",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "2c75fb7736",
+  "estado": "nueva",
+  "stem": "Una mujer de 30 años presenta una calcificación en anillo en el cuadrante superior izquierdo, observada incidentalmente en una radiografía abdominal simple. La tomografía confirma un aneurisma de la arteria esplénica de 2 cm, situado justo después del origen del tronco celíaco. El páncreas tiene un aspecto normal. ¿Cuál de las siguientes afirmaciones es verdadera?",
+  "opts": [
+   "Es un aneurisma visceral poco frecuente.",
+   "En esta paciente, lo más probable es que sea un pseudoaneurisma.",
+   "Se asocia con el fenómeno de doble rotura.",
+   "El aneurisma suele originarse en la porción proximal de la arteria esplénica.",
+   "No requiere intervención."
+  ],
+  "ans": 2,
+  "why": "El aneurisma de la arteria esplénica se asocia con el fenómeno de doble rotura: primero un sangrado centinela al saco menor y luego rotura a la cavidad peritoneal. Es el aneurisma visceral más frecuente (no 'poco frecuente'), suele surgir en la porción media a distal, la mayoría son verdaderos (seudoaneurismas tras pancreatitis, que ella no tiene), y por ser mujer en edad fértil con 2 cm se indica tratamiento.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p.98"
+  ],
+  "nota": "Sin clave original en el texto; la imagen del banco muestra marcada la misma opción que el libro.",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "270b8626ab",
+  "estado": "nueva",
+  "stem": "Dos meses después de una esplenectomía por PTI, una paciente presenta petequias y disminución del recuento plaquetario. El frotis de sangre periférica destaca por la ausencia de cuerpos de Howell-Jolly. ¿Cuál es la mejor recomendación para el estudio diagnóstico?",
+  "opts": [
+   "Tomografía computarizada del abdomen.",
+   "Biopsia de médula ósea.",
+   "No se necesita estudiar más; administrar corticoides.",
+   "Gammagrafía con eritrocitos radiomarcados.",
+   "No se necesita estudiar más; administrar inmunoglobulina."
+  ],
+  "ans": 3,
+  "why": "Si tras una esplenectomía por PTI reaparece la trombocitopenia, hay que pensar en un bazo accesorio omitido, sugerido por la ausencia de cuerpos de Howell-Jolly en el frotis. Se estudia con imagen de radionúclidos (gammagrafía con eritrocitos marcados). La TC tiene sensibilidad de solo 60%, la biopsia de médula ósea no tiene papel, y no se debe tratar sin estudiar.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p.98"
+  ],
+  "nota": "Sin clave original en el texto; la imagen del banco muestra marcada la misma opción que el libro.",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "12180d24fd",
+  "estado": "nueva",
+  "stem": "¿Cuál de las siguientes afirmaciones sobre la PTI es verdadera?",
+  "opts": [
+   "En adultos, debe realizarse una esplenectomía en cuanto se establece el diagnóstico.",
+   "La forma crónica es más probable en adultos que en niños.",
+   "El diagnóstico se establece de manera definitiva mediante un frotis de sangre periférica.",
+   "La inmunoglobulina es ineficaz para aumentar el recuento plaquetario.",
+   "En adultos, la esplenectomía debe retrasarse hasta después de la segunda recaída."
+  ],
+  "ans": 1,
+  "why": "Los adultos tienen más probabilidad de desarrollar la forma crónica de PTI que los niños. El frotis muestra plaquetas bajas y grandes pero no establece el diagnóstico (es de exclusión); la inmunoglobulina IV sí aumenta las plaquetas; y la esplenectomía en adultos se indica por falla del tratamiento médico, uso prolongado de esteroides o la mayoría de las primeras recaídas, no de inmediato ni tras la segunda recaída.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p.98"
+  ],
+  "nota": "Sin clave original en el texto; la imagen del banco muestra marcada la misma opción que el libro.",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "11262db831",
+  "estado": "nueva",
+  "stem": "¿Cuál de las siguientes afirmaciones sobre la púrpura trombocitopénica trombótica (PTT) es verdadera?",
+  "opts": [
+   "No produce hemólisis.",
+   "Se asocia con insuficiencia hepática.",
+   "La esplenectomía es el tratamiento de primera línea en adultos.",
+   "La prueba de Coombs es positiva.",
+   "La causa más frecuente de muerte es la hemorragia intracerebral."
+  ],
+  "ans": 4,
+  "why": "En la PTT la causa más frecuente de muerte es la hemorragia intracerebral. Sí produce hemólisis (anemia hemolítica microangiopática), no se asocia con insuficiencia hepática (sí con falla renal y síntomas neurológicos), el tratamiento de primera línea es el recambio plasmático (la esplenectomía es rescate) y la prueba de Coombs es negativa.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p.99"
+  ],
+  "nota": "Sin clave original en el texto; la imagen del banco muestra marcada la misma opción que el libro.",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "9cb2bee119",
+  "estado": "nueva",
+  "stem": "¿Cuál de los siguientes hallazgos es el menos probable en un paciente sometido a esplenectomía?",
+  "opts": [
+   "Eritrocitos con depósitos de hierro.",
+   "Eritrocitos irregulares y fragmentados.",
+   "Monocitosis persistente.",
+   "Acantocitos.",
+   "Eritrocitos con fragmentos nucleares."
+  ],
+  "ans": 1,
+  "why": "Tras la esplenectomía se ven cuerpos de Pappenheimer (eritrocitos con hierro), cuerpos de Howell-Jolly (fragmentos nucleares), acantocitos y monocitosis persistente. Los esquistocitos (eritrocitos irregulares y fragmentados) son patológicos e indican CID o anemia hemolítica traumática (como la PTT), no son propios de la asplenia.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p.99"
+  ],
+  "nota": "Sin clave original en el texto; la imagen del banco muestra marcada la misma opción que el libro.",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "4da25c7195",
+  "estado": "nueva",
+  "stem": "A un hombre de 50 años se le descubre incidentalmente un quiste esplénico no parasitario de 8 cm. ¿Cuál de las siguientes afirmaciones sobre esta enfermedad es verdadera?",
+  "opts": [
+   "Debe realizarse una esplenectomía.",
+   "La mayoría son sintomáticos y se presentan con dolor a la palpación en el cuadrante superior izquierdo.",
+   "Puede secretar CA 19-9.",
+   "El paciente debe someterse a aspiración percutánea.",
+   "Es un hallazgo incidental frecuente."
+  ],
+  "ans": 2,
+  "why": "Los quistes esplénicos no parasitarios pueden secretar marcadores tumorales como el CA 19-9, sin potencial maligno. Son raros; suelen ser asintomáticos; los asintomáticos se observan sin importar el tamaño (con ecografía seriada); la aspiración percutánea tiene alta recurrencia.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p.99"
+  ],
+  "nota": "Sin clave original en el texto; la imagen del banco muestra marcada la misma opción que el libro.",
+  "tema": "pancreas-bazo"
+ }
+]

@@ -3312,5 +3312,930 @@
    "Sabiston 21.ª ed., p. 1112 del PDF"
   ],
   "tema": "apendicitis"
+ },
+ "fb9c16d7cf": {
+  "k": "fb9c16d7cf",
+  "estado": "dudosa",
+  "tema": "via-biliar",
+  "stem": "Varón de 48 años que ingresa por dolor abdominal en CSD tipo cólico intenso desde hace 36 h, ictericia +/+++ y escalofríos, acompañada de 13.000 leucocitos y fosfatasa alcalina 270, amilasa 320. La ecografía muestra vesícula biliar de 16x5 cm, paredes de 8 mm, con cálculo de 26 mm enclavado en el bacinete. ¿Cuál sería la principal causa del caso?",
+  "opts": [
+   "Síndrome de Mirizzi",
+   "Íleo biliar",
+   "Coledocolitiasis",
+   "Colangitis",
+   "Pancreatitis"
+  ],
+  "ans": null,
+  "why": "Pasada a dudosa por el supervisor: Supervisión: el caso tiene dolor, ictericia y escalofríos (tríada de Charcot), así que 'Colangitis' también es defendible; la clave solo se deduce (INDIRECTA). (El revisor había propuesto la opción A.) El Sabiston describe el síndrome de Mirizzi como un gran cálculo en la bolsa de Hartmann (cuello de la vesícula) que comprime las vías biliares vecinas y produce obstrucción biliar; por eso debe sospecharse cuando hay ictericia en una colecistitis aguda. Aquí el cálculo está enclavado en el bacinete y hay ictericia con vesícula inflamada. El íleo biliar es una obstrucción del intestino delgado por un cálculo que pasó por una fístula, la coledocolitiasis requiere un cálculo dentro del colédoco (aquí está en el bacinete) y la colangitis o la pancreatitis serían consecuencias, no la causa del cuadro.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1523 (colecistitis aguda litiásica y sospecha de Mirizzi) del PDF",
+   "Sabiston 21.ª ed., p. 1528 (síndrome de Mirizzi) del PDF"
+  ],
+  "nota": "INDIRECTA: el libro define el síndrome pero no hay una viñeta igual; la respuesta se deduce al aplicar la definición (cálculo en el cuello/bacinete + ictericia). El enunciado no da el dato de dilatación del colédoco ni de compresión del hepático común. Clave original: A (resaltado). MAL HECHA: el texto de la base venía cortado ('desd', 'alcali'); se reparó con la imagen original."
+ },
+ "48af55b8fc": {
+  "k": "48af55b8fc",
+  "estado": "dudosa",
+  "tema": "via-biliar",
+  "stem": "Adulto de 39 años sometido a colelap, sin antecedentes de importancia, en el POP inmediato presenta dolor epigástrico intenso que cede parcialmente con ketoprofeno 150 mg EV. A las 8 horas presenta abdomen poco distendido, con peritonismo y taquicardia. ¿Cuál es su sospecha diagnóstica?",
+  "opts": [
+   "Bilioperitoneo",
+   "Biloma, sepsis de foco abdominal",
+   "Hemoperitoneo",
+   "Coleperitoneo"
+  ],
+  "ans": null,
+  "why": "Ninguna fuente de la carpeta decide entre hemoperitoneo y bilioperitoneo en este caso. El Sabiston dice que la fuga biliar hacia el peritoneo con peritonitis 'tiende a manifestarse antes' que la estenosis, y que en la fuga biliar hay fiebre, dolor creciente o ictericia; no da un plazo en horas ni dice que la taquicardia con peritonismo oriente a sangrado. Tampoco hay datos del enunciado (hemoglobina, drenaje, ecografía) que decidan. Además 'bilioperitoneo' y 'coleperitoneo' son casi sinónimos, lo que hace la pregunta ambigua.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1535-1536 (lesión de vías biliares: fuga biliar y presentación) del PDF",
+   "de Virgilio ABSITE 3.ª ed., p. 49 del PDF (lesiones de vía biliar tras colecistectomía)"
+  ],
+  "nota": "Clave original: C hemoperitoneo (resaltado). Es plausible, pero ningún libro lo respalda directamente, y la peritonitis biliar precoz también explica el cuadro. MAL HECHA: texto cortado en la base ('ceda par horas'); reparado con la imagen."
+ },
+ "b6192d9b51": {
+  "k": "b6192d9b51",
+  "estado": "anulada",
+  "tema": "tecnica",
+  "stem": "Los laparoscopios se caracterizan por:",
+  "opts": [
+   "Poseen una fibra óptica (?) que conduce la imagen a través de rayos infrarrojos hasta el procesador de la imagen",
+   "Usualmente tienen un diámetro de 12 a 15 mm",
+   "Los de 45 grados tienen visión angulada que favorece un ángulo laparoscópico avanzado",
+   "Tienen un inserto anterior por donde llega la luz que permite visualizar la ….."
+  ],
+  "ans": null,
+  "why": "La opción D está cortada en el propio original ('permite visualizar la …..'), así que no se puede juzgar si es correcta. Las otras opciones tampoco tienen respaldo en los libros de la carpeta: ninguno describe el diámetro de los laparoscopios ni los de 45 grados, y la opción A lleva un '(?)' del propio autor. Sin poder evaluar todas las opciones y sin fuente, la pregunta no se puede responder con seguridad.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 374 (cirugía endoscópica: sistemas ópticos, solo descripción general) del PDF"
+  ],
+  "nota": "Clave original: C (resaltado). La base juntó aquí dos ítems del original: el 6 (problema de balance hidroelectrolítico con su respuesta resuelta, sin opciones) y el 7 (laparoscopios). Se dejó solo el ítem 7, que es el que tiene opciones."
+ },
+ "38381d8ff3": {
+  "k": "38381d8ff3",
+  "estado": "nueva",
+  "tema": "trauma",
+  "stem": "¿Por qué se desarrolló la resucitación de control de daños?",
+  "opts": [
+   "Porque los cirujanos en la guerra de Irak reconocieron que la sangre fresca entera era útil para soldados que sangraban masivamente.",
+   "Porque los cirujanos necesitaban una nueva técnica para tratar heridas leves.",
+   "Porque los cirujanos querían probar nuevos métodos sin base científica.",
+   "Porque los cirujanos estaban interesados en desarrollar tratamientos más costosos."
+  ],
+  "ans": 0,
+  "why": "El Sabiston lo dice casi con las mismas palabras: la reanimación con control del daño se ideó porque los cirujanos de la guerra de Irak reconocieron que la sangre completa fresca era útil en los soldados con hemorragia masiva. Las otras opciones no tienen respaldo: la técnica es para hemorragia grave, no heridas leves, y se basa en evidencia, no en costos.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 94 (Reanimación con sangre completa) del PDF"
+  ],
+  "nota": "Sin clave original. MAL HECHA: opciones B, C y D venían cortadas en la base; se completaron con la imagen original."
+ },
+ "c2e455af8c": {
+  "k": "c2e455af8c",
+  "estado": "dudosa",
+  "tema": "vesicula",
+  "stem": "En la clasificación de la dificultad de la colecistectomía laparoscópica, ¿qué característica anatómica puede hacer la cirugía más difícil?",
+  "opts": [
+   "Vesícula biliar grande y distendida",
+   "Vesícula biliar pequeña y contraída",
+   "Conducto cístico largo y recto",
+   "Presencia de un solo cálculo pequeño",
+   "Paredes gruesas y edematosas."
+  ],
+  "ans": null,
+  "why": "Los libros de la carpeta no traen una clasificación de dificultad. El Sabiston solo dice que la colecistectomía laparoscópica en colecistitis aguda puede tener más tiempo quirúrgico y más conversión. Una revisión revisada por pares (Europa PMC, PMID 42109377) lista como factores asociados a conversión la pared de la vesícula mayor de 4-5 mm, la vesícula contraída, la colecistitis aguda, edad mayor de 60 años y sexo masculino: es decir, tanto 'paredes gruesas' (E) como 'vesícula pequeña y contraída' (B) son defendibles. Con dos opciones respaldadas no se puede elegir una sola.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1530 (colecistectomía laparoscópica en colecistitis aguda) del PDF",
+   "Factors influencing the difficulty of laparoscopic cholecystectomy: a review (Europa PMC, PMID 42109377, 2026)"
+  ],
+  "nota": "Sin clave original. Posiblemente el examen esperaba E (paredes gruesas y edematosas), pero B también es un predictor documentado. MAL HECHA: texto cortado en la base ('cola colecistectomía'), reparado con la imagen."
+ },
+ "4632b39ce0": {
+  "k": "4632b39ce0",
+  "estado": "nueva",
+  "tema": "via-biliar",
+  "stem": "¿Qué se debe hacer en caso de sospecha de una lesión del conducto biliar durante una colecistectomía laparoscópica?",
+  "opts": [
+   "Continuar con la cirugía sin cambios",
+   "Convertir la cirugía a un abordaje abierto",
+   "Realizar una coledocoscopia intraoperatoria",
+   "Esperar a que el paciente desarrolle síntomas postoperatorios",
+   "Realizar una esfinteroplastia."
+  ],
+  "ans": 1,
+  "why": "El Sabiston indica que cuando se sospecha una lesión de las vías biliares durante la intervención, la conversión a una operación abierta y el uso de colangiografía ayudan a definir el tratamiento. Continuar sin cambios o esperar a los síntomas dejaría pasar la lesión (la mayoría se detecta en el postoperatorio justamente por no reconocerla), y ni la coledocoscopia ni la esfinteroplastia aparecen como manejo de una lesión del conducto.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1535 (Lesión de las vías biliares: tratamiento, reconocida en el momento de la colecistectomía) del PDF",
+   "de Virgilio ABSITE 3.ª ed., p. 49 del PDF"
+  ],
+  "nota": "Sin clave original. La fuente también menciona la colangiografía, que no está entre las opciones; la conversión sí. MAL HECHA: texto cortado en la base ('conducto colecistectomia'), reparado con la imagen."
+ },
+ "cd80d66469": {
+  "k": "cd80d66469",
+  "estado": "nueva",
+  "tema": "trauma",
+  "stem": "¿Cuál fue la incidencia global de las lesiones diafragmáticas por traumatismo en el análisis del NTDB (National Trauma Data Bank) de 2012?",
+  "opts": [
+   "1%",
+   "0,46%",
+   "5%",
+   "10%"
+  ],
+  "ans": 1,
+  "why": "El Sabiston cita el análisis del NTDB de 2012 (más de 800.000 pacientes) y reporta una incidencia global de lesiones diafragmáticas de 0,46%. Las otras cifras no aparecen en el texto.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 435 (Lesiones diafragmáticas) del PDF"
+  ],
+  "nota": "Sin clave original. MAL HECHA: texto cortado en la base ('an NTDB'), reparado con la imagen/fuente."
+ },
+ "cdc705f8d8": {
+  "k": "cdc705f8d8",
+  "estado": "nueva",
+  "tema": "trauma",
+  "stem": "¿Qué tipo de traumatismo diafragmático tiene mayor mortalidad según los resultados del NTDB?",
+  "opts": [
+   "Traumatismo penetrante",
+   "Traumatismo contuso",
+   "Heridas punzantes",
+   "Traumatismo cerrado por colisión vehicular"
+  ],
+  "ans": 1,
+  "why": "El Sabiston reporta mortalidad más elevada en los traumatismos contusos que en los penetrantes (19,8% frente a 8,8%). Aunque el penetrante es más frecuente (67 frente a 33%), es menos letal; el libro no da la mortalidad de las heridas punzantes ni de las colisiones de vehículos por separado.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 435 (Lesiones diafragmáticas) del PDF"
+  ],
+  "nota": "Sin clave original. La opción D (cerrado por colisión vehicular) es un subtipo de contuso, pero el libro compara 'contuso' frente a 'penetrante'; por eso se elige B. MAL HECHA: el enunciado venía cortado ('según los resultados')."
+ },
+ "d3df6031e2": {
+  "k": "d3df6031e2",
+  "estado": "nueva",
+  "tema": "trauma",
+  "stem": "¿Qué técnica se recomienda en un paciente hemodinámicamente estable para reducir la incidencia de lesiones diafragmáticas omitidas?",
+  "opts": [
+   "Radiografía de tórax",
+   "TC con contraste",
+   "Laparoscopia",
+   "Cirugía abierta"
+  ],
+  "ans": 2,
+  "why": "El Sabiston dice: en un paciente hemodinámicamente estable sin peritonitis se recomienda la laparoscopia por encima de la TC en solitario para reducir la incidencia de lesiones diafragmáticas omitidas. La radiografía y la TC pueden no mostrar la lesión y la cirugía abierta no se plantea como técnica de detección en el paciente estable.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 435 (Lesiones diafragmáticas) del PDF"
+  ],
+  "nota": "Sin clave original. MAL HECHA: texto cortado en la base ('reduc incidencia')."
+ },
+ "b0c756dc1a": {
+  "k": "b0c756dc1a",
+  "estado": "dudosa",
+  "tema": "vesicula",
+  "stem": "La fístula biliodigestiva más frecuente es:",
+  "opts": [
+   "Bilio – biliar",
+   "Colecisto – pancreática",
+   "Colecisto – colónica",
+   "Colecisto – gástrica",
+   "Colecisto – yeyunal"
+  ],
+  "ans": null,
+  "why": "La fístula biliodigestiva más frecuente es la colecistoduodenal, y esa opción no está entre las cinco. En el Sabiston, el íleo biliar se explica porque un cálculo grande de la vesícula 'fistuliza al duodeno contiguo' y hay una figura de fístula colecistoduodenal, pero no hay una frase que diga 'la más frecuente' con porcentajes. Ninguna de las opciones listadas es la que describe la fuente, por lo que no se puede marcar ninguna.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1526 (Íleo biliar, fístula colecistoduodenal, fig. 55.29) del PDF"
+  ],
+  "nota": "Sin clave original. La opción que respaldan los libros (colecisto-duodenal) falta en las opciones. MAL HECHA: las opciones venían mezcladas con letras en la base ('Bilio – biliar D. Colecisto – gástrica'); se separaron con la imagen original."
+ },
+ "5eca38f327": {
+  "k": "5eca38f327",
+  "estado": "dudosa",
+  "tema": "trauma",
+  "stem": "Paciente varón de 75 años con antecedente de cirrosis hepática ingresa a emergencia por presentar distensión abdominal, dolor abdominal, presión intraabdominal en 20 mmHg. ¿Cuáles son las medidas a tomar inicialmente?",
+  "opts": [
+   "Hidratación",
+   "Paracentesis",
+   "Antibiótico terapia",
+   "Ecografía abdominal",
+   "TA"
+  ],
+  "ans": null,
+  "why": "El Sabiston trata la hipertensión intraabdominal por grados: con 16-20 mmHg (grado 2) indica descompresión conservadora, y para el síndrome compartimental secundario el abordaje inicial es médico (corregir el balance hídrico positivo, vaciar el contenido intraluminal, relajar la pared con sedación y analgesia y drenar el líquido peritoneal). Eso apunta a drenar líquido (paracentesis) y no a hidratar, pero el enunciado no dice que haya ascitis ni da signos de disfunción orgánica, y el libro no nombra la paracentesis ni la ecografía como primera medida. Las guías WSACS 2013 solo 'sugieren' el drenaje percutáneo. No hay respaldo directo para ninguna opción.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1165-1166 (Monitorización de la presión intraabdominal, tabla 46.2) del PDF",
+   "WSACS 2013, Intensive Care Med (Europa PMC, PMID 23673399)"
+  ],
+  "nota": "Clave original: D Ecografía abdominal (resaltada en la imagen del original; la base la traía vacía). No hay fuente que la respalde como medida inicial; paracentesis es más coherente con el libro pero se deduce. La opción E del original dice solo 'TA' (la base la traía pegada con el encabezado del siguiente tema). MAL HECHA: texto cortado en la base."
+ },
+ "c31fb76385": {
+  "k": "c31fb76385",
+  "estado": "dudosa",
+  "tema": "vesicula",
+  "stem": "En una radiografía simple de abdomen, ¿cuál de los siguientes signos orienta a una patología de las vías biliares?",
+  "opts": [
+   "Signo de la pila de monedas.",
+   "Nivel hidroaéreo en yeyuno distal.",
+   "Nivel hidroaéreo en yeyuno proximal.",
+   "Aire o gas en vías biliares.",
+   "Signo del asa centinela."
+  ],
+  "ans": null,
+  "why": "Pasada a dudosa por el supervisor: Supervisión: clave deducida (INDIRECTA); Sabiston no presenta la neumobilia como signo de la radiografía simple. (El revisor había propuesto la opción D.) El aire en la vía biliar (neumobilia/aerobilia) es un signo de patología biliar: el Sabiston explica que en el íleo biliar la fístula que dejó pasar el cálculo al duodeno permite que entre aire a la vía biliar. La pila de monedas es de la obstrucción intestinal y los niveles hidroaéreos en yeyuno son de obstrucción de intestino delgado; el asa centinela es un asa dilatada estacionaria que el libro lista entre los signos radiológicos del abdomen agudo en general, no de la vía biliar.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1526 (Íleo biliar, neumobilia) del PDF",
+   "Sabiston 21.ª ed., p. 1166 (asa centinela en abdomen agudo) del PDF"
+  ],
+  "nota": "INDIRECTA: el libro nombra la neumobilia como hallazgo del íleo biliar y dice que a veces solo se ve por TC; no habla de la radiografía simple como tal. Además en el íleo biliar la radiografía muestra niveles hidroaéreos de obstrucción de delgado (el libro dice que el sitio es el íleon terminal, no el yeyuno). Sin clave original. MAL HECHA: texto cortado en la base ('Cual de los siguientes signos patología')."
+ },
+ "058f6cac17": {
+  "k": "058f6cac17",
+  "estado": "dudosa",
+  "tema": "vesicula",
+  "stem": "La aerobilia es un signo radiológico que puede observarse en uno de los siguientes procesos patológicos:",
+  "opts": [
+   "Colecistitis aguda alitiásica.",
+   "Peritonitis biliar no traumática.",
+   "Paciente colecistectomizado hace 2 meses.",
+   "Colecistitis crónica calculosa no complicada.",
+   "Paciente con cáncer vesicular no invasivo."
+  ],
+  "ans": null,
+  "why": "El Sabiston solo asocia la neumobilia con la fístula bilioentérica del íleo biliar (cálculo que pasa al duodeno), y ninguna de las cinco opciones es esa situación. La aerobilia tras una colecistectomía (opción C) puede explicarse por esfinterotomía o derivaciones biliares, pero esos datos no están en los libros de la carpeta y la opción no los menciona. Sin una fuente que respalde una opción concreta, la pregunta queda dudosa.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1526 (neumobilia en íleo biliar) del PDF"
+  ],
+  "nota": "Sin clave original. MAL HECHA: texto mezclado en la base ('orienta a una'); reparado con la imagen."
+ },
+ "33d867f4e8": {
+  "k": "33d867f4e8",
+  "estado": "nueva",
+  "tema": "vesicula",
+  "stem": "La colecistitis aguda se produce corrientemente por:",
+  "opts": [
+   "Obstrucción del cístico por un cálculo impactado en el bacinete.",
+   "Parásitos que obstruyen la vía biliar principal.",
+   "Migración de los cálculos a la vía biliar principal.",
+   "Presencia de una fístula bilio-digestiva.",
+   "Presencia de una colecistitis hiperplásica."
+  ],
+  "ans": 0,
+  "why": "El Sabiston dice que la colecistitis aguda se produce por una obstrucción del conducto cístico, y se llama litiásica cuando la obstrucción es por un cálculo; el bloqueo persistente causa inflamación y luego infección de la bilis estancada. Las otras opciones describen otras entidades (obstrucción de la vía biliar principal, coledocolitiasis, fístula) y no son la causa habitual.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1523 (Colecistitis aguda litiásica) del PDF"
+  ],
+  "nota": "Sin clave original. MAL HECHA: opción C traía un '!' de basura y el enunciado/opciones venían cortados en la base."
+ },
+ "99dbd1c335": {
+  "k": "99dbd1c335",
+  "estado": "dudosa",
+  "tema": "via-biliar",
+  "stem": "¿Cuál de los siguientes signos y síntomas no corresponde a la tríada de Charcot?",
+  "opts": [
+   "Dolor en hipocondrio derecho.",
+   "Ictericia.",
+   "Esplenomegalia.",
+   "Escalofríos.",
+   "Fiebre."
+  ],
+  "ans": null,
+  "why": "Pasada a dudosa por el supervisor: Supervisión: pregunta EXCEPTO; muchas descripciones dicen 'fiebre con escalofríos' y ninguna fuente citada excluye los escalofríos, así que no queda una única excepción respaldada. (El revisor había propuesto la opción C.) La tríada de Charcot de la colangitis es dolor en hipocondrio derecho, fiebre e ictericia (Sabiston y ABSITE). La esplenomegalia no forma parte de ella. Los escalofríos acompañan a la fiebre en la clínica, pero la esplenomegalia es la que claramente no tiene relación.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1524 (Coledocolitiasis y colangitis: tríada de Charcot) del PDF",
+   "de Virgilio ABSITE 3.ª ed., p. 47 del PDF"
+  ],
+  "nota": "Sin clave original. Los libros definen la tríada con fiebre (no nombran los escalofríos aparte), pero la esplenomegalia es la única opción ajena a la colangitis. MAL HECHA: enunciado cortado en la base ('triada d')."
+ },
+ "08ef5ae54c": {
+  "k": "08ef5ae54c",
+  "estado": "dudosa",
+  "tema": "vesicula",
+  "stem": "La prueba más específica para diagnosticar la colecistitis aguda es:",
+  "opts": [
+   "Colangioresonancia.",
+   "Ecografía.",
+   "TAC",
+   "Radiografía simple de abdomen.",
+   "La CEPRE."
+  ],
+  "ans": null,
+  "why": "El Sabiston dice que la ecografía tiene sensibilidad del 85% y especificidad del 95% y que es la herramienta fiable para diagnosticar la colecistitis aguda, que la TC es menos sensible, y que en casos atípicos la HIDA 'diagnostica definitivamente' la colecistitis aguda por demostrar la obstrucción del cístico. La prueba que el libro llama definitiva (HIDA/gammagrafía) no está entre las opciones, así que la respuesta del libro no figura y elegir la ecografía sería deducirla por descarte.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1524 (Diagnóstico de colecistitis aguda: ecografía, HIDA, TC) del PDF"
+  ],
+  "nota": "Sin clave original. Posiblemente el examen esperaba B (ecografía), pero la fuente da como definitiva la HIDA, que no se ofrece."
+ },
+ "5467e2c047": {
+  "k": "5467e2c047",
+  "estado": "dudosa",
+  "stem": "La litiasis vesicular es muy frecuente y los cálculos que se presentan con mayor incidencia son:",
+  "opts": [
+   "Cálculos de oxalato de calcio.",
+   "Cálculos pigmentarios puros.",
+   "Cálculos mixtos a predominio de pigmentos.",
+   "Cálculos terrosos.",
+   "Cálculos mixtos a predominio de colesterol."
+  ],
+  "ans": null,
+  "why": "Pasada a dudosa por el supervisor: Supervisión: clave deducida (INDIRECTA); Sabiston no usa el término 'mixtos'. (El revisor había propuesto la opción E.) Sabiston dice que más del 70% de los cálculos biliares se forman por precipitación de colesterol y calcio, y que los de colesterol puro son menos del 10%; los pigmentarios son el otro subtipo (negros en hemólisis y cirrosis, marrones en infección). Por eso los más frecuentes son los de predominio de colesterol (mixtos). Oxalato de calcio, pigmentarios puros y terrosos no son los de mayor frecuencia.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1521 del PDF"
+  ],
+  "tema": "vesicula",
+  "nota": "INDIRECTA: Sabiston no usa la palabra 'mixtos'; dice que más del 70% son de colesterol y calcio y que los de colesterol puro son <10%, de lo que se deduce que la mayoría son mixtos con predominio de colesterol. Sin clave original; texto reparado con el original (decía 'incidencia')."
+ },
+ "07d026ee0f": {
+  "k": "07d026ee0f",
+  "estado": "dudosa",
+  "stem": "La causa más común de ictericia que acompaña a la colecistitis aguda es:",
+  "opts": [
+   "Compresión extraluminal inflamatoria del colédoco",
+   "Presencia de cálculos en el colédoco",
+   "Coexistencia de peritonitis",
+   "Odditis escleroretráctil",
+   "Hepatitis inflamatoria reactiva"
+  ],
+  "ans": null,
+  "why": "Sabiston dice que en la colecistitis aguda, como el colédoco no está obstruido, la ictericia intensa es infrecuente y debe hacer sospechar una colangitis (cálculos en el colédoco) o un síndrome de Mirizzi (inflamación o cálculo en el cuello que comprime el conducto hepático común). No dice cuál es la causa más común de la ictericia leve que acompaña a la colecistitis, así que ni la opción A (compresión inflamatoria) ni la B (cálculos en el colédoco) quedan respaldadas de forma directa. Los demás libros consultados no lo precisan.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1523 del PDF"
+  ],
+  "tema": "vesicula",
+  "nota": "Sin clave original. Ninguna fuente de la carpeta dice cuál es la causa más común; la respuesta clásica de los textos (compresión inflamatoria) no pude verificarla en una fuente citada."
+ },
+ "c00e01ffae": {
+  "k": "c00e01ffae",
+  "estado": "nueva",
+  "stem": "La causa más frecuente de ictericia obstructiva extrahepática en adultos es:",
+  "opts": [
+   "litiasis residual",
+   "cáncer de la vía biliar principal",
+   "parásitos",
+   "litiasis de la vía biliar principal",
+   "tumores periampulares"
+  ],
+  "ans": 3,
+  "why": "En dos series de ictericia obstructiva en adultos, publicadas en revistas revisadas por pares (2024), la causa más común fue la coledocolitiasis (cálculos de la vía biliar). Los tumores (periampulares, vía biliar) son causas menos frecuentes; en una de las series el cáncer de cabeza de páncreas fue la causa maligna más común y el cáncer de vesícula la segunda causa global. Los parásitos son raros.",
+  "fuentes": [
+   "Europe PMC, PMID 39727663 (Hadhramout, Yemen, 2024): los cálculos del colédoco fueron la causa más común de ictericia obstructiva",
+   "Europe PMC, PMID 39802848 (India, 2024): la causa más común de ictericia obstructiva fue la coledocolitiasis"
+  ],
+  "tema": "vesicula",
+  "nota": "Sin clave original. Sabiston y Giménez no lo dicen de forma directa (Giménez p. 850 del PDF tiene el texto ilegible). 'Litiasis residual' (A) también es litiasis, pero los cálculos retenidos son una fracción menor; D es la categoría general de cálculos de la vía biliar. Texto reparado con el original (decía 'adultos')."
+ },
+ "127bcab9a0": {
+  "k": "127bcab9a0",
+  "estado": "nueva",
+  "stem": "Paciente de 35 años se encuentra en el tercer día del postoperatorio de colecistectomía sin colangiografía intraoperatoria, cursa con una ictericia progresiva. El estudio ecográfico muestra dilatación de la vía biliar principal con cálculo de 1.5 cm de diámetro. El procedimiento más recomendable es:",
+  "opts": [
+   "Exploración quirúrgica del colédoco y extracción del cálculo.",
+   "Esfinteroplastia.",
+   "Solo drenaje con sonda de Kehr.",
+   "Pancreatocolangiografía retrógrada endoscópica.",
+   "Derivación biliodigestiva."
+  ],
+  "ans": 3,
+  "why": "Los cálculos retenidos o secundarios suelen ser de colesterol, se vuelven sintomáticos a las pocas semanas de la colecistectomía, y su extracción endoscópica por una esfinterotomía generosa casi siempre es satisfactoria. La CPRE con esfinterotomía limpia el colédoco en más del 75% en la primera sesión; sus fallos típicos son cálculos grandes (más de 2,5 cm), anatomía alterada o cálculos impactados, y aquí el cálculo mide 1,5 cm. La exploración quirúrgica, la esfinteroplastia y la derivación biliodigestiva son más invasivas y se reservan para fallos de la CPRE; el drenaje con Kehr solo no extrae el cálculo.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1539 del PDF (cálculos biliares retenidos)",
+   "Sabiston 21.ª ed., p. 1525-1526 del PDF (CPRE y coledocolitiasis)"
+  ],
+  "tema": "vesicula",
+  "nota": "Sin clave original. Texto reparado con el original (decía 'colangiografía', 'progresiva', 'del postoperatorio de')."
+ },
+ "3832e90d11": {
+  "k": "3832e90d11",
+  "estado": "nueva",
+  "stem": "El procedimiento de apertura y drenaje de la vesícula biliar se denomina:",
+  "opts": [
+   "Colangiografía.",
+   "Colecistectomía.",
+   "Colecistectomia parcial.",
+   "Colecistendesis.",
+   "Colecistostomía."
+  ],
+  "ans": 4,
+  "why": "Sabiston describe el tubo de colecistotomía (colecistostomía) como el procedimiento que drena la bilis infectada de la vesícula sin extirparla, usado como medida temporal en pacientes de alto riesgo. Colangiografía es un estudio de imagen de la vía biliar y colecistectomía es extirpar la vesícula (total o parcial).",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1524 del PDF",
+   "Sabiston 21.ª ed., p. 299 del PDF (colecistostomía como procedimiento limitado)"
+  ],
+  "tema": "vesicula",
+  "nota": "INDIRECTA: Sabiston usa el procedimiento ('tubo de colecistotomía' para drenar la vesícula) pero no da una definición textual del nombre. Sin clave original."
+ },
+ "80e1a7da7d": {
+  "k": "80e1a7da7d",
+  "estado": "dudosa",
+  "stem": "¿Cuál es el mecanismo inicial más común que desencadena la pancreatitis aguda?",
+  "opts": [
+   "Activación temprana de las enzimas pancreáticas dentro de los acinos.",
+   "Obstrucción del conducto biliar común.",
+   "Reflujo duodenal hacia el páncreas.",
+   "Liberación excesiva de gastrina.",
+   "Trauma pancreático"
+  ],
+  "ans": null,
+  "why": "Pasada a dudosa por el supervisor: Supervisión: la pregunta mezcla mecanismo celular (activación intraacinar) y desencadenante (obstrucción biliar); ambas opciones son defendibles según cómo se lea 'mecanismo inicial que desencadena'. (El revisor había propuesto la opción A.) Sabiston explica que la mayoría de los investigadores creen que la pancreatitis aguda es el resultado final de una activación enzimática anómala dentro de las células acinares: la catepsina B activa el tripsinógeno y esto es una etapa temprana del proceso. Los cálculos biliares y el alcohol son factores predisponentes, no el mecanismo celular inicial; la gastrina y el reflujo duodenal no se mencionan como mecanismo.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1557 del PDF (fisiopatología de la pancreatitis aguda)"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "Sin clave original. Texto reparado con el original (decía 'aguda'). La opción B (obstrucción biliar) es la causa más frecuente de pancreatitis, pero la pregunta pide el mecanismo inicial."
+ },
+ "bf22ae4136": {
+  "k": "bf22ae4136",
+  "estado": "nueva",
+  "stem": "¿Cuál de los siguientes factores aumenta el riesgo de desarrollar pancreatitis aguda post-CPRE?",
+  "opts": [
+   "Uso de contraste",
+   "Utilizar endoscopio de alto calibre",
+   "Edad avanzada",
+   "Historia de colecistectomía",
+   "Inserción repetida del catéter"
+  ],
+  "ans": 4,
+  "why": "Sabiston dice que la pancreatitis post-CPRE es más frecuente en mujeres, personas jóvenes y quienes ya tuvieron una pancreatitis por CPRE, en las intervenciones terapéuticas y cuando se hacen varios intentos de canulación, hay disfunción del esfínter de Oddi o se visualizan conductos pancreáticos secundarios tras inyectar contraste. La inserción repetida del catéter equivale a los intentos repetidos de canulación. La edad avanzada no es factor (lo es la juventud) y el endoscopio de alto calibre y la colecistectomía previa no se mencionan.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1559 del PDF (pancreatitis inducida por CPRE)"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "Sin clave original. Texto reparado con el original (decía 'aguda'). 'Uso de contraste' no es la mejor opción: Sabiston lo cita solo como visualización anómala de conductos secundarios tras la inyección."
+ },
+ "00dce261d4": {
+  "k": "00dce261d4",
+  "estado": "dudosa",
+  "stem": "¿Cuál es el manejo inicial recomendado para una colección necrótica infectada en pancreatitis?",
+  "opts": [
+   "Antibióticos de amplio espectro",
+   "Drenaje quirúrgico inmediato",
+   "Drenaje percutáneo guiado por imagen",
+   "Colocación de un stent pancreático",
+   "Resección de tejido pancreático"
+  ],
+  "ans": null,
+  "why": "Pasada a dudosa por el supervisor: Supervisión: Sabiston indica drenaje Y antibióticos ante necrosis infectada; 'manejo inicial' no decide entre A y C. (El revisor había propuesto la opción C.) En el abordaje escalonado (step-up), que mejora la mortalidad frente a la necrosectomía abierta, el primer paso es el drenaje percutáneo (o endoscópico) de la colección y solo si no mejora se pasa al desbridamiento retroperitoneal videoasistido. Sabiston dice que si hay infección se debe instaurar un drenaje (percutáneo o endoscópico) y antibióticos i.v. El drenaje quirúrgico inmediato y la resección son lo contrario del abordaje escalonado; el stent pancreático no se menciona para este fin.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1562 y 1564 del PDF (necrosis infectada, abordaje escalonado)",
+   "de Virgilio ABSITE 3.ª ed., p. 75 del PDF (step-up approach)"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "Sin clave original. Los antibióticos (A) se dan junto con el drenaje, pero el ABSITE indica que no se dan de forma rutinaria salvo shock séptico, y el primer paso del abordaje escalonado es el drenaje. Texto reparado con el original (decía 'en pancreatitis')."
+ },
+ "756e36c95b": {
+  "k": "756e36c95b",
+  "estado": "dudosa",
+  "stem": "¿En qué momento se debe considerar la intervención quirúrgica en una colección necrótica infectada en pancreatitis?",
+  "opts": [
+   "Inmediatamente después del diagnóstico",
+   "Si el drenaje percutáneo falla o hay inestabilidad clínica",
+   "Siempre que haya una colección necrótica",
+   "Solo si hay pseudoquiste pancreático asociado",
+   "Si hay elevación de Lipasa 4 veces lo normal"
+  ],
+  "ans": null,
+  "why": "Pasada a dudosa por el supervisor: Supervisión: la parte 'o inestabilidad clínica' de la opción no tiene respaldo en ninguna fuente. (El revisor había propuesto la opción B.) Según Sabiston, si el tratamiento endoscópico o percutáneo fracasa, se realiza una operación de acceso mínimo. En el abordaje escalonado del ABSITE, si no hay mejoría a las 72 horas se pasa al desbridamiento retroperitoneal videoasistido. La cirugía inmediata o ante toda colección contradice este abordaje; la lipasa elevada solo sirve para diagnosticar pancreatitis, no decide la cirugía.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1564 del PDF",
+   "de Virgilio ABSITE 3.ª ed., p. 75 del PDF"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "INDIRECTA: las fuentes respaldan 'si el drenaje falla'; la parte 'o inestabilidad clínica' no la dicen de forma directa. Es la única opción coherente con el abordaje escalonado. Sin clave original. Texto reparado con el original."
+ },
+ "eec43da4a6": {
+  "k": "eec43da4a6",
+  "estado": "corregida",
+  "stem": "¿Cuál es la característica patológica clave en la pancreatitis crónica?",
+  "opts": [
+   "Necrosis grasa",
+   "Inflamación aguda",
+   "Fibrosis del parénquima pancreático",
+   "Dilatación de los conductos pancreáticos",
+   "Presencia de abastonados"
+  ],
+  "ans": 2,
+  "why": "Sabiston dice que, al contrario que la pancreatitis aguda, la principal característica histológica de la pancreatitis crónica es la inflamación persistente y la fibrosis irreversible con atrofia del parénquima. La necrosis grasa y la inflamación aguda son de la pancreatitis aguda; la dilatación ductal puede verse pero no es la característica clave; los abastonados (neutrófilos jóvenes) indican inflamación aguda.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1565 del PDF (pancreatitis crónica)"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "MAL HECHA: la opción E traía pegado el título 'PANCREATITIS AGUDA Y CRÓNICA-2' (se corrigió con el original). Clave original: E (resaltado), pero en el original no hay ninguna opción resaltada en esta pregunta: el resaltado verde que se tomó pertenece a la pregunta siguiente. La clave E ('presencia de abastonados') no tiene respaldo; la fuente respalda C."
+ },
+ "ae1f7874f0": {
+  "k": "ae1f7874f0",
+  "estado": "nueva",
+  "stem": "La etiología más frecuente del absceso hepático es:",
+  "opts": [
+   "Arterial",
+   "Biliar",
+   "Postraumática",
+   "Portal"
+  ],
+  "ans": 1,
+  "why": "Sabiston dice que, junto con las infecciones criptógenas, las de origen biliar son actualmente las causas más comunes de absceso hepático; su tabla 1970-1999 da 38% de origen biliar frente a 5% portal, 3% arterial y 2% traumática. El ABSITE también dice que la causa más común de absceso piógeno es la vía biliar. La vía portal era la más frecuente antes de los antibióticos.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1477 del PDF",
+   "de Virgilio ABSITE 3.ª ed., p. 72 del PDF"
+  ],
+  "tema": "higado",
+  "nota": "Sin clave original. Sabiston anota que la categoría criptógena (43%) es aún mayor, pero no está entre las opciones."
+ },
+ "6a56ba62f0": {
+  "k": "6a56ba62f0",
+  "estado": "nueva",
+  "stem": "La \"tríada clásica\" presente en el absceso hepático está conformada por las siguientes manifestaciones clínicas, excepto:",
+  "opts": [
+   "Hepatomegalia",
+   "Dolor en hipocondrio derecho",
+   "Ictericia",
+   "Fiebre"
+  ],
+  "ans": 0,
+  "why": "Sabiston describe la presentación clásica del absceso hepático como fiebre, ictericia y dolor en el hipocondrio derecho (solo en un 10% de los casos). El ABSITE dice lo mismo: dolor en hipocondrio derecho, fiebre e ictericia. La hepatomegalia aparece en un 50% pero no forma parte de la tríada, por eso es la excepción.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1478 del PDF",
+   "de Virgilio ABSITE 3.ª ed., p. 72 del PDF"
+  ],
+  "tema": "higado",
+  "nota": "Sin clave original. Algunos textos cuentan la hepatomegalia como parte de otra tríada; con las fuentes de la carpeta la excepción es A."
+ },
+ "162accb7a4": {
+  "k": "162accb7a4",
+  "estado": "anulada",
+  "stem": "Un hombre de 40 años procedente de la selva peruana consultó por molestias inespecíficas en epigastrio de 6 meses de evolución. No tenía historia de consumo de alcohol. En la exploración presentaba una masa palpable epigástrica como único hallazgo. La serología de virus de hepatitis B y C fue negativa. La ecografía y tomografía computarizada hepáticas realizadas se muestran en la imagen. ¿Qué prueba diagnóstica contribuye a confirmar el diagnóstico?",
+  "opts": [
+   "Resonancia magnética nuclear",
+   "Determinación de alfafetoproteína y antígeno carcinoembrionario",
+   "Serología de Echinococcus granulosus",
+   "Serología de Entamoeba histolytica",
+   "Biopsia percutánea"
+  ],
+  "ans": null,
+  "why": "La pregunta depende de una imagen (ecografía y TC hepáticas) que no aparece en el original, así que no se puede saber qué lesión muestra. La historia (procedencia de la selva, masa epigástrica, hepatitis B y C negativas, sin alcohol) deja abiertas varias lesiones hepáticas quísticas o tumorales, y Sabiston indica que el diagnóstico de hidatidosis se apoya sobre todo en la historia y la imagen característica y que en el absceso amebiano se usa serología; sin la imagen no se puede decidir entre las opciones.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1479 y 1483 del PDF"
+  ],
+  "tema": "higado",
+  "nota": "Sin clave original. Anulada porque falta la imagen en el original (p. 51 del PDF original)."
+ },
+ "ad5a3f281d": {
+  "k": "ad5a3f281d",
+  "estado": "dudosa",
+  "stem": "Señale cuál de los siguientes gérmenes no es uno de los aerobios con mayor frecuencia responsable de los abscesos hepáticos:",
+  "opts": [
+   "Escherichia coli",
+   "Bacteroides fragilis",
+   "Klebsiella pneumoniae",
+   "Proteus vulgaris",
+   "Streptococcus milleri"
+  ],
+  "ans": null,
+  "why": "Sabiston dice que los microorganismos que más veces se cultivan son Escherichia coli y Klebsiella pneumoniae, y cita también Staphylococcus aureus, enterococos, Streptococcus viridans y Bacteroides; Proteus figura entre los gérmenes menos habituales (<10% de los cultivos). Bacteroides fragilis es un anaerobio (no es aerobio) y Proteus es un aerobio poco frecuente: ambas B y D pueden responder a 'no es uno de los aerobios más frecuentes', y el libro no permite elegir una sola.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1478 del PDF"
+  ],
+  "tema": "higado",
+  "nota": "Sin clave original. Dos opciones defendibles (B por ser anaerobio, D por ser aerobio infrecuente); el libro no decide."
+ },
+ "57ded0325e": {
+  "k": "57ded0325e",
+  "estado": "nueva",
+  "stem": "Aparte del drenaje percutáneo, ¿cuál de los siguientes tratamientos empíricos (hasta disponer del antibiograma) es el adecuado en el tratamiento de un absceso hepático?:",
+  "opts": [
+   "Cloroquina",
+   "Metronidazol",
+   "Cefalosporina de tercera generación y metronidazol",
+   "Amikacina",
+   "Amoxicilina -Acido clavulánico"
+  ],
+  "ans": 2,
+  "why": "Sabiston indica que para el absceso piógeno son adecuadas combinaciones como un aminoglucósido con metronidazol, o una cefalosporina de tercera generación más metronidazol, porque cubren gramnegativos y anaerobios (los anaerobios participan en 40-60% de los casos). La cloroquina es antiamebiana, y metronidazol o amikacina solos cubren solo anaerobios o gramnegativos.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1479 del PDF",
+   "Sabiston 21.ª ed., p. 1478 del PDF (microbiología)"
+  ],
+  "tema": "higado",
+  "nota": "Sin clave original. Sabiston no menciona amoxicilina-ácido clavulánico para este fin."
+ },
+ "283bbe1a9d": {
+  "k": "283bbe1a9d",
+  "estado": "dudosa",
+  "stem": "Indique el tratamiento de elección de los abscesos amebianos:",
+  "opts": [
+   "Metronidazol + diyodoquina",
+   "Resección quirúrgica",
+   "Metronidazol",
+   "Diyodoquina",
+   "Drenaje por punción percutánea"
+  ],
+  "ans": null,
+  "why": "Sabiston dice que la piedra angular del tratamiento del absceso amebiano es el metronidazol y que, después de tratar el absceso, se recomiendan preparados luminales (yodoquinol, paromomicina, diloxanida) para el estado de portador; el ABSITE dice que el metronidazol es el tratamiento de elección. Por tanto C está respaldada, pero A (metronidazol más amebicida luminal, diyodoquina = yodoquinol) también se defiende, y la pregunta no aclara si pide el esquema completo o el fármaco principal. La resección y el drenaje no son de elección (la aspiración solo en casos específicos).",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1483-1484 del PDF",
+   "de Virgilio ABSITE 3.ª ed., p. 58 del PDF"
+  ],
+  "tema": "higado",
+  "nota": "Sin clave original. Dos opciones defendibles (A y C); las fuentes de la carpeta no deciden entre ellas."
+ },
+ "44d6180f78": {
+  "k": "44d6180f78",
+  "estado": "dudosa",
+  "stem": "Un paciente de 46 años, que viajó a la Provincia de Loreto hace 4 meses, acude al hospital con fiebre y dolor abdominal de tres días de evolución. A la exploración física el dolor parece localizarse en el hipocondrio derecho. En la analítica general tan sólo destaca leucocitosis. La ecografía abdominal muestra una imagen de 5 cm en lóbulo hepático izquierdo sugerente de absceso. ¿Cuál de las siguientes afirmaciones es falsa?:",
+  "opts": [
+   "Una muestra de heces para parásitos y cultivo convencional nos podría dar el diagnóstico",
+   "Si en el aspirado del absceso el líquido es espeso y acelular, la primera posibilidad diagnóstica es Entamoeba histolytica",
+   "El tiempo transcurrido desde su viaje a Iquitos apoya el diagnóstico de absceso hepático amebiano",
+   "El aspirado es necesario para realizar el diagnóstico",
+   "El metronidazol es una buena opción terapéutica inicial"
+  ],
+  "ans": null,
+  "why": "Pasada a dudosa por el supervisor: Supervisión: clave deducida (INDIRECTA); Sabiston no dice directamente que el aspirado no sea necesario. (El revisor había propuesto la opción D.) La opción falsa es D. Según Sabiston, en el absceso amebiano el diagnóstico se apoya en la serología (anticuerpos antiamebianos, positivos en 90-95%), la ecografía/TC y la historia de viaje a zona endémica; la aspiración diagnóstica se plantea solo como segunda opción cuando el estudio previo y el ensayo terapéutico no concluyen. Por eso el aspirado no es necesario para el diagnóstico. Las otras son ciertas: las heces pueden mostrar quistes/trofozoítos (aunque solo en cerca del 12%), el aspirado amebiano es 'pasta de anchoas' acelular, el absceso puede aparecer meses después del viaje (en viajeros el intervalo medio fue de 17 meses) y el metronidazol es la piedra angular del tratamiento.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1482-1483 (tabla 54.6, diagnóstico y tratamiento) del PDF",
+   "Amebic Liver Abscess in Israeli Travelers. Am J Trop Med Hyg 2016, PMID 26928829 (Europe PMC)"
+  ],
+  "tema": "higado",
+  "nota": "INDIRECTA: el libro no dice con esas palabras que el aspirado 'no es necesario'; se deduce de que la aspiración es solo la segunda opción cuando serología/ensayo terapéutico no son concluyentes. Sin clave original (no tenía resaltado)."
+ },
+ "31e620369f": {
+  "k": "31e620369f",
+  "estado": "dudosa",
+  "stem": "¿Cuál no es un amebicida de acción principalmente tisular?:",
+  "opts": [
+   "Metronidazol",
+   "Quinfamida",
+   "Secnidazol",
+   "Tinidazol",
+   "Ornidazol"
+  ],
+  "ans": null,
+  "why": "Pasada a dudosa por el supervisor: Supervisión: clave deducida (INDIRECTA); el ornidazol de las otras opciones no aparece en las fuentes, así que no queda descartado con cita. (El revisor había propuesto la opción B.) Quinfamida es un amebicida luminal (se usa en amebiasis intestinal crónica/subaguda), por lo que no es de acción tisular. Metronidazol, secnidazol y tinidazol son nitroimidazoles eficaces contra la amebiasis invasiva (absceso hepático) según Sabiston, es decir, de acción tisular. Ornidazol también es un nitroimidazol, pero no está en los libros de la carpeta.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1483 (tratamiento del absceso amebiano) del PDF",
+   "A study with quinfamide in the treatment of chronic amebiasis in adults. Clin Ther 1983, PMID 6673830 (Europe PMC)"
+  ],
+  "tema": "higado",
+  "nota": "INDIRECTA: que quinfamida es luminal está dicho directamente (Clin Ther 1983), pero que ornidazol sea tisular no está en las fuentes citadas (solo metronidazol, secnidazol y tinidazol en Sabiston). Sin clave original."
+ },
+ "cdc175a5bd": {
+  "k": "cdc175a5bd",
+  "estado": "confirmada",
+  "stem": "Históricamente, la mortalidad de los abscesos hepáticos Piógenos era muy elevada y hasta antes de la llegada de los antibióticos la causa más frecuente era:",
+  "opts": [
+   "La pileflebitis secundaria a apendicitis",
+   "cólices colecistitis aguda",
+   "fiebre tifoidea",
+   "diverticulitis"
+  ],
+  "ans": 0,
+  "why": "Sabiston indica que, históricamente, la apendicitis no tratada se consideraba la causa más habitual del absceso hepático piógeno, por infección ascendente de la vena porta (pieloflebitis); con los antibióticos y el tratamiento precoz de las infecciones abdominales, estas infecciones portales han disminuido. Ochsner y DeBakey (1938) describían casos sobre todo por apendicitis aguda. La tabla 54.3 muestra la vena porta como causa en 42% en 1927-1938 frente a 5% en 1970-1999. Las otras opciones no se citan como causa histórica principal.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1476-1477 (epidemiología, patogenia y tabla 54.3) del PDF"
+  ],
+  "tema": "higado",
+  "nota": "MAL HECHA: la opción B está mal escrita ('cólices colecistitis aguda'); no cambia la respuesta. El libro escribe 'pieloflebitis'. Sin clave original."
+ },
+ "706ba90d55": {
+  "k": "706ba90d55",
+  "estado": "confirmada",
+  "stem": "La endocarditis bacteriana puede dar lugar a múltiples abscesos hepáticos y/o esplénicos cuando la infección se transmite a través de:",
+  "opts": [
+   "la vena Porta",
+   "la arteria hepática",
+   "la arteria cística",
+   "la arteria cólica derecha"
+  ],
+  "ans": 1,
+  "why": "Sabiston explica que toda infección generalizada (por ejemplo endocarditis, neumonía, osteomielitis) puede causar bacteriemia e infecciones hepáticas a través de la arteria hepática; la vena porta es la vía de las infecciones del tubo digestivo (pieloflebitis). La arteria cística y la cólica derecha no se mencionan como vías.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1477 (patogenia del absceso piógeno) del PDF"
+  ],
+  "tema": "higado",
+  "nota": "Sin clave original."
+ },
+ "b99c23e6ac": {
+  "k": "b99c23e6ac",
+  "estado": "confirmada",
+  "stem": "La klebsiella pneumoniae es una bacteria que se encuentra más frecuentemente en un absceso hepático de etiología:",
+  "opts": [
+   "Biliar",
+   "Endocarditis",
+   "Neoplásica",
+   "Criptogénica"
+  ],
+  "ans": 3,
+  "why": "Klebsiella pneumoniae es el germen típico del absceso hepático 'criptógeno' (sin enfermedad biliar previa). En una serie francesa K. pneumoniae fue el principal patógeno aislado en abscesos criptógenos (52%), y una revisión indica que la infección suele ser de la comunidad y los pacientes rara vez tienen enfermedad hepatobiliar previa. Sabiston solo dice que E. coli y Klebsiella son los gérmenes más cultivados y que Klebsiella se asocia a abscesos con gas; la endocarditis y la neoplasia no se asocian a Klebsiella en las fuentes.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1478 (microbiología) del PDF",
+   "Hypervirulent Klebsiella pneumoniae in Cryptogenic Liver Abscesses, Paris, France. Emerg Infect Dis 2018, PMID 29350134",
+   "Klebsiella pneumoniae Liver Abscess. 2018, PMID 30270580 (Europe PMC)"
+  ],
+  "tema": "higado",
+  "nota": "INDIRECTA: los libros de la carpeta no relacionan Klebsiella con la causa criptógena; el respaldo es de artículos (la cita dice que K. pneumoniae es el principal patógeno de abscesos criptógenos, no compara directamente con el origen biliar). Sin clave original."
+ },
+ "e8974e1a7b": {
+  "k": "e8974e1a7b",
+  "estado": "confirmada",
+  "stem": "Los pacientes con abscesos hepáticos piógenos presentan con mayor frecuencia uno de los siguientes síntomas:",
+  "opts": [
+   "El malestar y la anorexia",
+   "Disnea",
+   "Fiebre y/o escalofríos",
+   "Dolor en el cuadrante inferior izquierdo"
+  ],
+  "ans": 2,
+  "why": "En la tabla 54.4 de Sabiston la fiebre/escalofríos es el síntoma inicial más frecuente del absceso hepático piógeno (72-94% según el periodo), por encima de malestar general (25-58%) y anorexia/pérdida de peso (30-62%); la tos es poco frecuente y la disnea es rara. El dolor es en hipocondrio derecho, no en el cuadrante inferior izquierdo.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1478 (tabla 54.4 y características clínicas) del PDF"
+  ],
+  "tema": "higado",
+  "nota": "Sin clave original."
+ },
+ "777a02d881": {
+  "k": "777a02d881",
+  "estado": "dudosa",
+  "stem": "En pacientes seleccionados con acceso pequeño y solitario al que se puede acceder con seguridad, el tratamiento adecuado puede consistir en:",
+  "opts": [
+   "Drenaje percutáneo",
+   "Aspiración y antibióticos apropiados",
+   "Antibiótico terapia",
+   "Drenaje quirúrgico"
+  ],
+  "ans": null,
+  "why": "No se puede decidir con las fuentes. Sabiston dice que el drenaje con catéter percutáneo es el tratamiento preferido y de elección en la mayoría; que la aspiración percutánea sin drenaje tiene tasas de respuesta del 60-90% parecidas pero a menudo requiere varias aspiraciones; y que la antibioticoterapia sola solo se justifica si no es apto para cirugía. En abscesos intraabdominales < 5 cm también admite antibióticos más aspiración. Un metaanálisis de 5 ECA halló mejor éxito con catéter que con aspiración. Así, 'drenaje percutáneo' y 'aspiración y antibióticos' son ambas defendibles y ningún texto de la carpeta usa la frase del enunciado.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1480-1481 (tratamiento del absceso piógeno) del PDF",
+   "Sabiston 21.ª ed., p. 253 (abscesos < 5 cm) del PDF",
+   "Percutaneous needle aspiration versus catheter drainage in liver abscess: meta-analysis. 2015, PMID 25209740 (Europe PMC)"
+  ],
+  "tema": "higado",
+  "nota": "Sin clave original. Probablemente el examen espera B (aspiración y antibióticos), por la redacción 'en pacientes seleccionados... absceso pequeño y solitario', pero la edición 21 de Sabiston no lo dice así y da la preferencia al catéter. Enunciado mal escrito: dice 'acceso' en lugar de 'absceso'."
+ },
+ "dfcffd80b5": {
+  "k": "dfcffd80b5",
+  "estado": "dudosa",
+  "stem": "El drenaje percutáneo de un absceso piógeno está contraindicado en ….:",
+  "opts": [
+   "Abscesos grandes de paredes delgadas",
+   "Abscesos en segmentos hepáticos 5 o 6",
+   "Accesos bilaterales",
+   "Todas"
+  ],
+  "ans": null,
+  "why": "Sabiston solo señala como contraindicaciones relativas del drenaje percutáneo la ascitis, la coagulopatía y la proximidad a estructuras vitales; y dice que en abscesos múltiples (bilaterales) la tasa de fracaso es mayor pero conviene intentar primero la vía percutánea. Para abscesos grandes (> 5 cm) el drenaje quirúrgico dio mejores resultados, pero dos tercios de los percutáneos fueron satisfactorios. Ninguna de las opciones (grandes de pared delgada, segmentos 5 o 6, bilaterales o 'todas') coincide con esas contraindicaciones, así que la respuesta del libro no está entre las opciones.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1480 (drenaje percutáneo, contraindicaciones relativas) del PDF"
+  ],
+  "tema": "higado",
+  "nota": "Sin clave original. Defecto: el enunciado es tipo 'contraindicado en' pero las opciones no reflejan las contraindicaciones del libro; 'Accesos bilaterales' es un error por 'abscesos'."
+ },
+ "7395473a90": {
+  "k": "7395473a90",
+  "estado": "dudosa",
+  "stem": "En la cirugía abierta para drenar un absceso hepático piógeno se debe tener en cuenta lo siguiente, excepto:",
+  "opts": [
+   "Siempre está indicada la hepatectomía de los segmentos muy dañados",
+   "Después de revisar la aspiración se manda hacer cultivos aeróbicos y anaeróbicos",
+   "Se hace una incisión en la cápsula hepática. Luego si irriga la cavidad, y las loculaciones pueden romperse suavemente con un dedo.",
+   "Se colocan tanto un drenaje Penrose blando como uno de succión grande, y se extraen a través de una incisión punzante independiente."
+  ],
+  "ans": null,
+  "why": "Sabiston dice que la resección hepática se necesita 'a veces' (neoplasia infectada, hepatolitiasis, estenosis biliar) y que 'algunos pacientes' con destrucción hepática intensa mejoran con ella, por lo que la opción A ('siempre está indicada la hepatectomía') es falsa y es la más probable excepción. También respalda B (remitir muestras del absceso para aerobios y anaerobios). Pero ni los libros de la carpeta ni las fuentes revisadas describen la técnica abierta de las opciones C y D (incisión de cápsula, romper loculaciones con el dedo, drenaje Penrose más succión), así que no se pueden descartar.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1479 (cultivos aerobios/anaerobios) del PDF",
+   "Sabiston 21.ª ed., p. 1481 (resección hepática) del PDF"
+  ],
+  "tema": "higado",
+  "nota": "Sin clave original. Regla de las preguntas EXCEPTO: dos opciones (C y D) sin respaldo en las fuentes. Clave probable: A."
+ },
+ "7622bf7b53": {
+  "k": "7622bf7b53",
+  "estado": "dudosa",
+  "stem": "La mayoría de los pacientes con abscesos hepáticos a mediano requerirán antibioticoterapia por un periodo de:",
+  "opts": [
+   "1 semana",
+   "2 a 4 semanas",
+   "4 a 6 semanas",
+   "2 a 4 días"
+  ],
+  "ans": null,
+  "why": "Sabiston dice que no está bien definida la duración del tratamiento antibiótico del absceso piógeno, que se ajusta al drenaje, y que 'en general, se recomienda su administración durante 2 semanas o más'. Eso es compatible tanto con '2 a 4 semanas' como con '4 a 6 semanas'. No se halló en los libros ni en los artículos revisados una cifra que decida entre B y C.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1479-1480 (duración de los antibióticos) del PDF"
+  ],
+  "tema": "higado",
+  "nota": "Sin clave original. Enunciado mal escrito ('a mediano'). Clave probable del examen según la redacción: no verificable."
+ },
+ "9943ceaa59": {
+  "k": "9943ceaa59",
+  "estado": "dudosa",
+  "stem": "Son características radiográficas:",
+  "opts": [
+   "Elevación del hemidiafragma derecho y signo de atelectasias",
+   "Estrechamiento de la luz demostrado mediante un enema de barrio",
+   "Lesiones circular de paredes engrosadas con coloración más oscura que el parénquima hepático",
+   "Todas"
+  ],
+  "ans": null,
+  "why": "El enunciado no dice de qué enfermedad son las características radiográficas (en el original tampoco). Si se trata del absceso hepático, Sabiston respalda A (la radiografía de tórax muestra elevación del hemidiafragma derecho, derrame pleural o atelectasia) y C se parece a lo que muestra la TC (menor atenuación que el parénquima y pared con realce); B (estrechamiento de la luz con enema de bario) es un hallazgo de colon y no encaja. Por tanto 'Todas' no puede ser cierta y A y C parecen ambas ciertas: la pregunta no se puede decidir.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1478 (radiografía de tórax en absceso piógeno) del PDF",
+   "Sabiston 21.ª ed., p. 1479 (ecografía y TC) del PDF",
+   "Sabiston 21.ª ed., p. 1482 (radiografía de tórax en absceso amebiano) del PDF"
+  ],
+  "tema": "higado",
+  "nota": "Sin clave original. Falta en el enunciado el dato que decide (de qué patología). Revisada la imagen del original: el enunciado es así."
+ },
+ "bd45194fd7": {
+  "k": "bd45194fd7",
+  "estado": "confirmada",
+  "stem": "Es el tipo más frecuente de amebiasis extra abdominal después de un absceso hepático",
+  "opts": [
+   "Amebiasis torácica",
+   "Amebiasis pericárdica",
+   "Amebiasis cerebrales",
+   "Amebiasis vesical"
+  ],
+  "ans": 0,
+  "why": "La amebiasis pleuropulmonar (torácica) es la forma extraintestinal más frecuente después del absceso hepático: se describe como la segunda localización extraintestinal tras el hígado, y entre las formas torácicas la pleuropulmonar es la común y la pericárdica la rara. Casi todas las complicaciones pleuropulmonares ocurren en pacientes con absceso hepático. Sabiston cita la rotura a pleura y pericardio como complicaciones del absceso y el absceso cerebral como raro.",
+  "fuentes": [
+   "Entamoeba histolytica pleuropulmonary infection. 2012, PMID 22919872 (Europe PMC)",
+   "Thoracic amebiasis. 2002, PMID 12092041 (Europe PMC)",
+   "Pleuropulmonary amebiasis. 1997, PMID 9195675 (Europe PMC)",
+   "Sabiston 21.ª ed., p. 1483 (complicaciones del absceso amebiano) del PDF"
+  ],
+  "tema": "higado",
+  "nota": "Sin clave original."
+ },
+ "f9b77faf5a": {
+  "k": "f9b77faf5a",
+  "estado": "confirmada",
+  "stem": "Un paciente es ingresado a trauma shock por presentar trauma torácico penetrante por arma blanca en región precordial (lesión única), al examen presenta PA: 70/30 mmHg, FC: 140 LPM, FR: 28 RPM, lesión penetrante en región paraesternal izquierda, mientras se realiza evaluación la presión y el pulso se tornan imperceptibles, sin embargo se evidencia actividad eléctricas (complejos QRS) en el monitor. El manejo más adecuado es:",
+  "opts": [
+   "Realizar pericardiocentesis inmediatamente",
+   "Se debe realizar una ventana pericárdica subxifoidea",
+   "Se debe realizar un FAST para confirmar taponamiento cardiaco.",
+   "Está indicado realizar una toracotomía de resucitación"
+  ],
+  "ans": 3,
+  "why": "El paciente tiene una herida penetrante precordial y acaba de perder pulso y presión, pero conserva actividad eléctrica cardiaca (complejos QRS) en el monitor: es una parada con signos de vida. Sabiston indica que la toracotomía de reanimación es la intervención para estos pacientes, con mejores resultados en lesiones torácicas penetrantes con signos de vida, incluida la actividad eléctrica cardiaca, y que permite liberar el taponamiento cardiaco y reparar el corazón. Esperar un FAST, una ventana subxifoidea o una pericardiocentesis retrasaría el tratamiento en un paciente que ya está en parada.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 419 (toracotomía de reanimación) del PDF",
+   "de Virgilio ABSITE 3.ª ed., p. 267 del PDF (toracotomía en urgencias en trauma penetrante)"
+  ],
+  "tema": "trauma",
+  "nota": "Clave original: D (resaltado); la fuente la respalda."
+ },
+ "9f4485c77b": {
+  "k": "9f4485c77b",
+  "estado": "confirmada",
+  "stem": "Paciente Varón de 26 años sufre Trauma Torácico cerrado al Chocar su vehículo con un poste en estado etílico. Determine en la Radiografía de tórax la medida a nivel del mediastino superior que determine ensanchamiento mediastinal y plantee el Diagnóstico probable.",
+  "opts": [
+   "Mayor a 8cm - Ruptura de Aórta Torácica y",
+   "Mayor a 6 cm - Sindrome de Vena Cava Superior",
+   "Mayor a 4 cm - Taponamiento Cardiaco",
+   "Mayor a 10 cm- Ruptura de esófago Torácico"
+  ],
+  "ans": 0,
+  "why": "En traumatismo cerrado, la radiografía de tórax sugiere lesión de la aorta torácica cuando el mediastino mide más de 8 cm (ensanchamiento mediastínico); Sabiston dice que el hallazgo más común en la radiografía de tórax de la lesión aórtica cerrada es el mediastino ensanchado. Las otras combinaciones (6 cm con vena cava superior, 4 cm con taponamiento, 10 cm con esófago) no corresponden a este criterio.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1779 (traumatismo cerrado de aorta torácica) del PDF",
+   "ACR Appropriateness Criteria blunt chest trauma - suspected aortic injury. 2012, PMC3396351 (Europe PMC)",
+   "Traumatic aortic injury: CTA imaging revisited. 2021, PMC8008191 (Europe PMC)"
+  ],
+  "tema": "trauma",
+  "nota": "MAL HECHA: la opción A termina con una 'y' sobrante ('Ruptura de Aórta Torácica y'); no cambia la respuesta. La cifra de 8 cm viene de los artículos (Sabiston no da el número). Clave original: A (resaltado)."
+ },
+ "6a6edcbe9c": {
+  "k": "6a6edcbe9c",
+  "estado": "dudosa",
+  "stem": "Paciente varón de 36 años de edad, que llega a Emergencias 9 horas después de haber sufrido un accidente de tránsito. Al examen: en la pierna izquierda se encuentra dolor, edema, cianosis del pie y disminución de pulso pedio. ¿Cuál es el diagnóstico más probable?",
+  "opts": [
+   "Desgarro de la arteria tibial anterior",
+   "Fractura multifragmentaria",
+   "Daño neurológico tipo neuropraxia",
+   "Síndrome compartimental",
+   "Desgarro de la arteria tibial posterior"
+  ],
+  "ans": null,
+  "why": "Pasada a dudosa por el supervisor: Supervisión: al enunciado le falta el dato que decide y Sabiston dice que los pulsos pueden estar conservados. (El revisor había propuesto la opción D.) Dolor, edema y cianosis del pie 9 horas después de un traumatismo orientan a síndrome compartimental. Sabiston describe como hallazgos el compartimento tenso, el dolor desproporcionado y con la movilización pasiva, y dice que la ausencia de pulsos arteriales es un hallazgo tardío (en otro apartado, que los pulsos pueden estar presentes). La fractura y la neuropraxia no explican el edema con cianosis, y los desgarros arteriales aislados no se pueden distinguir con el dato del enunciado.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1825 (síndrome compartimental) del PDF",
+   "Sabiston 21.ª ed., p. 487 (diagnóstico del síndrome compartimental) del PDF"
+  ],
+  "tema": "trauma",
+  "nota": "INDIRECTA: el enunciado no da la prueba que decide (presión compartimental) y los libros dicen que los pulsos pueden estar conservados o ausentes solo tardíamente; se elige por ser el diagnóstico que explica dolor, edema y cianosis con el tiempo transcurrido. Sin clave original."
+ },
+ "0e4250937b": {
+  "k": "0e4250937b",
+  "estado": "confirmada",
+  "stem": "Fractura de la tibia con dolor a la movilidad pasiva y disminución de pulso pedio ¿Cuál es el diagnóstico más probable?",
+  "opts": [
+   "Síndrome compartimental",
+   "Hematoma de pierna",
+   "Lesión de nervio tibial",
+   "Embolia grasa",
+   "Trombosis venosa profunda"
+  ],
+  "ans": 0,
+  "why": "Una fractura de tibia con dolor a la movilización pasiva es la situación clásica de síndrome compartimental: Sabiston señala la fractura de la diáfisis tibial como lesión de riesgo, el dolor desproporcionado y ante la extensión pasiva del compartimento como hallazgo clave, y que la ausencia de pulsos es tardía. El hematoma, la lesión del nervio tibial, la embolia grasa y la TVP no producen ese dolor con el estiramiento pasivo.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 486-487 (diagnóstico del síndrome compartimental) del PDF",
+   "Sabiston 21.ª ed., p. 1825 (síndrome compartimental) del PDF"
+  ],
+  "tema": "trauma",
+  "nota": "Sin clave original. El libro dice que la neuropraxia no causa dolor con la distensión pasiva (Sabiston p. 1999)."
  }
 }

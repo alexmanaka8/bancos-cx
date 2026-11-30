@@ -1,0 +1,163 @@
+[
+ {
+  "k": "c7194d3663",
+  "estado": "nueva",
+  "stem": "Varón de 30 años acude a un chequeo médico y se le encuentra de forma fortuita un quiste parasitario tipo hidatídico de 5 cm de diámetro en el lóbulo hepático derecho, segmento V. ¿Cuál es el tratamiento a seguir?",
+  "opts": [
+   "Extirpación abierta del quiste",
+   "Tratamiento médico exclusivo y observación",
+   "Punción percutánea diagnóstica",
+   "Quistectomía (periquistectomía) con albendazol perioperatorio",
+   "Quistoyeyunostomía en Y de Roux"
+  ],
+  "ans": 3,
+  "why": "El ABSITE (de Virgilio) dice que el tratamiento de elección del quiste hidatídico hepático es la pericistectomía total quirúrgica con albendazol pre y postoperatorio, porque tiene las menores tasas de recidiva, morbilidad y mortalidad. Sabiston coincide: el tratamiento es fundamentalmente quirúrgico (pericistectomía) y el albendazol preoperatorio reduce el riesgo de derrame. El tratamiento médico solo se reserva para enfermedad muy diseminada o pacientes no aptos para cirugía; la punción solo se usa dentro de la técnica PAIR con escolicida (nunca como punción diagnóstica, por el riesgo de rotura y anafilaxia); la quistoyeyunostomía no corresponde a un quiste hepático.",
+  "fuentes": [
+   "de Virgilio, ABSITE 3.ª ed., p. 71 del PDF (pregunta 16)",
+   "Sabiston 21.ª ed., p. 1485 (tratamiento del quiste hidatídico) del PDF",
+   "Sabiston 21.ª ed., p. 1484 (punción/anafilaxia) del PDF"
+  ],
+  "nota": "INDIRECTA: la opción A (extirpación abierta del quiste) también es cirugía; se elige D porque es la única que añade el albendazol perioperatorio que el ABSITE señala como tratamiento de elección. Sin clave original.",
+  "tema": "higado"
+ },
+ {
+  "k": "326abacdc6",
+  "estado": "nueva",
+  "stem": "Paciente de 54 años procedente de Cajamarca, con fiebre y dolor abdominal de 7 días. Al examen: taquicárdico y taquipneico, con hepatomegalia y dolor a la palpación en cuadrante superior derecho. Ecografía: imagen única, ovoide de bordes poco definidos y contenido líquido denso en el segmento V, de 6 cm, con diagnóstico ecográfico de probable absceso amebiano. Señale lo correcto:",
+  "opts": [
+   "Para confirmar el diagnóstico debe realizarse la prueba de arco 5",
+   "La punción guiada por ecografía obtendrá líquido francamente purulento y maloliente",
+   "Debe realizarse drenaje laparoscópico de entrada",
+   "Pueden solicitarse pruebas serológicas para detectar anticuerpos contra Entamoeba histolytica",
+   "Por el tamaño del absceso está contraindicado el tratamiento farmacológico inicial"
+  ],
+  "ans": 3,
+  "why": "Sabiston dice que las pruebas serológicas para anticuerpos de Entamoeba histolytica se realizan casi siempre en los abscesos amebianos (serología positiva en el amebiano, no en el piógeno). Las demás son falsas: el absceso amebiano contiene 'pasta de anchoas' sin bacterias ni leucocitos (no pus franco maloliente); la piedra angular del tratamiento es el metronidazol, no el drenaje de entrada (la aspiración se plantea si el diagnóstico es incierto, no hay respuesta en 3-5 días o hay riesgo de rotura, y >5 cm es solo factor de riesgo de rotura, no contraindicación del fármaco); la prueba del arco 5 no figura entre los métodos diagnósticos que describe Sabiston.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1479 (serología, tabla 54.5) del PDF",
+   "Sabiston 21.ª ed., p. 1483 (aspiración, pasta de anchoas, metronidazol) del PDF"
+  ],
+  "nota": "INDIRECTA para la opción A: la prueba de arco 5 no se menciona en los libros; se descarta porque Sabiston señala la serología como método de apoyo y no cita esa prueba. Sin clave original.",
+  "tema": "higado"
+ },
+ {
+  "k": "c595c4e941",
+  "estado": "dudosa",
+  "stem": "Mujer de 38 años con tres episodios de dolor intenso en cuadrante superior derecho, de una hora de duración, con náuseas y vómitos; asintomática entre episodios. Hace siete años se sometió a resección del íleon terminal por enfermedad de Crohn. IMC 32 kg/m². T 36,9 °C, FC 80/min, PA 130/95 mmHg. Presenta ictericia escleral leve. Laboratorio: bilirrubina total 4,1 mg/dL; ecografía con colédoco de 10 mm. ¿Cuál es la causa más probable de estos hallazgos?",
+  "opts": [
+   "Colangitis biliar primaria",
+   "Coledocolitiasis",
+   "Colangitis aguda",
+   "Colangitis esclerosante primaria",
+   "Colecistitis aguda"
+  ],
+  "ans": null,
+  "why": "Pasada a dudosa por el supervisor: Supervisión: clave deducida (INDIRECTA); la fuente no trae este caso. (El revisor había propuesto la opción B.) Sabiston: el dolor de tipo biliar, la ictericia, las pruebas hepáticas anormales y la vía biliar dilatada (habitualmente más de 8 mm) son muy indicativos de coledocolitiasis; aquí hay episodios de dolor biliar con ictericia y colédoco de 10 mm. La colangitis aguda es una infección con fiebre (tríada de Charcot) y la paciente está afebril (36,9 °C). El ABSITE señala que la enfermedad de Crohn se asocia a colelitiasis. Las colangitis biliar y esclerosante primarias y la colecistitis aguda no son lo que sugieren la tríada dolor biliar intermitente, ictericia y colédoco dilatado que describe Sabiston para la coledocolitiasis.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1525 (diagnóstico de coledocolitiasis) del PDF",
+   "Sabiston 21.ª ed., p. 1524 (colangitis: dolor, fiebre, ictericia) del PDF",
+   "de Virgilio, ABSITE 3.ª ed., p. 135 del PDF (Crohn y cálculos biliares)"
+  ],
+  "nota": "INDIRECTA: los libros no describen este caso exacto; la respuesta se apoya en los criterios diagnósticos de Sabiston y en la ausencia de fiebre. Texto reparado ('enfermedad', 'bilirrubina', 'la causa'). Sin clave original.",
+  "tema": "vesicula"
+ },
+ {
+  "k": "8fcd70f60c",
+  "estado": "nueva",
+  "stem": "En la colecistitis aguda del enfermo crítico, con riesgo quirúrgico prohibitivo, el tratamiento de elección es:",
+  "opts": [
+   "Colecistectomía laparoscópica",
+   "Colecistectomía abierta",
+   "Colecistostomía percutánea",
+   "Tratamiento médico con ácido ursodesoxicólico",
+   "CPRE con esfinterotomía"
+  ],
+  "ans": 2,
+  "why": "Sabiston dice que en pacientes con colecistitis aguda y riesgo quirúrgico sumamente alto se debe plantear un tubo de colecistostomía colocado por vía percutánea, con guía ecográfica. El ABSITE lo confirma: si el paciente está demasiado enfermo para cirugía, la colecistostomía percutánea guiada por ecografía o TC es la opción de elección. Las colecistectomías (laparoscópica o abierta) son el tratamiento de elección en pacientes aptos, no en riesgo prohibitivo; el ácido ursodesoxicólico y la CPRE no tratan la colecistitis aguda.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1524 (tratamiento de la colecistitis aguda) del PDF",
+   "de Virgilio, ABSITE 3.ª ed., p. 57 del PDF"
+  ],
+  "nota": "Sin clave original.",
+  "tema": "vesicula"
+ },
+ {
+  "k": "e7409900f2",
+  "estado": "dudosa",
+  "stem": "Durante una colecistectomía laparoscópica difícil se identifica una sección completa del conducto hepático común por encima de la unión del conducto cístico, pero por debajo de la confluencia de los hepáticos derecho e izquierdo. Según la clasificación de Strasberg, ¿cómo se categoriza la lesión y cuál es la conducta reconstructiva recomendada?",
+  "opts": [
+   "Strasberg tipo A; cierre primario con sutura absorbible",
+   "Strasberg tipo E2; hepaticoyeyunostomía en Y de Roux",
+   "Strasberg tipo C; colocación percutánea de un tubo de Kehr",
+   "Strasberg tipo E1; anastomosis término-terminal de la vía biliar",
+   "Strasberg tipo D; drenaje externo y CPRE diferida"
+  ],
+  "ans": null,
+  "why": "Sabiston: las lesiones E1 y E2 afectan al conducto hepático común sin llegar a la bifurcación; E1 es a más de 2 cm de la confluencia y E2 a menos de 2 cm. Para la reconstrucción, la anastomosis término-terminal solo sirve para defectos menores de 1 cm lejos de la bifurcación, y en casi todas las lesiones se prefiere resecar el segmento dañado y hacer hepaticoyeyunostomía en Y de Roux. Por eso la opción D (término-terminal) no es adecuada para una sección completa, y A, C y E no corresponden (A es fuga del cístico, C fuga de un conducto sectorial aberrante, D lesión lateral). Pero el enunciado no da la distancia a la confluencia, que es el dato que decide entre E1 y E2; la opción B afirma E2 sin que el texto lo permita comprobar.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1535 (clasificación de Strasberg, fig. 55.48) del PDF",
+   "Sabiston 21.ª ed., p. 1536 (reconstrucción en Y de Roux) del PDF"
+  ],
+  "nota": "MAL HECHA: falta la distancia a la confluencia (E1 >2 cm vs E2 <2 cm). El ítem original venía mezclado con la pregunta 46 (pancreatitis), que va en 'dividir'. Si el examen esperaba B, es por la conducta (hepaticoyeyunostomía en Y de Roux), que sí respalda Sabiston.",
+  "tema": "via-biliar",
+  "dividir": [
+   {
+    "estado": "nueva",
+    "stem": "Paciente con pancreatitis aguda presenta deterioro respiratorio, hipotensión persistente y creatinina elevada que se mantienen más de 48 horas. Según la clasificación de Atlanta revisada, esto corresponde a:",
+    "opts": [
+     "Pancreatitis leve",
+     "Pancreatitis moderadamente severa",
+     "Pancreatitis severa",
+     "Pseudoquiste pancreático",
+     "Colección necrótica aguda"
+    ],
+    "ans": 2,
+    "why": "Sabiston (clasificación de Atlanta 2012): la pancreatitis leve no tiene disfunción orgánica ni complicaciones; la moderada tiene insuficiencia orgánica de menos de 48 h y/o complicaciones locales; la grave se caracteriza por insuficiencia orgánica de más de 48 h. Aquí hay fallo respiratorio, hemodinámico y renal persistente más de 48 h, es decir, grave. Pseudoquiste y colección necrótica aguda son complicaciones locales, no grados de gravedad.",
+    "fuentes": [
+     "Sabiston 21.ª ed., p. 1561 (clasificación de Atlanta 2012) del PDF"
+    ],
+    "nota": "Pregunta 46 del original, separada del ítem mezclado.",
+    "tema": "pancreas-bazo"
+   }
+  ]
+ },
+ {
+  "k": "90926a2eb3",
+  "estado": "dudosa",
+  "stem": "Hombre de 60 años con alcoholismo crónico, hospitalizado por pancreatitis aguda, desarrolla un pseudoquiste pancreático de 4 cm en la tomografía realizada a las 3 semanas. Está afebril, tolera la vía oral y no presenta leucocitosis. ¿Cuál debería ser la conducta a seguir?",
+  "opts": [
+   "Drenaje percutáneo",
+   "Observación y controles por imagen",
+   "Punción para cultivo y determinar si está infectado",
+   "Drenaje endoscópico transmural",
+   "Cistogastrostomía quirúrgica"
+  ],
+  "ans": null,
+  "why": "Pasada a dudosa por el supervisor: Supervisión: el libro dice observar si mide menos de 4 cm y el caso dice 4 cm exactos; la cita no decide. (El revisor había propuesto la opción B.) Sabiston: en pacientes asintomáticos está indicada la observación, porque hay regresión espontánea hasta en el 70% de los casos, sobre todo con seudoquistes menores de 4 cm. Los tratamientos cruentos (drenaje percutáneo, endoscópico o quirúrgico) se reservan para pacientes sintomáticos o cuando no se puede diferenciar de una neoplasia quística. La punción para cultivo no está indicada sin signos de infección (afebril, sin leucocitosis, tolera vía oral).",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1564 (seudoquistes pancreáticos) del PDF"
+  ],
+  "nota": "MAL HECHA: el enunciado en la base traía pegado el texto de la pregunta 45 (Strasberg) y una tabla de pancreatitis grave; se dejó solo la pregunta 48. Sabiston habla de 'menores de 4 cm' y aquí son exactamente 4 cm, pero el paciente es asintomático, que es el criterio principal para observar. Sin clave original.",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "e469ecc9e6",
+  "estado": "nueva",
+  "stem": "Mujer de 48 años postoperada por trauma abdominal cerrado, en UCI. Presenta presión intraabdominal elevada de forma sostenida, en este momento de 18 mmHg, sin disfunción orgánica de nueva aparición. ¿Qué grado de hipertensión intraabdominal presenta?",
+  "opts": [
+   "Grado I",
+   "Grado II",
+   "Grado III",
+   "Grado IV",
+   "Corresponde ya a un síndrome compartimental abdominal"
+  ],
+  "ans": 1,
+  "why": "Sabiston (tabla 46.2): grado 1 = 12-15 mmHg, grado 2 = 16-20 mmHg, grado 3 = 21-25 mmHg, grado 4 = más de 25 mmHg. Con 18 mmHg corresponde al grado II. El síndrome compartimental abdominal exige, además del aumento sostenido de la PIA, una disfunción orgánica de nueva aparición, que aquí no existe.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1166 (tabla 46.2, hipertensión abdominal por grado) del PDF",
+   "Sabiston 21.ª ed., p. 287 (definición de síndrome compartimental abdominal) del PDF"
+  ],
+  "nota": "Sin clave original.",
+  "tema": "trauma"
+ }
+]

@@ -485,12 +485,14 @@ def main():
     # quitar datos de bancos que ya no existen
     vivos = {b['id'] for b in catalogo['bancos']}
     for f in os.listdir(os.path.join(DOCS, 'datos')):
-        if f.endswith('.json') and f != 'catalogo.json' and f[:-5] not in vivos:
+        if f.endswith('.json') and f not in ('catalogo.json', 'antibioticos.json') and f[:-5] not in vivos:
             os.remove(os.path.join(DOCS, 'datos', f))
 
     json.dump(cfg, open(CONFIG, 'w', encoding='utf8'), ensure_ascii=False, indent=2)
     json.dump(catalogo, open(os.path.join(DOCS, 'datos', 'catalogo.json'), 'w', encoding='utf8'),
               ensure_ascii=False, indent=1)
+    # apartado Antibióticos (contenido en antibioticos/*.py)
+    subprocess.run([sys.executable, os.path.join(HERR, '..', 'antibioticos', 'armar.py')], check=True)
     version, n = escribir_sw()
     total = sum(b['n'] or 0 for b in catalogo['bancos'])
     print(f'\nListo: {len(catalogo["bancos"])} bancos, {total} preguntas, '

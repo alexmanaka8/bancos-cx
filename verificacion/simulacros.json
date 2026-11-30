@@ -1015,5 +1015,405 @@
    "Sabiston 21.ª ed., p. 1428 del PDF"
   ],
   "nota": "Sin clave original. Que la banda no se retira precozmente y que no se asocia a esfinterotomía no figura literalmente en la página; el texto citado respalda directamente la opción D."
+ },
+ "7e587684ac": {
+  "k": "7e587684ac",
+  "estado": "nueva",
+  "stem": "Gestante de 27 semanas con tiempo de enfermedad de horas. Dolor cólico en hipocondrio derecho, náuseas, vómitos, dos horas de fiebre. Al examen, dolor intenso a la palpación en el cuadrante superior derecho. El examen de elección será:",
+  "opts": [
+   "Radiografía de abdomen en dos posiciones",
+   "Laparoscopia diagnóstica",
+   "Tomografía abdominal y pélvica con contraste",
+   "Resonancia magnética",
+   "Ecografía abdominal"
+  ],
+  "ans": 4,
+  "why": "En la embarazada con enfermedad biliar, el Sabiston dice que la ecografía es la prueba diagnóstica de elección. Además demuestra de forma fiable la colelitiasis, y la TC es menos sensible que la ecografía para el diagnóstico de colecistitis. Las demás opciones (radiografía, TC con contraste, laparoscopia, resonancia) no son la prueba de elección según la fuente.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1168 del PDF (enfermedad biliar en el embarazo: la ecografía es la prueba diagnóstica de elección)",
+   "Sabiston 21.ª ed., p. 1523 del PDF (la ecografía demuestra de forma fiable la colelitiasis)",
+   "Sabiston 21.ª ed., p. 1524 del PDF (la TC es menos sensible que la ecografía en colecistitis)"
+  ],
+  "nota": "Sin clave original. Opciones y texto corregidos solo en ortografía (palpació -> palpación; diagnóstico). El libro dice 'ecografía' como prueba de elección en la gestante.",
+  "tema": "vesicula"
+ },
+ "465c0589f4": {
+  "k": "465c0589f4",
+  "estado": "nueva",
+  "stem": "Un hombre de 25 años presenta una herida de arma blanca en abdomen 2 cm por encima del ombligo. Parece diaforético. Su presión arterial es de 95/70 y la frecuencia de pulso es de 115 lpm. La herida no sangra y el abdomen está sensible difusamente. ¿Cuál de las siguientes opciones de manejo es la más apropiada?",
+  "opts": [
+   "Tomografía computarizada abdominal",
+   "Lavado peritoneal diagnóstico",
+   "Exploración local de herida",
+   "Observación",
+   "Laparotomía exploratoria"
+  ],
+  "ans": 4,
+  "why": "Según el Sabiston, el paciente con herida punzante en el abdomen que tiene inestabilidad hemodinámica, peritonitis o evisceración requiere laparotomía inmediata. Aquí hay taquicardia, TA 95/70 con diaforesis y dolor difuso a la palpación (peritonitis). TC, exploración local de la herida u observación corresponden al paciente sin esos signos.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 437 del PDF (heridas punzantes abdominales con inestabilidad hemodinámica, peritonitis o evisceración requieren laparotomía inmediata)"
+  ],
+  "nota": "Sin clave original. MAL HECHA: la opción E venía con una 'x' sobrante ('Laparotomía exploratoriax'); se corrigió, no cambia la respuesta.",
+  "tema": "trauma"
+ },
+ "27ed1721cb": {
+  "k": "27ed1721cb",
+  "estado": "nueva",
+  "stem": "La arteria esplénica, que irriga el bazo, proviene de:",
+  "opts": [
+   "Gastroepiploica",
+   "Tronco celiaco",
+   "Mesentérica superior",
+   "Mesentérica inferior",
+   "Gastroduodenal"
+  ],
+  "ans": 1,
+  "why": "El Sabiston describe la arteria esplénica como una rama del tronco celíaco; junto con las arterias gástricas cortas da el aporte arterial del bazo. En la cirugía del bazo se divide la esplénica en su origen en el tronco celíaco. Las otras arterias (gastroepiploica, mesentérica superior, mesentérica inferior, gastroduodenal) no dan origen a la esplénica.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1590 del PDF (la arteria esplénica, una rama del tronco celíaco)",
+   "Sabiston 21.ª ed., p. 1581 del PDF (se divide la arteria esplénica en su origen en el tronco celíaco)"
+  ],
+  "nota": "Sin clave original. El texto de la extracción estaba cortado ('La arteria esplénica, que'); se completó con la imagen original: 'que irriga el Bazo, proviene de:'.",
+  "tema": "pancreas-bazo"
+ },
+ "1ec0e3ae3d": {
+  "k": "1ec0e3ae3d",
+  "estado": "nueva",
+  "stem": "Varón de 65 años, colecistectomizado hace 5 años, con sospecha de cálculo en el colédoco. Presenta ictericia obstructiva, cólico biliar, náuseas y vómitos. Examen clínico: afebril, FC: 90x, FR: 20x, lúcido, orientado, resto del examen normal. El paciente debe ser sometido preferentemente a:",
+  "opts": [
+   "Colangio transparieto hepática con drenaje",
+   "Exploración abierta de colédoco con drenaje Kehr",
+   "Exploración laparoscópica de colédoco",
+   "Pancreatocolangiografía retrógrada endoscópica con esfinterotomía",
+   "Gammagrafía de las vías biliares"
+  ],
+  "ans": 3,
+  "why": "Con sospecha de coledocolitiasis, el Sabiston indica que la CPRE con esfinterotomía y extracción con balón o cesta es a menudo la técnica terapéutica para limpiar el colédoco (más del 75% en la primera sesión, complicaciones menores del 5-8%). En cálculos retenidos tras colecistectomía, la extracción endoscópica por esfinterotomía casi siempre es satisfactoria. La vía percutánea se usa si falla la CPRE o hay dificultad anatómica; la exploración del colédoco es la otra opción de tratamiento, pero la CPRE es la técnica habitual; la gammagrafía no extrae cálculos.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1525 del PDF (CPRE con esfinterotomía y extracción de cálculos; el tratamiento de la coledocolitiasis)",
+   "Sabiston 21.ª ed., p. 1526 del PDF (esfinterotomía endoscópica con extracción de cálculos eficaz)",
+   "Sabiston 21.ª ed., p. 1539 del PDF (cálculos biliares retenidos: extracción endoscópica a través de esfinterotomía casi siempre satisfactoria)"
+  ],
+  "nota": "Sin clave original. El texto de la extracción estaba cortado; se reparó con la imagen original. La opción D completa es 'Pancreatocolangiografía retrógrada endoscópica con esfinterotomía'.",
+  "tema": "vesicula"
+ },
+ "ce0627d0ec": {
+  "k": "ce0627d0ec",
+  "estado": "dudosa",
+  "stem": "En un paciente con diagnóstico de colangitis aguda por cálculo coledociano, la mejor opción de tratamiento es:",
+  "opts": [
+   "Colecistectomía más coledocotomía",
+   "Coledocotomía convencional",
+   "Esfinterotomía endoscópica",
+   "Drenaje biliar transhepático",
+   "Tratamiento médico"
+  ],
+  "ans": null,
+  "why": "Pasada a dudosa por el supervisor: Supervisión: Sabiston y ABSITE ponen el drenaje endoscópico y el percutáneo al mismo nivel; la esfinterotomía no es obligatoria (Tokio 2018). (El revisor había propuesto la opción C.) La colangitis requiere antibióticos más descompresión urgente de la vía biliar; el Sabiston indica que el drenaje endoscópico o percutáneo la logra con menos morbilidad que la cirugía, que queda para cuando los medios endoscópicos y percutáneos no están disponibles o fallan, y el tratamiento quirúrgico definitivo se aplaza hasta estabilizar al paciente. Las Guías de Tokio 2018 indican el drenaje endoscópico transpapilar como primera línea. Por eso son menos adecuadas la colecistectomía con coledocotomía, la coledocotomía y el solo tratamiento médico; el drenaje transhepático es la alternativa percutánea.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1539 del PDF (colangitis aguda: antibióticos y descompresión urgente; drenaje endoscópico o percutáneo con menos morbilidad que la cirugía)",
+   "de Virgilio ABSITE 3.ª ed., p. 47 del PDF (colangitis: antibióticos y reanimación, luego CPRE o colangiografía transhepática percutánea)",
+   "Tokyo Guidelines 2018, drenaje biliar en colangitis aguda (PMID 28834389, J Hepatobiliary Pancreat Sci 2018): el drenaje endoscópico transpapilar es primera línea"
+  ],
+  "nota": "INDIRECTA: sin clave original. Los libros no priorizan endoscópico sobre percutáneo; la primera línea endoscópica sale de las Guías de Tokio 2018, que además dicen que la esfinterotomía no es obligatoria solo para drenar (sí puede hacerse para extraer cálculos). La opción C es la única vía endoscópica. Texto corregido con la imagen original ('por cálculo coledociano' estaba cortado).",
+  "tema": "via-biliar"
+ },
+ "6fd38541b5": {
+  "k": "6fd38541b5",
+  "estado": "confirmada",
+  "stem": "Cuál es la causa más frecuente de colecistitis aguda:",
+  "opts": [
+   "Fístula biliodigestiva",
+   "Obstrucción del conducto cístico",
+   "Infección por Escherichia coli",
+   "Infección por salmonela",
+   "Litiasis múltiple"
+  ],
+  "ans": 1,
+  "why": "El Sabiston dice que la colecistitis aguda se produce por una obstrucción del conducto cístico (litiásica cuando la causa es un cálculo); la infección es un acontecimiento secundario que sigue a la estasis y la inflamación. Por eso E. coli o salmonela no son la causa primaria. La fístula biliodigestiva y la litiasis múltiple no se señalan como causa de la colecistitis aguda.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1523 del PDF (la colecistitis aguda se produce por obstrucción del conducto cístico)",
+   "Sabiston 21.ª ed., p. 1524 del PDF (el acontecimiento primario es la obstrucción del cístico y la infección es secundaria)"
+  ],
+  "nota": "INDIRECTA: sin clave original. El libro dice que el mecanismo es la obstrucción del cístico (generalmente por un cálculo); no usa literalmente 'causa más frecuente', pero B es la única opción que es el mecanismo primario.",
+  "tema": "vesicula"
+ },
+ "84e277a931": {
+  "k": "84e277a931",
+  "estado": "dudosa",
+  "stem": "Un hombre de 36 años fue apuñalado en el cuadrante inferior derecho del abdomen una hora antes de su presentación en el centro de emergencia. Se queja de dolor en el sitio de la herida. Sus signos vitales son normales. La exploración local de la herida revela la penetración de la fascia abdominal anterior, y un DPL realizado revela 7000 RBC/mm3 y 750 WBC/mm3. ¿Cuál de los siguientes es el próximo paso más apropiado?",
+  "opts": [
+   "Repetir la DPL en cuatro horas",
+   "Obtener una tomografía computarizada abdominal",
+   "Realizar una laparoscopia diagnóstica",
+   "Continuar con el manejo no operatorio y la observación",
+   "Realizar una laparotomía"
+  ],
+  "ans": null,
+  "why": "Pasada a dudosa por el supervisor: Supervisión: clave deducida en dos pasos (INDIRECTA); ninguna fuente dice literalmente que ese LPD indique laparotomía. (El revisor había propuesto la opción E.) Un lavado peritoneal diagnóstico es positivo con más de 500 leucocitos/mm3 (o más de 100.000 eritrocitos/mm3, 10 mL de sangre o contenido entérico); aquí hay 750 WBC/mm3, así que es positivo aunque los eritrocitos sean bajos. El Sabiston indica que en la herida punzante la leucocitosis, la peritonitis o la inestabilidad deben llevar a más evaluación, en general con laparotomía. Por eso repetir el DPL, la TC, la laparoscopia o la observación no son el paso más apropiado.",
+  "fuentes": [
+   "Diagnostic peritoneal lavage: a review of indications, technique, and interpretation (PMC2663535, 2009): DPL positivo con >500 WBC/mm3 o >100.000 RBC/mm3",
+   "Sabiston 21.ª ed., p. 437 del PDF (heridas punzantes abdominales: DPL/penetración fascial; peritonitis, inestabilidad o leucocitosis llevan a laparotomía)"
+  ],
+  "nota": "INDIRECTA: sin clave original. Las fuentes dan el criterio de DPL positivo (>500 WBC/mm3) pero no dicen literalmente 'DPL positivo en herida punzante estable = laparotomía'; se deduce. Con RBC 7000 solo, el criterio de eritrocitos no se cumple, pero el de leucocitos sí. Texto con ortografía corregida ('Realizaron' -> 'Realizar'; 'el observación' -> 'la observación').",
+  "tema": "trauma"
+ },
+ "90a6c339f7": {
+  "k": "90a6c339f7",
+  "estado": "dudosa",
+  "stem": "Son criterios de la tríada de Charcot, excepto:",
+  "opts": [
+   "Dolor abdominal",
+   "Confusión",
+   "Ictericia",
+   "Fiebre",
+   "Solo son criterios a y c"
+  ],
+  "ans": null,
+  "why": "La tríada de Charcot de la colangitis es dolor en hipocondrio derecho, fiebre e ictericia; la confusión (alteración mental) y la hipotensión pertenecen a la pentada de Reynolds, no a la tríada. Por eso 'Confusión' (B) es la que no es criterio. Pero en esta pregunta de tipo EXCEPTO la opción E ('Solo son criterios a y c') también es falsa, porque la fiebre (D) también es criterio. Hay dos opciones sin respaldo en la fuente, así que la clave no queda decidida.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1524 del PDF (tríada de Charcot: dolor en hipocondrio derecho, fiebre e ictericia; pentada de Reynolds añade cambios del estado mental e hipotensión)",
+   "Sabiston 21.ª ed., p. 1539 del PDF (tríada de Charcot de fiebre, ictericia y dolor en el hipocondrio derecho)"
+  ],
+  "nota": "Sin clave original. Dudosa por la opción E: probablemente la intención era B (Confusión), pero E también contradice la fuente. Texto cortado reparado con la imagen: 'de la tríada de Charcot, excepto:'.",
+  "tema": "via-biliar"
+ },
+ "348cf23f6f": {
+  "k": "348cf23f6f",
+  "estado": "confirmada",
+  "stem": "Paciente varón de 40 años de edad, presenta dolor abdominal vago de dos semanas de duración. Ha sido dado de alta recientemente por un episodio de pancreatitis relacionada con el alcohol. Una tomografía computarizada muestra una colección de líquido peripancreático de 4 cm bien circunscrita con atenuación homogénea. Los bordes de la colección parecen estar mal definidos. El paciente está afebril y hemodinámicamente estable. ¿Cuál es el siguiente paso más apropiado?",
+  "opts": [
+   "Antibióticos y fluidos intravenosos",
+   "Admitir al paciente y ponerlo en régimen de \"nada por la boca\"",
+   "Aspiración percutánea para determinar el nivel de antígeno carcinoembrionario",
+   "Laparotomía exploratoria",
+   "Observar"
+  ],
+  "ans": 4,
+  "why": "Es la misma pregunta del ABSITE: pancreatitis alcohólica reciente, dolor vago y colección peripancreática en paciente estable y afebril, lo más probable es un pseudoquiste. El manejo inicial es conservador porque la mayoría se resuelve espontáneamente: no necesita ingreso ni NPO si tolera la vía oral, no lleva antibióticos (no está infectado), no se necesita CEA por la alta sospecha de pseudoquiste y las intervenciones invasivas no están indicadas. La intervención se plantea si es mayor de 6 cm o persiste más de 6 semanas.",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 82 del PDF (pregunta 14, respuesta E: observar)",
+   "de Virgilio ABSITE 3.ª ed., p. 87 del PDF (explicación de la pregunta 14)"
+  ],
+  "nota": "Sin clave original. Texto igual al del ABSITE. El estudiante verá la clave del aula virtual; coincide con el ABSITE.",
+  "tema": "pancreas-bazo"
+ },
+ "eb2e4b48c5": {
+  "k": "eb2e4b48c5",
+  "estado": "dudosa",
+  "stem": "Del tratamiento para un absceso hepático amebiano:",
+  "opts": [
+   "Drenaje quirúrgico",
+   "Metronidazol",
+   "Drenaje radiológico con guía ecográfica",
+   "Drenaje laparoscópico",
+   "Todas las anteriores"
+  ],
+  "ans": null,
+  "why": "El enunciado está incompleto en el original (no dice qué se pregunta: 'Del tratamiento para un absceso hepático amebiano:'). El Sabiston dice que la piedra angular del tratamiento es el metronidazol (cura más del 90%); la aspiración con aguja se recomienda solo si el diagnóstico es incierto, no hay respuesta al metronidazol en 3-5 días o hay riesgo de rotura (absceso mayor de 5 cm o del lado izquierdo). El libro no menciona el drenaje quirúrgico ni laparoscópico para el absceso amebiano, así que 'Todas las anteriores' no tiene respaldo directo y la pregunta no se puede decidir.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1483 del PDF (tratamiento del absceso amebiano: metronidazol como piedra angular; aspiración en casos selectos)",
+   "Sabiston 21.ª ed., p. 1479 del PDF (el absceso amebiano se trata básicamente con antibióticos)"
+  ],
+  "nota": "Sin clave original. En la hoja original hay una tabla de indicaciones de drenaje percutáneo y quirúrgico (no usada como fuente). Dudosa: enunciado incompleto y la opción 'Todas las anteriores' no la respalda el libro.",
+  "tema": "higado"
+ },
+ "c13fcf43f4": {
+  "k": "c13fcf43f4",
+  "estado": "nueva",
+  "stem": "Cuál es el lóbulo hepático que se localiza entre la fosa de la vesícula biliar y el ligamento redondo:",
+  "opts": [
+   "Lóbulo derecho",
+   "Lóbulo izquierdo",
+   "Lóbulo cuadrado",
+   "Lóbulo caudado"
+  ],
+  "ans": 2,
+  "why": "Latarjet define el lóbulo cuadrado como la parte situada entre la fosa de la vesícula biliar y la fisura del ligamento redondo del hígado, por delante del porta hepático. Por eso no corresponde a los lóbulos derecho, izquierdo ni caudado.",
+  "fuentes": [
+   "Latarjet, Anatomía humana, tomo 2, p. 472 del PDF (lóbulo cuadrado entre la fosa de la vesícula biliar y la fisura del ligamento redondo)"
+  ],
+  "nota": "Sin clave original. El texto estaba cortado; se completó con la imagen original: '...que se localiza entre la fosa de la vesícula biliar y el ligamento redondo'.",
+  "tema": "higado"
+ },
+ "ab7dd02d71": {
+  "k": "ab7dd02d71",
+  "estado": "dudosa",
+  "stem": "¿Qué maniobra reduce de forma demostrada el riesgo de lesión de la vía biliar durante la colecistectomía laparoscópica?",
+  "opts": [
+   "Disección rápida del triángulo de Calot",
+   "Uso rutinario de drenaje subhepático",
+   "Obtención de la visión crítica de seguridad",
+   "Clipaje precoz del conducto cístico antes de la disección",
+   "Conversión sistemática a cirugía abierta"
+  ],
+  "ans": null,
+  "why": "Pasada a dudosa por el supervisor: Supervisión: Sabiston dice que la visión crítica 'se puede emplear' para reducir lesiones, no que esté demostrado. (El revisor había propuesto la opción C.) El Sabiston describe la visión crítica de seguridad como la estrategia para reducir al mínimo la lesión de las vías biliares: tras limpiar el triángulo de Calot, solo deben verse dos estructuras entrando en la vesícula y el hígado debe verse por los espacios alrededor de cada una, y solo entonces se colocan clips en la arteria y el conducto císticos. Las otras opciones no tienen respaldo en el libro.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1530 del PDF (visión crítica de seguridad para reducir al mínimo la lesión de las vías biliares)"
+  ],
+  "nota": "INDIRECTA: sin clave original. El libro dice que la visión crítica de seguridad 'se puede emplear' para minimizar la lesión; no usa la palabra 'demostrada'. Las demás opciones (drenaje, conversión sistemática, clipaje precoz) no tienen respaldo en lo leído.",
+  "tema": "via-biliar"
+ },
+ "c7194d3663": {
+  "k": "c7194d3663",
+  "estado": "nueva",
+  "stem": "Varón de 30 años acude a un chequeo médico y se le encuentra de forma fortuita un quiste parasitario tipo hidatídico de 5 cm de diámetro en el lóbulo hepático derecho, segmento V. ¿Cuál es el tratamiento a seguir?",
+  "opts": [
+   "Extirpación abierta del quiste",
+   "Tratamiento médico exclusivo y observación",
+   "Punción percutánea diagnóstica",
+   "Quistectomía (periquistectomía) con albendazol perioperatorio",
+   "Quistoyeyunostomía en Y de Roux"
+  ],
+  "ans": 3,
+  "why": "El ABSITE (de Virgilio) dice que el tratamiento de elección del quiste hidatídico hepático es la pericistectomía total quirúrgica con albendazol pre y postoperatorio, porque tiene las menores tasas de recidiva, morbilidad y mortalidad. Sabiston coincide: el tratamiento es fundamentalmente quirúrgico (pericistectomía) y el albendazol preoperatorio reduce el riesgo de derrame. El tratamiento médico solo se reserva para enfermedad muy diseminada o pacientes no aptos para cirugía; la punción solo se usa dentro de la técnica PAIR con escolicida (nunca como punción diagnóstica, por el riesgo de rotura y anafilaxia); la quistoyeyunostomía no corresponde a un quiste hepático.",
+  "fuentes": [
+   "de Virgilio, ABSITE 3.ª ed., p. 71 del PDF (pregunta 16)",
+   "Sabiston 21.ª ed., p. 1485 (tratamiento del quiste hidatídico) del PDF",
+   "Sabiston 21.ª ed., p. 1484 (punción/anafilaxia) del PDF"
+  ],
+  "nota": "INDIRECTA: la opción A (extirpación abierta del quiste) también es cirugía; se elige D porque es la única que añade el albendazol perioperatorio que el ABSITE señala como tratamiento de elección. Sin clave original.",
+  "tema": "higado"
+ },
+ "326abacdc6": {
+  "k": "326abacdc6",
+  "estado": "nueva",
+  "stem": "Paciente de 54 años procedente de Cajamarca, con fiebre y dolor abdominal de 7 días. Al examen: taquicárdico y taquipneico, con hepatomegalia y dolor a la palpación en cuadrante superior derecho. Ecografía: imagen única, ovoide de bordes poco definidos y contenido líquido denso en el segmento V, de 6 cm, con diagnóstico ecográfico de probable absceso amebiano. Señale lo correcto:",
+  "opts": [
+   "Para confirmar el diagnóstico debe realizarse la prueba de arco 5",
+   "La punción guiada por ecografía obtendrá líquido francamente purulento y maloliente",
+   "Debe realizarse drenaje laparoscópico de entrada",
+   "Pueden solicitarse pruebas serológicas para detectar anticuerpos contra Entamoeba histolytica",
+   "Por el tamaño del absceso está contraindicado el tratamiento farmacológico inicial"
+  ],
+  "ans": 3,
+  "why": "Sabiston dice que las pruebas serológicas para anticuerpos de Entamoeba histolytica se realizan casi siempre en los abscesos amebianos (serología positiva en el amebiano, no en el piógeno). Las demás son falsas: el absceso amebiano contiene 'pasta de anchoas' sin bacterias ni leucocitos (no pus franco maloliente); la piedra angular del tratamiento es el metronidazol, no el drenaje de entrada (la aspiración se plantea si el diagnóstico es incierto, no hay respuesta en 3-5 días o hay riesgo de rotura, y >5 cm es solo factor de riesgo de rotura, no contraindicación del fármaco); la prueba del arco 5 no figura entre los métodos diagnósticos que describe Sabiston.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1479 (serología, tabla 54.5) del PDF",
+   "Sabiston 21.ª ed., p. 1483 (aspiración, pasta de anchoas, metronidazol) del PDF"
+  ],
+  "nota": "INDIRECTA para la opción A: la prueba de arco 5 no se menciona en los libros; se descarta porque Sabiston señala la serología como método de apoyo y no cita esa prueba. Sin clave original.",
+  "tema": "higado"
+ },
+ "c595c4e941": {
+  "k": "c595c4e941",
+  "estado": "dudosa",
+  "stem": "Mujer de 38 años con tres episodios de dolor intenso en cuadrante superior derecho, de una hora de duración, con náuseas y vómitos; asintomática entre episodios. Hace siete años se sometió a resección del íleon terminal por enfermedad de Crohn. IMC 32 kg/m². T 36,9 °C, FC 80/min, PA 130/95 mmHg. Presenta ictericia escleral leve. Laboratorio: bilirrubina total 4,1 mg/dL; ecografía con colédoco de 10 mm. ¿Cuál es la causa más probable de estos hallazgos?",
+  "opts": [
+   "Colangitis biliar primaria",
+   "Coledocolitiasis",
+   "Colangitis aguda",
+   "Colangitis esclerosante primaria",
+   "Colecistitis aguda"
+  ],
+  "ans": null,
+  "why": "Pasada a dudosa por el supervisor: Supervisión: clave deducida (INDIRECTA); la fuente no trae este caso. (El revisor había propuesto la opción B.) Sabiston: el dolor de tipo biliar, la ictericia, las pruebas hepáticas anormales y la vía biliar dilatada (habitualmente más de 8 mm) son muy indicativos de coledocolitiasis; aquí hay episodios de dolor biliar con ictericia y colédoco de 10 mm. La colangitis aguda es una infección con fiebre (tríada de Charcot) y la paciente está afebril (36,9 °C). El ABSITE señala que la enfermedad de Crohn se asocia a colelitiasis. Las colangitis biliar y esclerosante primarias y la colecistitis aguda no son lo que sugieren la tríada dolor biliar intermitente, ictericia y colédoco dilatado que describe Sabiston para la coledocolitiasis.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1525 (diagnóstico de coledocolitiasis) del PDF",
+   "Sabiston 21.ª ed., p. 1524 (colangitis: dolor, fiebre, ictericia) del PDF",
+   "de Virgilio, ABSITE 3.ª ed., p. 135 del PDF (Crohn y cálculos biliares)"
+  ],
+  "nota": "INDIRECTA: los libros no describen este caso exacto; la respuesta se apoya en los criterios diagnósticos de Sabiston y en la ausencia de fiebre. Texto reparado ('enfermedad', 'bilirrubina', 'la causa'). Sin clave original.",
+  "tema": "vesicula"
+ },
+ "8fcd70f60c": {
+  "k": "8fcd70f60c",
+  "estado": "nueva",
+  "stem": "En la colecistitis aguda del enfermo crítico, con riesgo quirúrgico prohibitivo, el tratamiento de elección es:",
+  "opts": [
+   "Colecistectomía laparoscópica",
+   "Colecistectomía abierta",
+   "Colecistostomía percutánea",
+   "Tratamiento médico con ácido ursodesoxicólico",
+   "CPRE con esfinterotomía"
+  ],
+  "ans": 2,
+  "why": "Sabiston dice que en pacientes con colecistitis aguda y riesgo quirúrgico sumamente alto se debe plantear un tubo de colecistostomía colocado por vía percutánea, con guía ecográfica. El ABSITE lo confirma: si el paciente está demasiado enfermo para cirugía, la colecistostomía percutánea guiada por ecografía o TC es la opción de elección. Las colecistectomías (laparoscópica o abierta) son el tratamiento de elección en pacientes aptos, no en riesgo prohibitivo; el ácido ursodesoxicólico y la CPRE no tratan la colecistitis aguda.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1524 (tratamiento de la colecistitis aguda) del PDF",
+   "de Virgilio, ABSITE 3.ª ed., p. 57 del PDF"
+  ],
+  "nota": "Sin clave original.",
+  "tema": "vesicula"
+ },
+ "e7409900f2": {
+  "k": "e7409900f2",
+  "estado": "dudosa",
+  "stem": "Durante una colecistectomía laparoscópica difícil se identifica una sección completa del conducto hepático común por encima de la unión del conducto cístico, pero por debajo de la confluencia de los hepáticos derecho e izquierdo. Según la clasificación de Strasberg, ¿cómo se categoriza la lesión y cuál es la conducta reconstructiva recomendada?",
+  "opts": [
+   "Strasberg tipo A; cierre primario con sutura absorbible",
+   "Strasberg tipo E2; hepaticoyeyunostomía en Y de Roux",
+   "Strasberg tipo C; colocación percutánea de un tubo de Kehr",
+   "Strasberg tipo E1; anastomosis término-terminal de la vía biliar",
+   "Strasberg tipo D; drenaje externo y CPRE diferida"
+  ],
+  "ans": null,
+  "why": "Sabiston: las lesiones E1 y E2 afectan al conducto hepático común sin llegar a la bifurcación; E1 es a más de 2 cm de la confluencia y E2 a menos de 2 cm. Para la reconstrucción, la anastomosis término-terminal solo sirve para defectos menores de 1 cm lejos de la bifurcación, y en casi todas las lesiones se prefiere resecar el segmento dañado y hacer hepaticoyeyunostomía en Y de Roux. Por eso la opción D (término-terminal) no es adecuada para una sección completa, y A, C y E no corresponden (A es fuga del cístico, C fuga de un conducto sectorial aberrante, D lesión lateral). Pero el enunciado no da la distancia a la confluencia, que es el dato que decide entre E1 y E2; la opción B afirma E2 sin que el texto lo permita comprobar.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1535 (clasificación de Strasberg, fig. 55.48) del PDF",
+   "Sabiston 21.ª ed., p. 1536 (reconstrucción en Y de Roux) del PDF"
+  ],
+  "nota": "MAL HECHA: falta la distancia a la confluencia (E1 >2 cm vs E2 <2 cm). El ítem original venía mezclado con la pregunta 46 (pancreatitis), que va en 'dividir'. Si el examen esperaba B, es por la conducta (hepaticoyeyunostomía en Y de Roux), que sí respalda Sabiston.",
+  "tema": "via-biliar",
+  "dividir": [
+   {
+    "estado": "nueva",
+    "stem": "Paciente con pancreatitis aguda presenta deterioro respiratorio, hipotensión persistente y creatinina elevada que se mantienen más de 48 horas. Según la clasificación de Atlanta revisada, esto corresponde a:",
+    "opts": [
+     "Pancreatitis leve",
+     "Pancreatitis moderadamente severa",
+     "Pancreatitis severa",
+     "Pseudoquiste pancreático",
+     "Colección necrótica aguda"
+    ],
+    "ans": 2,
+    "why": "Sabiston (clasificación de Atlanta 2012): la pancreatitis leve no tiene disfunción orgánica ni complicaciones; la moderada tiene insuficiencia orgánica de menos de 48 h y/o complicaciones locales; la grave se caracteriza por insuficiencia orgánica de más de 48 h. Aquí hay fallo respiratorio, hemodinámico y renal persistente más de 48 h, es decir, grave. Pseudoquiste y colección necrótica aguda son complicaciones locales, no grados de gravedad.",
+    "fuentes": [
+     "Sabiston 21.ª ed., p. 1561 (clasificación de Atlanta 2012) del PDF"
+    ],
+    "nota": "Pregunta 46 del original, separada del ítem mezclado.",
+    "tema": "pancreas-bazo"
+   }
+  ]
+ },
+ "90926a2eb3": {
+  "k": "90926a2eb3",
+  "estado": "dudosa",
+  "stem": "Hombre de 60 años con alcoholismo crónico, hospitalizado por pancreatitis aguda, desarrolla un pseudoquiste pancreático de 4 cm en la tomografía realizada a las 3 semanas. Está afebril, tolera la vía oral y no presenta leucocitosis. ¿Cuál debería ser la conducta a seguir?",
+  "opts": [
+   "Drenaje percutáneo",
+   "Observación y controles por imagen",
+   "Punción para cultivo y determinar si está infectado",
+   "Drenaje endoscópico transmural",
+   "Cistogastrostomía quirúrgica"
+  ],
+  "ans": null,
+  "why": "Pasada a dudosa por el supervisor: Supervisión: el libro dice observar si mide menos de 4 cm y el caso dice 4 cm exactos; la cita no decide. (El revisor había propuesto la opción B.) Sabiston: en pacientes asintomáticos está indicada la observación, porque hay regresión espontánea hasta en el 70% de los casos, sobre todo con seudoquistes menores de 4 cm. Los tratamientos cruentos (drenaje percutáneo, endoscópico o quirúrgico) se reservan para pacientes sintomáticos o cuando no se puede diferenciar de una neoplasia quística. La punción para cultivo no está indicada sin signos de infección (afebril, sin leucocitosis, tolera vía oral).",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1564 (seudoquistes pancreáticos) del PDF"
+  ],
+  "nota": "MAL HECHA: el enunciado en la base traía pegado el texto de la pregunta 45 (Strasberg) y una tabla de pancreatitis grave; se dejó solo la pregunta 48. Sabiston habla de 'menores de 4 cm' y aquí son exactamente 4 cm, pero el paciente es asintomático, que es el criterio principal para observar. Sin clave original.",
+  "tema": "pancreas-bazo"
+ },
+ "e469ecc9e6": {
+  "k": "e469ecc9e6",
+  "estado": "nueva",
+  "stem": "Mujer de 48 años postoperada por trauma abdominal cerrado, en UCI. Presenta presión intraabdominal elevada de forma sostenida, en este momento de 18 mmHg, sin disfunción orgánica de nueva aparición. ¿Qué grado de hipertensión intraabdominal presenta?",
+  "opts": [
+   "Grado I",
+   "Grado II",
+   "Grado III",
+   "Grado IV",
+   "Corresponde ya a un síndrome compartimental abdominal"
+  ],
+  "ans": 1,
+  "why": "Sabiston (tabla 46.2): grado 1 = 12-15 mmHg, grado 2 = 16-20 mmHg, grado 3 = 21-25 mmHg, grado 4 = más de 25 mmHg. Con 18 mmHg corresponde al grado II. El síndrome compartimental abdominal exige, además del aumento sostenido de la PIA, una disfunción orgánica de nueva aparición, que aquí no existe.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1166 (tabla 46.2, hipertensión abdominal por grado) del PDF",
+   "Sabiston 21.ª ed., p. 287 (definición de síndrome compartimental abdominal) del PDF"
+  ],
+  "nota": "Sin clave original.",
+  "tema": "trauma"
  }
 }

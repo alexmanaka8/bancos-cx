@@ -9,17 +9,17 @@
    "conClave": 179,
    "secciones": 4,
    "verificadas": 179,
-   "altoValor": 77
+   "altoValor": 79
   },
   {
    "id": "pretest-2024",
    "nombre": "Pretest Cx Generales 2024-2",
    "tipo": "preguntas",
    "url": "banco.html?id=pretest-2024",
-   "n": 78,
-   "conClave": 78,
-   "secciones": 14,
-   "verificadas": 78,
+   "n": 100,
+   "conClave": 100,
+   "secciones": 20,
+   "verificadas": 100,
    "altoValor": 8
   },
   {
@@ -49,11 +49,11 @@
    "nombre": "Banco traducido Cx 1",
    "tipo": "preguntas",
    "url": "banco.html?id=banco-traducido",
-   "n": 160,
-   "conClave": 160,
-   "secciones": 7,
-   "verificadas": 160,
-   "altoValor": 65
+   "n": 212,
+   "conClave": 212,
+   "secciones": 8,
+   "verificadas": 212,
+   "altoValor": 69
   },
   {
    "id": "lozano",
@@ -71,10 +71,10 @@
    "nombre": "Simulacros TeamMedic",
    "tipo": "preguntas",
    "url": "banco.html?id=simulacros",
-   "n": 27,
-   "conClave": 27,
-   "secciones": 5,
-   "verificadas": 27,
+   "n": 38,
+   "conClave": 38,
+   "secciones": 6,
+   "verificadas": 38,
    "altoValor": 3
   },
   {
@@ -224,7 +224,7 @@
    "nombre": "Complicaciones quirúrgicas y antibioticoterapia",
    "clase": "11",
    "semana": 2,
-   "n": 39,
+   "n": 40,
    "alto": 15
   },
   {
@@ -307,7 +307,7 @@
     4,
     5
    ],
-   "n": 111,
+   "n": 112,
    "alto": 38
   },
   {
@@ -339,15 +339,15 @@
    "nombre": "Quistes y abscesos del hígado",
    "clase": "27",
    "semana": 6,
-   "n": 14,
-   "alto": 7
+   "n": 36,
+   "alto": 9
   },
   {
    "id": "vesicula",
    "nombre": "Colelitiasis, colecistitis y coledocolitiasis",
    "clase": "28",
    "semana": 6,
-   "n": 40,
+   "n": 57,
    "alto": 14
   },
   {
@@ -355,16 +355,16 @@
    "nombre": "Colangitis, Mirizzi, quiste de colédoco y lesión de vía biliar",
    "clase": "29",
    "semana": 6,
-   "n": 23,
-   "alto": 10
+   "n": 30,
+   "alto": 11
   },
   {
    "id": "pancreas-bazo",
    "nombre": "Pancreatitis aguda y patología del bazo",
    "clase": "30",
    "semana": 6,
-   "n": 33,
-   "alto": 16
+   "n": 59,
+   "alto": 19
   },
   {
    "id": "trauma",
@@ -374,7 +374,7 @@
     6,
     7
    ],
-   "n": 33,
+   "n": 43,
    "alto": 10
   },
   {
@@ -398,7 +398,7 @@
    "nombre": "Cáncer digestivo",
    "clase": "fuera del sílabo",
    "semana": null,
-   "n": 23,
+   "n": 24,
    "alto": 19
   },
   {

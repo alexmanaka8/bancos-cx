@@ -1,0 +1,254 @@
+[
+ {
+  "k": "324bb55058",
+  "sec": "Hígado",
+  "stem": "Una mujer de 30 años que toma anticonceptivos orales presenta una masa sólida asintomática de 4 cm en el lóbulo hepático derecho, detectada mediante ecografía. La tomografía muestra una cicatriz estrellada central que presenta realce durante la fase arterial. ¿Cuál es el manejo indicado?",
+  "opts": [
+   "Observación.",
+   "Suspender los anticonceptivos orales, repetir la tomografía en seis meses y realizar una resección si la masa no ha disminuido de tamaño.",
+   "Resección de la masa con un margen de 1 cm.",
+   "Ablación por radiofrecuencia.",
+   "Lobectomía hepática formal."
+  ],
+  "clave_original": null,
+  "origen_clave": null,
+  "archivo": "BANCO TRADUCIDO - Cx 1 (1).pdf",
+  "pagina": 20,
+  "motivo": "sin clave original",
+  "tema": "higado"
+ },
+ {
+  "k": "40d8d9ae70",
+  "sec": "Hígado",
+  "stem": "Una mujer de 30 años presenta síntomas de colelitiasis. La ecografía muestra cálculos biliares y una masa de 4 cm en el segmento lateral izquierdo del hígado. La paciente toma anticonceptivos orales, pero ningún otro medicamento. La resonancia magnética con contraste revela una lesión de baja intensidad de señal con realce nodular periférico; las imágenes ponderadas en T2 muestran alta intensidad de señal. ¿Cuál es el manejo indicado?",
+  "opts": [
+   "Colecistectomía laparoscópica con biopsia con aguja de la masa hepática.",
+   "Colecistectomía laparoscópica solamente.",
+   "Suspender los anticonceptivos y evaluar la evolución.",
+   "Colecistectomía abierta con resección hepática en cuña.",
+   "Colecistectomía abierta con segmentectomía lateral izquierda."
+  ],
+  "clave_original": null,
+  "origen_clave": null,
+  "archivo": "BANCO TRADUCIDO - Cx 1 (1).pdf",
+  "pagina": 21,
+  "motivo": "sin clave original",
+  "tema": "higado"
+ },
+ {
+  "k": "31ea7dabf0",
+  "sec": "Páncreas",
+  "stem": "Un hombre de 50 años con antecedentes de bypass gástrico en Y de Roux presenta dolor y sensación de plenitud epigástrica dos meses después de un episodio de pancreatitis aguda. La tomografía computarizada muestra un pseudoquiste pancreático de 8 cm adyacente al fundus gástrico. ¿Cuál es el manejo más apropiado?",
+  "opts": [
+   "Cistogastrostomía endoscópica a través del remanente gástrico.",
+   "Drenaje percutáneo.",
+   "Cistogastrostomía quirúrgica a través del remanente gástrico.",
+   "Cistoyeyunostomía quirúrgica en Y de Roux.",
+   "Repetir las imágenes en cuatro semanas."
+  ],
+  "clave_original": null,
+  "origen_clave": null,
+  "archivo": "BANCO TRADUCIDO - Cx 1 (1).pdf",
+  "pagina": 21,
+  "motivo": "sin clave original",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "ed11353a4e",
+  "sec": "Páncreas",
+  "stem": "Un hombre de 60 años con pancreatitis crónica acude a seguimiento. A pesar de suspender el alcohol y el tabaco, usar analgésicos orales, recibir un bloqueo nervioso del plexo celíaco y someterse a una CPRE con colocación de un stent, continúa con dolor intenso y diarrea maloliente. Las imágenes muestran calcificaciones pancreáticas, aumento de tamaño de la cabeza del páncreas y un conducto pancreático de 5 mm de diámetro. ¿Qué procedimiento ayudaría más a aliviar sus síntomas?",
+  "opts": [
+   "Procedimiento de Puestow.",
+   "Procedimiento de Frey.",
+   "Procedimiento de Beger.",
+   "Esfinterotomía de la papila menor.",
+   "Procedimiento de Whipple."
+  ],
+  "clave_original": null,
+  "origen_clave": null,
+  "archivo": "BANCO TRADUCIDO - Cx 1 (1).pdf",
+  "pagina": 22,
+  "motivo": "sin clave original",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "910a2908ae",
+  "sec": "Páncreas",
+  "stem": "Un hombre de 50 años con pancreatitis crónica no ha respondido al tratamiento médico y se considera una intervención invasiva. ¿Cuál de las siguientes afirmaciones sobre las opciones de tratamiento es verdadera?",
+  "opts": [
+   "El procedimiento de Whipple es inapropiado para la pancreatitis crónica.",
+   "Se ha demostrado que los procedimientos endoscópicos son superiores al tratamiento quirúrgico.",
+   "El procedimiento de Puestow es apropiado si el conducto pancreático mide más de 6 mm.",
+   "La indicación más frecuente de intervención invasiva en la pancreatitis crónica es el deterioro de la función exocrina y endocrina.",
+   "El control del dolor a largo plazo es similar con los procedimientos de Puestow, Beger y Frey."
+  ],
+  "clave_original": null,
+  "origen_clave": null,
+  "archivo": "BANCO TRADUCIDO - Cx 1 (1).pdf",
+  "pagina": 23,
+  "motivo": "sin clave original",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "4569609c83",
+  "sec": "Páncreas",
+  "stem": "¿Cuál de las siguientes afirmaciones sobre el alcohol y su relación con el páncreas o la pancreatitis es verdadera?",
+  "opts": [
+   "Induce espasmo del esfínter de Oddi.",
+   "Disminuye la secreción pancreática.",
+   "Un único episodio de consumo excesivo de alcohol no puede causar pancreatitis.",
+   "El tipo de bebida alcohólica consumida es un determinante importante del riesgo.",
+   "Inhibe la quimotripsina."
+  ],
+  "clave_original": null,
+  "origen_clave": null,
+  "archivo": "BANCO TRADUCIDO - Cx 1 (1).pdf",
+  "pagina": 24,
+  "motivo": "sin clave original",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "1664ed29a4",
+  "sec": "Páncreas",
+  "stem": "Un hombre de 48 años presenta dolor abdominal inespecífico desde hace dos semanas. Recientemente fue dado de alta después de un episodio de pancreatitis relacionada con el alcohol. Los análisis muestran una elevación leve de la amilasa sérica. La tomografía revela una colección líquida peripancreática de 4 cm, bien delimitada, con atenuación homogéneamente baja. Los bordes de la colección están mal definidos. El paciente está afebril y hemodinámicamente estable. ¿Cuál es el siguiente paso más apropiado?",
+  "opts": [
+   "Antibióticos intravenosos y líquidos.",
+   "Hospitalización y mantener al paciente en ayuno.",
+   "Aspiración percutánea para medir el antígeno carcinoembrionario (CEA).",
+   "Laparotomía exploratoria.",
+   "Observación."
+  ],
+  "clave_original": null,
+  "origen_clave": null,
+  "archivo": "BANCO TRADUCIDO - Cx 1 (1).pdf",
+  "pagina": 24,
+  "motivo": "sin clave original",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "1f18a67f84",
+  "sec": "Páncreas",
+  "stem": "¿Cuál es la opción de manejo menos favorable para un p pancreático crónico de gran tamaño?",
+  "opts": [
+   "Drenaje transpapilar endoscópico mediante un stent.",
+   "Cistogastrostomía laparoscópica.",
+   "Drenaje guiado por tomografía con un catéter tipo pigtail.",
+   "Cistoyeyunostomía abierta en Y de Roux.",
+   "Cistogastrostomía endoscópica transgástrica."
+  ],
+  "clave_original": null,
+  "origen_clave": null,
+  "archivo": "BANCO TRADUCIDO - Cx 1 (1).pdf",
+  "pagina": 24,
+  "motivo": "sin clave original",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "c9e09c1856",
+  "sec": "Páncreas",
+  "stem": "¿Cuál es la causa más frecuente de pancreatitis crónica en todo el mundo?",
+  "opts": [
+   "Cálculos biliares.",
+   "Abuso de alcohol.",
+   "Causas hereditarias.",
+   "Hipertrigliceridemia.",
+   "Infecciones."
+  ],
+  "clave_original": null,
+  "origen_clave": null,
+  "archivo": "BANCO TRADUCIDO - Cx 1 (1).pdf",
+  "pagina": 25,
+  "motivo": "sin clave original",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "f1dbc4787a",
+  "sec": "Páncreas",
+  "stem": "¿Cuál de las siguientes afirmaciones sobre la diabetes pancreatogénic es verdadera?",
+  "opts": [
+   "La cetoacidosis es frecuente.",
+   "La diabetes se controla fácilmente.",
+   "La sensibilidad periférica a la insulina está disminuida.",
+   "Los niveles de glucagón y polipéptido pancreático (PP) son bajos.",
+   "La hiperglucemia suele ser grave."
+  ],
+  "clave_original": null,
+  "origen_clave": null,
+  "archivo": "BANCO TRADUCIDO - Cx 1 (1).pdf",
+  "pagina": 26,
+  "motivo": "sin clave original",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "e42f8a2f24",
+  "sec": "Páncreas",
+  "stem": "Un hombre de 60 años con antecedentes de alcoholismo presenta dolor abdominal crónico e inespecífico. Niega antecedentes de pancreatitis y, por lo demás, goza de buena salud. La tomografía muestra un quiste multiloculado y tabicado de 6 cm en la cola del páncreas. La aspiración con aguja fina no permite establecer el diagnóstico. La amilasa y el CEA del líquido están en el límite superior de la normalidad. ¿Cuál es el manejo indicado?",
+  "opts": [
+   "Pancreatectomía distal con posible esplenectomía.",
+   "Drenaje del quiste guiado por tomografía.",
+   "Cistogastrostomía endoscópica.",
+   "Cistoyeyunostomía en Y de Roux.",
+   "Repetir las imágenes en seis meses."
+  ],
+  "clave_original": null,
+  "origen_clave": null,
+  "archivo": "BANCO TRADUCIDO - Cx 1 (1).pdf",
+  "pagina": 26,
+  "motivo": "sin clave original",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "455a903e86",
+  "sec": "Páncreas",
+  "stem": "Después de un accidente automovilístico, un hombre de 55 años desarrolla ascitis persistente. Salvo la ascitis, los hallazgos de la tomografía son normales. La paracentesis revela líquido claro con una amilasa de 5000 U/L. No responde al reposo intestinal, la nutrición parenteral ni la paracentesis. ¿En qué consiste el tratamiento definitivo?",
+  "opts": [
+   "Pancreatectomía distal.",
+   "Colocación de un catéter pigtail.",
+   "Pancreaticoyeyunostomía en Y de Roux.",
+   "Pancreatoduodenectomía.",
+   "Colocación de un stent transduodenal en el conducto pancreático."
+  ],
+  "clave_original": null,
+  "origen_clave": null,
+  "archivo": "BANCO TRADUCIDO - Cx 1 (1).pdf",
+  "pagina": 26,
+  "motivo": "sin clave original",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "3687dcc26d",
+  "sec": "Páncreas",
+  "stem": "¿Cuál de las siguientes afirmaciones sobre la anatomía o el desarrollo embrionario del páncreas es verdadera?",
+  "opts": [
+   "El vaso lesionado con mayor frecuencia durante la disección detrás del cuello del páncreas es la vena celíaca.",
+   "El páncreas recibe irrigación arterial únicamente de la arteria celíaca.",
+   "El páncreas ventral constituye la cabeza y parte del cuerpo del páncreas.",
+   "El drenaje venoso del páncreas se dirige hacia la vena cava inferior.",
+   "La apófisis unciforme se encuentra posterior a la vena porta y a la arteria mesentérica superior."
+  ],
+  "clave_original": null,
+  "origen_clave": null,
+  "archivo": "BANCO TRADUCIDO - Cx 1 (1).pdf",
+  "pagina": 27,
+  "motivo": "sin clave original",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "cb0cdad0e6",
+  "sec": "Páncreas",
+  "stem": "Un hombre de 35 años presenta dolor abdominal intenso y sensibilidad abdominal difusa. La tomografía con contraste intravenoso muestra áreas de baja atenuación en el páncreas. Sus signos vitales están estables y tiene una temperatura de 38,4 °C. ¿Cuál de las siguientes afirmaciones sobre su enfermedad es verdadera?",
+  "opts": [
+   "Debe realizarse una aspiración con aguja fina para cultivo.",
+   "Se ha demostrado que los antibióticos intravenosos tempranos mejoran la supervivencia.",
+   "La necrosectomía temprana disminuye la morbilidad y la mortalidad en comparación con la intervención tardía.",
+   "El paciente debe mantenerse en observación y repetir las imágenes si presenta deterioro clínico.",
+   "Debe realizarse drenaje percutáneo."
+  ],
+  "clave_original": null,
+  "origen_clave": null,
+  "archivo": "BANCO TRADUCIDO - Cx 1 (1).pdf",
+  "pagina": 27,
+  "motivo": "sin clave original",
+  "tema": "pancreas-bazo"
+ }
+]

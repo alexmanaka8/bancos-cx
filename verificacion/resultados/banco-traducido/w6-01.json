@@ -1,0 +1,259 @@
+[
+ {
+  "k": "fc7ba7b730",
+  "estado": "confirmada",
+  "stem": "Un hombre de 24 años se somete a una laparotomía por una herida penetrante con arma blanca en la región anterior del abdomen, que ha atravesado el peritoneo. Se repara primariamente una pequeña perforación del colon transverso. Durante la exploración del intestino delgado, se encuentra un divertículo en el borde antimesentérico, ubicado a 10 cm de la unión ileocecal. Mide 3 cm de diámetro y 3 cm de altura, y presenta una banda fibrosa que se extiende desde el divertículo hasta la pared abdominal. No se palpan anomalías alrededor del divertículo ni existen antecedentes o evidencias de hemorragia gastrointestinal. ¿Cuál es el manejo adecuado del divertículo?",
+  "opts": [
+   "Solicitar estudios de imagen adicionales después de la operación.",
+   "Realizar una diverticulectomía.",
+   "Realizar una biopsia.",
+   "Mantener una conducta expectante.",
+   "Realizar una resección segmentaria del intestino."
+  ],
+  "ans": 1,
+  "why": "El libro identifica un divertículo de Meckel hallado de forma incidental. Se sugiere intervenir si hay factores de riesgo: edad <50 años, sexo masculino, divertículo >2 cm, tejido heterotópico, nódulos anormales o banda fibrosa. Este paciente tiene tres (24 años, varón, banda fibrosa), por lo que se extirpa. Sin hemorragia digestiva basta una diverticulectomía simple; la resección segmentaria se reserva para hemorragia. No se indica gammagrafía de rutina ni biopsia.",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., pp. 24 y 22 del PDF"
+  ],
+  "tema": "intestino",
+  "nota": "Clave original B (resaltado); el libro también da B."
+ },
+ {
+  "k": "9a827060e2",
+  "estado": "confirmada",
+  "stem": "¿Cuál de las siguientes afirmaciones sobre la hipertensión intraabdominal (HIA) y el síndrome compartimental abdominal (SCA) es verdadera?",
+  "opts": [
+   "El diagnóstico de SCA se establece cuando la presión intraabdominal supera los 20 mmHg.",
+   "La hipertensión intraabdominal se define como una presión intraabdominal superior a 12 mmHg.",
+   "El bloqueo neuromuscular reduce la mortalidad en los pacientes con SCA.",
+   "La paracentesis está contraindicada en pacientes con HIA.",
+   "La perfusión cerebral aumenta en el SCA."
+  ],
+  "ans": 1,
+  "why": "La hipertensión intraabdominal es una presión intraabdominal sostenida >12 mmHg (B). El SCA exige >20 mmHg MÁS disfunción orgánica nueva, por eso A es incompleta y falsa. El bloqueo neuromuscular no ha demostrado reducir la mortalidad; la paracentesis es lo primero en SCA secundario a ascitis; y en el SCA la perfusión cerebral disminuye.",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 24 y p. 246 del PDF"
+  ],
+  "tema": "complicaciones"
+ },
+ {
+  "k": "810c927b23",
+  "estado": "confirmada",
+  "stem": "Un niño de 10 años con enfermedad de células falciformes presenta dolor en el cuadrante superior derecho, náuseas, vómitos, fiebre y coloración amarillenta de los ojos desde hace un día. Niega orina oscura o heces pálidas. Al examen está febril, hemodinámicamente estable y presenta signo de Murphy positivo. Los análisis muestran leucocitosis, fosfatasa alcalina elevada y bilirrubina no conjugada elevada. La ecografía revela cálculos biliares, líquido pericolecístico y engrosamiento de la pared vesicular; el colédoco mide 4 mm. Después de iniciar reanimación con líquidos intravenosos y antibióticos IV, ¿cuál es el siguiente paso?",
+  "opts": [
+   "Colangiopancreatografía por resonancia magnética (CPRM).",
+   "Colangiopancreatografía retrógrada endoscópica (CPRE).",
+   "Colangiografía transhepática percutánea.",
+   "Colecistectomía laparoscópica.",
+   "Colocación de un tubo de colecistostomía."
+  ],
+  "ans": 3,
+  "why": "Es colecistitis aguda calculosa en un niño con anemia hemolítica (bilirrubina no conjugada elevada, sin orina oscura ni acolia, colédoco de 4 mm), sin signos de obstrucción biliar. Tras líquidos y antibióticos corresponde colecistectomía laparoscópica. CPRM/CPRE/colangiografía transhepática se usarían si hubiera sospecha de coledocolitiasis o colangitis; la colecistostomía es para pacientes que no toleran la cirugía.",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 54 del PDF"
+  ],
+  "tema": "vesicula"
+ },
+ {
+  "k": "374b787d47",
+  "estado": "confirmada",
+  "stem": "Una mujer de 25 años se somete a una colecistectomía laparoscópica electiva por colelitiasis sintomática. Al retirar la vesícula de su lecho hepático, se secciona completamente una estructura tubular de 2 mm que comienza en el lecho hepático y desemboca directamente en la vesícula, produciendo una fuga biliar. ¿Cuál es el manejo más apropiado?",
+  "opts": [
+   "Colocación de un clip por vía laparoscópica.",
+   "Reparación sobre un tubo en T.",
+   "Hepaticoyeyunostomía en Y de Roux.",
+   "Traslado inmediato a un hospital con un cirujano hepatobiliar.",
+   "Completar la colecistectomía y planificar una CPRE posoperatoria."
+  ],
+  "ans": 0,
+  "why": "Una estructura de 2 mm que va del lecho hepático directo a la vesícula es un conducto de Luschka (subvesical). Si se descubre durante la operación, se clipa o se sutura. El tubo en T y la hepaticoyeyunostomía son para lesiones del colédoco (<50 % y >50 % de la luz), y no hace falta trasladar al paciente.",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 54 del PDF"
+  ],
+  "tema": "via-biliar"
+ },
+ {
+  "k": "44fa8e29eb",
+  "estado": "confirmada",
+  "stem": "Un hombre de 45 años presenta hematemesis dos semanas después de un accidente de tránsito en el que sufrió una lesión hepática tratada sin cirugía. Los análisis muestran elevación de la bilirrubina total y de la fosfatasa alcalina, además de anemia importante. ¿Cuál de las siguientes entidades es la más probable?",
+  "opts": [
+   "Fístula arteriovenosa portosistémica (arterioportal).",
+   "Fístula entre una arteria y una vena hepática.",
+   "Pseudoaneurisma arterial.",
+   "Pseudoaneurisma de la vena porta.",
+   "Hemangioma cavernoso."
+  ],
+  "ans": 2,
+  "why": "El cuadro es hemobilia (tríada de Quincke: hemorragia digestiva alta, ictericia y dolor en hipocondrio derecho) tras trauma hepático. La lesión típica es un pseudoaneurisma arterial (generalmente de la arteria hepática derecha) comunicado con la vía biliar; el tratamiento es la embolización angiográfica. Las otras opciones no se consideran causa de hemobilia.",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 54 del PDF"
+  ],
+  "tema": "trauma"
+ },
+ {
+  "k": "52de665937",
+  "estado": "confirmada",
+  "stem": "¿A cuál de los siguientes pacientes se le debería ofrecer una colecistectomía?",
+  "opts": [
+   "Mujer de 40 años con un pólipo vesicular de 6 mm descubierto incidentalmente.",
+   "Hombre de 30 años con cálculos biliares asintomáticos que se someterá a un bypass gástrico.",
+   "Mujer de 65 años con cálculos biliares asintomáticos y vesícula en porcelana descubierta incidentalmente, con calcificación mucosa selectiva.",
+   "Hombre de 50 años con diabetes y cálculos biliares asintomáticos.",
+   "Niño de 12 años con enfermedad de células falciformes y cálculos biliares asintomáticos."
+  ],
+  "ans": 2,
+  "why": "La colecistectomía profiláctica en asintomáticos se indica en pólipos ≥10 mm y en vesícula en porcelana con calcificación mucosa selectiva (riesgo de cáncer). No se indica en pólipo de 6 mm sin otros criterios, en bypass gástrico, en diabetes ni en células falciformes asintomáticas (solo si se opera otro abdomen).",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 54 del PDF"
+  ],
+  "tema": "vesicula",
+  "nota": "Opción A: el libro cita pólipo >6 mm solo con otros criterios (p. 56); aquí el paciente tiene 40 años y 6 mm, no cumple."
+ },
+ {
+  "k": "888b7458a0",
+  "estado": "confirmada",
+  "stem": "La ictericia acompañada de ausencia de urobilinógeno urinario es más compatible con:",
+  "opts": [
+   "Hepatitis.",
+   "Cirrosis.",
+   "Hemólisis.",
+   "Obstrucción biliar.",
+   "Sepsis."
+  ],
+  "ans": 3,
+  "why": "En la obstrucción biliar llega menos bilirrubina al intestino, se forma menos urobilinógeno y aparece menos en la orina (y las heces se ponen pálidas). La hemólisis aumenta el urobilinógeno intestinal y urinario.",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 55 del PDF"
+  ],
+  "tema": "vesicula"
+ },
+ {
+  "k": "4ddbc25f2c",
+  "estado": "confirmada",
+  "stem": "¿Cuál de las siguientes afirmaciones sobre la bilis y las enfermedades de la vesícula biliar es verdadera?",
+  "opts": [
+   "Los ácidos biliares primarios se forman mediante desconjugación.",
+   "Los ácidos biliares se absorben pasivamente en el íleon terminal.",
+   "Los ácidos biliares son responsables del color amarillo de la bilis.",
+   "Los cálculos en la vía biliar que aparecen un año después de la colecistectomía se consideran cálculos primarios del colédoco.",
+   "Entre comidas, el vaciamiento de la vesícula biliar es estimulado por la motilina."
+  ],
+  "ans": 4,
+  "why": "Durante el ayuno el vaciamiento de la vesícula lo estimula la motilina. Los ácidos biliares primarios se sintetizan en el hígado (la desconjugación forma los secundarios); se absorben de forma activa en el íleon terminal; son incoloros (el color amarillo lo da la biliverdina); y los cálculos que aparecen después de 2 años se consideran primarios del colédoco, no al año.",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 56 del PDF (explicación de la pregunta 9, que empieza al final de p. 55)"
+  ],
+  "tema": "vesicula"
+ },
+ {
+  "k": "56189621dd",
+  "estado": "confirmada",
+  "stem": "La ecografía de la vesícula biliar revela una lesión polipoide. ¿Cuál es la explicación más probable?",
+  "opts": [
+   "Pólipo de colesterol.",
+   "Adenomiomatosis.",
+   "Adenoma benigno.",
+   "Adenocarcinoma.",
+   "Pólipo inflamatorio"
+  ],
+  "ans": 0,
+  "why": "La mayoría de las lesiones polipoideas de la vesícula son benignas y el pólipo de colesterol es el más frecuente (suele ser pequeño, pediculado y múltiple). La adenomiomatosis es la segunda y el pólipo inflamatorio la tercera; los adenomas y adenocarcinomas suelen ser >10 mm.",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 56 del PDF"
+  ],
+  "tema": "vesicula",
+  "nota": "Texto del enunciado reparado con la imagen original (estaba cortado: 'revela una lesión polipoide. ¿Cuál es la explicación más probable?'). Opción E sin punto final en el original."
+ },
+ {
+  "k": "d5c2ffe0b2",
+  "estado": "confirmada",
+  "stem": "Durante una colecistectomía laparoscópica, ¿cuál es la combinación correcta entre la estructura anatómica de la vesícula biliar y la dirección en la que debe retraerse?",
+  "opts": [
+   "Fondo vesicular hacia lateral.",
+   "Infundíbulo vesicular hacia lateral.",
+   "Cuerpo vesicular hacia lateral.",
+   "Infundíbulo vesicular hacia cefálico.",
+   "Fondo vesicular hacia medial."
+  ],
+  "ans": 1,
+  "why": "En la colecistectomía laparoscópica el fondo se retrae hacia arriba (cefálico) y el infundíbulo hacia lateral. Así el conducto cístico queda perpendicular al colédoco y se logra la visión crítica. Retraer el infundíbulo hacia cefálico alinea el cístico con el colédoco y es la causa más común de lesión de la vía biliar; el cuerpo no se usa para retraer.",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 56 del PDF"
+  ],
+  "tema": "vesicula"
+ },
+ {
+  "k": "b64dd47981",
+  "estado": "confirmada",
+  "stem": "La hidropesía vesicular:",
+  "opts": [
+   "Se asocia con un aumento importante del riesgo de malignidad.",
+   "Se debe a un cálculo impactado en el conducto cístico.",
+   "Suele comenzar con una infección bacteriana de origen intestinal.",
+   "Se asocia con marcada sensibilidad dolorosa en el cuadrante superior derecho.",
+   "Produce el llenado de la vesícula con líquido teñido de bilis."
+  ],
+  "ans": 1,
+  "why": "La hidropesía ocurre cuando un cálculo queda impactado en el conducto cístico sin infección aguda: la bilis se reabsorbe y la mucosa sigue secretando moco, así la vesícula se distiende con material mucinoso (no teñido de bilis). No aumenta de forma significativa el riesgo de cáncer, no suele iniciar por infección entérica y no produce signo de Murphy ni marcada sensibilidad.",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 56 del PDF"
+  ],
+  "tema": "vesicula",
+  "nota": "Texto de la opción D reparado con la imagen original (estaba cortada: 'en el cuadrante superior derecho')."
+ },
+ {
+  "k": "1ea029e711",
+  "estado": "confirmada",
+  "stem": "Durante una colecistectomía laparoscópica por colelitiasis sintomática, el cirujano secciona accidentalmente el colédoco. Se dispone de un cirujano hepatobiliar experimentado. ¿Cuál es la mejor opción de reparación quirúrgica?",
+  "opts": [
+   "Anastomosis término-terminal del colédoco.",
+   "Coledocoduodenostomía.",
+   "Coledocoyeyunostomía.",
+   "Hepaticoduodenostomía.",
+   "Hepaticoyeyunostomía."
+  ],
+  "ans": 4,
+  "why": "Si se secciona el colédoco y hay un cirujano hepatobiliar experimentado, se repara de inmediato con una derivación bilioentérica: hepaticoyeyunostomía en Y de Roux, mucosa con mucosa y sin tensión. La anastomosis término-terminal lleva a estenosis por isquemia; la hepaticoduodenostomía se abandonó por reflujo entérico y es más difícil técnicamente.",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 56 del PDF"
+  ],
+  "tema": "via-biliar"
+ },
+ {
+  "k": "3be6bc8984",
+  "estado": "confirmada",
+  "stem": "¿Cuál es la causa más frecuente de estenosis benigna de la vía biliar?",
+  "opts": [
+   "Isquemia secundaria a una lesión quirúrgica.",
+   "Pancreatitis crónica.",
+   "Cálculos del colédoco.",
+   "Colangitis aguda.",
+   "Colangitis esclerosante."
+  ],
+  "ans": 0,
+  "why": "La mayoría de las estenosis benignas de la vía biliar son iatrogénicas por error técnico durante la colecistectomía (cauterio excesivo, clip mal puesto, disección agresiva); la respuesta final es fibrosis y estenosis.",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 57 del PDF"
+  ],
+  "tema": "via-biliar",
+  "nota": "Enunciado reparado con la imagen original (cortado: '...estenosis benigna de la vía biliar?')."
+ },
+ {
+  "k": "36ea50a79b",
+  "estado": "confirmada",
+  "stem": "Un paciente de 80 años presenta náuseas, fiebre, dolor y sensibilidad en el cuadrante superior derecho. La ecografía revela cálculos biliares y aire en la pared de la vesícula. Tiene una temperatura de 103,5 °F (39,7 °C) y presión arterial de 70/40 mmHg. Se inicia tratamiento médico y requiere vasopresores para mantener la presión arterial. ¿Cuál de las siguientes afirmaciones sobre esta enfermedad es verdadera?",
+  "opts": [
+   "El metronidazol es una opción antibiótica importante.",
+   "Está indicada la colecistectomía de emergencia.",
+   "El drenaje percutáneo urgente es preferible a la colecistectomía.",
+   "El microorganismo más frecuente es un bacilo gramnegativo anaerobio.",
+   "La perforación de la vesícula biliar es rara."
+  ],
+  "ans": 2,
+  "why": "Es colecistitis enfisematosa (aire en la pared, hombre mayor). En pacientes inestables que requieren vasopresores, primero se hace drenaje percutáneo con colecistostomía; si está más estable se prefiere colecistectomía. El germen más frecuente es Clostridium perfringens (bacilo grampositivo anaerobio), se inicia penicilina en dosis altas, y la perforación ocurre en más del 20 %.",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 58 del PDF"
+  ],
+  "tema": "vesicula"
+ }
+]

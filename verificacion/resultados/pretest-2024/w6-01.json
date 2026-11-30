@@ -1,0 +1,307 @@
+[
+ {
+  "k": "fb9c16d7cf",
+  "estado": "dudosa",
+  "tema": "via-biliar",
+  "stem": "Varón de 48 años que ingresa por dolor abdominal en CSD tipo cólico intenso desde hace 36 h, ictericia +/+++ y escalofríos, acompañada de 13.000 leucocitos y fosfatasa alcalina 270, amilasa 320. La ecografía muestra vesícula biliar de 16x5 cm, paredes de 8 mm, con cálculo de 26 mm enclavado en el bacinete. ¿Cuál sería la principal causa del caso?",
+  "opts": [
+   "Síndrome de Mirizzi",
+   "Íleo biliar",
+   "Coledocolitiasis",
+   "Colangitis",
+   "Pancreatitis"
+  ],
+  "ans": null,
+  "why": "Pasada a dudosa por el supervisor: Supervisión: el caso tiene dolor, ictericia y escalofríos (tríada de Charcot), así que 'Colangitis' también es defendible; la clave solo se deduce (INDIRECTA). (El revisor había propuesto la opción A.) El Sabiston describe el síndrome de Mirizzi como un gran cálculo en la bolsa de Hartmann (cuello de la vesícula) que comprime las vías biliares vecinas y produce obstrucción biliar; por eso debe sospecharse cuando hay ictericia en una colecistitis aguda. Aquí el cálculo está enclavado en el bacinete y hay ictericia con vesícula inflamada. El íleo biliar es una obstrucción del intestino delgado por un cálculo que pasó por una fístula, la coledocolitiasis requiere un cálculo dentro del colédoco (aquí está en el bacinete) y la colangitis o la pancreatitis serían consecuencias, no la causa del cuadro.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1523 (colecistitis aguda litiásica y sospecha de Mirizzi) del PDF",
+   "Sabiston 21.ª ed., p. 1528 (síndrome de Mirizzi) del PDF"
+  ],
+  "nota": "INDIRECTA: el libro define el síndrome pero no hay una viñeta igual; la respuesta se deduce al aplicar la definición (cálculo en el cuello/bacinete + ictericia). El enunciado no da el dato de dilatación del colédoco ni de compresión del hepático común. Clave original: A (resaltado). MAL HECHA: el texto de la base venía cortado ('desd', 'alcali'); se reparó con la imagen original."
+ },
+ {
+  "k": "48af55b8fc",
+  "estado": "dudosa",
+  "tema": "via-biliar",
+  "stem": "Adulto de 39 años sometido a colelap, sin antecedentes de importancia, en el POP inmediato presenta dolor epigástrico intenso que cede parcialmente con ketoprofeno 150 mg EV. A las 8 horas presenta abdomen poco distendido, con peritonismo y taquicardia. ¿Cuál es su sospecha diagnóstica?",
+  "opts": [
+   "Bilioperitoneo",
+   "Biloma, sepsis de foco abdominal",
+   "Hemoperitoneo",
+   "Coleperitoneo"
+  ],
+  "ans": null,
+  "why": "Ninguna fuente de la carpeta decide entre hemoperitoneo y bilioperitoneo en este caso. El Sabiston dice que la fuga biliar hacia el peritoneo con peritonitis 'tiende a manifestarse antes' que la estenosis, y que en la fuga biliar hay fiebre, dolor creciente o ictericia; no da un plazo en horas ni dice que la taquicardia con peritonismo oriente a sangrado. Tampoco hay datos del enunciado (hemoglobina, drenaje, ecografía) que decidan. Además 'bilioperitoneo' y 'coleperitoneo' son casi sinónimos, lo que hace la pregunta ambigua.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1535-1536 (lesión de vías biliares: fuga biliar y presentación) del PDF",
+   "de Virgilio ABSITE 3.ª ed., p. 49 del PDF (lesiones de vía biliar tras colecistectomía)"
+  ],
+  "nota": "Clave original: C hemoperitoneo (resaltado). Es plausible, pero ningún libro lo respalda directamente, y la peritonitis biliar precoz también explica el cuadro. MAL HECHA: texto cortado en la base ('ceda par horas'); reparado con la imagen."
+ },
+ {
+  "k": "b6192d9b51",
+  "estado": "anulada",
+  "tema": "tecnica",
+  "stem": "Los laparoscopios se caracterizan por:",
+  "opts": [
+   "Poseen una fibra óptica (?) que conduce la imagen a través de rayos infrarrojos hasta el procesador de la imagen",
+   "Usualmente tienen un diámetro de 12 a 15 mm",
+   "Los de 45 grados tienen visión angulada que favorece un ángulo laparoscópico avanzado",
+   "Tienen un inserto anterior por donde llega la luz que permite visualizar la ….."
+  ],
+  "ans": null,
+  "why": "La opción D está cortada en el propio original ('permite visualizar la …..'), así que no se puede juzgar si es correcta. Las otras opciones tampoco tienen respaldo en los libros de la carpeta: ninguno describe el diámetro de los laparoscopios ni los de 45 grados, y la opción A lleva un '(?)' del propio autor. Sin poder evaluar todas las opciones y sin fuente, la pregunta no se puede responder con seguridad.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 374 (cirugía endoscópica: sistemas ópticos, solo descripción general) del PDF"
+  ],
+  "nota": "Clave original: C (resaltado). La base juntó aquí dos ítems del original: el 6 (problema de balance hidroelectrolítico con su respuesta resuelta, sin opciones) y el 7 (laparoscopios). Se dejó solo el ítem 7, que es el que tiene opciones."
+ },
+ {
+  "k": "38381d8ff3",
+  "estado": "nueva",
+  "tema": "trauma",
+  "stem": "¿Por qué se desarrolló la resucitación de control de daños?",
+  "opts": [
+   "Porque los cirujanos en la guerra de Irak reconocieron que la sangre fresca entera era útil para soldados que sangraban masivamente.",
+   "Porque los cirujanos necesitaban una nueva técnica para tratar heridas leves.",
+   "Porque los cirujanos querían probar nuevos métodos sin base científica.",
+   "Porque los cirujanos estaban interesados en desarrollar tratamientos más costosos."
+  ],
+  "ans": 0,
+  "why": "El Sabiston lo dice casi con las mismas palabras: la reanimación con control del daño se ideó porque los cirujanos de la guerra de Irak reconocieron que la sangre completa fresca era útil en los soldados con hemorragia masiva. Las otras opciones no tienen respaldo: la técnica es para hemorragia grave, no heridas leves, y se basa en evidencia, no en costos.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 94 (Reanimación con sangre completa) del PDF"
+  ],
+  "nota": "Sin clave original. MAL HECHA: opciones B, C y D venían cortadas en la base; se completaron con la imagen original."
+ },
+ {
+  "k": "c2e455af8c",
+  "estado": "dudosa",
+  "tema": "vesicula",
+  "stem": "En la clasificación de la dificultad de la colecistectomía laparoscópica, ¿qué característica anatómica puede hacer la cirugía más difícil?",
+  "opts": [
+   "Vesícula biliar grande y distendida",
+   "Vesícula biliar pequeña y contraída",
+   "Conducto cístico largo y recto",
+   "Presencia de un solo cálculo pequeño",
+   "Paredes gruesas y edematosas."
+  ],
+  "ans": null,
+  "why": "Los libros de la carpeta no traen una clasificación de dificultad. El Sabiston solo dice que la colecistectomía laparoscópica en colecistitis aguda puede tener más tiempo quirúrgico y más conversión. Una revisión revisada por pares (Europa PMC, PMID 42109377) lista como factores asociados a conversión la pared de la vesícula mayor de 4-5 mm, la vesícula contraída, la colecistitis aguda, edad mayor de 60 años y sexo masculino: es decir, tanto 'paredes gruesas' (E) como 'vesícula pequeña y contraída' (B) son defendibles. Con dos opciones respaldadas no se puede elegir una sola.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1530 (colecistectomía laparoscópica en colecistitis aguda) del PDF",
+   "Factors influencing the difficulty of laparoscopic cholecystectomy: a review (Europa PMC, PMID 42109377, 2026)"
+  ],
+  "nota": "Sin clave original. Posiblemente el examen esperaba E (paredes gruesas y edematosas), pero B también es un predictor documentado. MAL HECHA: texto cortado en la base ('cola colecistectomía'), reparado con la imagen."
+ },
+ {
+  "k": "4632b39ce0",
+  "estado": "nueva",
+  "tema": "via-biliar",
+  "stem": "¿Qué se debe hacer en caso de sospecha de una lesión del conducto biliar durante una colecistectomía laparoscópica?",
+  "opts": [
+   "Continuar con la cirugía sin cambios",
+   "Convertir la cirugía a un abordaje abierto",
+   "Realizar una coledocoscopia intraoperatoria",
+   "Esperar a que el paciente desarrolle síntomas postoperatorios",
+   "Realizar una esfinteroplastia."
+  ],
+  "ans": 1,
+  "why": "El Sabiston indica que cuando se sospecha una lesión de las vías biliares durante la intervención, la conversión a una operación abierta y el uso de colangiografía ayudan a definir el tratamiento. Continuar sin cambios o esperar a los síntomas dejaría pasar la lesión (la mayoría se detecta en el postoperatorio justamente por no reconocerla), y ni la coledocoscopia ni la esfinteroplastia aparecen como manejo de una lesión del conducto.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1535 (Lesión de las vías biliares: tratamiento, reconocida en el momento de la colecistectomía) del PDF",
+   "de Virgilio ABSITE 3.ª ed., p. 49 del PDF"
+  ],
+  "nota": "Sin clave original. La fuente también menciona la colangiografía, que no está entre las opciones; la conversión sí. MAL HECHA: texto cortado en la base ('conducto colecistectomia'), reparado con la imagen."
+ },
+ {
+  "k": "cd80d66469",
+  "estado": "nueva",
+  "tema": "trauma",
+  "stem": "¿Cuál fue la incidencia global de las lesiones diafragmáticas por traumatismo en el análisis del NTDB (National Trauma Data Bank) de 2012?",
+  "opts": [
+   "1%",
+   "0,46%",
+   "5%",
+   "10%"
+  ],
+  "ans": 1,
+  "why": "El Sabiston cita el análisis del NTDB de 2012 (más de 800.000 pacientes) y reporta una incidencia global de lesiones diafragmáticas de 0,46%. Las otras cifras no aparecen en el texto.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 435 (Lesiones diafragmáticas) del PDF"
+  ],
+  "nota": "Sin clave original. MAL HECHA: texto cortado en la base ('an NTDB'), reparado con la imagen/fuente."
+ },
+ {
+  "k": "cdc705f8d8",
+  "estado": "nueva",
+  "tema": "trauma",
+  "stem": "¿Qué tipo de traumatismo diafragmático tiene mayor mortalidad según los resultados del NTDB?",
+  "opts": [
+   "Traumatismo penetrante",
+   "Traumatismo contuso",
+   "Heridas punzantes",
+   "Traumatismo cerrado por colisión vehicular"
+  ],
+  "ans": 1,
+  "why": "El Sabiston reporta mortalidad más elevada en los traumatismos contusos que en los penetrantes (19,8% frente a 8,8%). Aunque el penetrante es más frecuente (67 frente a 33%), es menos letal; el libro no da la mortalidad de las heridas punzantes ni de las colisiones de vehículos por separado.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 435 (Lesiones diafragmáticas) del PDF"
+  ],
+  "nota": "Sin clave original. La opción D (cerrado por colisión vehicular) es un subtipo de contuso, pero el libro compara 'contuso' frente a 'penetrante'; por eso se elige B. MAL HECHA: el enunciado venía cortado ('según los resultados')."
+ },
+ {
+  "k": "d3df6031e2",
+  "estado": "nueva",
+  "tema": "trauma",
+  "stem": "¿Qué técnica se recomienda en un paciente hemodinámicamente estable para reducir la incidencia de lesiones diafragmáticas omitidas?",
+  "opts": [
+   "Radiografía de tórax",
+   "TC con contraste",
+   "Laparoscopia",
+   "Cirugía abierta"
+  ],
+  "ans": 2,
+  "why": "El Sabiston dice: en un paciente hemodinámicamente estable sin peritonitis se recomienda la laparoscopia por encima de la TC en solitario para reducir la incidencia de lesiones diafragmáticas omitidas. La radiografía y la TC pueden no mostrar la lesión y la cirugía abierta no se plantea como técnica de detección en el paciente estable.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 435 (Lesiones diafragmáticas) del PDF"
+  ],
+  "nota": "Sin clave original. MAL HECHA: texto cortado en la base ('reduc incidencia')."
+ },
+ {
+  "k": "b0c756dc1a",
+  "estado": "dudosa",
+  "tema": "vesicula",
+  "stem": "La fístula biliodigestiva más frecuente es:",
+  "opts": [
+   "Bilio – biliar",
+   "Colecisto – pancreática",
+   "Colecisto – colónica",
+   "Colecisto – gástrica",
+   "Colecisto – yeyunal"
+  ],
+  "ans": null,
+  "why": "La fístula biliodigestiva más frecuente es la colecistoduodenal, y esa opción no está entre las cinco. En el Sabiston, el íleo biliar se explica porque un cálculo grande de la vesícula 'fistuliza al duodeno contiguo' y hay una figura de fístula colecistoduodenal, pero no hay una frase que diga 'la más frecuente' con porcentajes. Ninguna de las opciones listadas es la que describe la fuente, por lo que no se puede marcar ninguna.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1526 (Íleo biliar, fístula colecistoduodenal, fig. 55.29) del PDF"
+  ],
+  "nota": "Sin clave original. La opción que respaldan los libros (colecisto-duodenal) falta en las opciones. MAL HECHA: las opciones venían mezcladas con letras en la base ('Bilio – biliar D. Colecisto – gástrica'); se separaron con la imagen original."
+ },
+ {
+  "k": "5eca38f327",
+  "estado": "dudosa",
+  "tema": "trauma",
+  "stem": "Paciente varón de 75 años con antecedente de cirrosis hepática ingresa a emergencia por presentar distensión abdominal, dolor abdominal, presión intraabdominal en 20 mmHg. ¿Cuáles son las medidas a tomar inicialmente?",
+  "opts": [
+   "Hidratación",
+   "Paracentesis",
+   "Antibiótico terapia",
+   "Ecografía abdominal",
+   "TA"
+  ],
+  "ans": null,
+  "why": "El Sabiston trata la hipertensión intraabdominal por grados: con 16-20 mmHg (grado 2) indica descompresión conservadora, y para el síndrome compartimental secundario el abordaje inicial es médico (corregir el balance hídrico positivo, vaciar el contenido intraluminal, relajar la pared con sedación y analgesia y drenar el líquido peritoneal). Eso apunta a drenar líquido (paracentesis) y no a hidratar, pero el enunciado no dice que haya ascitis ni da signos de disfunción orgánica, y el libro no nombra la paracentesis ni la ecografía como primera medida. Las guías WSACS 2013 solo 'sugieren' el drenaje percutáneo. No hay respaldo directo para ninguna opción.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1165-1166 (Monitorización de la presión intraabdominal, tabla 46.2) del PDF",
+   "WSACS 2013, Intensive Care Med (Europa PMC, PMID 23673399)"
+  ],
+  "nota": "Clave original: D Ecografía abdominal (resaltada en la imagen del original; la base la traía vacía). No hay fuente que la respalde como medida inicial; paracentesis es más coherente con el libro pero se deduce. La opción E del original dice solo 'TA' (la base la traía pegada con el encabezado del siguiente tema). MAL HECHA: texto cortado en la base."
+ },
+ {
+  "k": "c31fb76385",
+  "estado": "dudosa",
+  "tema": "vesicula",
+  "stem": "En una radiografía simple de abdomen, ¿cuál de los siguientes signos orienta a una patología de las vías biliares?",
+  "opts": [
+   "Signo de la pila de monedas.",
+   "Nivel hidroaéreo en yeyuno distal.",
+   "Nivel hidroaéreo en yeyuno proximal.",
+   "Aire o gas en vías biliares.",
+   "Signo del asa centinela."
+  ],
+  "ans": null,
+  "why": "Pasada a dudosa por el supervisor: Supervisión: clave deducida (INDIRECTA); Sabiston no presenta la neumobilia como signo de la radiografía simple. (El revisor había propuesto la opción D.) El aire en la vía biliar (neumobilia/aerobilia) es un signo de patología biliar: el Sabiston explica que en el íleo biliar la fístula que dejó pasar el cálculo al duodeno permite que entre aire a la vía biliar. La pila de monedas es de la obstrucción intestinal y los niveles hidroaéreos en yeyuno son de obstrucción de intestino delgado; el asa centinela es un asa dilatada estacionaria que el libro lista entre los signos radiológicos del abdomen agudo en general, no de la vía biliar.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1526 (Íleo biliar, neumobilia) del PDF",
+   "Sabiston 21.ª ed., p. 1166 (asa centinela en abdomen agudo) del PDF"
+  ],
+  "nota": "INDIRECTA: el libro nombra la neumobilia como hallazgo del íleo biliar y dice que a veces solo se ve por TC; no habla de la radiografía simple como tal. Además en el íleo biliar la radiografía muestra niveles hidroaéreos de obstrucción de delgado (el libro dice que el sitio es el íleon terminal, no el yeyuno). Sin clave original. MAL HECHA: texto cortado en la base ('Cual de los siguientes signos patología')."
+ },
+ {
+  "k": "058f6cac17",
+  "estado": "dudosa",
+  "tema": "vesicula",
+  "stem": "La aerobilia es un signo radiológico que puede observarse en uno de los siguientes procesos patológicos:",
+  "opts": [
+   "Colecistitis aguda alitiásica.",
+   "Peritonitis biliar no traumática.",
+   "Paciente colecistectomizado hace 2 meses.",
+   "Colecistitis crónica calculosa no complicada.",
+   "Paciente con cáncer vesicular no invasivo."
+  ],
+  "ans": null,
+  "why": "El Sabiston solo asocia la neumobilia con la fístula bilioentérica del íleo biliar (cálculo que pasa al duodeno), y ninguna de las cinco opciones es esa situación. La aerobilia tras una colecistectomía (opción C) puede explicarse por esfinterotomía o derivaciones biliares, pero esos datos no están en los libros de la carpeta y la opción no los menciona. Sin una fuente que respalde una opción concreta, la pregunta queda dudosa.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1526 (neumobilia en íleo biliar) del PDF"
+  ],
+  "nota": "Sin clave original. MAL HECHA: texto mezclado en la base ('orienta a una'); reparado con la imagen."
+ },
+ {
+  "k": "33d867f4e8",
+  "estado": "nueva",
+  "tema": "vesicula",
+  "stem": "La colecistitis aguda se produce corrientemente por:",
+  "opts": [
+   "Obstrucción del cístico por un cálculo impactado en el bacinete.",
+   "Parásitos que obstruyen la vía biliar principal.",
+   "Migración de los cálculos a la vía biliar principal.",
+   "Presencia de una fístula bilio-digestiva.",
+   "Presencia de una colecistitis hiperplásica."
+  ],
+  "ans": 0,
+  "why": "El Sabiston dice que la colecistitis aguda se produce por una obstrucción del conducto cístico, y se llama litiásica cuando la obstrucción es por un cálculo; el bloqueo persistente causa inflamación y luego infección de la bilis estancada. Las otras opciones describen otras entidades (obstrucción de la vía biliar principal, coledocolitiasis, fístula) y no son la causa habitual.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1523 (Colecistitis aguda litiásica) del PDF"
+  ],
+  "nota": "Sin clave original. MAL HECHA: opción C traía un '!' de basura y el enunciado/opciones venían cortados en la base."
+ },
+ {
+  "k": "99dbd1c335",
+  "estado": "dudosa",
+  "tema": "via-biliar",
+  "stem": "¿Cuál de los siguientes signos y síntomas no corresponde a la tríada de Charcot?",
+  "opts": [
+   "Dolor en hipocondrio derecho.",
+   "Ictericia.",
+   "Esplenomegalia.",
+   "Escalofríos.",
+   "Fiebre."
+  ],
+  "ans": null,
+  "why": "Pasada a dudosa por el supervisor: Supervisión: pregunta EXCEPTO; muchas descripciones dicen 'fiebre con escalofríos' y ninguna fuente citada excluye los escalofríos, así que no queda una única excepción respaldada. (El revisor había propuesto la opción C.) La tríada de Charcot de la colangitis es dolor en hipocondrio derecho, fiebre e ictericia (Sabiston y ABSITE). La esplenomegalia no forma parte de ella. Los escalofríos acompañan a la fiebre en la clínica, pero la esplenomegalia es la que claramente no tiene relación.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1524 (Coledocolitiasis y colangitis: tríada de Charcot) del PDF",
+   "de Virgilio ABSITE 3.ª ed., p. 47 del PDF"
+  ],
+  "nota": "Sin clave original. Los libros definen la tríada con fiebre (no nombran los escalofríos aparte), pero la esplenomegalia es la única opción ajena a la colangitis. MAL HECHA: enunciado cortado en la base ('triada d')."
+ },
+ {
+  "k": "08ef5ae54c",
+  "estado": "dudosa",
+  "tema": "vesicula",
+  "stem": "La prueba más específica para diagnosticar la colecistitis aguda es:",
+  "opts": [
+   "Colangioresonancia.",
+   "Ecografía.",
+   "TAC",
+   "Radiografía simple de abdomen.",
+   "La CEPRE."
+  ],
+  "ans": null,
+  "why": "El Sabiston dice que la ecografía tiene sensibilidad del 85% y especificidad del 95% y que es la herramienta fiable para diagnosticar la colecistitis aguda, que la TC es menos sensible, y que en casos atípicos la HIDA 'diagnostica definitivamente' la colecistitis aguda por demostrar la obstrucción del cístico. La prueba que el libro llama definitiva (HIDA/gammagrafía) no está entre las opciones, así que la respuesta del libro no figura y elegir la ecografía sería deducirla por descarte.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1524 (Diagnóstico de colecistitis aguda: ecografía, HIDA, TC) del PDF"
+  ],
+  "nota": "Sin clave original. Posiblemente el examen esperaba B (ecografía), pero la fuente da como definitiva la HIDA, que no se ofrece."
+ }
+]

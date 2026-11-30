@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="es"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Antibióticos</title>
+<meta name="robots" content="noindex,nofollow">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#1E5FA8">
+<script>try{var t=JSON.parse(localStorage.getItem("pwa:ajustes")).tema;if(t==="light"||t==="dark"){document.documentElement.setAttribute("data-theme",t);document.querySelector('meta[name="theme-color"]').content=t==="dark"?"#0B1C33":"#1E5FA8"}}catch(e){}</script>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Bancos Cx">
+<link rel="apple-touch-icon" href="iconos/apple-touch-icon.png">
+<link rel="icon" href="iconos/favicon-64.png">
+<link rel="stylesheet" href="fuentes/fuentes.css">
+<link rel="stylesheet" href="comun/app.css">
+<style>
+.atb-buscar{position:sticky;top:0;z-index:20;background:var(--bg);padding:6px 0 10px}
+.atb-buscar input{width:100%;min-height:50px;padding:0 44px 0 44px;border-radius:12px;border:1.5px solid var(--line);background:var(--surface) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%234A5A6E' stroke-width='2' stroke-linecap='round'%3E%3Ccircle cx='11' cy='11' r='7'/%3E%3Cpath d='M20 20l-4-4'/%3E%3C/svg%3E") no-repeat 14px center/20px;color:var(--ink);font:inherit}
+.atb-buscar input:focus{outline:none;border-color:var(--accent)}
+.atb-buscar .limpiar{position:absolute;right:6px;top:9px;width:40px;height:44px;border:0;background:none;font-size:22px;color:var(--muted);cursor:pointer}
+.atb-aviso{font-size:14px;color:var(--muted);margin:2px 0 14px}
+.atb-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px}
+.atb-sec{display:block;text-decoration:none;color:var(--ink);padding:16px;border-radius:16px;background:var(--surface);border:1px solid var(--line);box-shadow:var(--sombra)}
+.atb-sec .ic{font-size:28px;line-height:1}
+.atb-sec b{display:block;font-size:18px;margin:8px 0 4px;font-family:var(--f-display)}
+.atb-sec p{margin:0;font-size:14.5px;color:var(--muted);line-height:1.4}
+.atb-sec.pronto{opacity:.62}
+.atb-sec .pill{margin-top:10px}
+.atb-indice{display:flex;gap:8px;overflow-x:auto;padding:2px 0 10px;scrollbar-width:none}
+.atb-indice a{flex:none;padding:7px 13px;border-radius:99px;background:var(--raised);color:var(--ink);text-decoration:none;font-size:14px;white-space:nowrap}
+.atb-tema{margin:0 0 14px;border-radius:16px;background:var(--surface);border:1px solid var(--line);box-shadow:var(--sombra);overflow:hidden;scroll-margin-top:76px}
+.atb-tema>summary{list-style:none;cursor:pointer;padding:15px 16px;font-family:var(--f-display);font-size:20px;line-height:1.2;display:flex;gap:10px;align-items:center}
+.atb-tema>summary::-webkit-details-marker{display:none}
+.atb-tema>summary::after{content:"";margin-left:auto;flex:none;width:10px;height:10px;border-right:2px solid var(--muted);border-bottom:2px solid var(--muted);transform:rotate(45deg);transition:transform .15s}
+.atb-tema[open]>summary::after{transform:rotate(-135deg)}
+.atb-cuerpo{padding:0 16px 14px}
+.atb-b{margin:0 0 14px}
+.atb-b h4{font-size:16px;margin:0 0 6px;font-family:var(--f-body)}
+.atb-b ul{margin:0;padding-left:20px}
+.atb-b li{margin:3px 0}
+.atb-b p{margin:0}
+.atb-fuente{font-size:12.5px;color:var(--muted);margin-top:5px}
+.atb-tabla{overflow-x:auto;border:1px solid var(--line);border-radius:10px}
+.atb-tabla table{border-collapse:collapse;width:100%;font-size:15px;line-height:1.4}
+.atb-tabla th{background:var(--raised);text-align:left;font-size:13px;letter-spacing:.02em;padding:8px 10px;white-space:nowrap}
+.atb-tabla td{padding:9px 10px;border-top:1px solid var(--line);vertical-align:top;min-width:120px}
+.atb-tabla td:first-child{min-width:130px}
+.atb-perla{padding:12px 14px;border-radius:12px;background:var(--amber-soft);border-left:4px solid var(--amber)}
+.atb-perla::before{content:"💡 Perla";display:block;font-weight:700;font-size:13px;letter-spacing:.04em;margin-bottom:3px}
+.atb-qa details{border-top:1px solid var(--line);padding:10px 0}
+.atb-qa details:first-child{border-top:0}
+.atb-qa summary{cursor:pointer;font-weight:600}
+.atb-qa summary::marker{color:var(--accent)}
+.atb-qa .r{margin:6px 0 0;padding:10px 12px;border-radius:10px;background:var(--ok-soft)}
+.atb-res{display:block;text-decoration:none;color:var(--ink);padding:12px 14px;border-radius:12px;background:var(--surface);border:1px solid var(--line);margin-bottom:8px}
+.atb-res small{display:block;color:var(--muted);font-size:13px}
+.atb-res span{display:block;font-size:15px;line-height:1.45;margin-top:3px}
+mark{background:var(--amber);color:var(--amber-ink);border-radius:3px;padding:0 2px}
+.atb-tema.resaltar{box-shadow:0 0 0 3px var(--amber)}
+.atb-b.resaltar{background:var(--amber-soft);border-radius:10px;box-shadow:0 0 0 6px var(--amber-soft)}
+</style>
+</head><body>
+<div class="wrap">
+  <div class="top"><a class="back" id="volver" href="index.html">← Menú</a><h1 id="titulo">Antibióticos</h1></div>
+  <div class="atb-buscar" role="search">
+    <input id="q" type="search" placeholder="Buscar: cefazolina, colon, alergia…" autocomplete="off" aria-label="Buscar en antibióticos">
+    <button class="limpiar" id="limpiar" type="button" aria-label="Borrar búsqueda" hidden>×</button>
+  </div>
+  <main id="vista"><p class="muted">Cargando…</p></main>
+</div>
+<script src="comun/app.js"></script>
+<script>
+(async () => {
+  const { esc, $ } = App;
+  const D = await (await fetch('datos/antibioticos.json')).json();
+  const sinTilde = s => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+  // **negrita** y *cursiva* después de escapar
+  const fmt = s => esc(s).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/\*(.+?)\*/g, '<i>$1</i>');
+  const plano = s => String(s).replace(/\*/g, '');
+
+  // ---------- índice para el buscador ----------
+  const indice = [];
+  for (const s of D.secciones) for (const t of s.temas) t.bloques.forEach((b, i) => {
+    const partes = [b.titulo, b.texto, ...(b.items || []).flat(), ...(b.cols || []), ...(b.filas || []).map(f => f.join(' · '))];
+    // una entrada por renglón: así el resultado muestra justo la línea que coincide
+    const lineas = [b.texto, ...(b.items || []).map(x => Array.isArray(x) ? x.join(' → ') : x), ...(b.filas || []).map(f => f.join(' · '))].filter(Boolean);
+    for (const l of lineas) indice.push({ s, t, i, texto: plano(l), clave: sinTilde(plano([s.titulo, t.titulo, b.titulo || '', l].join(' '))) });
+    if (!lineas.length) indice.push({ s, t, i, texto: plano(partes.join(' ')), clave: sinTilde(plano(partes.join(' '))) });
+  });
+
+  function resaltar(texto, palabras) {
+    let h = esc(texto);
+    for (const p of palabras) {
+      const re = new RegExp('(' + p.split('').map(c => {
+        const base = sinTilde(c).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+        return { a: '[aáà]', e: '[eéè]', i: '[iíì]', o: '[oóò]', u: '[uúüù]', n: '[nñ]' }[base] || base;
+      }).join('') + ')', 'gi');
+      h = h.replace(re, '<mark>$1</mark>');
+    }
+    return h;
+  }
+
+  function buscar(q) {
+    const palabras = sinTilde(q).split(/\s+/).filter(p => p.length > 1);
+    if (!palabras.length) return mostrar();
+    const hits = indice.filter(e => palabras.every(p => e.clave.includes(p)));
+    $('#titulo').textContent = 'Buscar';
+    $('#volver').href = '#inicio'; $('#volver').textContent = '← Antibióticos';
+    $('#vista').innerHTML = `<p class="muted" style="margin:0 0 10px">${hits.length ? hits.length + ' resultado' + (hits.length > 1 ? 's' : '') : 'Sin resultados. Prueba con otra palabra (por ejemplo, el nombre del antibiótico o de la cirugía).'}</p>`
+      + hits.slice(0, 60).map(e => `<a class="atb-res" href="#s/${e.s.id}/${e.t.id}/${e.i}">
+          <small>${esc(e.s.icono)} ${esc(e.s.titulo)} › ${esc(e.t.titulo)}</small>
+          <span>${resaltar(e.texto.length > 260 ? e.texto.slice(0, 260) + '…' : e.texto, palabras)}</span></a>`).join('');
+  }
+
+  // ---------- bloques ----------
+  const fuente = b => b.fuente ? `<div class="atb-fuente">📖 ${esc(b.fuente)}</div>` : '';
+  function bloque(b, id) {
+    let h = '';
+    if (b.tipo === 'p') h = `<p>${fmt(b.texto)}</p>`;
+    else if (b.tipo === 'lista') h = (b.titulo ? `<h4>${fmt(b.titulo)}</h4>` : '') + `<ul>${b.items.map(x => `<li>${fmt(x)}</li>`).join('')}</ul>`;
+    else if (b.tipo === 'tabla') h = (b.titulo ? `<h4>${fmt(b.titulo)}</h4>` : '') + `<div class="atb-tabla"><table><thead><tr>${b.cols.map(c => `<th>${esc(c)}</th>`).join('')}</tr></thead><tbody>${b.filas.map(f => `<tr>${f.map(c => `<td>${fmt(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+    else if (b.tipo === 'perla') h = `<div class="atb-perla">${fmt(b.texto)}</div>`;
+    else if (b.tipo === 'qa') h = `<div class="atb-qa">${b.items.map(([p, r]) => `<details><summary>${fmt(p)}</summary><p class="r">${fmt(r)}</p></details>`).join('')}</div>`;
+    return `<div class="atb-b" id="${id}">${h}${fuente(b)}</div>`;
+  }
+
+  // ---------- vistas ----------
+  function inicio() {
+    document.title = 'Antibióticos';
+    $('#titulo').textContent = 'Antibióticos';
+    $('#volver').href = 'index.html'; $('#volver').textContent = '← Menú';
+    $('#vista').innerHTML = `<p class="atb-aviso">${esc(D.aviso)}</p><div class="atb-grid">`
+      + D.secciones.map(s => `<a class="atb-sec${s.pronto ? ' pronto' : ''}" href="${s.pronto ? '#' : '#s/' + s.id}" ${s.pronto ? 'aria-disabled="true"' : ''}>
+          <span class="ic" aria-hidden="true">${esc(s.icono)}</span><b>${esc(s.titulo)}</b><p>${esc(s.resumen)}</p>
+          ${s.pronto ? '<span class="pill">En preparación</span>' : `<span class="pill ok">${s.temas.length} temas</span>`}</a>`).join('') + '</div>';
+  }
+
+  function seccion(s, temaId, bloqueN) {
+    document.title = s.titulo;
+    $('#titulo').textContent = s.titulo;
+    $('#volver').href = '#inicio'; $('#volver').textContent = '← Antibióticos';
+    $('#vista').innerHTML = `<p class="atb-aviso">${esc(s.resumen)}</p>
+      <nav class="atb-indice" aria-label="Temas">${s.temas.map(t => `<a href="#s/${s.id}/${t.id}">${esc(t.titulo)}</a>`).join('')}</nav>`
+      + s.temas.map(t => `<details class="atb-tema" id="t-${t.id}" ${t.plegado && t.id !== temaId ? '' : 'open'}>
+          <summary>${esc(t.titulo)}</summary><div class="atb-cuerpo">${t.bloques.map((b, i) => bloque(b, `b-${t.id}-${i}`)).join('')}</div></details>`).join('');
+    if (temaId) {
+      const el = bloqueN != null ? $(`#b-${temaId}-${bloqueN}`) : $(`#t-${temaId}`);
+      if (el) {
+        $(`#t-${temaId}`).open = true;
+        requestAnimationFrame(() => { el.scrollIntoView({ block: 'start', behavior: 'smooth' }); el.classList.add('resaltar'); setTimeout(() => el.classList.remove('resaltar'), 1800); });
+      }
+    } else window.scrollTo(0, 0);
+  }
+
+  function mostrar() {
+    const [, sid, tid, bn] = (location.hash.match(/^#s\/([^/]+)(?:\/([^/]+))?(?:\/(\d+))?/) || []);
+    const s = D.secciones.find(x => x.id === sid && !x.pronto);
+    s ? seccion(s, tid, bn) : inicio();
+  }
+
+  let espera;
+  $('#q').addEventListener('input', e => {
+    $('#limpiar').hidden = !e.target.value;
+    clearTimeout(espera); espera = setTimeout(() => buscar(e.target.value), 120);
+  });
+  $('#limpiar').addEventListener('click', () => { $('#q').value = ''; $('#limpiar').hidden = true; mostrar(); $('#q').focus(); });
+  addEventListener('hashchange', () => { if (location.hash.startsWith('#s/')) { $('#q').value = ''; $('#limpiar').hidden = true; } mostrar(); });
+  mostrar();
+})();
+</script>
+</body></html>

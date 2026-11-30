@@ -30,12 +30,17 @@
  },
  "pretest-2024": {
   "f861052452": "La opción C está mal escrita en el original (repite 'calcio').",
-  "c1369bf0cb": "La mejor prueba según la guía WSES (TC con contraste) no está entre las opciones."
+  "c1369bf0cb": "La mejor prueba según la guía WSES (TC con contraste) no está entre las opciones.",
+  "cdc175a5bd": "La opción B está mal escrita ('cólices colecistitis aguda')."
  },
  "recopilacion-2021": {
   "75d985761d": "El resultado depende de la fórmula de agua corporal (50% o 60% del peso) y la unidad de las opciones está mal (debe ser mEq, no mEq/L).",
   "29ae240612": "La mejor opción según el ABSITE (concentrado de complejo protrombínico) no está entre las opciones.",
   "e3292ad68b": "El examen quitó un dato del caso del libro (aire en la pared de la vesícula).",
   "073dfb6360": "El resultado depende de la fórmula que se use; con la de Sabiston la cifra no está entre las opciones."
+ },
+ "banco-traducido": {
+  "2ae67ebb6e": "El banco cambió la opción C del libro ('resección de segmentos hepáticos') por 'resección de IVb y V'.",
+  "e0f2d6919e": "En el original la pregunta decía 'el paciente de la pregunta 5'; aquí se copió ese caso para que se entienda."
  }
 }

@@ -1,0 +1,282 @@
+[
+ {
+  "k": "fb9c16d7cf",
+  "sec": "Semana 2 · Tema 4",
+  "stem": "Varón 48 años que ingresa por dolor abdominal en CSD tipo cólico intenso desd ictericia +/+++ y escalofríos, acompañada de 13.000 leucocitos y fosfatasa alcali amilasa 320. Ecografía muestra VB 16x5 cm paredes 8 mm con cálculo 26mm, e bacinete ¿Cuál sería la principal causa del caso?",
+  "opts": [
+   "Síndrome de Mirizzi",
+   "Ileo biliar",
+   "Coledocolitiasis",
+   "Colangitis",
+   "Pancreatitis"
+  ],
+  "clave_original": 0,
+  "origen_clave": "resaltado",
+  "archivo": "CX. GENERALES_PRETEST 2024.2.pdf",
+  "pagina": 4,
+  "motivo": "semana 6",
+  "tema": "via-biliar"
+ },
+ {
+  "k": "48af55b8fc",
+  "sec": "Semana 2 · Tema 4",
+  "stem": "Adulto de 39 años sometido a colelap, sin antec presenta dolor epigástrico intenso que cede par horas presenta abdomen poco distendido , con sospecha diagnóstica?",
+  "opts": [
+   "bilioperitoneo",
+   "biloma sepsis foco abdominal",
+   "hemoperitoneo",
+   "coleperitoneo"
+  ],
+  "clave_original": 2,
+  "origen_clave": "resaltado",
+  "archivo": "CX. GENERALES_PRETEST 2024.2.pdf",
+  "pagina": 6,
+  "motivo": "semana 6",
+  "tema": "via-biliar"
+ },
+ {
+  "k": "b6192d9b51",
+  "sec": "Semana 2 · Tema 5",
+  "stem": "Varon de 35 años, pesa 60 kg,talla: 1.72 mt, sufre traumatismo abdominal cerrado en Pataz, llega a las 24 horas de haber sufrido un accidente. En el examen físico: palidez +/+++ mucosas orales secas ++|+++ , lúcido, PA: 90 160 mmHg.FC: 100 x min, T° : 39 °C, FR: 30 x min, presenta sudoración leve. Abdomen distendido, RHA escasos, signos pentoneales: + Viene con catéter periférico por el que según el informe de referencia se le paso 1 litro de cloruro de sodio al 0.9%. Se coloca SNG por donde sale 400 ml secreción, sonda Foley 200 ml de orina. Se pasa 2 frascos de lactato ringer, además de antibiótico profilaxia. En laparotomia exploratoria: peritonitis generalizada (2 litros) por perforación de intestino delgado, se realiza resección y anastomosis primaria. Se deja abdomen abierto. Tiempo operatorio de 3 horas. En SOP se pasa 1polielectrolitica, 2 poligelinas y 1 paquete globular. Por SNG sale 800 ml, sonda Foley 500 ml. En el postoperatorio: se pasa cloruro de sodio al 0.9% 1 fco, 1 haemacel, 2 plasmas. Se cambia apósitos que pesan 1kg. Realice el balance hidroelectrolítico de este paciente. Respuesta: Entradas: Referencia: 1 L SSN _ 1L Preoperatorio: 2 Lactato Ringer _ 2L Intraop: 1 polielectrolítica + 2 poligelinas + Postop: 1 SSN + 1 haemacel + 2 plasmas 1 paquete globular Pérdidas: SNG: 400 + 800 = 1.2 L SeDiuresis: 200 + 500 = 0.7 L Apósitos: 1 kg = 1 L aprox Peritonitis intraoperatoria: 2 L Total pérdidas ≈ 4.9 L 7. Los laparoscopios se caracteriza por:",
+  "opts": [
+   "Poseen una fibra óptica (?) que conduce la imagen a través de rayos infrarrojos hasta el procesador de la imagen",
+   "Usualmente tienen un diámetro de 12 a 15 mm",
+   "Los de 45 grados tienen Visión angulada que favorece un ángulo laparoscópico avanzado",
+   "Tienen un inserto anterior por donde llega la luz que permite visualizar la ….."
+  ],
+  "clave_original": 2,
+  "origen_clave": "resaltado",
+  "archivo": "CX. GENERALES_PRETEST 2024.2.pdf",
+  "pagina": 10,
+  "motivo": "semana 6",
+  "tema": "trauma"
+ },
+ {
+  "k": "38381d8ff3",
+  "sec": "Semana 2 · Tema 5",
+  "stem": "¿Por qué se desarrolló la resucitación de control de daños?",
+  "opts": [
+   "Porque los cirujanos en la guerra de Iraq reconocieron que la sangre fresca entera era útil para soldados que sangraban masivamente.",
+   "Porque los cirujanos necesitaban una nueva técnica para tratar her",
+   "Porque los cirujanos querían probar nuevos métodos sin base cient",
+   "Porque los cirujanos estaban interesados en desarrollar tratamient"
+  ],
+  "clave_original": null,
+  "origen_clave": null,
+  "archivo": "CX. GENERALES_PRETEST 2024.2.pdf",
+  "pagina": 11,
+  "motivo": "sin clave original",
+  "tema": "trauma"
+ },
+ {
+  "k": "c2e455af8c",
+  "sec": "Semana 2 · Tema 6",
+  "stem": "En la clasificación de la dificultad cola colecistectomía laparoscópica, ¿ anatómica puede hacer la cirugía más difícil?",
+  "opts": [
+   "Vesícula biliar grande y distendida",
+   "Vesícula biliar pequeña y contraida",
+   "Conducto cístico largo y recto",
+   "Presencia de un solo cálculo pequeño",
+   "Paredes gruesas y edematosas."
+  ],
+  "clave_original": null,
+  "origen_clave": null,
+  "archivo": "CX. GENERALES_PRETEST 2024.2.pdf",
+  "pagina": 12,
+  "motivo": "sin clave original",
+  "tema": "vesicula"
+ },
+ {
+  "k": "4632b39ce0",
+  "sec": "Semana 2 · Tema 6",
+  "stem": "¿Qué se debe hacer en caso de sospecha de una lesión del conducto colecistectomia laparoscópica?",
+  "opts": [
+   "Continuar con la cirugía sin cambios",
+   "Convertir la cirugía a un abordaje abierto",
+   "Realizar una coledocoscopia intraoperatoria",
+   "Esperar a que el paciente desarrolle síntomas postoperatorios",
+   "Realizar una esfinteroplastia."
+  ],
+  "clave_original": null,
+  "origen_clave": null,
+  "archivo": "CX. GENERALES_PRETEST 2024.2.pdf",
+  "pagina": 12,
+  "motivo": "sin clave original",
+  "tema": "via-biliar"
+ },
+ {
+  "k": "cd80d66469",
+  "sec": "Semana 4 · Tema 11",
+  "stem": "¿Cuál fue la incidencia global de las lesiones diafragmáticas por traumatismo en el an NTDB (National Trauma data bank) de 2012?",
+  "opts": [
+   "1%",
+   "0,46%",
+   "5%",
+   "10%"
+  ],
+  "clave_original": null,
+  "origen_clave": null,
+  "archivo": "CX. GENERALES_PRETEST 2024.2.pdf",
+  "pagina": 22,
+  "motivo": "sin clave original",
+  "tema": "trauma"
+ },
+ {
+  "k": "cdc705f8d8",
+  "sec": "Semana 4 · Tema 11",
+  "stem": "¿Qué tipo de traumatismo diafragmático tiene mayor mortalidad según los resultados",
+  "opts": [
+   "Traumatismo penetrante",
+   "Traumatismo contuso",
+   "Heridas punzantes",
+   "Traumatismo cerrado por colisión vehicular"
+  ],
+  "clave_original": null,
+  "origen_clave": null,
+  "archivo": "CX. GENERALES_PRETEST 2024.2.pdf",
+  "pagina": 22,
+  "motivo": "sin clave original",
+  "tema": "trauma"
+ },
+ {
+  "k": "d3df6031e2",
+  "sec": "Semana 4 · Tema 11",
+  "stem": "¿Qué técnica se recomienda en un paciente hemodinámicamente estable para reduc incidencia de lesiones diafragmáticas omitidas?",
+  "opts": [
+   "Radiografía de tórax",
+   "TC con contraste",
+   "Laparoscopia",
+   "Cirugía abierta"
+  ],
+  "clave_original": null,
+  "origen_clave": null,
+  "archivo": "CX. GENERALES_PRETEST 2024.2.pdf",
+  "pagina": 22,
+  "motivo": "sin clave original",
+  "tema": "trauma"
+ },
+ {
+  "k": "b0c756dc1a",
+  "sec": "Semana 6 · Tema 16",
+  "stem": "la fístula biliodigestiva más frecuente es :",
+  "opts": [
+   "Bilio – biliar D. Colecisto – gástrica",
+   "Colecisto – pancreática E. Colecisto – yeyunal",
+   "Colecisto – colónica"
+  ],
+  "clave_original": null,
+  "origen_clave": null,
+  "archivo": "CX. GENERALES_PRETEST 2024.2.pdf",
+  "pagina": 36,
+  "motivo": "sin clave original",
+  "tema": "vesicula"
+ },
+ {
+  "k": "5eca38f327",
+  "sec": "Semana 6 · Tema 17",
+  "stem": "Paciente varón de 75 años con antecedente de cirrosis hepática ingresar emerge presentar distensión abdominal, dolor abdominal, presión intra abdominal en 20 mm Cuáles son las medidas a tomar inicialmente.",
+  "opts": [
+   "Hidratación",
+   "Paracentesis",
+   "Antibiótico terapia",
+   "Ecografia abdominal",
+   "TA ABDOMEN AGUDO 2"
+  ],
+  "clave_original": null,
+  "origen_clave": null,
+  "archivo": "CX. GENERALES_PRETEST 2024.2.pdf",
+  "pagina": 39,
+  "motivo": "sin clave original",
+  "tema": "trauma"
+ },
+ {
+  "k": "c31fb76385",
+  "sec": "Semana 8 · Tema 25",
+  "stem": "En una radiografía simple de abdomen. Cual de los siguientes signos patología de las vías biliares:",
+  "opts": [
+   "Signo de la pila de monedas.",
+   "Nivel hidroaéreo en yeyuno distal.",
+   "Nivel hidroaéreo en yeyuno proximal.",
+   "Aire o gas en vías biliares.",
+   "Signo del asa centinela."
+  ],
+  "clave_original": null,
+  "origen_clave": null,
+  "archivo": "CX. GENERALES_PRETEST 2024.2.pdf",
+  "pagina": 47,
+  "motivo": "sin clave original",
+  "tema": "vesicula"
+ },
+ {
+  "k": "058f6cac17",
+  "sec": "Semana 8 · Tema 25",
+  "stem": "La aerobilia es un signo radiológico que puede observarse en uno de procesos patológicos : orienta a una los siguientes",
+  "opts": [
+   "Colecistitis aguda alitiásica.",
+   "Peritonitis biliar no traumática.",
+   "Paciente colecistectomizado hace 2 meses.",
+   "Colecistitis crónica calculosa no complicada.",
+   "Paciente con cáncer vesicular no invasivo."
+  ],
+  "clave_original": null,
+  "origen_clave": null,
+  "archivo": "CX. GENERALES_PRETEST 2024.2.pdf",
+  "pagina": 47,
+  "motivo": "sin clave original",
+  "tema": "vesicula"
+ },
+ {
+  "k": "33d867f4e8",
+  "sec": "Semana 8 · Tema 25",
+  "stem": "La colecistitis aguda se produce corrientemente por :",
+  "opts": [
+   "Obstrucción del cístico por un cálculo impactado en el bacinet",
+   "Parásitos que obstruyen la vía biliar principal.",
+   "Migración de los cálculos a la vía biliar principal!",
+   "Presencia de una fístula bilio-digestiva.",
+   "Presencia de una colecistitis hiperplásica."
+  ],
+  "clave_original": null,
+  "origen_clave": null,
+  "archivo": "CX. GENERALES_PRETEST 2024.2.pdf",
+  "pagina": 48,
+  "motivo": "sin clave original",
+  "tema": "vesicula"
+ },
+ {
+  "k": "99dbd1c335",
+  "sec": "Semana 8 · Tema 25",
+  "stem": "Cual de los siguientes signos y síntomas no corresponde a la triada d",
+  "opts": [
+   "Dolor en hipocondrio derecho.",
+   "Ictericia.",
+   "Esplenomegalia.",
+   "Escalofríos.",
+   "Fiebre."
+  ],
+  "clave_original": null,
+  "origen_clave": null,
+  "archivo": "CX. GENERALES_PRETEST 2024.2.pdf",
+  "pagina": 48,
+  "motivo": "sin clave original",
+  "tema": "via-biliar"
+ },
+ {
+  "k": "08ef5ae54c",
+  "sec": "Semana 8 · Tema 25",
+  "stem": "La prueba más específica para diagnosticar la colecistitis aguda es :",
+  "opts": [
+   "Colangioresonancia.",
+   "Ecografia.",
+   "TAC",
+   "Radiografia simple de abdomen.",
+   "La CEPRE."
+  ],
+  "clave_original": null,
+  "origen_clave": null,
+  "archivo": "CX. GENERALES_PRETEST 2024.2.pdf",
+  "pagina": 48,
+  "motivo": "sin clave original",
+  "tema": "vesicula"
+ }
+]

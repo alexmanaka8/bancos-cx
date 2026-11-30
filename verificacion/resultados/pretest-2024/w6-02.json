@@ -1,0 +1,313 @@
+[
+ {
+  "k": "5467e2c047",
+  "estado": "dudosa",
+  "stem": "La litiasis vesicular es muy frecuente y los cálculos que se presentan con mayor incidencia son:",
+  "opts": [
+   "Cálculos de oxalato de calcio.",
+   "Cálculos pigmentarios puros.",
+   "Cálculos mixtos a predominio de pigmentos.",
+   "Cálculos terrosos.",
+   "Cálculos mixtos a predominio de colesterol."
+  ],
+  "ans": null,
+  "why": "Pasada a dudosa por el supervisor: Supervisión: clave deducida (INDIRECTA); Sabiston no usa el término 'mixtos'. (El revisor había propuesto la opción E.) Sabiston dice que más del 70% de los cálculos biliares se forman por precipitación de colesterol y calcio, y que los de colesterol puro son menos del 10%; los pigmentarios son el otro subtipo (negros en hemólisis y cirrosis, marrones en infección). Por eso los más frecuentes son los de predominio de colesterol (mixtos). Oxalato de calcio, pigmentarios puros y terrosos no son los de mayor frecuencia.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1521 del PDF"
+  ],
+  "tema": "vesicula",
+  "nota": "INDIRECTA: Sabiston no usa la palabra 'mixtos'; dice que más del 70% son de colesterol y calcio y que los de colesterol puro son <10%, de lo que se deduce que la mayoría son mixtos con predominio de colesterol. Sin clave original; texto reparado con el original (decía 'incidencia')."
+ },
+ {
+  "k": "07d026ee0f",
+  "estado": "dudosa",
+  "stem": "La causa más común de ictericia que acompaña a la colecistitis aguda es:",
+  "opts": [
+   "Compresión extraluminal inflamatoria del colédoco",
+   "Presencia de cálculos en el colédoco",
+   "Coexistencia de peritonitis",
+   "Odditis escleroretráctil",
+   "Hepatitis inflamatoria reactiva"
+  ],
+  "ans": null,
+  "why": "Sabiston dice que en la colecistitis aguda, como el colédoco no está obstruido, la ictericia intensa es infrecuente y debe hacer sospechar una colangitis (cálculos en el colédoco) o un síndrome de Mirizzi (inflamación o cálculo en el cuello que comprime el conducto hepático común). No dice cuál es la causa más común de la ictericia leve que acompaña a la colecistitis, así que ni la opción A (compresión inflamatoria) ni la B (cálculos en el colédoco) quedan respaldadas de forma directa. Los demás libros consultados no lo precisan.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1523 del PDF"
+  ],
+  "tema": "vesicula",
+  "nota": "Sin clave original. Ninguna fuente de la carpeta dice cuál es la causa más común; la respuesta clásica de los textos (compresión inflamatoria) no pude verificarla en una fuente citada."
+ },
+ {
+  "k": "c00e01ffae",
+  "estado": "nueva",
+  "stem": "La causa más frecuente de ictericia obstructiva extrahepática en adultos es:",
+  "opts": [
+   "litiasis residual",
+   "cáncer de la vía biliar principal",
+   "parásitos",
+   "litiasis de la vía biliar principal",
+   "tumores periampulares"
+  ],
+  "ans": 3,
+  "why": "En dos series de ictericia obstructiva en adultos, publicadas en revistas revisadas por pares (2024), la causa más común fue la coledocolitiasis (cálculos de la vía biliar). Los tumores (periampulares, vía biliar) son causas menos frecuentes; en una de las series el cáncer de cabeza de páncreas fue la causa maligna más común y el cáncer de vesícula la segunda causa global. Los parásitos son raros.",
+  "fuentes": [
+   "Europe PMC, PMID 39727663 (Hadhramout, Yemen, 2024): los cálculos del colédoco fueron la causa más común de ictericia obstructiva",
+   "Europe PMC, PMID 39802848 (India, 2024): la causa más común de ictericia obstructiva fue la coledocolitiasis"
+  ],
+  "tema": "vesicula",
+  "nota": "Sin clave original. Sabiston y Giménez no lo dicen de forma directa (Giménez p. 850 del PDF tiene el texto ilegible). 'Litiasis residual' (A) también es litiasis, pero los cálculos retenidos son una fracción menor; D es la categoría general de cálculos de la vía biliar. Texto reparado con el original (decía 'adultos')."
+ },
+ {
+  "k": "127bcab9a0",
+  "estado": "nueva",
+  "stem": "Paciente de 35 años se encuentra en el tercer día del postoperatorio de colecistectomía sin colangiografía intraoperatoria, cursa con una ictericia progresiva. El estudio ecográfico muestra dilatación de la vía biliar principal con cálculo de 1.5 cm de diámetro. El procedimiento más recomendable es:",
+  "opts": [
+   "Exploración quirúrgica del colédoco y extracción del cálculo.",
+   "Esfinteroplastia.",
+   "Solo drenaje con sonda de Kehr.",
+   "Pancreatocolangiografía retrógrada endoscópica.",
+   "Derivación biliodigestiva."
+  ],
+  "ans": 3,
+  "why": "Los cálculos retenidos o secundarios suelen ser de colesterol, se vuelven sintomáticos a las pocas semanas de la colecistectomía, y su extracción endoscópica por una esfinterotomía generosa casi siempre es satisfactoria. La CPRE con esfinterotomía limpia el colédoco en más del 75% en la primera sesión; sus fallos típicos son cálculos grandes (más de 2,5 cm), anatomía alterada o cálculos impactados, y aquí el cálculo mide 1,5 cm. La exploración quirúrgica, la esfinteroplastia y la derivación biliodigestiva son más invasivas y se reservan para fallos de la CPRE; el drenaje con Kehr solo no extrae el cálculo.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1539 del PDF (cálculos biliares retenidos)",
+   "Sabiston 21.ª ed., p. 1525-1526 del PDF (CPRE y coledocolitiasis)"
+  ],
+  "tema": "vesicula",
+  "nota": "Sin clave original. Texto reparado con el original (decía 'colangiografía', 'progresiva', 'del postoperatorio de')."
+ },
+ {
+  "k": "3832e90d11",
+  "estado": "nueva",
+  "stem": "El procedimiento de apertura y drenaje de la vesícula biliar se denomina:",
+  "opts": [
+   "Colangiografía.",
+   "Colecistectomía.",
+   "Colecistectomia parcial.",
+   "Colecistendesis.",
+   "Colecistostomía."
+  ],
+  "ans": 4,
+  "why": "Sabiston describe el tubo de colecistotomía (colecistostomía) como el procedimiento que drena la bilis infectada de la vesícula sin extirparla, usado como medida temporal en pacientes de alto riesgo. Colangiografía es un estudio de imagen de la vía biliar y colecistectomía es extirpar la vesícula (total o parcial).",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1524 del PDF",
+   "Sabiston 21.ª ed., p. 299 del PDF (colecistostomía como procedimiento limitado)"
+  ],
+  "tema": "vesicula",
+  "nota": "INDIRECTA: Sabiston usa el procedimiento ('tubo de colecistotomía' para drenar la vesícula) pero no da una definición textual del nombre. Sin clave original."
+ },
+ {
+  "k": "80e1a7da7d",
+  "estado": "dudosa",
+  "stem": "¿Cuál es el mecanismo inicial más común que desencadena la pancreatitis aguda?",
+  "opts": [
+   "Activación temprana de las enzimas pancreáticas dentro de los acinos.",
+   "Obstrucción del conducto biliar común.",
+   "Reflujo duodenal hacia el páncreas.",
+   "Liberación excesiva de gastrina.",
+   "Trauma pancreático"
+  ],
+  "ans": null,
+  "why": "Pasada a dudosa por el supervisor: Supervisión: la pregunta mezcla mecanismo celular (activación intraacinar) y desencadenante (obstrucción biliar); ambas opciones son defendibles según cómo se lea 'mecanismo inicial que desencadena'. (El revisor había propuesto la opción A.) Sabiston explica que la mayoría de los investigadores creen que la pancreatitis aguda es el resultado final de una activación enzimática anómala dentro de las células acinares: la catepsina B activa el tripsinógeno y esto es una etapa temprana del proceso. Los cálculos biliares y el alcohol son factores predisponentes, no el mecanismo celular inicial; la gastrina y el reflujo duodenal no se mencionan como mecanismo.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1557 del PDF (fisiopatología de la pancreatitis aguda)"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "Sin clave original. Texto reparado con el original (decía 'aguda'). La opción B (obstrucción biliar) es la causa más frecuente de pancreatitis, pero la pregunta pide el mecanismo inicial."
+ },
+ {
+  "k": "bf22ae4136",
+  "estado": "nueva",
+  "stem": "¿Cuál de los siguientes factores aumenta el riesgo de desarrollar pancreatitis aguda post-CPRE?",
+  "opts": [
+   "Uso de contraste",
+   "Utilizar endoscopio de alto calibre",
+   "Edad avanzada",
+   "Historia de colecistectomía",
+   "Inserción repetida del catéter"
+  ],
+  "ans": 4,
+  "why": "Sabiston dice que la pancreatitis post-CPRE es más frecuente en mujeres, personas jóvenes y quienes ya tuvieron una pancreatitis por CPRE, en las intervenciones terapéuticas y cuando se hacen varios intentos de canulación, hay disfunción del esfínter de Oddi o se visualizan conductos pancreáticos secundarios tras inyectar contraste. La inserción repetida del catéter equivale a los intentos repetidos de canulación. La edad avanzada no es factor (lo es la juventud) y el endoscopio de alto calibre y la colecistectomía previa no se mencionan.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1559 del PDF (pancreatitis inducida por CPRE)"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "Sin clave original. Texto reparado con el original (decía 'aguda'). 'Uso de contraste' no es la mejor opción: Sabiston lo cita solo como visualización anómala de conductos secundarios tras la inyección."
+ },
+ {
+  "k": "00dce261d4",
+  "estado": "dudosa",
+  "stem": "¿Cuál es el manejo inicial recomendado para una colección necrótica infectada en pancreatitis?",
+  "opts": [
+   "Antibióticos de amplio espectro",
+   "Drenaje quirúrgico inmediato",
+   "Drenaje percutáneo guiado por imagen",
+   "Colocación de un stent pancreático",
+   "Resección de tejido pancreático"
+  ],
+  "ans": null,
+  "why": "Pasada a dudosa por el supervisor: Supervisión: Sabiston indica drenaje Y antibióticos ante necrosis infectada; 'manejo inicial' no decide entre A y C. (El revisor había propuesto la opción C.) En el abordaje escalonado (step-up), que mejora la mortalidad frente a la necrosectomía abierta, el primer paso es el drenaje percutáneo (o endoscópico) de la colección y solo si no mejora se pasa al desbridamiento retroperitoneal videoasistido. Sabiston dice que si hay infección se debe instaurar un drenaje (percutáneo o endoscópico) y antibióticos i.v. El drenaje quirúrgico inmediato y la resección son lo contrario del abordaje escalonado; el stent pancreático no se menciona para este fin.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1562 y 1564 del PDF (necrosis infectada, abordaje escalonado)",
+   "de Virgilio ABSITE 3.ª ed., p. 75 del PDF (step-up approach)"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "Sin clave original. Los antibióticos (A) se dan junto con el drenaje, pero el ABSITE indica que no se dan de forma rutinaria salvo shock séptico, y el primer paso del abordaje escalonado es el drenaje. Texto reparado con el original (decía 'en pancreatitis')."
+ },
+ {
+  "k": "756e36c95b",
+  "estado": "dudosa",
+  "stem": "¿En qué momento se debe considerar la intervención quirúrgica en una colección necrótica infectada en pancreatitis?",
+  "opts": [
+   "Inmediatamente después del diagnóstico",
+   "Si el drenaje percutáneo falla o hay inestabilidad clínica",
+   "Siempre que haya una colección necrótica",
+   "Solo si hay pseudoquiste pancreático asociado",
+   "Si hay elevación de Lipasa 4 veces lo normal"
+  ],
+  "ans": null,
+  "why": "Pasada a dudosa por el supervisor: Supervisión: la parte 'o inestabilidad clínica' de la opción no tiene respaldo en ninguna fuente. (El revisor había propuesto la opción B.) Según Sabiston, si el tratamiento endoscópico o percutáneo fracasa, se realiza una operación de acceso mínimo. En el abordaje escalonado del ABSITE, si no hay mejoría a las 72 horas se pasa al desbridamiento retroperitoneal videoasistido. La cirugía inmediata o ante toda colección contradice este abordaje; la lipasa elevada solo sirve para diagnosticar pancreatitis, no decide la cirugía.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1564 del PDF",
+   "de Virgilio ABSITE 3.ª ed., p. 75 del PDF"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "INDIRECTA: las fuentes respaldan 'si el drenaje falla'; la parte 'o inestabilidad clínica' no la dicen de forma directa. Es la única opción coherente con el abordaje escalonado. Sin clave original. Texto reparado con el original."
+ },
+ {
+  "k": "eec43da4a6",
+  "estado": "corregida",
+  "stem": "¿Cuál es la característica patológica clave en la pancreatitis crónica?",
+  "opts": [
+   "Necrosis grasa",
+   "Inflamación aguda",
+   "Fibrosis del parénquima pancreático",
+   "Dilatación de los conductos pancreáticos",
+   "Presencia de abastonados"
+  ],
+  "ans": 2,
+  "why": "Sabiston dice que, al contrario que la pancreatitis aguda, la principal característica histológica de la pancreatitis crónica es la inflamación persistente y la fibrosis irreversible con atrofia del parénquima. La necrosis grasa y la inflamación aguda son de la pancreatitis aguda; la dilatación ductal puede verse pero no es la característica clave; los abastonados (neutrófilos jóvenes) indican inflamación aguda.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1565 del PDF (pancreatitis crónica)"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "MAL HECHA: la opción E traía pegado el título 'PANCREATITIS AGUDA Y CRÓNICA-2' (se corrigió con el original). Clave original: E (resaltado), pero en el original no hay ninguna opción resaltada en esta pregunta: el resaltado verde que se tomó pertenece a la pregunta siguiente. La clave E ('presencia de abastonados') no tiene respaldo; la fuente respalda C."
+ },
+ {
+  "k": "ae1f7874f0",
+  "estado": "nueva",
+  "stem": "La etiología más frecuente del absceso hepático es:",
+  "opts": [
+   "Arterial",
+   "Biliar",
+   "Postraumática",
+   "Portal"
+  ],
+  "ans": 1,
+  "why": "Sabiston dice que, junto con las infecciones criptógenas, las de origen biliar son actualmente las causas más comunes de absceso hepático; su tabla 1970-1999 da 38% de origen biliar frente a 5% portal, 3% arterial y 2% traumática. El ABSITE también dice que la causa más común de absceso piógeno es la vía biliar. La vía portal era la más frecuente antes de los antibióticos.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1477 del PDF",
+   "de Virgilio ABSITE 3.ª ed., p. 72 del PDF"
+  ],
+  "tema": "higado",
+  "nota": "Sin clave original. Sabiston anota que la categoría criptógena (43%) es aún mayor, pero no está entre las opciones."
+ },
+ {
+  "k": "6a56ba62f0",
+  "estado": "nueva",
+  "stem": "La \"tríada clásica\" presente en el absceso hepático está conformada por las siguientes manifestaciones clínicas, excepto:",
+  "opts": [
+   "Hepatomegalia",
+   "Dolor en hipocondrio derecho",
+   "Ictericia",
+   "Fiebre"
+  ],
+  "ans": 0,
+  "why": "Sabiston describe la presentación clásica del absceso hepático como fiebre, ictericia y dolor en el hipocondrio derecho (solo en un 10% de los casos). El ABSITE dice lo mismo: dolor en hipocondrio derecho, fiebre e ictericia. La hepatomegalia aparece en un 50% pero no forma parte de la tríada, por eso es la excepción.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1478 del PDF",
+   "de Virgilio ABSITE 3.ª ed., p. 72 del PDF"
+  ],
+  "tema": "higado",
+  "nota": "Sin clave original. Algunos textos cuentan la hepatomegalia como parte de otra tríada; con las fuentes de la carpeta la excepción es A."
+ },
+ {
+  "k": "162accb7a4",
+  "estado": "anulada",
+  "stem": "Un hombre de 40 años procedente de la selva peruana consultó por molestias inespecíficas en epigastrio de 6 meses de evolución. No tenía historia de consumo de alcohol. En la exploración presentaba una masa palpable epigástrica como único hallazgo. La serología de virus de hepatitis B y C fue negativa. La ecografía y tomografía computarizada hepáticas realizadas se muestran en la imagen. ¿Qué prueba diagnóstica contribuye a confirmar el diagnóstico?",
+  "opts": [
+   "Resonancia magnética nuclear",
+   "Determinación de alfafetoproteína y antígeno carcinoembrionario",
+   "Serología de Echinococcus granulosus",
+   "Serología de Entamoeba histolytica",
+   "Biopsia percutánea"
+  ],
+  "ans": null,
+  "why": "La pregunta depende de una imagen (ecografía y TC hepáticas) que no aparece en el original, así que no se puede saber qué lesión muestra. La historia (procedencia de la selva, masa epigástrica, hepatitis B y C negativas, sin alcohol) deja abiertas varias lesiones hepáticas quísticas o tumorales, y Sabiston indica que el diagnóstico de hidatidosis se apoya sobre todo en la historia y la imagen característica y que en el absceso amebiano se usa serología; sin la imagen no se puede decidir entre las opciones.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1479 y 1483 del PDF"
+  ],
+  "tema": "higado",
+  "nota": "Sin clave original. Anulada porque falta la imagen en el original (p. 51 del PDF original)."
+ },
+ {
+  "k": "ad5a3f281d",
+  "estado": "dudosa",
+  "stem": "Señale cuál de los siguientes gérmenes no es uno de los aerobios con mayor frecuencia responsable de los abscesos hepáticos:",
+  "opts": [
+   "Escherichia coli",
+   "Bacteroides fragilis",
+   "Klebsiella pneumoniae",
+   "Proteus vulgaris",
+   "Streptococcus milleri"
+  ],
+  "ans": null,
+  "why": "Sabiston dice que los microorganismos que más veces se cultivan son Escherichia coli y Klebsiella pneumoniae, y cita también Staphylococcus aureus, enterococos, Streptococcus viridans y Bacteroides; Proteus figura entre los gérmenes menos habituales (<10% de los cultivos). Bacteroides fragilis es un anaerobio (no es aerobio) y Proteus es un aerobio poco frecuente: ambas B y D pueden responder a 'no es uno de los aerobios más frecuentes', y el libro no permite elegir una sola.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1478 del PDF"
+  ],
+  "tema": "higado",
+  "nota": "Sin clave original. Dos opciones defendibles (B por ser anaerobio, D por ser aerobio infrecuente); el libro no decide."
+ },
+ {
+  "k": "57ded0325e",
+  "estado": "nueva",
+  "stem": "Aparte del drenaje percutáneo, ¿cuál de los siguientes tratamientos empíricos (hasta disponer del antibiograma) es el adecuado en el tratamiento de un absceso hepático?:",
+  "opts": [
+   "Cloroquina",
+   "Metronidazol",
+   "Cefalosporina de tercera generación y metronidazol",
+   "Amikacina",
+   "Amoxicilina -Acido clavulánico"
+  ],
+  "ans": 2,
+  "why": "Sabiston indica que para el absceso piógeno son adecuadas combinaciones como un aminoglucósido con metronidazol, o una cefalosporina de tercera generación más metronidazol, porque cubren gramnegativos y anaerobios (los anaerobios participan en 40-60% de los casos). La cloroquina es antiamebiana, y metronidazol o amikacina solos cubren solo anaerobios o gramnegativos.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1479 del PDF",
+   "Sabiston 21.ª ed., p. 1478 del PDF (microbiología)"
+  ],
+  "tema": "higado",
+  "nota": "Sin clave original. Sabiston no menciona amoxicilina-ácido clavulánico para este fin."
+ },
+ {
+  "k": "283bbe1a9d",
+  "estado": "dudosa",
+  "stem": "Indique el tratamiento de elección de los abscesos amebianos:",
+  "opts": [
+   "Metronidazol + diyodoquina",
+   "Resección quirúrgica",
+   "Metronidazol",
+   "Diyodoquina",
+   "Drenaje por punción percutánea"
+  ],
+  "ans": null,
+  "why": "Sabiston dice que la piedra angular del tratamiento del absceso amebiano es el metronidazol y que, después de tratar el absceso, se recomiendan preparados luminales (yodoquinol, paromomicina, diloxanida) para el estado de portador; el ABSITE dice que el metronidazol es el tratamiento de elección. Por tanto C está respaldada, pero A (metronidazol más amebicida luminal, diyodoquina = yodoquinol) también se defiende, y la pregunta no aclara si pide el esquema completo o el fármaco principal. La resección y el drenaje no son de elección (la aspiración solo en casos específicos).",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1483-1484 del PDF",
+   "de Virgilio ABSITE 3.ª ed., p. 58 del PDF"
+  ],
+  "tema": "higado",
+  "nota": "Sin clave original. Dos opciones defendibles (A y C); las fuentes de la carpeta no deciden entre ellas."
+ }
+]
