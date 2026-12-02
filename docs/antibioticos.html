@@ -46,7 +46,8 @@
 .atb-tabla table{border-collapse:collapse;width:100%;font-size:15px;line-height:1.4}
 .atb-tabla th{background:var(--raised);text-align:left;font-size:13px;letter-spacing:.02em;padding:8px 10px;white-space:nowrap}
 .atb-tabla td{padding:9px 10px;border-top:1px solid var(--line);vertical-align:top;min-width:120px}
-.atb-tabla td:first-child{min-width:130px}
+.atb-tabla td:first-child{min-width:130px;position:sticky;left:0;background:var(--surface);box-shadow:1px 0 0 var(--line)}
+.atb-tabla th:first-child{position:sticky;left:0;z-index:1}
 .atb-perla{padding:12px 14px;border-radius:12px;background:var(--amber-soft);border-left:4px solid var(--amber)}
 .atb-perla::before{content:"💡 Perla";display:block;font-weight:700;font-size:13px;letter-spacing:.04em;margin-bottom:3px}
 .atb-qa details{border-top:1px solid var(--line);padding:10px 0}
@@ -74,6 +75,7 @@ mark{background:var(--amber);color:var(--amber-ink);border-radius:3px;padding:0 
 <script>
 (async () => {
   const { esc, $ } = App;
+  history.scrollRestoration = 'manual';
   const D = await (await fetch('datos/antibioticos.json')).json();
   const sinTilde = s => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
   // **negrita** y *cursiva* después de escapar
@@ -155,7 +157,7 @@ mark{background:var(--amber);color:var(--amber-ink);border-radius:3px;padding:0 
       const el = bloqueN != null ? $(`#b-${temaId}-${bloqueN}`) : $(`#t-${temaId}`);
       if (el) {
         $(`#t-${temaId}`).open = true;
-        requestAnimationFrame(() => { el.scrollIntoView({ block: 'start', behavior: 'smooth' }); el.classList.add('resaltar'); setTimeout(() => el.classList.remove('resaltar'), 1800); });
+        setTimeout(() => { el.scrollIntoView({ block: 'start', behavior: 'smooth' }); el.classList.add('resaltar'); setTimeout(() => el.classList.remove('resaltar'), 1800); }, 80);
       }
     } else window.scrollTo(0, 0);
   }
