@@ -1,0 +1,300 @@
+[
+ {
+  "k": "57d068a91b",
+  "estado": "confirmada",
+  "stem": "Un hombre de 30 años sufre una herida de bala en el cuello medio izquierdo. A su llegada al servicio de urgencias, el paciente parece comatoso. Se establece una vía aérea de inmediato y se administran líquidos intravenosos. Su presión arterial sistólica es de 70 mm Hg y su frecuencia cardíaca es de 120 lpm. No hay hematoma en el cuello, ni sangrado activo, ni soplo. ¿Cuál es el siguiente paso más apropiado en el manejo?",
+  "opts": [
+   "Tomografía computarizada (TC) de cráneo",
+   "Angiografía por TC del cuello",
+   "Arteriografía estándar de los cuatro vasos",
+   "Exploración quirúrgica del cuello",
+   "Triple endoscopía"
+  ],
+  "ans": 3,
+  "why": "En trauma penetrante de cuello, el paciente con inestabilidad hemodinámica (aquí PAS 70 mm Hg, GCS bajo) va directo al quirófano para exploración quirúrgica, sin estudios previos. Sabiston: los pacientes con inestabilidad hemodinámica y/o signos importantes de lesión vascular o aerodigestiva 'deben ser llevados al quirófano de inmediato'. De Virgilio: el shock es otra indicación de exploración inmediata. La TC de cráneo, la angio-TC, la arteriografía de cuatro vasos y la triple endoscopia son estudios para el paciente estable.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 426 del PDF",
+   "de Virgilio ABSITE 3.ª ed., p. 267 del PDF (respuesta 32, variante de esta pregunta)"
+  ],
+  "tema": "trauma",
+  "nota": "Clave original: D (resaltado); coincide con la fuente."
+ },
+ {
+  "k": "beeae0f66b",
+  "estado": "confirmada",
+  "stem": "¿Cuál de las siguientes afirmaciones es verdadera respecto al tórax inestable?",
+  "opts": [
+   "La radiografía de tórax inicial predice con precisión la insuficiencia pulmonar futura.",
+   "La insuficiencia respiratoria se debe principalmente al movimiento paradójico del tórax.",
+   "La estabilización quirúrgica del tórax en pacientes sin contusión pulmonar puede acortar la duración de la intubación.",
+   "La reanimación agresiva con líquidos es una intervención esencial.",
+   "Una vez hecho el diagnóstico, el paciente debe ser intubado."
+  ],
+  "ans": 2,
+  "why": "En el tórax inestable la insuficiencia respiratoria se debe sobre todo al dolor y a la contusión pulmonar subyacente, no al movimiento paradójico. De Virgilio: la fijación quirúrgica de la pared torácica en pacientes sin contusión pulmonar disminuye el tiempo de intubación. La radiografía inicial subestima la contusión (A falsa), el exceso de líquidos hace 'florecer' las contusiones (D falsa) y la mayoría de los pacientes se manejan sin intubación (E falsa).",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 268 del PDF (respuesta 37); pregunta en p. 257"
+  ],
+  "tema": "trauma",
+  "nota": "MAL HECHA: el texto extraído venía cortado en las opciones B y C; se completaron con el original (B: '...se debe principalmente al movimiento paradójico del tórax'; C: '...en pacientes sin contusión pulmonar puede acortar la duración de la intubación'). Clave original C; coincide."
+ },
+ {
+  "k": "5a6ca62fd6",
+  "estado": "dudosa",
+  "stem": "Una mujer de 30 años se presenta al servicio de urgencias con equimosis periorbitaria (\"ojo de mapache\") y hemotímpano derecho tras un accidente automovilístico. Al día siguiente desarrolla hinchazón ocular marcada, edema conjuntival, diplopía y exoftalmos pulsátil. El manejo consiste en:",
+  "opts": [
+   "Exploración quirúrgica directa del ojo",
+   "Tratamiento médico para reducir la presión intraocular",
+   "Reparación de la fractura orbitaria y descompresión muscular",
+   "Observación estrecha",
+   "Embolización endovascular"
+  ],
+  "ans": null,
+  "why": "Pasada a dudosa por el supervisor: el diagnóstico (fístula carotidocavernosa) se dedujo del cuadro; ninguna fuente lo da directamente (INDIRECTA). (El revisor había propuesto la opción E.) El cuadro (ojo de mapache, fractura de base de cráneo, y al día siguiente proptosis pulsátil, edema conjuntival y diplopía) corresponde a una fístula carotidocavernosa traumática. Sabiston: la FCC cursa con proptosis, edema escleral y periorbitario, y 'suelen tratarse con técnicas endovasculares' ocluyendo el lado venoso con material embólico, espiral o balón. Latarjet describe el exoftalmos pulsátil como signo de la comunicación arteriovenosa en el seno cavernoso. La exploración del ojo, la reparación de la fractura orbitaria o la observación no tratan la fístula.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1911 del PDF",
+   "Latarjet, Anatomía humana, tomo 1, p. 438 del PDF"
+  ],
+  "tema": "trauma",
+  "nota": "INDIRECTA: la pregunta no nombra la fístula; el diagnóstico se deduce del cuadro (exoftalmos pulsátil) y Sabiston da el tratamiento endovascular de la FCC. MAL HECHA: la opción C venía cortada ('Reparación de la fractura orbitaria y descompresión muscular'). Clave original E; coincide."
+ },
+ {
+  "k": "f6f806a207",
+  "estado": "confirmada",
+  "stem": "¿Cuál de las siguientes afirmaciones es verdadera con respecto a las lesiones nerviosas periféricas traumáticas?",
+  "opts": [
+   "La axonotmesis es el grado más severo de lesión nerviosa.",
+   "La dislocación posterior de rodilla es la causa más común de lesión nerviosa periférica traumática.",
+   "La neurotmesis requiere reparación quirúrgica.",
+   "En el miembro superior, el nervio mediano es el más frecuentemente lesionado.",
+   "La regeneración nerviosa ocurre a una velocidad de 0.5 mm/semana."
+  ],
+  "ans": 2,
+  "why": "La neurotmesis es la sección completa del nervio, la lesión más grave, y necesita aproximación exacta de los cabos y reparación meticulosa (Sabiston). Por eso C es correcta. A es falsa (el grado más severo es la neurotmesis, no la axonotmesis) y E es falsa (el axón regenera a 1 mm/día, no 0.5 mm/semana).",
+  "fuentes": [
+   "Sabiston 21.ª ed., pp. 1987-1988 del PDF"
+  ],
+  "tema": "trauma",
+  "nota": "Clave original C; coincide. Los libros revisados no tratan cuál es la causa más común de lesión nerviosa ni el nervio más lesionado del miembro superior (B y D), pero C está respaldada directamente. MAL HECHA: la opción E venía cortada ('...a una velocidad de 0.5 mm/semana')."
+ },
+ {
+  "k": "90c4dcb4fb",
+  "estado": "dudosa",
+  "stem": "Una mujer de 36 años sufre una herida de bala en el cuadrante superior derecho del abdomen y presenta marcada sensibilidad abdominal. En la cirugía se encuentra una lesión por explosión con transección casi completa de la segunda porción del duodeno y una laceración profunda en la cabeza del páncreas. Al explorar la herida pancreática, se observa que el conducto pancreático principal y la porción intrapancreática del conducto colédoco están transectados. El manejo consiste en:",
+  "opts": [
+   "Reparación primaria del duodeno y derivación pancreatoyeyunal en Y de Roux junto con coledocoyeyunostomía",
+   "Pancreatoduodenectomía (procedimiento de Whipple)",
+   "Duodenoyeyunostomía en Y de Roux y reparación primaria de los conductos pancreático y biliar",
+   "Reparación primaria del duodeno y drenaje",
+   "Exclusión pilórica"
+  ],
+  "ans": null,
+  "why": "Pasada a dudosa por el supervisor: Sabiston reserva el Whipple para pacientes con fisiología normalizada y el enunciado no da signos vitales; falta un dato que decide (INDIRECTA). (El revisor había propuesto la opción B.) Aquí hay lesión combinada duodenal y pancreática con transección del conducto pancreático principal y del colédoco intrapancreático (destrucción de la cabeza, grado V). Sabiston: la destrucción masiva de la cabeza pancreática o las lesiones pancreáticas y duodenales combinadas pueden requerir pancreatoduodenectomía. Giménez: si la papila duodenal está comprometida no queda otra opción que la duodenopancreatectomía cefálica. De Virgilio: en lesiones grado IV-V se considera Whipple (a veces escalonado). La exclusión pilórica y el drenaje no resuelven la sección de ambos conductos.",
+  "fuentes": [
+   "Sabiston 21.ª ed., pp. 444-445 del PDF",
+   "Giménez, Cirugía 2.ª ed., pp. 790-791 del PDF",
+   "de Virgilio ABSITE 3.ª ed., pp. 249 y 271 del PDF"
+  ],
+  "tema": "trauma",
+  "nota": "INDIRECTA: los libros no describen este caso exacto ni comparan con las opciones A y C. Sabiston dice que el Whipple se reserva a pacientes con fisiología normalizada y el enunciado no da signos vitales; si el paciente estuviera inestable se haría control de daños con Whipple diferido. Clave original B; coincide. MAL HECHA: la opción C venía cortada (completar: '...y reparación primaria de los conductos pancreático y biliar')."
+ },
+ {
+  "k": "c2fdfee57e",
+  "estado": "dudosa",
+  "stem": "Un hombre de 55 años se presenta al servicio de urgencias con una herida por arma blanca en el lado izquierdo del tórax justo debajo del pezón. Su presión arterial es de 100/60 mm Hg, frecuencia cardíaca 120 lpm, y frecuencia respiratoria 14 rpm. Tiene venas del cuello distendidas y los ruidos cardíacos están apagados. El siguiente paso en el manejo es:",
+  "opts": [
+   "Intubación endotraqueal",
+   "Toracostomía izquierda con tubo",
+   "Pericardiocentesis",
+   "Líquidos intravenosos",
+   "Esternotomía media"
+  ],
+  "ans": null,
+  "why": "El paciente tiene herida precordial penetrante con signos de taponamiento (venas distendidas, ruidos apagados) y taquicardia. De Virgilio: en shock obstructivo (taquicardia, hipotensión) la intervención apropiada es la esternotomía media, y 'no hay papel para la pericardiocentesis en trauma'. Giménez: con hemopericardio y cuadro clínico de taponamiento la conducta es quirúrgica y la pericardiocentesis ha perdido aceptación. Ninguno de los libros revisados indica los líquidos IV como paso siguiente, y el enunciado (PA 100/60) no aclara si hay shock; por eso la clave marcada (líquidos) y la esternotomía son ambas defendibles y la evidencia no decide.",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 260 del PDF (respuesta 1)",
+   "Giménez, Cirugía 2.ª ed., p. 752 del PDF",
+   "Sabiston 21.ª ed., p. 433 del PDF"
+  ],
+  "tema": "trauma",
+  "nota": "Clave original: D, líquidos intravenosos (resaltado). El De Virgilio respalda esternotomía (E) si hay shock obstructivo; el libro no respalda directamente D."
+ },
+ {
+  "k": "e109c426cb",
+  "estado": "dudosa",
+  "stem": "Un hombre de 25 años llega al servicio de urgencias tras un accidente automovilístico, con múltiples abrasiones en el abdomen. Su presión arterial es de 90/60 mmHg y su pulso es de 120/min. Después de la evaluación primaria, se realiza un examen FAST. ¿Cuál de los siguientes hallazgos es el que el examen FAST detecta con menor eficacia?",
+  "opts": [
+   "Derrame pericárdico",
+   "Neumotórax unilateral",
+   "Líquido libre en el espacio hepatorrenal (bolsa de Morrison)",
+   "Líquido retroperitoneal",
+   "Líquido libre en el espacio periesplénico"
+  ],
+  "ans": null,
+  "why": "Pasada a dudosa por el supervisor: el libro define qué ve el FAST, pero no dice directamente que no vea el retroperitoneo (INDIRECTA). (El revisor había propuesto la opción D.) El FAST busca líquido libre intraperitoneal en los espacios hepatorrenal, esplenorrenal y pélvico (Sabiston). El retroperitoneo queda fuera del espacio peritoneal, así que el líquido retroperitoneal es lo que el FAST detecta peor; el líquido hepatorrenal y periesplénico son sus objetivos principales.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 418 del PDF"
+  ],
+  "tema": "trauma",
+  "nota": "INDIRECTA: Sabiston define el FAST como valoración de líquido intraperitoneal en esos espacios, pero no dice textualmente que no detecte el retroperitoneal ni trata pericardio ni neumotórax. Clave original D; coincide."
+ },
+ {
+  "k": "857854813f",
+  "estado": "confirmada",
+  "stem": "Un hombre de 23 años es llevado al servicio de urgencias por paramédicos tras recibir un disparo en el cuello lateral a nivel del cartílago tiroideo. El paciente está hemodinámicamente estable y puede hablar. El examen físico no muestra hematoma, sangrado pulsátil, frémito ni soplo. ¿Cuál es el siguiente paso más apropiado en el manejo?",
+  "opts": [
+   "Exploración quirúrgica",
+   "Cierre de la herida",
+   "Angiografía por tomografía computarizada (CTA)",
+   "Intubación",
+   "Angiografía formal"
+  ],
+  "ans": 2,
+  "why": "Herida penetrante de cuello, paciente estable y sin signos duros (sin hematoma, sangrado pulsátil, frémito ni soplo): se hace evaluación radiológica con angio-TC multidetector. Sabiston: solo los pacientes con signos evidentes de lesión vascular o aerodigestiva requieren operación inmediata; los estables se evalúan con ATCMD, que reduce las exploraciones negativas. La exploración quirúrgica es para inestables o con signos duros; la intubación no está indicada (habla, sin compromiso).",
+  "fuentes": [
+   "Sabiston 21.ª ed., pp. 426-427 del PDF",
+   "Sabiston 21.ª ed., p. 1825 del PDF"
+  ],
+  "tema": "trauma",
+  "nota": "Clave original C; coincide."
+ },
+ {
+  "k": "346555ca9a",
+  "estado": "dudosa",
+  "stem": "Un paciente de 41 años se presenta a urgencias tras una herida punzocortante en el tórax, justo encima de la línea del pezón izquierdo. En el examen inicial, su presión arterial es 94/70 mmHg y la frecuencia respiratoria es 16/min. Tiene venas del cuello distendidas y ruidos cardíacos apagados. Un examen FAST muestra líquido en el saco pericárdico. ¿Cuál es el primer signo característico de esta condición?",
+  "opts": [
+   "Alternancia eléctrica",
+   "Llenado diastólico deteriorado",
+   "Imagen en “botella de agua” en radiografía de tórax",
+   "Hipotensión",
+   "Venas del cuello distendidas"
+  ],
+  "ans": null,
+  "why": "La pregunta pide el 'primer signo característico' del taponamiento. Los libros revisados describen la tríada de Beck (hipotensión, venas del cuello distendidas, ruidos cardíacos apagados) y aclaran que no siempre aparece (Sabiston p. 433); en el taponamiento posoperatorio Sabiston dice que la primera manifestación es un descenso de la saturación venosa mixta de oxígeno (p. 1723), que no es una opción. Ninguna fuente revisada establece el llenado diastólico deteriorado como primer signo, ni descarta hipotensión o ingurgitación yugular. No hay evidencia para decidir.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 433 del PDF",
+   "Sabiston 21.ª ed., p. 1723 del PDF",
+   "de Virgilio ABSITE 3.ª ed., p. 310 del PDF"
+  ],
+  "tema": "trauma",
+  "nota": "Clave original: B, llenado diastólico deteriorado (resaltado); la fisiopatología lo hace plausible pero no hay fuente que lo diga como 'primer signo'. Pregunta ambigua."
+ },
+ {
+  "k": "ccd8ae9d58",
+  "estado": "dudosa",
+  "stem": "Una mujer embarazada en su segundo trimestre llega a urgencias después de un accidente automovilístico menor. No presenta lesiones ni molestias, pero está preocupada por su embarazo. Un test sin estrés muestra dos aceleraciones de la frecuencia cardíaca fetal, cada una de al menos 15 latidos por minuto por encima de la línea base y de al menos 15 segundos de duración. No hay contracciones, sangrado vaginal ni dolor abdominal. El examen FAST es negativo. ¿Cuál es el siguiente mejor paso en el manejo?",
+  "opts": [
+   "Monitorizar a la paciente durante la noche",
+   "Perfil biofísico",
+   "Alta con seguimiento en 2 semanas",
+   "Tomografía computarizada del abdomen",
+   "Resonancia magnética del abdomen"
+  ],
+  "ans": null,
+  "why": "Los libros revisados no dicen cuánto tiempo monitorizar a una embarazada tras trauma menor con test sin estrés reactivo ni cuándo darla de alta. Sabiston solo indica que el inicio temprano de la cardiotocografía avisa del deterioro fetal, que la causa más frecuente de muerte fetal tras contusión es el desprendimiento de placenta y que se pide Kleihauer-Betke y RhoGAM si es Rh negativa. No hay fuente que respalde 'alta con seguimiento en 2 semanas' ni 'monitorizar toda la noche'.",
+  "fuentes": [
+   "Sabiston 21.ª ed., pp. 2065-2066 del PDF"
+  ],
+  "tema": "trauma",
+  "nota": "Clave original: C, alta con seguimiento en 2 semanas (resaltado). No verificada con una guía oficial en esta revisión; queda dudosa."
+ },
+ {
+  "k": "a931f4e17a",
+  "estado": "dudosa",
+  "stem": "Un hombre de 40 años cae desde una altura de aproximadamente tres pisos en un intento de suicidio. Los servicios de emergencia llegan a la escena en menos de 5 minutos y lo trasladan a urgencias, pero pierde signos vitales en el trayecto y llega sin vida. ¿Cuál es la causa de muerte más probable?",
+  "opts": [
+   "Transección de la aorta torácica",
+   "Neumotórax a tensión",
+   "Transección de la aorta abdominal",
+   "Ruptura esplénica",
+   "Transección de la arteria pulmonar secundaria a una costilla astillada"
+  ],
+  "ans": null,
+  "why": "Pasada a dudosa por el supervisor: el libro habla de desaceleración en general, no de caídas de altura; la clave se dedujo (INDIRECTA). (El revisor había propuesto la opción A.) La caída desde altura es un mecanismo de desaceleración rápida. Sabiston: aproximadamente el 80% de los pacientes con lesión aórtica traumática contusa muere antes de llegar al hospital, y estas lesiones se producen por desaceleración rápida que desgarra la aorta cerca del ligamento arterioso. Un paciente que pierde signos vitales en minutos y llega sin vida encaja con transección de aorta torácica.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 433 del PDF"
+  ],
+  "tema": "trauma",
+  "nota": "INDIRECTA: Sabiston no menciona las caídas de altura específicamente ni compara con las otras causas de muerte; la elección se apoya en que la lesión aórtica es la causa de muerte prehospitalaria descrita y en el mecanismo de desaceleración. Clave original A; coincide."
+ },
+ {
+  "k": "7484585d5c",
+  "estado": "dudosa",
+  "stem": "Un jugador de fútbol americano de 25 años llega a urgencias tras una fuerte tacleada y una hiperextensión de la rodilla derecha. La rodilla parece estar luxada posteriormente y la pierna está hinchada. Los pulsos pedios derechos están disminuidos pero presentes, mientras que en la pierna izquierda son normales. El resto del examen no revela signos evidentes de sangrado. ¿Cuál es el siguiente paso apropiado en el manejo?",
+  "opts": [
+   "Fasciotomía de los cuatro compartimentos de la pierna",
+   "Angiografía por tomografía computarizada",
+   "Heparinización inmediata",
+   "Radiografía simple de la rodilla, seguida de reducción de la luxación",
+   "Resonancia magnética de la rodilla"
+  ],
+  "ans": null,
+  "why": "Pasada a dudosa por el supervisor: el orden de reducción e imágenes se dedujo combinando dos páginas; no hay una cita directa (INDIRECTA). (El revisor había propuesto la opción D.) En la luxación de rodilla, Sabiston dice que se presupone lesión vascular, que la radiografía sirve para el diagnóstico y las fracturas asociadas, y que 'si la rodilla se presenta luxada, debe reducirse de inmediato'; todas las articulaciones luxadas deben reducirse lo antes posible. Después se hacen exploraciones vasculares seriadas (pulsos e índice tobillo-brazo) y arteriografía selectiva si hay hallazgos anómalos. La fasciotomía y la heparinización no se indican sin isquemia o lesión documentada, y la RM no es urgente.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 497 del PDF",
+   "Sabiston 21.ª ed., pp. 477 y 475 del PDF",
+   "Sabiston 21.ª ed., p. 496 del PDF"
+  ],
+  "tema": "trauma",
+  "nota": "INDIRECTA: Sabiston respalda reducir de inmediato, pero también dice que en luxación aguda de rodilla debe considerarse seriamente la angio-TC (p. 475) y la arteriografía selectiva si el examen es anómalo (p. 477); la opción D (radiografía y reducción) es el primer paso, y la angio-TC sería el siguiente. Clave original D; coincide."
+ },
+ {
+  "k": "c243eead06",
+  "estado": "dudosa",
+  "stem": "Un hombre de 30 años llega a urgencias después de haber sido golpeado en el abdomen por un carrito de golf durante unas vacaciones con su familia. No presenta traumatismo craneal y solo se queja de un dolor abdominal leve. Sus signos vitales son normales y estables. La tomografía computarizada no revela hallazgos anormales, y es dado de alta ese mismo día. Tres días después, regresa a urgencias con fiebre, náuseas, pérdida de apetito y dolor abdominal. Una nueva tomografía muestra una laceración en el cuello del páncreas con interrupción del conducto pancreático. ¿Cuál es el mejor siguiente paso en el manejo?",
+  "opts": [
+   "Solicitar amilasa sérica",
+   "Colangiopancreatografía retrógrada endoscópica (CPRE)",
+   "Drenaje guiado por tomografía",
+   "Colangiopancreatografía por resonancia magnética (MRCP)",
+   "Laparotomía exploradora"
+  ],
+  "ans": null,
+  "why": "Pasada a dudosa por el supervisor: la clave sale de una regla general (operar lesiones del conducto), no del caso concreto (INDIRECTA). (El revisor había propuesto la opción E.) La laceración del cuello pancreático con interrupción del conducto es una lesión ductal (grado III o mayor). Sabiston: las lesiones pancreáticas, con independencia de su magnitud, requieren tratamiento operatorio, y la lesión ductal con fuga es la que más contribuye a la morbimortalidad. Giménez: el tratamiento no operatorio solo se propone en lesiones AAST I y II, y en las AAST III se plantea pancreatectomía distal. La amilasa, el drenaje percutáneo o la MRCP no resuelven el conducto roto, que ya se vio en la TC.",
+  "fuentes": [
+   "Sabiston 21.ª ed., pp. 444-445 del PDF",
+   "Giménez, Cirugía 2.ª ed., pp. 790-791 del PDF"
+  ],
+  "tema": "trauma",
+  "nota": "INDIRECTA: las fuentes no tratan este caso (lesión diagnosticada de forma tardía, con fiebre, en cuello del páncreas); se aplica la regla general de operar lesiones ductales. Clave original E; coincide."
+ },
+ {
+  "k": "1291f82f4b",
+  "estado": "confirmada",
+  "stem": "Un hombre de 40 años sufre una colisión frontal con un conductor ebrio y es llevado al servicio de urgencias. Tiene un hematoma oscuro por el cinturón de seguridad en el lado izquierdo del cuello. En el examen físico, está neurológicamente intacto. Sin embargo, su párpado izquierdo está caído y su pupila izquierda está contraída en comparación con la derecha. La tomografía computarizada con contraste demuestra una disección de la arteria carótida interna izquierda que se extiende hasta la base del cráneo. Las tomografías de cráneo y abdomen son negativas. ¿Cuál de las siguientes es la mejor opción de manejo?",
+  "opts": [
+   "Exploración quirúrgica del cuello izquierdo",
+   "Administración intravenosa de heparina",
+   "Colocación de stent carotídeo",
+   "Terapia trombolítica",
+   "Observación"
+  ],
+  "ans": 1,
+  "why": "Disección de carótida interna por lesión contusa cerebrovascular, sin déficit neurológico mayor (solo síndrome de Horner) y sin lesiones asociadas que contraindiquen anticoagular (TC de cráneo y abdomen negativas). Sabiston: se inicia anticoagulación con heparina (objetivo de TTPa 40-50 s) o antiplaquetario, sin superioridad demostrada de uno sobre otro; los stents se reservan para circunstancias específicas como pseudoaneurisma o disección con limitación del flujo del 70%. La exploración quirúrgica, la trombólisis y la observación sola no son el manejo indicado.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 428 del PDF",
+   "Sabiston 21.ª ed., p. 427 del PDF"
+  ],
+  "tema": "trauma",
+  "nota": "Clave original B; coincide."
+ },
+ {
+  "k": "da560a4ac4",
+  "estado": "confirmada",
+  "stem": "Un hombre de 22 años llega al servicio de urgencias con una herida por arma de fuego en el cuadrante superior derecho del abdomen. Está ansioso y se queja de dolor cerca de la herida. Su temperatura es 99.1 °F, presión arterial 114/78 mmHg, y su pulso es 90/min. Su abdomen está blando y no presenta rebote ni defensa. Una radiografía portátil de tórax es normal, y la sonda nasogástrica muestra líquido claro sin sangre. El tacto rectal no muestra sangre. ¿Cuál es el siguiente paso más apropiado en el manejo?",
+  "opts": [
+   "Exámenes físicos seriados",
+   "Laparotomía exploradora",
+   "Tomografía computarizada del abdomen",
+   "Lavado peritoneal diagnóstico",
+   "Examen FAST"
+  ],
+  "ans": 2,
+  "why": "Herida por arma de fuego abdominal con fisiología normal y abdomen sin peritonitis. Sabiston: en presencia de fisiología normal, los pacientes con herida abdominal por arma de fuego pueden someterse a TC para delinear mejor sus lesiones, y el FAST es controvertido e insuficiente para descartar lesiones. La laparotomía inmediata se reserva para inestabilidad o peritonitis.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 437 del PDF"
+  ],
+  "tema": "trauma",
+  "nota": "Clave original C; coincide."
+ }
+]

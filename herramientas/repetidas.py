@@ -41,21 +41,41 @@ def opciones(q):
     return set().union(*(palabras(o) for o in q['opts'])) if q['opts'] else set()
 
 
-def grupos(bancos):
+GENERICAS = set('''afirmaciones afirmacion verdadera verdadero verdaderas cierta cierto ciertas respecto
+describe mejor opciones presenta presento acude consulta frecuente frecuentemente comun comunes
+usual habitual siguiente hombre mujer varon'''.split())
+
+
+def respuesta(q):
+    """Palabras de la opción correcta (y el texto entero normalizado, para respuestas cortas como '20:1')."""
+    a = q.get('ans')
+    if not (isinstance(a, int) and 0 <= a < len(q['opts'])):
+        return set()
+    t = unicodedata.normalize('NFKD', q['opts'][a].lower())
+    t = ''.join(c for c in t if not unicodedata.combining(c))
+    return palabras(q['opts'][a]) | {'=' + re.sub(r'[^a-z0-9:]+', '', t)}
+
+
+def grupos(bancos, suelto=False):
     """bancos: lista de (id, [preguntas]) en orden de prioridad.
+    suelto=True: comparación más amplia (traducciones distintas de la misma pregunta, enunciados cortos),
+    pensada para las preguntas que ya salen en la app.
     Devuelve una lista de grupos; cada grupo es una lista de (banco, índice, tipo), donde tipo es
     'misma' o 'variante' respecto del primero del grupo, que es el que se conserva."""
     items = []
     for bid, qs in bancos:
         for i, q in enumerate(qs):
-            items.append((bid, i, palabras(q['stem']), opciones(q), negativa(q)))
+            e = palabras(q['stem'])
+            if suelto:
+                e = e - GENERICAS
+            items.append((bid, i, e, opciones(q), negativa(q), respuesta(q) if suelto else set()))
     # índice invertido: solo se comparan preguntas que comparten palabras poco frecuentes
     frec = {}
-    for _, _, e, _, _ in items:
+    for _, _, e, _, _, _ in items:
         for w in e:
             frec[w] = frec.get(w, 0) + 1
     indice = {}
-    for n, (_, _, e, _, _) in enumerate(items):
+    for n, (_, _, e, _, _, _) in enumerate(items):
         for w in sorted(e, key=lambda w: frec[w])[:6]:
             indice.setdefault(w, []).append(n)
     padre = list(range(len(items)))
@@ -65,16 +85,27 @@ def grupos(bancos):
         while padre[x] != x:
             padre[x] = padre[padre[x]]; x = padre[x]
         return x
-    for n, (_, _, e, o, neg) in enumerate(items):
-        if len(e) < 4:
+    umbral = 0.6 if suelto else UMBRAL_ENUNCIADO
+    for n, (_, _, e, o, neg, r) in enumerate(items):
+        corto = len(e) < 4
+        if corto and not (suelto and e):
             continue   # enunciado demasiado corto para comparar con seguridad
         cand = set()
         for w in sorted(e, key=lambda w: frec[w])[:6]:
             cand.update(m for m in indice.get(w, []) if m < n)
         for m in cand:
-            e2, o2, neg2 = items[m][2], items[m][3], items[m][4]
-            if jaccard(e, e2) >= UMBRAL_ENUNCIADO:
-                misma = jaccard(o, o2) >= UMBRAL_OPCIONES and neg == neg2
+            e2, o2, neg2, r2 = items[m][2], items[m][3], items[m][4], items[m][5]
+            if corto or len(e2) < 4:
+                # enunciado corto: solo es la misma si el enunciado coincide y las opciones son casi iguales
+                if e == e2 and jaccard(o, o2) >= 0.7 and neg == neg2:
+                    a, b = raiz(m), raiz(n)
+                    if a != b:
+                        padre[b] = a
+                    tipo[n] = 'misma'
+                continue
+            if jaccard(e, e2) >= umbral:
+                misma = neg == neg2 and (jaccard(o, o2) >= (0.45 if suelto else UMBRAL_OPCIONES)
+                                         or (suelto and r and r2 and (jaccard(r, r2) >= 0.6 or bool({x for x in r if x[0] == '='} & r2))))
                 a, b = raiz(m), raiz(n)
                 if a != b:
                     padre[b] = a

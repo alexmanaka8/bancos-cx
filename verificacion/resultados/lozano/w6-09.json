@@ -1,0 +1,298 @@
+[
+ {
+  "k": "6f39cd0d97",
+  "estado": "dudosa",
+  "stem": "Con respecto a la colangitis esclerosante primaria, ¿cuál afirmación es correcta?",
+  "opts": [
+   "Común en mujeres jóvenes",
+   "Se asocia a enfermedad de Crohn",
+   "N.A",
+   "Se asocia a colitis ulcerosa",
+   "Mejora con antibióticos y corticoides"
+  ],
+  "ans": null,
+  "why": "El ABSITE dice que la colangitis esclerosante es dos veces más común en hombres (descarta A), que la asociación más fuerte es con la colitis ulcerosa (cerca de dos tercios) y que 'es menos comúnmente asociada con enfermedad de Crohn'. Por tanto D es cierta, pero B (Crohn) también lo es según el mismo libro, solo que menos frecuente. El enunciado no pide 'la más frecuente', así que hay dos opciones defendibles. Tampoco mejora con antibióticos: la mayoría acaba necesitando stents biliares o trasplante (E falsa).",
+  "fuentes": [
+   "ABSITE (de Virgilio 3.ª ed.), p. 59 del PDF",
+   "Sabiston 21.ª ed., p. 1527 del PDF"
+  ],
+  "tema": "via-biliar",
+  "nota": "Clave original: D (colitis ulcerosa, resaltado). Dudosa porque el ABSITE (p. 59) también asocia la CEP con Crohn, aunque menos. Texto reparado con la imagen del original (decía 'cola esclerosante')."
+ },
+ {
+  "k": "9cf66385cd",
+  "estado": "confirmada",
+  "stem": "Varón con colitis ulcerosa, pancolitis controlada. Dolor en hipocondrio derecho, AST/ALT elevadas, bilirrubina 2.3. AMA negativos. ¿Diagnóstico más probable?",
+  "opts": [
+   "Cirrosis biliar primaria",
+   "Hepatitis autoinmune",
+   "Coledocolitiasis",
+   "Hígado metastásico",
+   "Colangitis esclerosante primaria"
+  ],
+  "ans": 4,
+  "why": "La colangitis esclerosante primaria se asocia más fuertemente con colitis ulcerosa (cerca de dos tercios de los pacientes) y es dos veces más común en hombres. Los anticuerpos antimitocondriales (AMA) son típicos de la cirrosis biliar primaria, no de la CEP, así que AMA negativos la descartan (A). Coledocolitiasis, hepatitis autoinmune e hígado metastásico no se relacionan con colitis ulcerosa.",
+  "fuentes": [
+   "ABSITE (de Virgilio 3.ª ed.), p. 59 del PDF",
+   "Sabiston 21.ª ed., p. 1527 del PDF"
+  ],
+  "tema": "via-biliar",
+  "nota": "INDIRECTA: ninguna fuente describe esta viñeta; se deduce de la asociación CEP-colitis ulcerosa y del contraste AMA (CBP) vs p-ANCA (CEP) del ABSITE. Texto reparado con la imagen."
+ },
+ {
+  "k": "1156922c9e",
+  "estado": "confirmada",
+  "stem": "Según la clasificación de Strasberg, la oclusión de un conducto hepático aberrante corresponde a una lesión tipo:",
+  "opts": [
+   "C",
+   "D",
+   "B",
+   "E1",
+   "A"
+  ],
+  "ans": 2,
+  "why": "En la clasificación de Strasberg el tipo B es la lesión de un conducto sectorial que provoca obstrucción de una porción de la vía biliar (el conducto hepático derecho aberrante es un conducto sectorial). El tipo C es la sección del conducto sectorial con fuga, D la lesión lateral del conducto extrahepático, A la fuga de conducto cístico o de Luschka y E1 una estenosis de Bismuth 1.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1535 del PDF (fig. 55.48, clasificación de Strasberg)"
+  ],
+  "tema": "via-biliar",
+  "nota": "INDIRECTA: Sabiston define B como 'conducto sectorial' ocluido; la equivalencia con 'conducto hepático aberrante' se deduce (Sabiston solo nombra la vía aberrante en E5). Texto reparado con la imagen."
+ },
+ {
+  "k": "8eae569424",
+  "estado": "confirmada",
+  "stem": "La hemobilia se acompaña con mayor frecuencia de:",
+  "opts": [
+   "Fístula arteriovenosa porta",
+   "Fístula arteriohepática",
+   "Pseudoaneurisma arterial",
+   "Pseudoaneurisma venoso portal",
+   "Hemangioma cavernoso"
+  ],
+  "ans": 2,
+  "why": "La lesión de fondo de la hemobilia suele ser un pseudoaneurisma arterial (típicamente de la arteria hepática derecha) que se comunica con la vía biliar, por eso hay ictericia, dolor y sangrado digestivo. Las demás opciones no participan en la hemobilia según el ABSITE.",
+  "fuentes": [
+   "ABSITE (de Virgilio 3.ª ed.), p. 54 del PDF",
+   "Sabiston 21.ª ed., p. 1505 del PDF"
+  ],
+  "tema": "via-biliar"
+ },
+ {
+  "k": "e20c266e35",
+  "estado": "dudosa",
+  "stem": "La razón más importante para realizar una colangiografía intraoperatoria (CIO) de rutina durante la colecistectomía laparoscópica es:",
+  "opts": [
+   "Prevenir la incisión del conducto colédoco",
+   "Identificar cálculos en el colédoco no sospechados",
+   "Identificar anomalías anatómicas de los conductos hepáticos",
+   "Asegurar la remoción completa de la vesícula y el conducto cístico",
+   "Prevenir la sección del colédoco"
+  ],
+  "ans": null,
+  "why": "Los libros no jerarquizan 'la razón más importante'. El ABSITE dice que la CIO probablemente no previene la lesión del colédoco, pero permite reconocerla antes e impide la sección completa; también dice que la CIO de rutina detecta cálculos no sospechados y que su uso rutinario es innecesario. Sabiston dice que la colangiografía no evita por completo la lesión pero puede reducir su incidencia y extensión y permitir el tratamiento inmediato. Con B y E ambas respaldadas parcialmente, no se puede decidir.",
+  "fuentes": [
+   "ABSITE (de Virgilio 3.ª ed.), p. 57-58 del PDF",
+   "Sabiston 21.ª ed., p. 1535 del PDF"
+  ],
+  "tema": "via-biliar",
+  "nota": "Clave original: E (resaltado). Es una variante de una pregunta del ABSITE cuya respuesta era 'el uso rutinario es innecesario' (opción que aquí no está). Texto reparado con la imagen."
+ },
+ {
+  "k": "7480a510cc",
+  "estado": "confirmada",
+  "stem": "La mejor opción para reparar quirúrgicamente una sección iatrogénica del colédoco es:",
+  "opts": [
+   "Anastomosis término-terminal del colédoco",
+   "Coledocoduodenostomía",
+   "Coledocho-yeyunostomía",
+   "Hepatoduodenostomía",
+   "Hepato-yeyunostomía"
+  ],
+  "ans": 4,
+  "why": "Si el conducto está seccionado (o lesión de más del 50% del perímetro), el ABSITE recomienda hepaticoyeyunostomía en Y de Roux. Sabiston prefiere en casi todos los casos la resección del segmento dañado con anastomosis mucosa-mucosa a un asa yeyunal en Y de Roux, más versátil que la unión al duodeno, que puede tensarse.",
+  "fuentes": [
+   "ABSITE (de Virgilio 3.ª ed.), p. 57 del PDF",
+   "Sabiston 21.ª ed., p. 1536 del PDF"
+  ],
+  "tema": "via-biliar",
+  "nota": "Sabiston admite anastomosis término-terminal solo en defectos menores de 1 cm alejados de la bifurcación; el enunciado no da ese dato y el ABSITE indica hepaticoyeyunostomía para la sección."
+ },
+ {
+  "k": "c9bdd70feb",
+  "estado": "confirmada",
+  "stem": "Todas las siguientes afirmaciones sobre la función vesicular son verdaderas, EXCEPTO:",
+  "opts": [
+   "Absorbe activamente sodio y cloruro",
+   "Absorbe agua pasivamente",
+   "Secreta iones hidrógeno",
+   "Secreta moco",
+   "Su contracción es inhibida por estimulación vagal"
+  ],
+  "ans": 4,
+  "why": "La vesícula absorbe sodio y cloruro por transporte activo y agua pasivamente, y su epitelio secreta glucoproteínas mucosas e iones hidrógeno que acidifican la bilis. La inervación vagal estimula la contracción vesicular, no la inhibe; por eso E es la falsa.",
+  "fuentes": [
+   "ABSITE (de Virgilio 3.ª ed.), p. 55 del PDF",
+   "Sabiston 21.ª ed., p. 1516 del PDF"
+  ],
+  "tema": "vesicula"
+ },
+ {
+  "k": "5aefa9cd88",
+  "estado": "confirmada",
+  "stem": "¿Con cuál de las siguientes enfermedades se asocia más comúnmente la colangitis esclerosante?",
+  "opts": [
+   "Enfermedad de Crohn",
+   "Colitis ulcerosa",
+   "Tiroiditis de Riedel",
+   "Sarcoidosis",
+   "Fibrosis retroperitoneal"
+  ],
+  "ans": 1,
+  "why": "La asociación más fuerte de la colangitis esclerosante es con la colitis ulcerosa (cerca de dos tercios de los pacientes). Crohn, tiroiditis de Riedel y fibrosis retroperitoneal se mencionan como asociaciones menos frecuentes; la sarcoidosis no figura.",
+  "fuentes": [
+   "ABSITE (de Virgilio 3.ª ed.), p. 59 del PDF",
+   "Sabiston 21.ª ed., p. 1527 del PDF"
+  ],
+  "tema": "via-biliar"
+ },
+ {
+  "k": "52ada36fd6",
+  "estado": "confirmada",
+  "stem": "Un paciente de 60 años presenta náuseas, fiebre y dolor en hipocondrio derecho. La ecografía revela litiasis y aire en la pared vesicular. Todo lo siguiente es verdadero sobre esta condición, EXCEPTO:",
+  "opts": [
+   "Se asocia con diabetes",
+   "Se indica colecistectomía de emergencia",
+   "Tiene alto riesgo de perforación vesicular",
+   "Es más frecuente en mujeres",
+   "Clostridium welchii es una causa común"
+  ],
+  "ans": 3,
+  "why": "La colecistitis enfisematosa ocurre predominantemente en hombres ancianos diabéticos, por lo que 'más frecuente en mujeres' es falsa. La perforación ocurre en más del 20% de los casos, entre los gérmenes están Clostridium perfringens y Clostridia welchii, y el tratamiento incluye antibióticos y cirugía de emergencia.",
+  "fuentes": [
+   "ABSITE (de Virgilio 3.ª ed.), p. 58 del PDF"
+  ],
+  "tema": "vesicula",
+  "nota": "Matiz: el ABSITE indica drenaje percutáneo primero si el paciente está inestable con vasopresores; este paciente no tiene inestabilidad descrita, por eso B se acepta."
+ },
+ {
+  "k": "cbb4ce64a4",
+  "estado": "dudosa",
+  "stem": "Todo lo siguiente es verdadero sobre la bilis y los cálculos biliares, EXCEPTO:",
+  "opts": [
+   "Los ácidos biliares primarios son el cólico y el quenodesoxicólico",
+   "El principal fosfolípido en la bilis es la lecitina",
+   "La colecistectomía aumenta la secreción de sales biliares",
+   "Se producen 0.5 gramos de sales biliares al día para reemplazar las pérdidas fecales",
+   "La bilis está compuesta por partes iguales de sales biliares, fosfolípidos y colesterol"
+  ],
+  "ans": null,
+  "why": "E es falsa: el ABSITE da la composición 80% sales biliares, 15% fosfolípidos y 5% colesterol. A y D son verdaderas (ácidos primarios cólico y quenodesoxicólico; pérdida fecal de 0.5 g repuesta por síntesis), y B (lecitina) aparece en el ABSITE y Sabiston. Pero C dice que la colecistectomía aumenta la secreción de sales biliares, y el ABSITE dice que tiene efecto mínimo sobre la secreción y aumenta la circulación enterohepática; así que C tampoco está respaldada tal como se escribió.",
+  "fuentes": [
+   "ABSITE (de Virgilio 3.ª ed.), p. 50 y 55 del PDF",
+   "Sabiston 21.ª ed., p. 1516 y 1270 del PDF"
+  ],
+  "tema": "vesicula",
+  "nota": "Clave original: E (resaltado). Dudosa por tipo EXCEPTO con C sin respaldo ('aumenta la secreción' vs 'efecto mínimo en la secreción'); si C se leyera como 'aumenta la circulación enterohepática' la clave E sería correcta."
+ },
+ {
+  "k": "0dc865d8e2",
+  "estado": "confirmada",
+  "stem": "Una mujer de 75 años llega a urgencias con 2 días de náuseas, vómito fecaloideo y obstipación. Su presión arterial es de 80/60 mmHg y su frecuencia cardíaca es de 120 lpm. Las radiografías simples muestran asas de intestino delgado distendidas con niveles hidroaéreos y aire en las vías biliares. Tras la reanimación, ¿cuál es la mejor opción de manejo?",
+  "opts": [
+   "Enterotomía con extracción del cálculo, colecistectomía y cierre de la fístula",
+   "Enterotomía con extracción del cálculo solamente",
+   "Colecistectomía con exploración del colédoco",
+   "Descompresión prolongada con sonda nasogástrica y antibióticos IV",
+   "Lisis de adherencias más resección intestinal"
+  ],
+  "ans": 1,
+  "why": "Es un íleo biliar (obstrucción por cálculo con aire en la vía biliar). En pacientes ancianos y con comorbilidades se debe aliviar la obstrucción con enterotomía transversal y extracción del cálculo. Sabiston dice que la enterotomía con extracción del cálculo debería ser suficiente en pacientes con múltiples enfermedades, y que la reparación de la fístula se reserva para pacientes sanos. Las demás opciones no resuelven la obstrucción o son más agresivas.",
+  "fuentes": [
+   "ABSITE (de Virgilio 3.ª ed.), p. 55 del PDF",
+   "Sabiston 21.ª ed., p. 1526 del PDF"
+  ],
+  "tema": "vesicula",
+  "nota": "Texto de la opción A reparado con la imagen (estaba cortado: 'colecistectomía y cierre de la fístula'). Opción B completada: 'solamente'."
+ },
+ {
+  "k": "9455a70fe6",
+  "estado": "dudosa",
+  "stem": "Todas las siguientes afirmaciones sobre colecistitis alitiásica son verdaderas, EXCEPTO:",
+  "opts": [
+   "La tasa de perforación es mayor que en la colecistitis litiásica",
+   "Se asocia con quemaduras graves",
+   "La ecografía puede ser normal",
+   "En pacientes críticamente enfermos, el tratamiento de elección es la colecistectomía laparoscópica urgente",
+   "Puede ser causada por trombosis de la arteria cística"
+  ],
+  "ans": null,
+  "why": "Pasada a dudosa por el supervisor: es tipo EXCEPTO y la opción E (trombosis de la arteria cística) no está dicha en ningún libro; solo se apoya en que Sabiston menciona la isquemia de la vesícula. (El revisor había propuesto la opción D.) En el paciente crítico con colecistitis alitiásica el tratamiento preferido es la colecistostomía percutánea; la colecistectomía se reserva para quien está estable para cirugía. Sabiston dice que el tubo de colecistostomía es un tratamiento mucho más atractivo y que más del 90% mejora. Las quemaduras son un factor de riesgo; si la ecografía es negativa se pasa a HIDA; y el riesgo de perforación y necrosis es mayor que en la litiásica.",
+  "fuentes": [
+   "ABSITE (de Virgilio 3.ª ed.), p. 47 y 57 del PDF",
+   "Sabiston 21.ª ed., p. 1526-1527 del PDF",
+   "StatPearls, Acalculous Cholecystitis (NBK459182, resumen en Europe PMC)"
+  ],
+  "tema": "vesicula",
+  "nota": "INDIRECTA: la falsedad de D está dicha directamente en los libros, pero 'trombosis de la arteria cística' (E) solo se respalda por la isquemia vesicular que cita Sabiston, y 'ecografía normal' (C) por el algoritmo del ABSITE (US negativa, luego HIDA). Texto reparado con la imagen (opción D cortada)."
+ },
+ {
+  "k": "c87c435b34",
+  "estado": "confirmada",
+  "stem": "Todas las siguientes afirmaciones sobre los cálculos pigmentarios marrones son verdaderas, EXCEPTO:",
+  "opts": [
+   "Se observan típicamente en pacientes asiáticos",
+   "Se forman principalmente en el colédoco",
+   "Su formación es facilitada por enzimas bacterianas en la bilis",
+   "Se forman en respuesta a hemólisis",
+   "Tienden a ser frágiles"
+  ],
+  "ans": 3,
+  "why": "Los cálculos pigmentarios negros son los que se asocian a hemólisis y cirrosis y se forman casi exclusivamente en la vesícula; los marrones se forman en el árbol biliar por infección bacteriana, cuyas enzimas hidrolizan la bilirrubina, y son más frecuentes en poblaciones asiáticas. Por eso D es la falsa. Un estudio de cálculos primarios del colédoco describe una estructura frágil.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1521 y 1524 del PDF",
+   "ABSITE (de Virgilio 3.ª ed.), p. 55 y 58 del PDF",
+   "Primary 'brown pigment' bile duct stones, PMID 1931789 (Europe PMC)"
+  ],
+  "tema": "vesicula",
+  "nota": "Texto reparado con la imagen (opciones A y C estaban cortadas)."
+ },
+ {
+  "k": "a17ad20858",
+  "estado": "confirmada",
+  "stem": "La causa más común de estenosis benigna del colédoco es:",
+  "opts": [
+   "Isquemia por lesión operatoria",
+   "Pancreatitis crónica",
+   "Cálculos en el colédoco",
+   "Colangitis aguda",
+   "Colangitis esclerosante"
+  ],
+  "ans": 0,
+  "why": "La mayoría de las estenosis biliares benignas son iatrogénicas, por un error técnico en la colecistectomía (cauterio excesivo, clip mal colocado, disección agresiva cerca del colédoco), y el resultado final es fibrosis y estenosis. Las otras causas son menos frecuentes.",
+  "fuentes": [
+   "ABSITE (de Virgilio 3.ª ed.), p. 57 del PDF"
+  ],
+  "tema": "via-biliar",
+  "nota": "INDIRECTA: el libro dice 'iatrogénica por error técnico (cauterio, clip, disección)'; la opción dice 'isquemia por lesión operatoria', que es el mecanismo de ese daño pero con otras palabras."
+ },
+ {
+  "k": "107b2958f0",
+  "estado": "confirmada",
+  "stem": "El tratamiento del quiste coledociano tipo I consiste en:",
+  "opts": [
+   "Resección del quiste y colecistectomía con hepato-yeyunostomía en Y de Roux",
+   "Resección del quiste, colecistectomía, resección hepática segmentaria y hepato-yeyunostomía en Y de Roux",
+   "Observación",
+   "Esfinterotomía",
+   "Cisto-yeyunostomía en Y de Roux"
+  ],
+  "ans": 0,
+  "why": "El tipo I (dilatación fusiforme, el más común) se trata con resección del quiste, colecistectomía y hepaticoyeyunostomía en Y de Roux. La resección hepática parcial se reserva para el tipo IVa/V; la cistoyeyunostomía sola no basta y no hay lugar para observación.",
+  "fuentes": [
+   "ABSITE (de Virgilio 3.ª ed.), p. 48 y 60 del PDF",
+   "Sabiston 21.ª ed., p. 1529 del PDF"
+  ],
+  "tema": "via-biliar",
+  "nota": "Texto de la opción B reparado con la imagen (estaba cortado)."
+ }
+]

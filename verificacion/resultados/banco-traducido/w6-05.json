@@ -1,0 +1,177 @@
+[
+ {
+  "k": "094785fe3f",
+  "estado": "nueva",
+  "stem": "Una niña de 7 años con anemia hemolítica que no ha respondido al tratamiento conservador será sometida a una esplenectomía electiva. ¿Cuál de las siguientes afirmaciones sobre su enfermedad es verdadera?",
+  "opts": [
+   "Debe realizarse una ecografía preoperatoria del cuadrante superior derecho.",
+   "No es necesario buscar tejido esplénico accesorio durante la operación.",
+   "La complicación intraoperatoria más frecuente es la lesión del páncreas.",
+   "Debe realizarse una esplenectomía abierta.",
+   "La cirugía debe retrasarse hasta que cumpla 10 años."
+  ],
+  "ans": 0,
+  "why": "En niños con anemia hemolítica se pide una ecografía del cuadrante superior derecho para buscar colelitiasis (cálculos pigmentarios); si hay, se considera colecistectomía junto con la esplenectomía. Sí se debe buscar bazo accesorio (B falsa). La complicación intraoperatoria más frecuente es la hemorragia en el hilio, no la lesión pancreática (C). El estándar es la vía laparoscópica (D). No hay que esperar a los 10 años; la edad mínima aceptada es unos 5 años (E).",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 95 del PDF (pregunta 11)",
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 99 del PDF (respuesta 11)"
+  ],
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "73007d28a9",
+  "estado": "nueva",
+  "stem": "Un hombre de 35 años con alcoholismo e infección por el virus de la inmunodeficiencia humana (VIH) se somete a una esplenectomía tras sufrir un accidente automovilístico. ¿Cuál de las siguientes afirmaciones es verdadera?",
+  "opts": [
+   "El riesgo principal de sepsis fulminante posesplenectomía se concentra en el primer año después de la cirugía.",
+   "La sospecha de sepsis fulminante posesplenectomía debe tratarse inicialmente con una fluoroquinolona.",
+   "La mayoría de los casos de sepsis fulminante posesplenectomía se deben a Haemophilus influenzae.",
+   "Se recomiendan antibióticos profilácticos diarios.",
+   "La pérdida de inmunoglobulina G (IgG) es lo que predispone a estos pacientes a la sepsis fulminante posesplenectomía."
+  ],
+  "ans": 3,
+  "why": "En el paciente asplénico con inmunodepresión (como el VIH) se indica antibiótico profiláctico diario. El riesgo de sepsis (OPSI) persiste muchos años (A falsa). El manejo inicial es con cefalosporina de tercera generación, no fluoroquinolona (B). La mayoría de casos son por Streptococcus pneumoniae, no H. influenzae (C). Se debe a la pérdida de IgM, no de IgG (E).",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 96 del PDF (pregunta 12)",
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 99 del PDF (respuesta 12)"
+  ],
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "cd2cad1889",
+  "estado": "nueva",
+  "stem": "¿Cuál de las siguientes indicaciones de esplenectomía conlleva el mayor riesgo de sepsis posesplenectomía?",
+  "opts": [
+   "Traumatismo.",
+   "Púrpura trombocitopénica inmunitaria.",
+   "Esferocitosis hereditaria.",
+   "Talasemia mayor.",
+   "Eliptocitosis hereditaria."
+  ],
+  "ans": 3,
+  "why": "El libro dice que todas las opciones pueden llevar a sepsis, pero la incidencia y la mortalidad son mayores en enfermedades hematológicas de base, en particular la talasemia mayor y la drepanocitosis. Por eso la opción de mayor riesgo es la talasemia mayor.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 96 del PDF (pregunta 13)",
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 99 del PDF (respuesta 13)"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "MAL HECHA: el enunciado está cortado ('conllev de'); se completó con el original en inglés del libro ('poses the highest risk of postsplenectomy sepsis'). No cambia la respuesta."
+ },
+ {
+  "k": "e75f3f81fa",
+  "estado": "nueva",
+  "stem": "Una mujer de 32 años con artritis reumatoide acude por infecciones recurrentes. El examen físico revela esplenomegalia y los análisis muestran neutropenia marcada. ¿Cuál de las siguientes afirmaciones sobre esta enfermedad es verdadera?",
+  "opts": [
+   "La esplenectomía es el tratamiento inicial de elección.",
+   "Existe una tendencia a desarrollar úlceras en las extremidades superiores en esta población.",
+   "El recuento de neutrófilos no mejora con la intervención quirúrgica.",
+   "Los pacientes presentan anticuerpos contra los núcleos de los neutrófilos.",
+   "Los corticoides están contraindicados."
+  ],
+  "ans": 3,
+  "why": "Artritis reumatoide + esplenomegalia + neutropenia es el síndrome de Felty; los pacientes tienen anticuerpos/inmunocomplejos contra los neutrófilos (clave del libro D). El tratamiento inicial son corticoides, que suelen mejorar los neutrófilos (A y E falsas). Tienden a formar úlceras en las piernas, no en los brazos (B). Tras la esplenectomía el recuento de neutrófilos mejora de inmediato (C falsa).",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 96 del PDF (pregunta 14)",
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 100 del PDF (respuesta 14)"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "INDIRECTA: el libro elige D pero su explicación solo detalla por qué las demás son falsas y habla de recubrimiento de los leucocitos por inmunocomplejos; no desarrolla 'anticuerpos contra núcleos del neutrófilo'. Las otras cuatro opciones sí están refutadas directamente."
+ },
+ {
+  "k": "3d532f8047",
+  "estado": "nueva",
+  "stem": "¿Cuál de las siguientes afirmaciones sobre la esferocitosis hereditaria es verdadera?",
+  "opts": [
+   "Se transmite como un rasgo autosómico recesivo.",
+   "El bazo suele ser más pequeño de lo normal.",
+   "La esferocitosis en el frotis sanguíneo desaparece después de la esplenectomía.",
+   "Se asocia con úlceras en las piernas.",
+   "Una prueba de Coombs directa positiva confirma el diagnóstico."
+  ],
+  "ans": 3,
+  "why": "La esferocitosis hereditaria se asocia con úlceras en las piernas, que sanan tras la esplenectomía. Es autosómica dominante (A falsa), hay esplenomegalia (B falsa), la esferocitosis persiste en el frotis tras la esplenectomía (C falsa) y el Coombs directo es negativo (E falsa).",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 97 del PDF (pregunta 15)",
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 100 del PDF (respuesta 15)"
+  ],
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "70ac06f309",
+  "estado": "nueva",
+  "stem": "Una mujer de 40 años sometida a esplenectomía por una enfermedad mieloproliferativa presenta anorexia, dolor abdominal y fiebre de bajo grado. Su recuento leucocitario es de 14 000/µL y el recuento plaquetario es de 500 000/µL. Una tomografía sin contraste muestra edema difuso del intestino delgado y ascitis leve. ¿Cuál es el diagnóstico más probable?",
+  "opts": [
+   "Sepsis fulminante posesplenectomía.",
+   "Trombosis de la vena porta.",
+   "Peritonitis primaria.",
+   "Colitis isquémica.",
+   "Úlcera duodenal perforada."
+  ],
+  "ans": 1,
+  "why": "Tras esplenectomía por enfermedad mieloproliferativa, anorexia, dolor abdominal, leucocitosis y trombocitosis con edema de intestino delgado y ascitis sugieren trombosis de la vena porta (hipercoagulabilidad por trombocitosis y mieloproliferativa). Se confirma con TC con contraste y se trata con anticoagulación. OPSI se presenta como cuadro gripal que progresa a sepsis; la peritonitis primaria ocurre en cirróticos; la colitis isquémica da dolor izquierdo y diarrea sanguinolenta; la úlcera perforada da abdomen en tabla.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 97 del PDF (pregunta 16)",
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 100 del PDF (respuesta 16)"
+  ],
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "78a028ea8f",
+  "estado": "nueva",
+  "stem": "¿Cuál es la causa más frecuente de rotura espontánea del bazo en el mundo?",
+  "opts": [
+   "Leucemia.",
+   "Malaria.",
+   "Hemofilia.",
+   "Anemia hemolítica.",
+   "Linfoma de Hodgkin."
+  ],
+  "ans": 1,
+  "why": "La malaria es la causa número uno de rotura espontánea del bazo en el mundo (la mononucleosis infecciosa lo es en EE. UU.). Hemofilia y anemia hemolítica son causas menos frecuentes; leucemia y linfoma rara vez causan rotura pese a afectar el bazo.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 97 del PDF (pregunta 17)",
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 100 del PDF (respuesta 17)"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "MAL HECHA: enunciado cortado ('causa más mundo'); se completó con el original en inglés del libro ('most common cause of spontaneous splenic rupture worldwide'). No cambia la respuesta."
+ },
+ {
+  "k": "8de9e991c6",
+  "estado": "nueva",
+  "stem": "¿Cuál es la indicación más frecuente de esplenectomía electiva?",
+  "opts": [
+   "Estadificación del linfoma de Hodgkin.",
+   "Esferocitosis hereditaria.",
+   "Púrpura trombocitopénica inmunitaria.",
+   "Púrpura trombocitopénica trombótica.",
+   "Anemia hemolítica autoinmunitaria."
+  ],
+  "ans": 2,
+  "why": "La PTI (púrpura trombocitopénica inmunitaria) es ahora la indicación más frecuente de esplenectomía electiva, seguida de esferocitosis hereditaria, anemia hemolítica autoinmunitaria y PTT. La estadificación del Hodgkin lo fue en el pasado.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 97 del PDF (pregunta 18)",
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 100 del PDF-101 (respuesta 18)"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "MAL HECHA: enunciado cortado ('electiv'); se completó con el original del libro ('most common indication for elective splenectomy'). No cambia la respuesta."
+ },
+ {
+  "k": "00c9f31c1b",
+  "estado": "nueva",
+  "stem": "Al comparar la esplenectomía laparoscópica con la esplenectomía abierta para enfermedades hematológicas, ¿cuál de las siguientes afirmaciones es verdadera?",
+  "opts": [
+   "La esplenectomía abierta ofrece mejores resultados a largo plazo en cuanto a las tasas de respuesta.",
+   "La duración de la hospitalización es la misma.",
+   "La mortalidad operatoria es menor con la esplenectomía laparoscópica.",
+   "La esplenectomía laparoscópica se ha convertido en el estándar de atención.",
+   "La esplenectomía laparoscópica se asocia frecuentemente con un mayor costo para el paciente."
+  ],
+  "ans": 3,
+  "why": "La esplenectomía laparoscópica se ha convertido en el estándar para la esplenectomía electiva no traumática. Da estancias más cortas y menor morbilidad, con pérdida de sangre y mortalidad similares a la abierta; el costo total para el paciente suele ser menor por la menor hospitalización.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 97 del PDF (pregunta 19)",
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 101 del PDF (respuesta 19)"
+  ],
+  "tema": "pancreas-bazo"
+ }
+]

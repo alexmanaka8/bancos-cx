@@ -1,0 +1,272 @@
+[
+ {
+  "k": "45c5cd9f83",
+  "sec": "Vías biliares",
+  "stem": "Hombre de 41 años alcohólico ingresado a UCI por pancreatitis aguda. Tres criterios de Ranson al ingreso, dos más a las 48 h. Requirió líquidos IV agresivos por hipotensión. Al tercer día desarrolla taquipnea, taquicardia e hipoxia con SatO₂ del 89 %. PVC 8 mmHg. Con cánula nasal no mejora la oxigenación. T° 98.9 °F, FC 104/min, TA 129/73 mmHg. RX tórax: infiltrados bilaterales. Gases arteriales: pH 7.44, PaO₂ 66 mmHg, PaCO₂ 36 mmHg. ¿Diagnóstico más probable?",
+  "opts": [
+   "Síndrome de distrés respiratorio agudo (SDRA)",
+   "Tromboembolismo pulmonar",
+   "Neumonía intrahospitalaria",
+   "Sobrecarga de líquidos (edema pulmonar)",
+   "Atelectasia"
+  ],
+  "clave_original": 0,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 88,
+  "motivo": "semana 6",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "3b7e5c6052",
+  "sec": "Vías biliares",
+  "stem": "¿Cuál de los siguientes hallazgos de laboratorio es consistente con ictericia obstructiva?",
+  "opts": [
+   "Urobilinógeno urinario elevado",
+   "Bilirrubina conjugada elevada en orina",
+   "Estercobilina elevada en heces",
+   "Hiperbilirrubinemia indirecta mayor que",
+   "Elevación de transaminasas"
+  ],
+  "clave_original": 1,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 88,
+  "motivo": "semana 6",
+  "tema": "vesicula"
+ },
+ {
+  "k": "09e0a3c9ff",
+  "sec": "Vías biliares",
+  "stem": "Una mujer de 60 años llega al servicio de urgencias con hematemesis. Antecedentes de hipertensión y pancreatitis grave por alcohol 1 año atrás; desde entonces tiene pancreatitis crónica. T° 98.6 °F, TA 110/88 mmHg, pulso 88/min. Endoscopía: sangrado de várices gástricas aisladas. ¿Cuál de los siguientes tratamientos es más probable que controle el sangrado con éxito?",
+  "opts": [
+   "Trasplante hepático",
+   "Bandas endoscópicas para várices",
+   "Escleroterapia endoscópica",
+   "Derivación portosistémica transyugular",
+   "Esplenectomía"
+  ],
+  "clave_original": 4,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 88,
+  "motivo": "semana 6",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "57890607b9",
+  "sec": "Vías biliares",
+  "stem": "Un hombre de 45 años se presenta con 1 día de dolor en hipocondrio derecho, náuseas y vómitos. Examen físico: dolor marcado en hipocondrio derecho con defensa. Leucocitos: 12 ×10³/μL con 10 % de bandas, bilirrubina total 1.2 mg/dL, AST 110 μ/L, ALT 120 μ/L, fosfatasa alcalina 90 μ/L. Ecografía: múltiples cálculos, engrosamiento de la pared vesicular y colédoco normal. El manejo óptimo consiste en:",
+  "opts": [
+   "Programar colecistectomía laparoscópica ambulatoria",
+   "Ingreso, antibióticos IV, colecistectomía",
+   "Ingreso, antibióticos IV por 4–5 días y luego colecistectomía laparoscópica",
+   "Ingreso, antibióticos IV hasta que normalicen leucocitos, luego colecistectomía ambulatoria",
+   "Ingreso, antibióticos IV, CPRE, luego"
+  ],
+  "clave_original": 1,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 89,
+  "motivo": "semana 6",
+  "tema": "vesicula"
+ },
+ {
+  "k": "0882f31dfc",
+  "sec": "Vías biliares",
+  "stem": "Mujer de 40 años con dolor epigástrico moderado. Historia de dolor postprandial en hipocondrio derecho tras comidas grasosas. Afebril, FC 100/min, TA 110/70 mmHg. Dolor epigástrico moderado a la palpación. Laboratorios: leucocitos 11 ×10³/μL (3 % de bandas), bilirrubina total 1.2 mg/dL, AST 250 μ/L, ALT 300 μ/L, FA 150 μ/L, amilasa 1300 μ/L, lipasa 1100 μ/L. Ecografía: múltiples microlitos, pared vesicular normal, colédoco de 0.4 mm. Al segundo día hospitalario, el dolor ha cedido, afebril, FC normal, leucocitos normalizados. Amilasa disminuyó a 350 μ/L. ¿Cuál es el manejo óptimo?",
+  "opts": [
+   "Colecistectomía laparoscópica con colangiografía intraoperatoria",
+   "Esperar 4–5 días hasta que la amilasa se normalice completamente, luego colecistectomía",
+   "CPRE seguida de colecistectomía en la",
+   "Programar colecistectomía laparoscópica",
+   "Solo CPRE"
+  ],
+  "clave_original": 0,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 89,
+  "motivo": "semana 6",
+  "tema": "vesicula"
+ },
+ {
+  "k": "fd6f9252c6",
+  "sec": "Vías biliares",
+  "stem": "Hombre diabético de 50 años con dolor en hipocondrio derecho y fiebre. T° 103.5 °F, TA 100/60 mmHg, FC 120/min. Dolor severo a la palpación en HCD. Leucocitos 20 ×10³/μL (10 % bandas), bilirrubina total 1.0 mg/dL, amilasa 90 μ/L, FA 90 μ/L, AST 110 μ/L, ALT 140 μ/L. Ecografía: colelitiasis, colédoco normal, burbujas de gas en la pared vesicular. Se administran líquidos y antibióticos IV. ¿Cuál es el siguiente paso?",
+  "opts": [
+   "Colecistectomía inmediata",
+   "Ingreso a UCI 24–48 h con antibióticos y monitoreo",
+   "Colecistostomía",
+   "Tomografía abdominal",
+   "CPRE"
+  ],
+  "clave_original": 0,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 89,
+  "motivo": "semana 6",
+  "tema": "via-biliar"
+ },
+ {
+  "k": "4a403f6b5d",
+  "sec": "Vías biliares",
+  "stem": "Mujer de 58 años sufrió un accidente vehicular hace un mes. No tuvo lesiones intraabdominales y fue dada de alta. En la TC se halló incidentalmente una vesícula muy calcificada. Está sana, sin dolor abdominal. Tiene hipertensión leve. ¿Cuál es la mejor recomendación?",
+  "opts": [
+   "Tranquilizarla, no se requiere seguimiento",
+   "Repetir TC en 1 año",
+   "Colecistectomía laparoscópica",
+   "Medir calcio sérico y niveles de PTH",
+   "CPRE con cepillado"
+  ],
+  "clave_original": 2,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 89,
+  "motivo": "semana 6",
+  "tema": "vesicula"
+ },
+ {
+  "k": "0843c66fe1",
+  "sec": "Vías biliares",
+  "stem": "Un hombre de 45 años con antecedentes de colecistitis y colecistectomía reciente acude a urgencias por 4 días de escalofríos con temblores y fiebre. También refiere dolor abdominal en aumento. T°: 39.1 °C. Perdió 5 kg desde su cirugía. Está letárgico, con dolor a la palpación en hipocondrio derecho sin rebote. La RM muestra una imagen representativa. ¿Cuál es el tratamiento de elección?",
+  "opts": [
+   "Resección quirúrgica y antibióticos",
+   "Drenaje percutáneo solamente",
+   "Solo antibióticos",
+   "Resección quirúrgica",
+   "Drenaje percutáneo y antibióticos"
+  ],
+  "clave_original": 4,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 89,
+  "motivo": "semana 6",
+  "tema": "higado"
+ },
+ {
+  "k": "54bf5d96e8",
+  "sec": "Vías biliares",
+  "stem": "Un hombre de 45 años acude al médico por nuevo dolor en hombro derecho sin trauma. También ha sudado por las noches y ha perdido 10 lb el último mes. Ha viajado mucho y tuvo diarrea del viajero. T°: 38.1 °C, FC: 96. Abdomen blando, doloroso a la palpación profunda en HCD, con hepatomegalia. Ecografía: lesión ocupante de espacio ecogénica en lóbulo hepático derecho. ¿Cuál es el tratamiento inicial de elección?",
+  "opts": [
+   "Metronidazol",
+   "Drenaje percutáneo",
+   "Mebendazol",
+   "Resección quirúrgica",
+   "Antibióticos de amplio espectro IV"
+  ],
+  "clave_original": 0,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 90,
+  "motivo": "semana 6",
+  "tema": "higado"
+ },
+ {
+  "k": "010c98e82a",
+  "sec": "Vías biliares",
+  "stem": "Mujer de 32 años, emigrada de Nicaragua, con dolor constante en HCD. Abdomen blando, doloroso, con masa palpable. Ecografía: múltiples quistes pequeños dentro de un quiste grande con borde hiperecogénico. ¿Cuál es el tratamiento de elección?",
+  "opts": [
+   "Aspiración percutánea",
+   "Mebendazol",
+   "Metronidazol",
+   "Radioterapia focal",
+   "Embolización"
+  ],
+  "clave_original": 1,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 90,
+  "motivo": "semana 6",
+  "tema": "higado"
+ },
+ {
+  "k": "38056b6c4d",
+  "sec": "Vías biliares",
+  "stem": "Mujer de 34 años referida por lesión hepática solitaria de 3 cm en ecografía. Toma anticonceptivos orales y levotiroxina. Abdomen blando, sin masas. Pruebas de laboratorio y AFP normales. ¿Qué manejo es más adecuado para esta lesión?",
+  "opts": [
+   "Observación y ecografía de control en 6",
+   "Suspensión de anticonceptivos orales",
+   "Embolización",
+   "Biopsia percutánea del adenoma",
+   "Resección quirúrgica"
+  ],
+  "clave_original": 1,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 90,
+  "motivo": "semana 6",
+  "tema": "higado"
+ },
+ {
+  "k": "4a32e81eec",
+  "sec": "Vías biliares",
+  "stem": "Mujer de 29 años con lesión hepática solitaria hallada incidentalmente por TC. Se encuentra asintomática. Abdomen blando, sin masas. Pruebas hepáticas normales. TC muestra patrón clásico de cicatriz estrellada. ¿Cuál es el diagnóstico?",
+  "opts": [
+   "Hemangioma cavernoso",
+   "Adenoma hepático",
+   "Hiperplasia nodular focal",
+   "Carcinoma hepatocelular",
+   "Carcinoma fibrolamelar"
+  ],
+  "clave_original": 2,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 90,
+  "motivo": "semana 6",
+  "tema": "higado"
+ },
+ {
+  "k": "41bc6263a8",
+  "sec": "Vías biliares",
+  "stem": "Lactante de 3 meses con ictericia de inicio reciente. Previamente ganaba peso bien. Ahora irritable, T°: 37.4 °C. Abdomen firme y distendido. Bilirrubina total: 14.1, directa: 12. AST/ALT levemente elevadas. TC muestra estructura quística. ¿Cuál es el tratamiento de elección?",
+  "opts": [
+   "Fototerapia con luz UV",
+   "Cambio a fórmula hidrolizada",
+   "Hepaticoyeyunostomía con resección de las estructuras quísticas",
+   "CPRE",
+   "Observación"
+  ],
+  "clave_original": 2,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 90,
+  "motivo": "semana 6",
+  "tema": "via-biliar"
+ },
+ {
+  "k": "5f0c4a9dfb",
+  "sec": "Vías biliares",
+  "stem": "Hombre de 57 años con dolor abdominal intenso de 2 horas de duración, post comida copiosa. Refiere distensión habitual postprandial. Examen: afebril, abdomen benigno. Ecografía: múltiples cálculos biliares. ¿La arteria cística es rama de cuál de las siguientes arterias?",
+  "opts": [
+   "Arteria hepática común",
+   "Arteria hepática propia",
+   "Arteria hepática izquierda",
+   "Arteria gastroduodenal",
+   "Arteria hepática derecha"
+  ],
+  "clave_original": 4,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 91,
+  "motivo": "semana 6",
+  "tema": "vesicula"
+ },
+ {
+  "k": "1f9bd3bbf8",
+  "sec": "Vías biliares",
+  "stem": "Hombre de 52 años llama a su médico por dolor abdominal post cena. También refiere distensión. T°: 99.2 °F. El médico sospecha contracción vesicular. ¿Qué hormona es responsable de la contracción de la vesícula biliar?",
+  "opts": [
+   "Secretina",
+   "Colecistoquinina",
+   "Somatostatina",
+   "Gastrina",
+   "Péptido intestinal vasoactivo (VIP)"
+  ],
+  "clave_original": 1,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 91,
+  "motivo": "semana 6",
+  "tema": "vesicula"
+ }
+]

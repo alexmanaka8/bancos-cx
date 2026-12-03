@@ -1,0 +1,298 @@
+[
+ {
+  "k": "82405ed769",
+  "estado": "confirmada",
+  "stem": "“Vesícula en fresa” es una descripción macroscópica que se da a:",
+  "opts": [
+   "Colesterolosis",
+   "Adenomiomatosis",
+   "Vesícula porcelana",
+   "Colecistitis alitiásica",
+   "Colecistitis gangrenosa"
+  ],
+  "ans": 0,
+  "why": "La colesterolosis (acumulación de colesterol en macrófagos de la mucosa vesicular) es la que recibe el nombre macroscópico de 'vesícula en fresa' (strawberry gallbladder). La adenomiomatosis es la otra colecistosis hiperplásica, con senos de Rokitansky-Aschoff y engrosamiento de la pared; la vesícula porcelana es calcificación de la pared; las colecistitis alitiásica y gangrenosa son procesos inflamatorios/isquémicos, no ese aspecto.",
+  "fuentes": [
+   "StatPearls, Adenomyomatosis (PMID 29489201, Europe PMC): 'cholesterolosis, also known as strawberry gallbladder'",
+   "Sabiston 21.ª ed., p. 1523 del PDF (colesterolosis: acumulación de colesterol en macrófagos de la mucosa)",
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 59 del PDF (depósitos moteados de colesterol en la pared = colesterolosis)"
+  ],
+  "tema": "vesicula",
+  "nota": "Los libros de la carpeta no traen la frase 'vesícula en fresa'; el sinónimo viene de StatPearls (revisado). Clave original A (resaltado) coincide."
+ },
+ {
+  "k": "f81e29f0e8",
+  "estado": "confirmada",
+  "stem": "Ictericia con ausencia de urobilinógeno en orina es más consistente con:",
+  "opts": [
+   "Hepatitis",
+   "Cirrosis",
+   "Hemólisis",
+   "Obstrucción biliar",
+   "Sepsis"
+  ],
+  "ans": 3,
+  "why": "En la obstrucción biliar llega menos bilirrubina al intestino, se forma menos urobilinógeno y por tanto aparece menos (o nada) en la orina, con heces pálidas. La hemólisis aumenta el urobilinógeno urinario; hepatitis, cirrosis y sepsis no explican por sí solas la ausencia de urobilinógeno.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 51 (pregunta 8) y 55-56 del PDF (respuesta 8: D)"
+  ],
+  "tema": "vesicula",
+  "nota": "Clave original D (resaltado) coincide con el libro."
+ },
+ {
+  "k": "0eaa48fd3a",
+  "estado": "dudosa",
+  "stem": "Un hombre de 45 años con quemadura de tercer grado en el 50% de la superficie corporal total desarrolla fiebre, leucocitosis marcada y dolor en hipocondrio derecho en el día 7 de hospitalización. PA: 130/80 mmHg, FC: 110 lpm. Ecografía: vesícula distendida sin litiasis. Se inician antibióticos. El siguiente paso en el manejo es:",
+  "opts": [
+   "Colecistectomía laparoscópica",
+   "Tomografía computarizada",
+   "Gammagrafía hepatobiliar (HIDA)",
+   "Observación estrecha",
+   "Endoscopía alta"
+  ],
+  "ans": null,
+  "why": "El cuadro es de colecistitis alitiásica en gran quemado. El ABSITE (con la ecografía mostrando pared engrosada y barro) responde colecistectomía laparoscópica y dice que la HIDA no se recomienda en el paciente crítico, y que la colecistostomía percutánea es la opción si está demasiado grave. Sabiston dice que la HIDA es diagnóstica pero puede dar falsos positivos y que en pacientes graves el tratamiento más atractivo es la colecistostomía percutánea, no la cirugía. Aquí la ecografía solo dice 'vesícula distendida sin litiasis' (sin engrosamiento de pared ni líquido, que decidirían el diagnóstico) y la colecistostomía no está entre las opciones; las fuentes no coinciden entre sí y no permiten escoger con seguridad entre A y C.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 52 y 57 del PDF (pregunta 16 y respuesta A; 'HIDA no recomendada en críticos')",
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 47 del PDF (alitiásica: HIDA si la ecografía es equívoca; colecistostomía si está crítico)",
+   "Sabiston 21.ª ed., p. 1527 del PDF (HIDA con falsos positivos; colecistostomía percutánea preferible en graves)"
+  ],
+  "tema": "vesicula",
+  "nota": "Clave original C (HIDA, resaltado). El ABSITE original da A (colecistectomía) y el enunciado del banco omite 'pared engrosada y barro'; Sabiston favorece colecistostomía, que no está en las opciones. Dudosa por enunciado incompleto y fuentes distintas."
+ },
+ {
+  "k": "8a47377cc1",
+  "estado": "confirmada",
+  "stem": "Los factores asociados con una mayor tasa de conversión de colecistectomía laparoscópica a abierta incluyen todos los siguientes, EXCEPTO:",
+  "opts": [
+   "Clasificación ASA (Sociedad Americana de Anestesiología)",
+   "Pared vesicular de más de 4 mm",
+   "Sexo femenino",
+   "Cirugías previas",
+   "Edad avanzada"
+  ],
+  "ans": 2,
+  "why": "Una revisión reciente de factores de dificultad/conversión encontró asociados a conversión: pared vesicular >4-5 mm, edad >60 años y sexo MASCULINO; otros estudios citados añaden ASA ≥3 y cirugía abdominal previa. El sexo femenino no es factor de riesgo, por eso es la excepción.",
+  "fuentes": [
+   "Europe PMC, PMC13150253: Factors influencing the difficulty of laparoscopic cholecystectomy: A review (2026)",
+   "Sabiston 21.ª ed., p. 1530 del PDF (colecistitis aguda aumenta la tasa de conversión)"
+  ],
+  "tema": "vesicula",
+  "nota": "INDIRECTA: la revisión lista el sexo masculino (no el femenino) como factor; que 'sexo femenino' sea la excepción se deduce. No hay pregunta equivalente en los libros de la carpeta. Clave original C (resaltado) coincide."
+ },
+ {
+  "k": "d9912ba2e2",
+  "estado": "confirmada",
+  "stem": "El hidropes de vesícula biliar:",
+  "opts": [
+   "Tiene un riesgo significativamente aumentado de malignidad",
+   "Se debe a un cálculo impactado en el conducto cístico",
+   "Suele estar asociado con infección bacteriana entérica",
+   "Se asocia con marcada sensibilidad en hipocondrio derecho",
+   "Da lugar a una vesícula llena de líquido biliar teñido"
+  ],
+  "ans": 1,
+  "why": "El hidrops se produce cuando un cálculo queda impactado en el conducto cístico sin infección: la bilis se reabsorbe y el epitelio sigue secretando moco, así que la vesícula se llena de material mucinoso (no de bilis teñida). No aumenta de forma significativa el riesgo de cáncer, no se debe a infección entérica y no produce signo de Murphy/dolor marcado.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 51 (pregunta 13) y 56 del PDF (respuesta B)"
+  ],
+  "tema": "vesicula",
+  "nota": "MAL HECHA: en el banco las opciones salían cortadas; se repararon con la imagen original. Clave original B (resaltado) coincide."
+ },
+ {
+  "k": "adf6942b1e",
+  "estado": "confirmada",
+  "stem": "¿Cuál de las siguientes afirmaciones es verdadera respecto a los tipos de cálculos biliares?",
+  "opts": [
+   "Los cálculos de colesterol puro son comunes",
+   "Los cálculos pigmentarios son oscuros por la presencia de bilirrubinato de calcio",
+   "Los cálculos marrones suelen formarse en asociación con trastornos hemolíticos",
+   "Los cálculos negros se asocian a infección bacteriana",
+   "La mayoría de cálculos de colesterol son radiopacos"
+  ],
+  "ans": 1,
+  "why": "Los cálculos pigmentarios deben su color a la bilirrubinato de calcio. Los de colesterol puro son poco frecuentes (<10%); los negros se asocian a hemólisis y los marrones a infección bacteriana y estasis (al revés de lo que dicen C y D).",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 55 del PDF (respuesta 5: color por bilirrubinato de calcio; marrones en estasis/CBD, negros en hemólisis)",
+   "Sabiston 21.ª ed., p. 1521 del PDF (cálculos de colesterol puro <10%; negros en hemólisis, marrones por infección)"
+  ],
+  "tema": "vesicula",
+  "nota": "INDIRECTA para la opción E ('la mayoría de colesterol son radiopacos'): ninguna fuente citada la trata, se descarta porque B está respaldada directamente y las demás contradicen a los libros. MAL HECHA: opción E salía cortada; se completó con la imagen original. Clave original B (resaltado) coincide."
+ },
+ {
+  "k": "32ba8ce1b0",
+  "estado": "confirmada",
+  "stem": "Un hombre chino de 35 años presenta fiebre de 39.7 °C, dolor en hipocondrio derecho e ictericia. GB: 15,000/μL, FA: 400 U/L, bilirrubina total: 3.8 mg/dL. Colangiorresonancia muestra colédoco e intrahepáticos dilatados, con múltiples estenosis y cálculos intrahepáticos. Todo lo siguiente es verdadero sobre esta condición, EXCEPTO:",
+  "opts": [
+   "El manejo inicial debe ser hepato-yeyunostomía",
+   "Se asocia a bacterias en la bilis",
+   "Se asocia a Clonorchis sinensis",
+   "Tiene alta tasa de recurrencia",
+   "Puede llevar a insuficiencia hepática"
+  ],
+  "ans": 0,
+  "why": "Es colangiohepatitis (colangitis piógena recurrente). Se asocia a bacterias y parásitos (Clonorchis sinensis), la recurrencia es alta y puede llevar a absceso hepático, estenosis e insuficiencia hepática. El tratamiento inicial es CPRE y colangiografía transhepática; la derivación biliodigestiva (hepatoyeyunostomía) solo se requiere eventualmente, no como manejo inicial, por eso A es la falsa.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 58 del PDF (respuesta 21)"
+  ],
+  "tema": "via-biliar",
+  "nota": "MAL HECHA: opción A salía cortada; se completó con la imagen original ('hepato-yeyunostomía'). Clave original A (resaltado) coincide."
+ },
+ {
+  "k": "3cb135e359",
+  "estado": "confirmada",
+  "stem": "Un hombre de 55 años llega al servicio de urgencias con quemaduras de segundo y tercer grado que cubren el 40 % de su superficie corporal total, localizadas en brazos y piernas, luego de que se le derramara alquitrán caliente en un trabajo como techador. Está en condición crítica e intubado en la UCI. En el quinto día de hospitalización presenta fiebre de 102 °F, presión arterial de 110/80 mmHg y pulso de 92/min. En el examen físico presenta dolor a la palpación en el hipocondrio derecho y epigastrio, ruidos intestinales ausentes y múltiples heridas por quemaduras en proceso de curación que lucen limpias. Laboratorios: leucocitos 16 ×10³/μL (normal 4.1–10.9), 12 % de bandas, amilasa 180 μ/L (30–110), lipasa 55 μ/L (7–60), fosfatasa alcalina 70 μ/L (33–131), bilirrubina total 1.2 mg/dL (0.1–1.2). Radiografía abdominal: asas intestinales distendidas sin niveles hidroaéreos, sin aire libre subdiafragmático. Ecografía abdominal: vesícula biliar distendida con líquido pericolecístico y sin cálculos. ¿Cuál es la etiología subyacente más probable?",
+  "opts": [
+   "Pancreatitis aguda",
+   "Colecistitis",
+   "Colangiohepatitis",
+   "Úlcera duodenal perforada",
+   "Colangitis aguda"
+  ],
+  "ans": 1,
+  "why": "Gran quemado crítico con fiebre, dolor en hipocondrio derecho, leucocitosis con bandas y ecografía con vesícula distendida, líquido pericolecístico y sin cálculos = colecistitis aguda alitiásica; las quemaduras son factor de riesgo. Pancreatitis (lipasa casi normal), úlcera perforada (sin aire libre) y colangitis/colangiohepatitis (bilirrubina y fosfatasa normales) no encajan.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1526-1527 del PDF (colecistitis alitiásica: factores de riesgo incluyen quemaduras; fiebre y líquido pericolecístico con engrosamiento de pared)",
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 47 del PDF (alitiásica en críticos; ecografía con líquido pericolecístico sin cálculos)"
+  ],
+  "tema": "vesicula",
+  "nota": "Clave original B (resaltado) coincide."
+ },
+ {
+  "k": "2382d8ef04",
+  "estado": "confirmada",
+  "stem": "Una mujer de 55 años es evaluada en urgencias por historia de 2 días de dolor abdominal epigástrico severo, náuseas y vómitos. Hace 6 meses fue evaluada por dolor similar pero leve, y no acudió al seguimiento. No toma medicamentos. Toma 1–2 bebidas alcohólicas en ocasiones sociales. Examen físico: temperatura 99.2 °F, TA 132/82 mmHg, pulso 101/min, respiraciones 20/min. Dolor en epigastrio y cuadrante superior derecho. Laboratorios: AST: 523 μ/L (normal 5–35) ALT: 622 μ/L (7–56) Bilirrubina total: 2.0 mg/dL (0.1–1.2) Fosfatasa alcalina: 450 μ/L (33–131) Amilasa: 1300 μ/L (30–110) Lipasa: 1000 μ/L (7–60) ¿Cuál es el diagnóstico más probable?",
+  "opts": [
+   "Pancreatitis aguda secundaria a alcohol",
+   "Pancreatitis aguda secundaria a cálculos",
+   "Pancreatitis aguda por hipertrigliceridemia",
+   "Pancreatitis aguda por hipercalcemia",
+   "Pancreatitis crónica"
+  ],
+  "ans": 1,
+  "why": "Pancreatitis con lipasa/amilasa >3 veces lo normal y transaminasas muy elevadas (ALT 622) con patrón colestásico (fosfatasa y bilirrubina altas) y dolor previo similar: la elevación de ALT en una pancreatitis confirmada tiene valor predictivo positivo de 95% para pancreatitis biliar. Consumo mínimo de alcohol, sin datos de hipertrigliceridemia ni hipercalcemia, y sin rasgos crónicos.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1559-1560 del PDF (ALT elevada en PA: VPP 95% para pancreatitis biliar; transaminasas + enzimas pancreáticas + cálculos en ecografía: sensibilidad 97%, especificidad 100%)"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "Clave original B (resaltado) coincide."
+ },
+ {
+  "k": "3da5a6423a",
+  "estado": "dudosa",
+  "stem": "Un hombre de 46 años es admitido por dolor epigástrico severo de 12 horas de evolución, náuseas, dos episodios de vómitos y anorexia. Antecedentes: alcoholismo y varias hospitalizaciones por síndrome de abstinencia alcohólica. Examen físico: T° 99.6 °F, TA 137/84 mmHg, pulso 99/min, FR 16/min. Dolor epigástrico moderado a la palpación, abdomen blando, sin masas, sin ictericia ni esclerótica amarilla. Laboratorios: AST: 123 μ/L (5–35) ALT: 99 μ/L (7–56) Bilirrubina total: 0.7 mg/dL (0.1–1.2) Lipasa: 709 μ/L (7–60) Fosfatasa alcalina: 709 μ/L (33–131) Leucocitos: 11 ×10³/μL (4.1–10.9) Hemoglobina: 12.9 mg/dL (13.2–16.2) ¿Cuál es el siguiente paso en el manejo?",
+  "opts": [
+   "Iniciar antibióticos intravenosos",
+   "Tomografía abdominal",
+   "CPRE con esfinterotomía",
+   "NPO, hidratación IV y analgésicos",
+   "Clordiazepóxido para abstinencia alcohólica"
+  ],
+  "ans": null,
+  "why": "Pasada a dudosa por el supervisor: la clave dice NPO, pero Sabiston (p. 1561-1562 del PDF) pone como pilares líquidos, analgesia y nutrición temprana, no dejar al paciente en ayunas; ninguna opción coincide del todo con el libro. (El revisor había propuesto la opción D.) El tratamiento inicial de la pancreatitis aguda, sea cual sea la causa, se basa en fluidos intravenosos intensivos, control del dolor y soporte nutricional. El diagnóstico no necesita TC, los antibióticos profilácticos no están indicados, y la CPRE solo si hay colangitis u obstrucción biliar persistente (aquí sin ictericia). El cuadro no tiene signos de abstinencia activa.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1561-1562 del PDF (piedras angulares: líquidos, analgesia y nutrición temprana; sin antibióticos profilácticos; CPRE solo en colangitis/obstrucción persistente)",
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 75 del PDF (pancreatitis es diagnóstico clínico, sin TC salvo sospecha de complicación)"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "INDIRECTA: Sabiston recomienda nutrición temprana en vez del 'NPO' clásico; la opción D sigue siendo la que contiene los pilares (líquidos y analgesia) y las otras no tienen respaldo. Ningún libro habla de clordiazepóxido en este contexto. Clave original D (resaltado) coincide."
+ },
+ {
+  "k": "b4fcf9a153",
+  "estado": "confirmada",
+  "stem": "Una mujer de 45 años sana acude para control luego de que su médico de atención primaria descubriera cálculos biliares incidentalmente durante un estudio por otro motivo. No tiene síntomas y lleva una dieta saludable, pero está preocupada. Ecografía abdominal repetida: múltiples cálculos en la vesícula biliar sin engrosamiento de la pared. ¿Cuál es el manejo recomendado?",
+  "opts": [
+   "Colecistectomía profiláctica",
+   "Ácido ursodesoxicólico",
+   "CPRE",
+   "Observación",
+   "Litotricia extracorpórea por ondas de choque"
+  ],
+  "ans": 3,
+  "why": "En la colelitiasis asintomática no está justificada la colecistectomía profiláctica (solo ~1% presenta complicaciones antes de síntomas); solo ciertos grupos de riesgo (anemia hemolítica, pared calcificada, etc.) se evalúan para cirugía. Esta paciente sana, sin síntomas ni engrosamiento de pared, se observa.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1521 del PDF (en asintomáticos no se justifica colecistectomía profiláctica; subgrupos de riesgo)"
+  ],
+  "tema": "vesicula",
+  "nota": "Clave original D (resaltado) coincide."
+ },
+ {
+  "k": "4ee75962d7",
+  "estado": "dudosa",
+  "stem": "Un hombre de 30 años es hospitalizado por pancreatitis aguda severa por abuso de alcohol. Su evolución se complica por insuficiencia renal transitoria. Al día 20 presenta dolor epigástrico progresivo, náuseas y vómitos. T° 102 °F, FC 110/min. Abdomen con dolor epigástrico marcado. Pulmones limpios. Leucocitos: 14.5 ×10³/μL con 10 % bandas. Se toman hemocultivos y se administra bolo de líquidos. ¿Cuál es el siguiente paso en el manejo?",
+  "opts": [
+   "Iniciar antibióticos IV",
+   "Tomografía abdominal con contraste",
+   "CPRE con esfinterotomía",
+   "Laparotomía exploradora para",
+   "Laparoscopía"
+  ],
+  "ans": null,
+  "why": "Paciente con pancreatitis grave que a los 20 días tiene fiebre, bandas y dolor: sospecha de necrosis infectada. Sabiston dice que se administran antibióticos IV una vez demostrada la infección, y que solo se usan si hay infección previa o si las imágenes sugieren colecciones infectadas (aire en la colección, realce del borde); el ABSITE dice que la FNA no se necesita para iniciar el tratamiento, pero también que, si no parece infectada, se maneja conservadoramente y se repite la TC si hay deterioro. Entre A (antibióticos) y B (TC con contraste) las fuentes no deciden el 'siguiente paso' con certeza; la CPRE, laparotomía y laparoscopia no están indicadas.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1562-1563 del PDF (antibióticos solo con infección demostrada o imagen sugestiva; carbapenémicos)",
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 75 y 90 del PDF (infected necrosis: FNA no obligatoria para tratar; manejo conservador y repetir TC si hay deterioro)"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "Clave original A (antibióticos, resaltado). Se deja dudosa porque A y B son defendibles según la fuente. Opción D salía cortada en el banco ('Laparotomía exploradora para'); no cambia el análisis."
+ },
+ {
+  "k": "c0e48b340a",
+  "estado": "confirmada",
+  "stem": "Hombre de 65 años con diagnóstico de colecistitis aguda. Se le realiza colecistectomía al día siguiente y es dado de alta. Cinco días después regresa a urgencias con dolor abdominal y fiebre baja. TA 120/70 mmHg, FC 90/min, T° 99.0 °F. Dolor abdominal difuso leve a la palpación. Leucocitos: 16.9 ×10³/μL. ¿Cuál es el siguiente mejor paso?",
+  "opts": [
+   "Ultrasonido endoscópico",
+   "Laparotomía exploradora",
+   "Tomografía abdominal",
+   "CPRE con colocación de stent",
+   "Gammagrafía biliar (HIDA)"
+  ],
+  "ans": 2,
+  "why": "Una fuga biliar tras colecistectomía (fuga del muñón cístico o conducto de Luschka) se manifiesta en la semana siguiente con fiebre, dolor abdominal y leucocitosis, y el estudio a pedir es la tomografía, que muestra ascitis o una colección en hipocondrio derecho compatible con biloma; después se drena y se hace colangiografía endoscópica. No se pasa directo a laparotomía, CPRE con stent ni HIDA.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1538 del PDF (fístula biliar: 'debería realizarse una TC')"
+  ],
+  "tema": "via-biliar",
+  "nota": "Clave original C (resaltado) coincide. El enunciado no nombra la fuga biliar; la clave se apoya en la presentación típica."
+ },
+ {
+  "k": "f7d83872df",
+  "estado": "confirmada",
+  "stem": "Un hombre de 63 años es hospitalizado por pancreatitis alcohólica. A las 48 h tiene 4 criterios de Ranson. Al sexto día refiere dolor epigástrico creciente. Niega vómitos. T° 100.3 °F, TA 134/74 mmHg, FC 89/min. Abdomen distendido, blando, con dolor epigástrico. TC: edema difuso peripancreático y flemon pancreático, sin necrosis. ¿Cuál es el mejor enfoque nutricional?",
+  "opts": [
+   "Continuar NPO y suero IV",
+   "Dieta líquida clara",
+   "Nutrición enteral por sonda",
+   "Nutrición parenteral por vía central",
+   "Nutrición parenteral por vía periférica"
+  ],
+  "ans": 2,
+  "why": "En pancreatitis grave (Ranson ≥3) se debe usar nutrición enteral por sonda (nasoyeyunal preferida; nasogástrica alternativa) y no esperar a que ceda el dolor; la parenteral solo si hay intolerancia a la enteral, porque da más infecciones y complicaciones. Seguir NPO o solo líquidos claros no cubre las necesidades.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1561-1562 del PDF (enteral en lugar de NPT; NPT solo si hay intolerancia)",
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 439 y 441 del PDF (pancreatitis moderada-grave: sonda enteral en 1-2 días; dolor leve no contraindica)"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "Clave original C (resaltado) coincide."
+ },
+ {
+  "k": "2f88585590",
+  "estado": "confirmada",
+  "stem": "Hombre diabético de 52 años con dolor epigástrico vago. Diagnóstico de ERGE tratado con IBP, con resolución de síntomas. En ecografía incidental: pólipo de 12 mm en vesícula biliar, sin cálculos. ¿Cuál es el siguiente mejor paso?",
+  "opts": [
+   "Colecistectomía laparoscópica",
+   "Colecistectomía abierta",
+   "Drenaje percutáneo de vesícula",
+   "Ultrasonido endoscópico",
+   "Repetir ecografía en 6 meses"
+  ],
+  "ans": 0,
+  "why": "Un pólipo vesicular de 12 mm (>10 mm) es indicación de colecistectomía por el riesgo de malignidad, aunque no haya cálculos ni síntomas. La observación con ecografía seriada se reserva para lesiones menores de 10 mm sin otros factores de riesgo; el drenaje percutáneo no corresponde y la ecografía endoscópica o repetir la eco no son el paso siguiente.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 48 y 56 del PDF (pólipo >10 mm: colecistectomía)",
+   "Sabiston 21.ª ed., p. 1530 del PDF (lesiones <10 mm sin riesgo se observan con ecografías seriadas)"
+  ],
+  "tema": "vesicula",
+  "nota": "INDIRECTA: las fuentes dan colecistectomía para el pólipo >10 mm, pero no comparan explícitamente la vía laparoscópica con la abierta; se asume la laparoscópica como habitual. Clave original A (resaltado) coincide."
+ }
+]

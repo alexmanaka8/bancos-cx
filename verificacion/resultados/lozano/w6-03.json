@@ -1,0 +1,330 @@
+[
+ {
+  "k": "9723c189e3",
+  "estado": "dudosa",
+  "stem": "Un hombre de 23 años sufre trauma torácico cerrado tras un accidente vehicular de alta velocidad. Está hemodinámicamente estable. ¿Cuál de las siguientes condiciones es una indicación para toracotomía?",
+  "opts": [
+   "Hemotórax no drenado a pesar de toracostomía con tubo",
+   "Drenaje continuo de más de 200 mL/h de sangre por el tubo de tórax durante 4 horas",
+   "Salida inicial de 1100 mL por el tubo de tórax",
+   "Mediastino ensanchado",
+   "Tórax inestable (flail chest)"
+  ],
+  "ans": null,
+  "why": "Pasada a dudosa por el supervisor: la fuente no da el mismo umbral de la opción (habla de >200 mL/h sin precisar 4 horas) y Giménez usa otros umbrales; la opción A también es defendible (INDIRECTA). (El revisor había propuesto la opción B.) Una pérdida por el tubo torácico mayor de 200 mL/h indica hemorragia activa y es indicación de exploración quirúrgica; la revisión de Treatment of haemothorax (2010) fija como umbral más de 1500 mL acumulados o más de 200 mL de sangre por hora. Los 1100 mL iniciales (C) no llegan al umbral de 1500 mL en trauma cerrado (Giménez p.752), el mediastino ensanchado (D) y el tórax inestable (E) no son por sí solos indicación de toracotomía, y el hemotórax retenido (A) se maneja primero con fibrinolíticos o VATS.",
+  "fuentes": [
+   "Treatment of haemothorax (2010), PMID 20817498, Europe PMC",
+   "Giménez, Cirugía 2.ª ed., p. 752 y 768 del PDF",
+   "Sabiston 21.ª ed., p. 431 del PDF"
+  ],
+  "tema": "trauma",
+  "nota": "INDIRECTA: la revisión pide más de 200 mL/h sin precisar las 4 horas del enunciado; Giménez p.768 usa 300 mL/h por 4 h y p.752 usa 250 mL/h por 3 h (umbrales algo mayores), y Sabiston p.431 pide guiarse por la fisiología. La misma revisión admite VATS o toracotomía si el hemotórax retenido no responde (A), pero como segunda línea. Clave original B (resaltado)."
+ },
+ {
+  "k": "a043baf6e2",
+  "estado": "confirmada",
+  "stem": "Un hombre de 30 años sufre una herida por arma de fuego en el hemitórax derecho. Su presión arterial es de 70/40 mm Hg. Se coloca un tubo de tórax con salida inicial de 500 mL. La radiografía posterior muestra opacificación total del pulmón derecho. Se realiza toracotomía derecha. Se encuentra una herida transfixiante en el lóbulo inferior derecho con fuga de aire activa y sangrado persistente. El manejo quirúrgico debe consistir en:",
+  "opts": [
+   "Lobectomía inferior derecha formal",
+   "Neumonectomía",
+   "Cierre de los defectos anterior y posterior del parénquima con suturas interrumpidas",
+   "Tractotomía pulmonar",
+   "Ligadura de la arteria pulmonar del lóbulo inferior derecho"
+  ],
+  "ans": 3,
+  "why": "En una herida pulmonar transfixiante con fuga de aire y sangrado, la tractotomía pulmonar (con engrapadora lineal que abre el trayecto) es hoy la alternativa menos agresiva: permite ligar los vasos y bronquios sangrantes sin resecar pulmón. La lobectomía se reserva para un lóbulo destruido o desvascularizado, la neumonectomía tiene unos 80% de mortalidad, y la ligadura de la arteria lobar tiene alta morbilidad. El cierre con suturas de ambos defectos no controla los vasos del trayecto.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 257 (pregunta 36) y p. 268 (respuesta D)"
+  ],
+  "tema": "trauma",
+  "nota": "Opción C reparada con el original: 'Cierre de los defectos anterior y posterior del parénquima con suturas interrumpidas' (texto cortado en la extracción)."
+ },
+ {
+  "k": "aa9b8b0422",
+  "estado": "confirmada",
+  "stem": "Un adolescente de 17 años es llevado al servicio de urgencias tras un accidente en motocicleta a alta velocidad. Presenta hipotensión con presión sistólica de 60 mm Hg. El ultrasonido FAST es positivo. En la laparotomía se encuentra una gran hemorragia proveniente de la región posterior al hígado. La aplicación temporal de una maniobra de Pringle no controla el sangrado. Sin embargo, se colocan compresas y la hemorragia parece detenerse. La presión sistólica aumenta a 110 mm Hg tras una reanimación agresiva. El pH del paciente es 7.06 y su temperatura es de 34 °C. El siguiente paso en el manejo es:",
+  "opts": [
+   "Obtener control de la vena cava inferior por encima y por debajo del hígado",
+   "Realizar una esternotomía media para colocar un shunt de Schrock",
+   "Dejar las compresas en su lugar y realizar un cierre de control de daños",
+   "Retirar secuencialmente las compresas y comenzar a liberar los ligamentos hepáticos",
+   "Disección de la aorta en el hiato diafragmático"
+  ],
+  "ans": 2,
+  "why": "Si la hemorragia retrohepática se controló con compresas, y el paciente está frío (menos de 34 °C), con acidosis refractaria (pH 7.06) y coagulopatía, lo mejor es un control de daños: dejar las compresas, cerrar y pasar a UCI para reanimar y recalentar. Controlar la cava, la esternotomía con shunt atriocava, retirar las compresas o disecar la aorta solo se consideran si el sangrado NO se controla.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 258 (pregunta 42) y p. 270 (respuesta C)"
+  ],
+  "tema": "trauma",
+  "nota": "Opciones A, D y E reparadas con el original: A 'Obtener control de la vena cava inferior por encima y por debajo del hígado', D 'Retirar secuencialmente las compresas y comenzar a liberar los ligamentos hepáticos', E 'Disección de la aorta en el hiato diafragmático'."
+ },
+ {
+  "k": "b0e8f992b1",
+  "estado": "confirmada",
+  "stem": "Después de un accidente vehicular, una adolescente de 17 años con trauma abdominal cerrado tiene líquido libre en la tomografía sin lesiones hepáticas ni esplénicas evidentes. Está hemodinámicamente estable. En cirugía se encuentra una lesión del 75% de la circunferencia de la primera porción del duodeno. El manejo quirúrgico consiste en:",
+  "opts": [
+   "Exclusión pilórica",
+   "Diverticulización duodenal",
+   "Reparación primaria del duodeno",
+   "Resección tipo Whipple",
+   "Resección con duodenoduodenostomía"
+  ],
+  "ans": 4,
+  "why": "Una lesión de más de 50% de la circunferencia de la primera, tercera o cuarta porción del duodeno suele requerir resección con duodenoduodenostomía (o duodenoyeyunostomía). La reparación primaria se usa en laceraciones menores; la exclusión pilórica solo en reparaciones frágiles, la diverticulización no se hace de rutina y la Whipple se reserva para lesiones combinadas graves (grado V).",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 258 (pregunta 45) y p. 271 (respuesta E)"
+  ],
+  "tema": "trauma"
+ },
+ {
+  "k": "cd05267808",
+  "estado": "dudosa",
+  "stem": "Un hombre de 19 años se presenta tras un accidente vehicular. Está alerta y orientado pero no puede mover brazos ni piernas. FAST, radiografía de tórax y pelvis son negativas. En el examen físico, su presión arterial es de 80/60 mm Hg y su frecuencia cardíaca es de 70 lpm. Tiene pies calientes y rosados, y se observa priapismo. A pesar de una reanimación agresiva, permanece hipotenso. ¿Cuál es el manejo indicado?",
+  "opts": [
+   "Fenilefrina",
+   "Dopamina",
+   "Dobutamina",
+   "Epinefrina",
+   "Noradrenalina"
+  ],
+  "ans": null,
+  "why": "El ABSITE (3.ª ed., pregunta 33, respuesta B) describe este mismo caso como choque neurogénico y su respuesta es administrar líquidos IV primero; solo si no responde a líquidos y se descartó hipovolemia se usan vasoconstrictores, sin nombrar uno. Sabiston dice que el tratamiento es con vasopresores y que se considera a la noradrenalina de primera línea, sin que se haya demostrado superioridad de ningún fármaco. El enunciado de este banco añade que sigue hipotenso pese a reanimación agresiva, con lo que la fenilefrina (clave original) y la noradrenalina (opción E) son ambas defendibles y ninguna fuente de la carpeta nombra la fenilefrina.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 240 (pregunta 33) y p. 241-246 (respuesta B)",
+   "Sabiston 21.ª ed., p. 550 del PDF (shock neurógeno)"
+  ],
+  "tema": "trauma",
+  "nota": "Clave original: A fenilefrina (resaltado). El enunciado difiere del ABSITE (agrega la reanimación agresiva sin respuesta); sin guía en la carpeta que decida entre fenilefrina y noradrenalina, queda dudosa."
+ },
+ {
+  "k": "ef67140562",
+  "estado": "confirmada",
+  "stem": "Una mujer de 78 años se presenta tras caer por una escalera. En el examen neurológico se observan déficit motores y de la sensibilidad al dolor y temperatura en las extremidades superiores, pero el examen de las extremidades inferiores es normal. Esta lesión medular es más consistente con:",
+  "opts": [
+   "Síndrome de Brown-Séquard",
+   "Síndrome de la arteria espinal anterior",
+   "Accidente cerebrovascular de la arteria cerebral media",
+   "Lesión medular sin anormalidades radiográficas (SCIWORA)",
+   "Síndrome medular central"
+  ],
+  "ans": 4,
+  "why": "Déficit motor y de dolor/temperatura predominante en miembros superiores con miembros inferiores respetados es el síndrome medular central: es la lesión medular incompleta más frecuente, típica de ancianos con hiperextensión sobre espondilosis cervical. El Brown-Séquard es hemisección, el medular anterior pierde motor, dolor y temperatura con preservación del tacto, y el posterior pierde propiocepción y vibración.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 386 (tabla) y p. 390 (respuesta 9)"
+  ],
+  "tema": "trauma"
+ },
+ {
+  "k": "30b0f528f3",
+  "estado": "confirmada",
+  "stem": "¿Cuál de las siguientes se considera una prueba diagnóstica positiva en un lavado peritoneal diagnóstico (DPL) en una víctima de trauma cerrado?",
+  "opts": [
+   "Conteo de glóbulos rojos de 85,000/mm³",
+   "Conteo de glóbulos blancos de 300/mm³",
+   "Amilasa de 145 UI/dL",
+   "Presencia de 5 mL de sangre franca",
+   "Presencia de bilis"
+  ],
+  "ans": 4,
+  "why": "En el lavado peritoneal diagnóstico, la presencia de bilis (o contenido intestinal) indica lesión intraabdominal quirúrgica. En trauma cerrado los criterios microscópicos son más de 100.000 eritrocitos/mm³ o más de 500 leucocitos/mm³; 85.000 eritrocitos y 300 leucocitos quedan en rango indeterminado (50.000-100.000 y 100-500), y 5 mL de sangre no alcanzan los 10 mL de sangre franca.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 436 del PDF",
+   "Reappraisal of diagnostic peritoneal lavage criteria, J Trauma 1982, PMID 7123495 (Europe PMC)"
+  ],
+  "tema": "trauma",
+  "nota": "En el cuadro 46.5 de Sabiston p.1166 (abdomen agudo, no trauma) aparece más de 250 leucocitos/mL como hallazgo de lavado; no cambia la respuesta en trauma cerrado. Amilasa: el umbral de 175 UI/dL no está en los libros de la carpeta."
+ },
+ {
+  "k": "461228ad78",
+  "estado": "dudosa",
+  "stem": "Una mujer de 46 años se presenta hemodinámicamente estable al servicio de urgencias tras un accidente automovilístico a alta velocidad. La tomografía computarizada de abdomen y pelvis revela un hematoma perinéfrico derecho con una laceración profunda en el aspecto inferior del parénquima renal sin compromiso del sistema colector. El manejo consiste en:",
+  "opts": [
+   "Observación",
+   "Nefrectomía derecha",
+   "Intento de nefrectomía parcial",
+   "Intento de salvataje renal con sutura del parénquima",
+   "Intento de salvataje renal con empaquetamiento omental de la laceración"
+  ],
+  "ans": null,
+  "why": "Pasada a dudosa por el supervisor: el enunciado no coincide con el caso del ABSITE (sin vs. con extravasación) y la clave se dedujo (INDIRECTA). (El revisor había propuesto la opción A.) Un paciente estable con hematoma perirrenal y laceración renal profunda (grado III-IV) se maneja con observación: cerca de 90% de las lesiones renales cerradas se tratan sin cirugía si está hemodinámicamente estable, y la mayoría de las extravasaciones urinarias se resuelven. La nefrectomía, la nefrectomía parcial o el salvamento con sutura o epiplón se reservan para inestabilidad, lesiones del pedículo vascular o riñón destrozado.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 255 (pregunta 23) y p. 264-265 (respuesta A)"
+  ],
+  "tema": "trauma",
+  "nota": "INDIRECTA: el ABSITE plantea el caso con extravasación urinaria del sistema colector (grado IV) y su respuesta es observación; este banco dice 'sin compromiso del sistema colector' (grado III), caso que el ABSITE no trata aparte pero que cae en el mismo manejo conservador. MAL HECHA: el enunciado traducido difiere del original ABSITE y la opción E no coincide con la del ABSITE (nefrostomía). Opciones D y E reparadas con la imagen: 'con sutura del parénquima' y 'con empaquetamiento omental de la laceración'. Clave original A (resaltado)."
+ },
+ {
+  "k": "55d06b1d7f",
+  "estado": "dudosa",
+  "stem": "Todas las siguientes son opciones aceptables para el manejo de la presión intracraneal elevada (PIC) en un paciente con traumatismo craneoencefálico grave, EXCEPTO:",
+  "opts": [
+   "Craneotomía descompresiva",
+   "Solución salina al 3%",
+   "Hiperventilación para mantener la PaCO₂ < 30 mm Hg",
+   "Manitol",
+   "Barbitúricos"
+  ],
+  "ans": null,
+  "why": "Pasada a dudosa por el supervisor: pregunta tipo EXCEPTO: ninguna fuente dice textualmente la opción clave (INDIRECTA). (El revisor había propuesto la opción C.) En el manejo escalonado de la PIC elevada (cabecera a 30°, sedación, solución salina hipertónica o manitol, drenaje ventricular, barbitúricos, parálisis y craniectomía descompresiva) la hiperventilación solo se admite leve y de corta duración, con PaCO₂ de 30-35 mm Hg. Bajar la PaCO₂ por debajo de 30 mm Hg reduce el flujo sanguíneo cerebral y obliga a monitorizarlo, por lo que no es una opción aceptable. Craneotomía descompresiva, salina al 3%, manitol y barbitúricos sí lo son.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 385",
+   "Sabiston 21.ª ed., p. 1925 del PDF"
+  ],
+  "tema": "trauma",
+  "nota": "INDIRECTA: el ABSITE da el rango 30-35 mm Hg y Sabiston advierte de la caída del flujo cerebral con PaCO₂ menor de 30, pero ninguno dice textualmente que sea inaceptable. Clave original C (resaltado)."
+ },
+ {
+  "k": "734064ed57",
+  "estado": "confirmada",
+  "stem": "Un hombre de 20 años con obesidad mórbida sufre una herida por arma de fuego en el abdomen. Su presión arterial es de 110/70 mm Hg y su frecuencia cardíaca es de 100 lpm. En la cirugía se encuentra una lesión explosiva del colon sigmoide que compromete el 75% de la circunferencia del intestino, con una cantidad moderada de contaminación fecal. ¿Cuál de las siguientes es la mejor opción?",
+  "opts": [
+   "Colectomía sigmoidea con anastomosis primaria más ileostomía de derivación",
+   "Reparación primaria del colon sigmoide",
+   "Colectomía sigmoidea con anastomosis primaria",
+   "Reparación primaria con exteriorización de la zona reparada",
+   "Colectomía sigmoidea con colostomía proximal y cierre del muñón rectal"
+  ],
+  "ans": 2,
+  "why": "En lesión de colon con más de 50% de la circunferencia se indica resección, y hoy se prefiere la anastomosis primaria si el paciente está estable; la contraindicación principal a anastomosar es la inestabilidad hemodinámica, que aquí no hay (110/70, 100 lpm). En la obesidad mórbida la ostomía es difícil y propensa a isquemia, por lo que se recomienda con más razón la anastomosis primaria. La reparación primaria no sirve con 75% de circunferencia, y la ileostomía de derivación, la exteriorización o el Hartmann no son necesarios.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 271-272 (pregunta 47, respuesta C)"
+  ],
+  "tema": "trauma"
+ },
+ {
+  "k": "4c51c36c71",
+  "estado": "dudosa",
+  "stem": "En una víctima de trauma cerrado, la hipotensión persistente a pesar de una reanimación vigorosa con líquidos puede indicar todas las siguientes EXCEPTO:",
+  "opts": [
+   "Neumotórax a tensión",
+   "Embolia aérea",
+   "Taponamiento pericárdico",
+   "Hemorragia intracraneal en curso",
+   "Infarto agudo de miocardio"
+  ],
+  "ans": null,
+  "why": "Sabiston (p.429) enumera como fuentes de inestabilidad no hemorrágica en trauma el neumotórax a tensión, el taponamiento pericárdico, la contusión cardíaca y la embolia aérea coronaria, y dice que la hemorragia es con mucho la causa más común de shock; de modo que A, B y C están respaldadas. Pero ninguna fuente de la carpeta dice que la hemorragia intracraneal no cause hipotensión en el adulto, ni que el infarto agudo de miocardio no pueda hacerlo (Sabiston habla de disfunción cardíaca por contusión, no de infarto). Al ser una pregunta tipo EXCEPTO y quedar dos opciones (D y E) sin respaldo directo, no hay evidencia para decidir.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 429 y p. 418 del PDF"
+  ],
+  "tema": "trauma",
+  "nota": "Clave original: D hemorragia intracraneal (resaltado). Plausible (la hipotensión no se atribuye a lesión cerebral aislada), pero sin cita en las fuentes."
+ },
+ {
+  "k": "dce5c20f3c",
+  "estado": "dudosa",
+  "stem": "Un hombre de 55 años es llevado al servicio de urgencias tras un accidente automovilístico de alta velocidad. Está hipotenso con presión sistólica de 70 mm Hg a pesar de reanimación con líquidos. La radiografía de tórax muestra mediastino ensanchado con múltiples fracturas costales, fractura clavicular izquierda, bronquio principal izquierdo deprimido y leve desviación de la tráquea hacia la derecha. La radiografía de pelvis muestra una fractura pélvica inestable. El ultrasonido FAST es positivo para líquido libre intraperitoneal. La escala de coma de Glasgow es 14. ¿Cuál es el siguiente paso en el manejo?",
+  "opts": [
+   "Toracotomía anterolateral izquierda",
+   "Fijación externa de la pelvis",
+   "Embolización arterial pélvica",
+   "Laparotomía exploratoria",
+   "Tomografía computarizada de tórax y abdomen"
+  ],
+  "ans": null,
+  "why": "Pasada a dudosa por el supervisor: el caso del ABSITE no tiene fractura pélvica, que cambia el manejo; la clave se dedujo (INDIRECTA). (El revisor había propuesto la opción D.) Un paciente hipotenso con FAST positivo para líquido libre intraperitoneal tras trauma cerrado, sin respuesta a líquidos, debe ir a laparotomía exploradora: se considera con hemorragia continua hasta demostrar lo contrario, y el hallazgo mediastínico (posible lesión aórtica) o la fractura pélvica no justifican retrasarlo con más imágenes. La tomografía exige estabilidad; la toracotomía, la fijación pélvica o la embolización van después del control de la hemorragia abdominal.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 256 (pregunta 27) y p. 265-266 (respuesta C)",
+   "Sabiston 21.ª ed., p. 418 del PDF"
+  ],
+  "tema": "trauma",
+  "nota": "INDIRECTA: el ABSITE trata un caso parecido (mediastino ensanchado, FAST positivo, inestable) con respuesta laparotomía, pero sin fractura pélvica inestable; Sabiston p.418 dice que la falta de respuesta al bolo indica hemorragia continua que exige intervención inmediata. Clave original D (resaltado)."
+ },
+ {
+  "k": "ec4b451ecc",
+  "estado": "confirmada",
+  "stem": "¿Cuál de los siguientes síndromes medulares se considera que tiene el peor pronóstico?",
+  "opts": [
+   "Síndrome de Brown-Séquard",
+   "Síndrome medular anterior",
+   "Síndrome medular posterior",
+   "SCIWORA (lesión medular sin anomalías radiográficas)",
+   "Síndrome medular central"
+  ],
+  "ans": 1,
+  "why": "El síndrome medular anterior es el de peor pronóstico entre los síndromes incompletos: pierde motor, dolor y temperatura, y solo 10-20% recupera función motora. El central tiene buen pronóstico aunque rara vez recuperación total, el Brown-Séquard tiene el mejor pronóstico (99% camina), y el posterior es variable.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 386 (tabla de síndromes medulares)"
+  ],
+  "tema": "trauma"
+ },
+ {
+  "k": "5c328035d7",
+  "estado": "confirmada",
+  "stem": "La amputación primaria debe considerarse firmemente en una extremidad inferior devastada cuando la transección de la arteria poplítea y las fracturas de tibia y peroné se combinan con:",
+  "opts": [
+   "Transección de la vena poplítea",
+   "Transección del nervio tibial",
+   "Transección del nervio peroneo profundo",
+   "Pérdida extensa de piel",
+   "Incapacidad para realizar dorsiflexión del pie"
+  ],
+  "ans": 1,
+  "why": "Entre los factores a considerar para la amputación primaria de una extremidad inferior con lesión Gustilo IIIC está la sección del nervio ciático o tibial posterior: deja la planta insensible, con riesgo de úlceras, infección y osteomielitis recurrentes. La transección de la vena poplítea, del peroneo profundo, la pérdida de piel o la imposibilidad de dorsiflexión no se citan como criterio.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1965 del PDF",
+   "Sabiston 21.ª ed., p. 484 del PDF (matiz)"
+  ],
+  "tema": "trauma",
+  "nota": "Matiz: Sabiston p.484 menciona que el estudio LEAP cuestionó la ausencia de sensibilidad plantar como indicación absoluta, porque muchos recuperaron la sensibilidad con salvamento. Clave original B (resaltado)."
+ },
+ {
+  "k": "df90cdcdbd",
+  "estado": "dudosa",
+  "stem": "Un niño de 10 años se presenta a urgencias con episodios repetidos de vómitos, 6 horas después de un accidente automovilístico. La tomografía abdominal con contraste oral y IV es negativa para líquido libre. Sin embargo, se observa engrosamiento de la pared de la segunda porción del duodeno con un ligero infiltrado adyacente en el retroperitoneo. No hay aire extraluminal ni extravasación de contraste. ¿Cuál de las siguientes afirmaciones es verdadera sobre esta condición?",
+  "opts": [
+   "El paciente debe ser llevado a cirugía exploratoria",
+   "Este tipo de lesión es más común en adultos",
+   "El procedimiento quirúrgico de elección es un bypass intestinal",
+   "Puede desarrollarse sin trauma en pacientes con hemofilia",
+   "Rara vez se necesita nutrición parenteral total"
+  ],
+  "ans": null,
+  "why": "Pasada a dudosa por el supervisor: ninguna fuente describe el hematoma duodenal en hemofilia tal como lo plantea la pregunta (INDIRECTA). (El revisor había propuesto la opción D.) El hematoma intramural duodenal puede ser espontáneo en trastornos de la coagulación, como la hemofilia, sin trauma previo. Las demás son falsas: el hematoma simple se maneja sin cirugía (descompresión nasogástrica y nutrición parenteral, por lo que no se opera de entrada ni se hace derivación y la nutrición parenteral sí suele necesitarse), y es típicamente de niños tras trauma cerrado, no de adultos.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 271 (respuesta 45)",
+   "Endoscopic management of intramural spontaneous duodenal hematoma, 2022, PMID 35721883, Europe PMC",
+   "Intramural Hematoma of GI Tract in People with Hemophilia A and B, 2023, PMID 37176534, Europe PMC"
+  ],
+  "tema": "trauma",
+  "nota": "INDIRECTA: las fuentes dicen que el hematoma duodenal no traumático se asocia a trastornos de coagulación y que el hematoma intramural digestivo ocurre en hemofilia, pero ninguna describe un hematoma duodenal en hemofilia en esos términos exactos; 'rara vez se necesita NPT' se descarta por la nota del ABSITE (nutrición parenteral). Clave original D (resaltado)."
+ },
+ {
+  "k": "6c0901803b",
+  "estado": "dudosa",
+  "stem": "Todas las siguientes son indicaciones para una cirugía de control de daños en un paciente politraumatizado, EXCEPTO:",
+  "opts": [
+   "Sangrado difuso incontrolable por coagulopatía",
+   "Lesión venosa mayor de difícil acceso",
+   "Necesidad de una anastomosis intestinal que requiere tiempo en un paciente hipotérmico y con mala respuesta a líquidos",
+   "Lesión aórtica suprarrenal de difícil acceso",
+   "Incapacidad de cerrar la fascia abdominal por edema intestinal"
+  ],
+  "ans": null,
+  "why": "Los libros de la carpeta describen el control de daños como abreviar la operación ante deterioro fisiológico (hipotermia, coagulopatía, acidosis) con cierre abdominal temporal (Sabiston p.419 y p.438 y p.454), pero ninguno lista las indicaciones una por una. Por eso no hay fuente que muestre cuál de las cinco opciones es la que NO es indicación: coagulopatía difusa (A), lesión venosa de difícil acceso (B), anastomosis larga en hipotérmico (C) e imposibilidad de cerrar la fascia (E) son plausibles indicaciones, y tampoco hay respaldo para decir que una lesión aórtica suprarrenal de difícil acceso (D) no lo sea.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 419, 438 y 454 del PDF"
+  ],
+  "tema": "trauma",
+  "nota": "Clave original: D (resaltado). Sin fuente de indicaciones de control de daños en la carpeta; no se confirma por descarte."
+ },
+ {
+  "k": "73ef7c60fb",
+  "estado": "confirmada",
+  "stem": "Un hombre de 29 años se presenta con una herida de bala en el cuadrante superior derecho. En la evaluación física, tiene abdomen doloroso a la palpación. En la cirugía se encuentra un hemoperitoneo de 500 mL y una lesión transfixiante en el lóbulo derecho del hígado que ya no sangra activamente. El manejo adicional consiste en:",
+  "opts": [
+   "Cierre de la lesión con sutura hepática",
+   "Empaquetamiento de la lesión con epiplón",
+   "Aplicación de un sellador de fibrina",
+   "No realizar ninguna intervención adicional",
+   "Drenaje con un tubo Penrose"
+  ],
+  "ans": 3,
+  "why": "En una lesión hepática penetrante que ya no sangra, no hay indicación de tratamiento adicional: las suturas hepáticas son innecesarias y aumentan el riesgo de necrosis, el epiplón es útil solo en lesiones estelares grandes, y los drenajes no se recomiendan en heridas pequeñas (y los abiertos, como el Penrose, aumentan el riesgo de infección). El sellador de fibrina tampoco hace falta si no hay sangrado.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 258 (pregunta 46) y p. 271 (respuesta D)"
+  ],
+  "tema": "trauma",
+  "nota": "El ABSITE no menciona el sellador de fibrina de forma específica; lo cubre al decir que no hay papel para tratamiento adicional (A-C)."
+ }
+]

@@ -228,6 +228,7 @@ $('#cantidad').onclick = e => { const b = e.target.closest('[data-c]'); if (b) {
 $('#empezar').onclick = () => {
   let ids = pool().map(q => q.id);
   if ($('#mezclar').checked) ids = mezclar(ids);
+  ids = unaPorGrupo(ids);
   if (cfg.cant) ids = ids.slice(0, cfg.cant);
   if (!$('#mezclar').checked) ids.sort((a, b) => orden[a] - orden[b]);
   empezar(ids);
@@ -265,7 +266,7 @@ function renderSim() {
     prev.map(x => `<div class="mini-res"><span>${new Date(x.fecha).toLocaleDateString('es', { day: 'numeric', month: 'short' })}</span><b>${x.nota.toFixed(1)}<small>/20</small></b><span>${x.bien}/${x.n} · ${fmtT(x.ms)}</span></div>`).join('') + '</div>';
   $('#vSim').innerHTML = h;
   const e1 = $('#simEmpezar'); if (e1) e1.onclick = () => {
-    const ids = mezclar(Q.map(q => q.id)).slice(0, n);
+    const ids = unaPorGrupo(mezclar(Q.map(q => q.id))).slice(0, n);
     P.ses = { ids, i: 0, ans: {}, ts: Date.now(), sim: true, ini: Date.now(), fin: Date.now() + ms, dur: ms, tq: {}, url: URL_SES, nombre: B.nombre };
     guardar(); abrir();
   };
@@ -273,6 +274,8 @@ function renderSim() {
 }
 
 // ---------- sesión ----------
+// la misma pregunta en otro banco o con otras palabras (campo g): solo una por sesión
+function unaPorGrupo(ids) { const vistos = new Set(); return ids.filter(id => { const g = byId[id] && byId[id].g; if (!g) return true; if (vistos.has(g)) return false; vistos.add(g); return true; }); }
 function mezclar(a) { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
 function empezar(ids) { P.ses = { ids, i: 0, ans: {}, ts: Date.now(), tq: {}, url: URL_SES, nombre: B.nombre }; guardar(); abrir(); }
 function abrir() {

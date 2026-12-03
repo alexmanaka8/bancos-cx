@@ -1,0 +1,308 @@
+[
+ {
+  "k": "11594fae70",
+  "sec": "Quirúrgicas",
+  "stem": "Un hombre de 51 años es llevado a emergencias tras accidente vehicular a alta velocidad. PA: 120/70 mmHg, FC: 100. Hb/Hto: 12 g/dL y 36 %. TAC: bazo roto. Se realiza esplenectomía urgente. Durante cirugía: hemodinámicamente estable, sin otras lesiones ni transfusión. Cuatro horas después: PA cae a 80/50 mmHg, FC: 120, diuresis baja (10 cc/h), despierto, pálido, sediento. Auscultación pulmonar: normal. A pesar de 2 litros de líquidos IV, la PA no mejora. Hb/Hto: 10 g/dL y 30 %. ¿Cuál es el siguiente paso?",
+  "opts": [
+   "Tomografía",
+   "Lavado peritoneal diagnóstico",
+   "ECG de 12 derivaciones",
+   "Radiografía de tórax",
+   "Regresar a quirófano"
+  ],
+  "clave_original": 4,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 14,
+  "motivo": "semana 6",
+  "tema": "trauma"
+ },
+ {
+  "k": "3a18a3103e",
+  "sec": "Quirúrgicas",
+  "stem": "Una mujer de 30 años sufre un accidente de tránsito a alta velocidad con fractura de fémur. La prevención del embolismo graso se logra mejor con:",
+  "opts": [
+   "Heparina",
+   "Dextran",
+   "Esteroides",
+   "Fijación temprana de fracturas de huesos largos",
+   "Intubación profiláctica"
+  ],
+  "clave_original": 3,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 17,
+  "motivo": "semana 6",
+  "tema": "trauma"
+ },
+ {
+  "k": "f3a57e5d89",
+  "sec": "Quirúrgicas",
+  "stem": "Un hombre de 70 años con enfermedad pulmonar obstructiva crónica (EPOC) se presenta al servicio de urgencias tras una herida por arma blanca en la región toracoabdominal anterior izquierda. Sus signos vitales son estables. Desarrolla disnea progresiva y se inicia ventilación no invasiva con BiPAP por presunta exacerbación de EPOC. Posteriormente, su presión arterial cae bruscamente a 70/40 mmHg. ¿Cuál de las siguientes afirmaciones es verdadera?",
+  "opts": [
+   "Esta complicación podría haberse evitado con una mayor presión espiratoria en el BiPAP.",
+   "El compromiso cardiopulmonar probablemente se debe a un shock obstructivo.",
+   "Es obligatoria la intubación endotraqueal",
+   "El BiPAP está contraindicado en la EPOC.",
+   "Debió colocarse una sonda nasogástrica antes de iniciar el BiPAP."
+  ],
+  "clave_original": 1,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 23,
+  "motivo": "semana 6",
+  "tema": "trauma"
+ },
+ {
+  "k": "4b071865ac",
+  "sec": "Quirúrgicas",
+  "stem": "Un hombre de 21 años conductor en un choque frontal tiene pulso de 140 lpm, FR de 36, PA sistólica de 70 mmHg. La tráquea está desviada a la izquierda, hay enfisema subcutáneo y no se auscultan ruidos respiratorios en el hemitórax derecho. ¿Cuál es el siguiente paso en el manejo?",
+  "opts": [
+   "Toracotomía resucitativa",
+   "Ecografía o radiografía para confirmar",
+   "Intubación y ventilación",
+   "Toracostomía con tubo",
+   "Toracostomía con aguja"
+  ],
+  "clave_original": 4,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 24,
+  "motivo": "semana 6",
+  "tema": "trauma"
+ },
+ {
+  "k": "475ae71aeb",
+  "sec": "Bhe - fisiología",
+  "stem": "Un hombre de 45 años con insuficiencia cardíaca congestiva está siendo tratado en la UCI por sepsis secundaria a neumonía. En las últimas 24 horas ha recibido 11 L de cristaloides y se le han iniciado vasopresores por hipotensión. Su diuresis ha caído a 20 mL/hora. Los volúmenes corrientes suministrados por el ventilador mecánico también han disminuido significativamente. El examen físico revela un abdomen tenso, onda ascítica positiva y anasarca. La presión vesical actual es de 25 mm Hg. ¿Cuál es el manejo inicial más apropiado?",
+  "opts": [
+   "Bloqueo neuromuscular",
+   "Laparotomía descompresiva inmediata",
+   "Drenaje percutáneo del líquido intraabdominal",
+   "Terapia continua de reemplazo renal",
+   "Cambiar el fluido de resucitación a albúmina"
+  ],
+  "clave_original": 2,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 45,
+  "motivo": "semana 6",
+  "tema": "trauma"
+ },
+ {
+  "k": "b5e284207b",
+  "sec": "Politraumatizados",
+  "stem": "Un estudiante universitario de 25 años llega al servicio de emergencias tras una pelea en un bar por su novia. Durante la pelea fue apuñalado en la parte superior del tórax. Está consciente, pero se queja de dificultad para tragar. Su temperatura es de 37.5°C, presión arterial de 135/90 mmHg, pulso de 110/min y respiración de 20/min. Al examen, hay una herida justo por encima de la escotadura esternal, levemente desviada del centro. Se escuchan crepitaciones al exhalar. Lateral a la herida, hay hinchazón importante con textura de \"papel tisú\". No hay otras heridas visibles. ¿Cuál es el siguiente mejor paso en el manejo?",
+  "opts": [
+   "Cricotiroidotomía",
+   "Broncoscopía con fibra óptica",
+   "Colocar dos líneas IV de gran calibre",
+   "Intubación orotraqueal",
+   "Radiografías del cuello"
+  ],
+  "clave_original": 3,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 51,
+  "motivo": "semana 6",
+  "tema": "trauma"
+ },
+ {
+  "k": "fc452c022b",
+  "sec": "Politraumatizados",
+  "stem": "Un hombre blanco de 45 años llega inconsciente a emergencias. Saturación de oxígeno del 95% con 2 L, temperatura de 37.3°C, presión arterial 110/65 mmHg, pulso 100/min y respiraciones 20/min. No responde a órdenes. La tomografía muestra múltiples hemorragias intraparenquimatosas pequeñas en la unión sustancia gris-blanca y otras áreas hipodensas. ¿Cuál es el mecanismo más probable de lesión?",
+  "opts": [
+   "Sangrado tras caída en paciente anticoagulado",
+   "Accidente cerebrovascular hemorrágico",
+   "Conductor con cinturón en colisión a alta velocidad",
+   "Fractura de hueso temporal por trauma contundente",
+   "Lesión vascular de arterias carótidas"
+  ],
+  "clave_original": 2,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 51,
+  "motivo": "semana 6",
+  "tema": "trauma"
+ },
+ {
+  "k": "103d551974",
+  "sec": "Politraumatizados",
+  "stem": "Una mujer de 26 años sufre una caída mientras escalaba y se fractura el fémur y la tibia derecha. Llega varias horas después con dolor intenso y parestesias en el pie. Su pierna está edematosa y fría. ¿Cuál es el siguiente paso más adecuado en el manejo?",
+  "opts": [
+   "Reparación urgente de fracturas",
+   "Fasciotomía",
+   "Morfina IV",
+   "Laboratorio completo",
+   "Radiografía de pierna"
+  ],
+  "clave_original": 1,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 51,
+  "motivo": "semana 6",
+  "tema": "trauma"
+ },
+ {
+  "k": "0164b63a8e",
+  "sec": "Politraumatizados",
+  "stem": "Un niño de 2 años fue atropellado por una camioneta manejada por su tía. Llega inconsciente. TA 60/35 mmHg, FC 144/min. Abdomen distendido con marca de llanta visible. Tras 2 L de solución salina, la TA solo sube a 65/40 mmHg. ¿Qué se debe hacer a continuación?",
+  "opts": [
+   "Tomografía de cráneo",
+   "Laparotomía de emergencia",
+   "Ecografía FAST",
+   "Lavado peritoneal",
+   "Masaje cardíaco"
+  ],
+  "clave_original": 1,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 51,
+  "motivo": "semana 6",
+  "tema": "trauma"
+ },
+ {
+  "k": "475aa8fcc8",
+  "sec": "Politraumatizados",
+  "stem": "Un hombre de 47 años es llevado a la sala de emergencias después de haber sido atropellado por un coche. Está intubado en la escena. Tiene hematomas visibles en el abdomen, fracturas de extremidades y una fractura pélvica. En urgencias, su presión arterial es de 85/60 mmHg a pesar de la administración de 2 litros de solución salina normal. ¿Cuál es la fuente más probable de su sangrado?",
+  "opts": [
+   "Bazo",
+   "Fémur",
+   "Riñón",
+   "Retroperitoneo",
+   "Pelvis"
+  ],
+  "clave_original": 4,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 51,
+  "motivo": "semana 6",
+  "tema": "trauma"
+ },
+ {
+  "k": "4c71ca0f21",
+  "sec": "Politraumatizados",
+  "stem": "Un hombre de 42 años presenta dolor torácico luego de un accidente vehicular. Su radiografía muestra múltiples fracturas costales del lado derecho con un colapso parcial del pulmón en ese lado. Tiene dificultad respiratoria y dolor con la inspiración. ¿Cuál es la causa más probable de su dificultad respiratoria?",
+  "opts": [
+   "Hemotórax",
+   "Neumotórax a tensión",
+   "Contusión pulmonar",
+   "Fractura esternal",
+   "Taponamiento cardíaco"
+  ],
+  "clave_original": 2,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 51,
+  "motivo": "semana 6",
+  "tema": "trauma"
+ },
+ {
+  "k": "167ce418a6",
+  "sec": "Politraumatizados",
+  "stem": "Un adolescente de 16 años recibe una cuchillada en el lado izquierdo del pecho, justo lateral al esternón, entre el cuarto y quinto espacio intercostal. Tiene TA de 75/45 mmHg, pulso de 135/min y distensión yugular. No hay ruido respiratorio en el lado izquierdo. ¿Cuál es el diagnóstico más probable?",
+  "opts": [
+   "Neumotórax a tensión",
+   "Hemotórax",
+   "Contusión cardíaca",
+   "Taponamiento cardíaco",
+   "Fractura costal con neumonía"
+  ],
+  "clave_original": 3,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 51,
+  "motivo": "semana 6",
+  "tema": "trauma"
+ },
+ {
+  "k": "e22a73097d",
+  "sec": "Politraumatizados",
+  "stem": "Un hombre de 28 años sufre un accidente de motocicleta y es trasladado en helicóptero al hospital. Está consciente pero confundido. En la sala de emergencias presenta hipopresión persistente a pesar de haber recibido 2 L de solución salina. Tiene una fractura diafisaria femoral izquierda evidente. ¿Cuál es el sitio más probable de sangrado?",
+  "opts": [
+   "Cavidad abdominal",
+   "Pelvis",
+   "Fémur",
+   "Tórax",
+   "Retroperitoneo"
+  ],
+  "clave_original": 2,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 51,
+  "motivo": "semana 6",
+  "tema": "trauma"
+ },
+ {
+  "k": "203c2a884b",
+  "sec": "Politraumatizados",
+  "stem": "Un hombre de 44 años presenta dificultad respiratoria luego de un accidente de tráfico. Su radiografía de tórax muestra desviación traqueal, colapso pulmonar izquierdo y aumento del espacio pleural izquierdo. ¿Cuál es el diagnóstico más probable?",
+  "opts": [
+   "Neumotórax simple",
+   "Neumotórax a tensión",
+   "Hemotórax",
+   "Atelectasia",
+   "Contusión pulmonar"
+  ],
+  "clave_original": 1,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 52,
+  "motivo": "semana 6",
+  "tema": "trauma"
+ },
+ {
+  "k": "09a54f5862",
+  "sec": "Politraumatizados",
+  "stem": "Un hombre de 29 años sufre una herida por arma blanca en la región torácica izquierda, línea medio clavicular, 5.º espacio intercostal. Está consciente pero pálido, TA 85/55 mmHg, pulso 132/min. ¿Cuál de los siguientes estudios confirmará el diagnóstico más rápidamente?",
+  "opts": [
+   "Radiografía de tórax",
+   "Tomografía computarizada",
+   "Ultrasonido (FAST)",
+   "ECG",
+   "Gases arteriales"
+  ],
+  "clave_original": 2,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 52,
+  "motivo": "semana 6",
+  "tema": "trauma"
+ },
+ {
+  "k": "06022764d2",
+  "sec": "Politraumatizados",
+  "stem": "Una mujer de 34 años es atropellada por un auto mientras cruza la calle. Tiene múltiples fracturas de costillas del lado derecho y dificultad respiratoria. El examen muestra inestabilidad en la pared torácica derecha. ¿Cuál es el manejo inicial más apropiado?",
+  "opts": [
+   "Toracostomía con tubo",
+   "Intubación endotraqueal y ventilación con presión positiva",
+   "Anestesia epidural",
+   "Analgesia con opiáceos y oxigenoterapia",
+   "Cirugía torácica"
+  ],
+  "clave_original": 1,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 52,
+  "motivo": "semana 6",
+  "tema": "trauma"
+ },
+ {
+  "k": "df766b117d",
+  "sec": "Politraumatizados",
+  "stem": "Un joven de 19 años cae de una motocicleta sin casco. En la evaluación neurológica presenta pupilas desiguales y no responde a órdenes verbales. Tiene signos vitales estables. ¿Cuál es el siguiente paso más apropiado?",
+  "opts": [
+   "Administración de manitol",
+   "Intubación orotraqueal",
+   "Tomografía de cráneo sin contraste",
+   "Monitoreo de presión intracraneal",
+   "Exploración quirúrgica"
+  ],
+  "clave_original": 2,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 52,
+  "motivo": "semana 6",
+  "tema": "trauma"
+ }
+]

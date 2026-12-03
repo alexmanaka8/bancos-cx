@@ -1,0 +1,272 @@
+[
+ {
+  "k": "bc0de22eeb",
+  "sec": "Politraumatizados",
+  "stem": "Tras un accidente automovilístico, una adolescente de 17 años con trauma abdominal cerrado presenta líquido libre en TAC sin lesiones hepáticas ni esplénicas. Está hemodinámicamente estable pero con dolor abdominal difuso. En cirugía se encuentra una lesión que compromete el 75% de la circunferencia luminal de la primera porción del duodeno. ¿Cuál es el manejo quirúrgico?",
+  "opts": [
+   "Exclusión pilórica",
+   "Diverticulización duodenal",
+   "Reparación primaria del duodeno",
+   "Resección tipo Whipple",
+   "Resección con duodenoduodenostomía"
+  ],
+  "clave_original": 4,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 66,
+  "motivo": "semana 6",
+  "tema": "trauma"
+ },
+ {
+  "k": "838af3ea66",
+  "sec": "Politraumatizados",
+  "stem": "Un niño de 10 años se presenta con vómitos recurrentes 2 días después de un accidente en motocicleta. TAC abdominal con contraste oral e IV es negativa para líquido libre. Sin embargo, se observa engrosamiento de la pared en la segunda porción del duodeno y leve estriación retroperitoneal. No hay aire extraluminal ni extravasación de contraste. ¿Cuál afirmación es verdadera sobre esta condición?",
+  "opts": [
+   "El paciente debe someterse a laparotomía exploradora",
+   "Este tipo de lesión es más común en adultos que en niños",
+   "El procedimiento quirúrgico de elección es un bypass intestinal",
+   "Puede desarrollarse sin trauma en pacientes con hemofilia",
+   "Rara vez se necesita nutrición parenteral total"
+  ],
+  "clave_original": 3,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 66,
+  "motivo": "semana 6",
+  "tema": "trauma"
+ },
+ {
+  "k": "76b8099b57",
+  "sec": "Politraumatizados",
+  "stem": "Una mujer de 36 años sufre una GSW en el cuadrante superior derecho y presenta dolor abdominal severo. En cirugía se halla una lesión por explosión con casi sección completa del duodeno en su segunda porción y laceración profunda en la cabeza del páncreas. Al explorar la herida pancreática, se observa sección del conducto pancreático principal y del colédoco intrapancreático. ¿Cuál es el manejo?",
+  "opts": [
+   "Reparación primaria del duodeno y derivación en Y de Roux pancreatoyeyunal y coledocoyeyunal",
+   "Pancreatoduodenectomía (procedimiento de Whipple)",
+   "Derivación duodenoyeyunal en Y de Roux y reparación primaria del colédoco y conducto pancreático",
+   "Reparación primaria del duodeno y drenaje",
+   "Exclusión pilórica"
+  ],
+  "clave_original": 1,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 66,
+  "motivo": "semana 6",
+  "tema": "trauma"
+ },
+ {
+  "k": "fc44ca577d",
+  "sec": "Politraumatizados",
+  "stem": "Un hombre de 29 años presenta una GSW en el cuadrante superior derecho. El abdomen es doloroso. En cirugía, se encuentra 500 mL de hemoperitoneo y una herida transfixiante en el lóbulo derecho hepático, sin sangrado activo. ¿Cuál es el manejo posterior más adecuado?",
+  "opts": [
+   "Cierre de la lesión con sutura hepática",
+   "Empaquetamiento de la lesión con epiplón",
+   "Aplicación de sellante de fibrina",
+   "No se requiere manejo adicional",
+   "Drenaje con sonda Penrose"
+  ],
+  "clave_original": 3,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 66,
+  "motivo": "semana 6",
+  "tema": "trauma"
+ },
+ {
+  "k": "c3442c9a5e",
+  "sec": "Politraumatizados",
+  "stem": "Un hombre obeso mórbido de 20 años sufre una GSW abdominal. Su PA es de 110/70 mm Hg y FC de 100 lpm. En cirugía se encuentra una lesión por explosión en el colon sigmoide que compromete el 75% de su circunferencia, con contaminación fecal moderada. ¿Cuál es la mejor opción?",
+  "opts": [
+   "Colectomía sigmoidea con anastomosis primaria y ileostomía de derivación",
+   "Reparación primaria del colon sigmoide",
+   "Colectomía sigmoidea con anastomosis primaria",
+   "Reparación primaria del colon sigmoide con exteriorización",
+   "Colectomía sigmoidea con colostomía proximal y cierre del muñón rectal"
+  ],
+  "clave_original": 2,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 66,
+  "motivo": "semana 6",
+  "tema": "trauma"
+ },
+ {
+  "k": "f7e4bc3a70",
+  "sec": "Politraumatizados",
+  "stem": "Un hombre de 25 años presenta una GSW en los glúteos. El examen abdominal es normal y está hemodinámicamente estable. La proctoscopía revela sangre y heces en el recto distal, pero no se identifica la lesión. La tomografía con contraste rectal es normal. ¿Cuál es la mejor opción de manejo?",
+  "opts": [
+   "Antibióticos IV y observación estrecha",
+   "Colostomía de derivación proximal",
+   "Laparotomía exploradora con cierre primario de la lesión rectal, colostomía derivativa, irrigación rectal distal y drenaje presacro",
+   "Drenaje presacro y antibióticos IV",
+   "Resección abdominoperineal"
+  ],
+  "clave_original": 1,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 66,
+  "motivo": "semana 6",
+  "tema": "trauma"
+ },
+ {
+  "k": "077e360634",
+  "sec": "Abdomen general",
+  "stem": "Una mujer de 50 años presenta dolor abdominal en el cuadrante superior derecho que irradia al hombro derecho. Tiene náuseas, fiebre y vómitos. El examen revela signo de Murphy positivo. ¿Cuál es el diagnóstico más probable?",
+  "opts": [
+   "Apendicitis",
+   "Pancreatitis",
+   "Colecistitis aguda",
+   "Colangitis",
+   "Hepatitis"
+  ],
+  "clave_original": 2,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 67,
+  "motivo": "semana 6",
+  "tema": "vesicula"
+ },
+ {
+  "k": "75eb876f05",
+  "sec": "Abdomen general",
+  "stem": "Una mujer de 44 años presenta dolor abdominal en el cuadrante superior derecho, fiebre y escalofríos. Su piel está ictérica. En urgencias, TA 90/60 mmHg, FC 120/min. ¿Cuál es el diagnóstico más probable?",
+  "opts": [
+   "Hepatitis aguda",
+   "Colecistitis aguda",
+   "Pancreatitis aguda",
+   "Colangitis ascendente",
+   "Apendicitis retrocecal"
+  ],
+  "clave_original": 3,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 67,
+  "motivo": "semana 6",
+  "tema": "via-biliar"
+ },
+ {
+  "k": "1f3b6cf516",
+  "sec": "Abdomen general",
+  "stem": "Una mujer de 63 años acude con dolor súbito en epigastrio, náuseas, vómitos y fiebre. El laboratorio revela lipasa sérica muy elevada. ¿Cuál es la causa más común de este cuadro?",
+  "opts": [
+   "Alcoholismo",
+   "Trauma abdominal",
+   "Cálculos biliares",
+   "Hipertrigliceridemia",
+   "Cirugía reciente"
+  ],
+  "clave_original": 2,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 67,
+  "motivo": "semana 6",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "7f999a3410",
+  "sec": "Abdomen general",
+  "stem": "Una mujer de 52 años con antecedentes de litias biliar se presenta con ictericia, fiebre y dolor en hipocondrio derecho. La ecografía muestra cálculos y dilatación de la vía biliar. ¿Cuál es el siguiente paso más apropiado?",
+  "opts": [
+   "Colecistectomía laparoscópica urgente",
+   "Antibióticos solamente",
+   "CPRE (colangiopancreatografía retrógrada endoscópica)",
+   "Drenaje percutáneo de la vesícula",
+   "TAC abdominal"
+  ],
+  "clave_original": 2,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 68,
+  "motivo": "semana 6",
+  "tema": "via-biliar"
+ },
+ {
+  "k": "58c4b1d224",
+  "sec": "Abdomen general",
+  "stem": "Un hombre de 30 años acude por dolor epigástrico agudo tras una comida copiosa. Tien antecedentes de cálculos biliares. El examen revela dolor en epigastrio que irradia hacia la espalda. ¿Cuál es el estudio diagnóstico inicial más útil?",
+  "opts": [
+   "TAC abdominal",
+   "Ecografía abdominal",
+   "CPRE",
+   "Amilasa urinaria",
+   "Endoscopía digestiva alta"
+  ],
+  "clave_original": 1,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 68,
+  "motivo": "semana 6",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "a882326974",
+  "sec": "Abdomen general",
+  "stem": "Un hombre de 50 años acude por dolor abdominal en epigastrio, pérdida de peso y evacuaciones aceitosas y malolientes. Tiene antecedentes de pancreatitis aguda recurrente. ¿Cuál es la causa más probable de sus síntomas actuales?",
+  "opts": [
+   "Insuficiencia pancreática exocrina",
+   "Cáncer de páncreas",
+   "Estenosis pilórica",
+   "Colelitiasis",
+   "Obstrucción del conducto colédoco"
+  ],
+  "clave_original": 0,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 68,
+  "motivo": "semana 6",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "eb2c9a4c94",
+  "sec": "Vías biliares",
+  "stem": "¿Cuál de las siguientes afirmaciones es c sobre la colangiografía durante la colecistectomía laparoscópica?",
+  "opts": [
+   "Ayuda a prevenir incisión inadvertida del conducto biliar común.",
+   "Identifica todos los cálculos clínicamente significativos en el colédoco.",
+   "Se justifica su uso rutinario para identific anomalías anatómicas.",
+   "Asegura la remoción completa de vesícu conducto cístico.",
+   "El uso rutinario es innecesario."
+  ],
+  "clave_original": 4,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 84,
+  "motivo": "semana 6",
+  "tema": "via-biliar"
+ },
+ {
+  "k": "91fa6b52c9",
+  "sec": "Vías biliares",
+  "stem": "¿Cuál es la complicación más frecuente después de una CPRE?",
+  "opts": [
+   "Pseudoquiste",
+   "Duodenitis",
+   "Pancreatitis",
+   "Perforación",
+   "Hemorragia"
+  ],
+  "clave_original": 2,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 84,
+  "motivo": "semana 6",
+  "tema": "vesicula"
+ },
+ {
+  "k": "9f66f138bf",
+  "sec": "Vías biliares",
+  "stem": "Paciente con obstrucción intestinal por c biliar. ¿Fístula más frecuente?",
+  "opts": [
+   "Colecistocolónica",
+   "Colecistoduodenal",
+   "Colecistogástrica",
+   "Colecistoileal",
+   "Colecistoyeyunal"
+  ],
+  "clave_original": 1,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 84,
+  "motivo": "semana 6",
+  "tema": "vesicula"
+ }
+]

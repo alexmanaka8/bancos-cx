@@ -26,7 +26,12 @@
   "574b7034c1": "El banco cambió la opción correcta del libro ('crema barrera sin perfume') por 'mejorar la higiene perianal'.",
   "1a3f1bc3df": "El banco cambió la opción B del libro (clindamicina tópica) por otra sobre glándulas ecrinas.",
   "bb0236614a": "El banco cambió la opción correcta del libro ('crema barrera sin perfume') por 'mejorar la higiene perianal'.",
-  "b274367c59": "La opción C cambió 'complejo esfinteriano' por 'mucosa anal' respecto del libro."
+  "b274367c59": "La opción C cambió 'complejo esfinteriano' por 'mucosa anal' respecto del libro.",
+  "2a318470b3": "El enunciado dice 'normocárdico', pero el shock neurogénico típico cursa con bradicardia relativa (ABSITE p. 246).",
+  "8efab21439": "Las opciones C y D son casi iguales (cistostomía suprapúbica: «colocación» y «obtención»).",
+  "c667b773e5": "La opción A está cortada, y en el original venían resaltadas dos opciones (D y E). La clave D sale del ABSITE (p. 264).",
+  "2bdf382f5e": "La pregunta depende de una radiografía (Fig. A.1) que no está en el banco.",
+  "0882f31dfc": "El enunciado dice 'colédoco de 0.4 mm' (también en el original); seguramente quiso decir 4 mm."
  },
  "pretest-2024": {
   "f861052452": "La opción C está mal escrita en el original (repite 'calcio').",
@@ -41,6 +46,9 @@
  },
  "banco-traducido": {
   "2ae67ebb6e": "El banco cambió la opción C del libro ('resección de segmentos hepáticos') por 'resección de IVb y V'.",
-  "e0f2d6919e": "En el original la pregunta decía 'el paciente de la pregunta 5'; aquí se copió ese caso para que se entienda."
+  "e0f2d6919e": "En el original la pregunta decía 'el paciente de la pregunta 5'; aquí se copió ese caso para que se entienda.",
+  "cd2cad1889": "El enunciado está cortado ('conllev de'). En el libro dice: ¿cuál tiene el MAYOR riesgo de sepsis después de la esplenectomía?",
+  "78a028ea8f": "El enunciado está cortado ('causa más mundo'). En el libro dice: causa más frecuente de rotura espontánea del bazo en el mundo.",
+  "8de9e991c6": "El enunciado está cortado ('electiv'). En el libro dice: indicación más frecuente de esplenectomía electiva."
  }
 }

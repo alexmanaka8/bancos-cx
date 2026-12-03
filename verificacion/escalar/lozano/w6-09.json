@@ -1,0 +1,272 @@
+[
+ {
+  "k": "6f39cd0d97",
+  "sec": "Vías biliares",
+  "stem": "Con respecto al manejo de la cola esclerosante primaria, ¿cuál afirmaci correcta?",
+  "opts": [
+   "Común en mujeres jóvenes",
+   "Se asocia a enfermedad de Crohn",
+   "N.A",
+   "Se asocia a colitis ulcerosa",
+   "Mejora con antibióticos y corticoides"
+  ],
+  "clave_original": 3,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 84,
+  "motivo": "semana 6",
+  "tema": "via-biliar"
+ },
+ {
+  "k": "9cf66385cd",
+  "sec": "Vías biliares",
+  "stem": "Varón con colitis ulcerosa, pan controlada. Dolor en hipocondrio de ierta ar la y mitos n álculo ngitis ón es colitis recho, AST/ALT elevadas, bilirrubina 2.3. negativos. ¿Diagnóstico más probable?",
+  "opts": [
+   "Cirrosis biliar primaria",
+   "Hepatitis autoinmune",
+   "Coledocolitiasis",
+   "Hígado metastásico",
+   "Colangitis esclerosante primaria"
+  ],
+  "clave_original": 4,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 84,
+  "motivo": "semana 6",
+  "tema": "via-biliar"
+ },
+ {
+  "k": "1156922c9e",
+  "sec": "Vías biliares",
+  "stem": "Según la clasificación de Strasberg, la oc de un conducto hepático ab corresponde a una lesión tipo:",
+  "opts": [
+   "C",
+   "D",
+   "B",
+   "E1",
+   "A"
+  ],
+  "clave_original": 2,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 84,
+  "motivo": "semana 6",
+  "tema": "via-biliar"
+ },
+ {
+  "k": "8eae569424",
+  "sec": "Vías biliares",
+  "stem": "La hemobilia se acompaña con frecuencia de:",
+  "opts": [
+   "Fístula arteriovenosa porta",
+   "Fístula arteriohepática",
+   "Pseudoaneurisma arterial",
+   "Pseudoaneurisma venoso portal",
+   "Hemangioma cavernoso"
+  ],
+  "clave_original": 2,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 84,
+  "motivo": "semana 6",
+  "tema": "via-biliar"
+ },
+ {
+  "k": "e20c266e35",
+  "sec": "Vías biliares",
+  "stem": "La razón más importante para realizar una colangiografía intraoperatoria (CIO) de rutina durante la colecistectomía laparoscópica es:",
+  "opts": [
+   "Prevenir la incisión del conducto colédoco",
+   "Identificar cálculos en el colédoco no",
+   "Identificar anomalías anatómicas de los",
+   "Asegurar la remoción completa de la vesícula y el conducto cístico",
+   "Prevenir la sección del colédoco"
+  ],
+  "clave_original": 4,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 84,
+  "motivo": "semana 6",
+  "tema": "via-biliar"
+ },
+ {
+  "k": "7480a510cc",
+  "sec": "Vías biliares",
+  "stem": "La mejor opción para reparar quirúrgicamente una sección iatrogénica del colédoco es:",
+  "opts": [
+   "Anastomosis término-terminal del colédoco",
+   "Coledocoduodenostomía",
+   "Coledocho-yeyunostomía",
+   "Hepatoduodenostomía",
+   "Hepato-yeyunostomía"
+  ],
+  "clave_original": 4,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 84,
+  "motivo": "semana 6",
+  "tema": "via-biliar"
+ },
+ {
+  "k": "c9bdd70feb",
+  "sec": "Vías biliares",
+  "stem": "Todas las siguientes afirmaciones sobre la función vesicular son verdaderas, EXCEPTO:",
+  "opts": [
+   "Absorbe activamente sodio y cloruro",
+   "Absorbe agua pasivamente",
+   "Secreta iones hidrógeno",
+   "Secreta moco",
+   "Su contracción es inhibida por estimulación vagal"
+  ],
+  "clave_original": 4,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 84,
+  "motivo": "semana 6",
+  "tema": "vesicula"
+ },
+ {
+  "k": "5aefa9cd88",
+  "sec": "Vías biliares",
+  "stem": "¿Con cuál de las siguientes enfermedades se asocia más comúnmente la colangitis esclerosante?",
+  "opts": [
+   "Enfermedad de Crohn",
+   "Colitis ulcerosa",
+   "Tiroiditis de Riedel",
+   "Sarcoidosis",
+   "Fibrosis retroperitoneal"
+  ],
+  "clave_original": 1,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 85,
+  "motivo": "semana 6",
+  "tema": "via-biliar"
+ },
+ {
+  "k": "52ada36fd6",
+  "sec": "Vías biliares",
+  "stem": "Un paciente de 60 años presenta náuseas, fiebre y dolor en hipocondrio derecho. La ecografía revela litiasis y aire en la pared vesicular. Todo lo siguiente es verdadero sobre esta condición, EXCEPTO:",
+  "opts": [
+   "Se asocia con diabetes",
+   "Se indica colecistectomía de emergencia",
+   "Tiene alto riesgo de perforación vesicular",
+   "Es más frecuente en mujeres",
+   "Clostridium welchii es una causa común"
+  ],
+  "clave_original": 3,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 85,
+  "motivo": "semana 6",
+  "tema": "vesicula"
+ },
+ {
+  "k": "cbb4ce64a4",
+  "sec": "Vías biliares",
+  "stem": "Todo lo siguiente es verdadero sobre la bilis y los cálculos biliares, EXCEPTO:",
+  "opts": [
+   "Los ácidos biliares primarios son el cólico y el quenodesoxicólico",
+   "El principal fosfolípido en la bilis es la lecitina",
+   "La colecistectomía aumenta la secreción de sales biliares",
+   "Se producen 0.5 gramos de sales biliares al día para reemplazar las pérdidas fecales",
+   "La bilis está compuesta por partes iguales de sales biliares, fosfolípidos y colesterol"
+  ],
+  "clave_original": 4,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 85,
+  "motivo": "semana 6",
+  "tema": "vesicula"
+ },
+ {
+  "k": "0dc865d8e2",
+  "sec": "Vías biliares",
+  "stem": "Una mujer de 75 años llega a urgencias con 2 días de náuseas, vómito fecaloideo y obstipación. Su presión arterial es de 80/60 mmHg y su frecuencia cardíaca es de 120 lpm. Las radiografías simples muestran asas de intestino delgado distendidas con niveles hidroaéreos y aire en las vías biliares. Tras la reanimación, ¿cuál es la mejor opción de manejo?",
+  "opts": [
+   "Enterotomía con extracción del cálculo,",
+   "Enterotomía con extracción del cálculo",
+   "Colecistectomía con exploración del colédoco",
+   "Descompresión prolongada con sonda",
+   "Lisis de adherencias más resección intestinal"
+  ],
+  "clave_original": 1,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 85,
+  "motivo": "semana 6",
+  "tema": "vesicula"
+ },
+ {
+  "k": "9455a70fe6",
+  "sec": "Vías biliares",
+  "stem": "Todas las siguientes afirmaciones sobre colecistitis alitiásica son verdaderas, EXCEPTO:",
+  "opts": [
+   "La tasa de perforación es mayor que en la colecistitis litiásica",
+   "Se asocia con quemaduras graves",
+   "La ecografía puede ser normal",
+   "En pacientes críticamente enfermos, el",
+   "Puede ser causada por trombosis de la arteria cística"
+  ],
+  "clave_original": 3,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 85,
+  "motivo": "semana 6",
+  "tema": "vesicula"
+ },
+ {
+  "k": "c87c435b34",
+  "sec": "Vías biliares",
+  "stem": "Todas las siguientes afirmaciones sobre los cálculos pigmentarios marrones son verdaderas, EXCEPTO:",
+  "opts": [
+   "Se observan típicamente en pacientes",
+   "Se forman principalmente en el colédoco",
+   "Su formación es facilitada por enzimas",
+   "Se forman en respuesta a hemólisis",
+   "Tienden a ser frágiles"
+  ],
+  "clave_original": 3,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 85,
+  "motivo": "semana 6",
+  "tema": "vesicula"
+ },
+ {
+  "k": "a17ad20858",
+  "sec": "Vías biliares",
+  "stem": "La causa más común de estenosis benigna del colédoco es:",
+  "opts": [
+   "Isquemia por lesión operatoria",
+   "Pancreatitis crónica",
+   "Cálculos en el colédoco",
+   "Colangitis aguda",
+   "Colangitis esclerosante"
+  ],
+  "clave_original": 0,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 85,
+  "motivo": "semana 6",
+  "tema": "via-biliar"
+ },
+ {
+  "k": "107b2958f0",
+  "sec": "Vías biliares",
+  "stem": "El tratamiento del quiste coledociano tipo I consiste en:",
+  "opts": [
+   "Resección del quiste y colecistectomía con hepato-yeyunostomía en Y de Roux",
+   "Resección del quiste, colecistectomía,",
+   "Observación",
+   "Esfinterotomía",
+   "Cisto-yeyunostomía en Y de Roux"
+  ],
+  "clave_original": 0,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 85,
+  "motivo": "semana 6",
+  "tema": "via-biliar"
+ }
+]

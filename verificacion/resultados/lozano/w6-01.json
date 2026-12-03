@@ -1,0 +1,336 @@
+[
+ {
+  "k": "11594fae70",
+  "estado": "dudosa",
+  "stem": "Un hombre de 51 años es llevado a emergencias tras accidente vehicular a alta velocidad. PA: 120/70 mmHg, FC: 100. Hb/Hto: 12 g/dL y 36 %. TAC: bazo roto. Se realiza esplenectomía urgente. Durante cirugía: hemodinámicamente estable, sin otras lesiones ni transfusión. Cuatro horas después: PA cae a 80/50 mmHg, FC: 120, diuresis baja (10 cc/h), despierto, pálido, sediento. Auscultación pulmonar: normal. A pesar de 2 litros de líquidos IV, la PA no mejora. Hb/Hto: 10 g/dL y 30 %. ¿Cuál es el siguiente paso?",
+  "opts": [
+   "Tomografía",
+   "Lavado peritoneal diagnóstico",
+   "ECG de 12 derivaciones",
+   "Radiografía de tórax",
+   "Regresar a quirófano"
+  ],
+  "ans": null,
+  "why": "Pasada a dudosa por el supervisor: el caso no está tal cual en los libros; la clave se dedujo de principios generales (INDIRECTA). (El revisor había propuesto la opción E.) El paciente tiene hipotensión y taquicardia 4 h después de una esplenectomía, no responde a 2 L de líquidos y su Hb bajó de 12 a 10 g/dL: es choque hemorrágico sin respuesta, es decir, sangrado activo (por ejemplo, del lecho esplénico). El de Virgilio dice que los pacientes sin respuesta o con respuesta transitoria a los líquidos deben considerarse con pérdida de sangre en curso y llevarse al quirófano. Tomografía, lavado peritoneal, ECG o radiografía de tórax solo retrasan el control del sangrado en un paciente inestable.",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 265 del PDF (respuesta 27: no respondedores y respondedores transitorios = sangrado en curso, van a quirófano)",
+   "Sabiston 21.ª ed., p. 75 y 418 del PDF (en el choque por hemorragia lo primordial es identificar la fuente y tratarla)"
+  ],
+  "tema": "shock",
+  "nota": "INDIRECTA: la pregunta no está en los libros; la respuesta se deduce de la regla general para pacientes inestables que no responden a líquidos (el libro habla de trauma, aquí es hemorragia posoperatoria). Clave original: E (resaltada), coincide."
+ },
+ {
+  "k": "3a18a3103e",
+  "estado": "dudosa",
+  "stem": "Una mujer de 30 años sufre un accidente de tránsito a alta velocidad con fractura de fémur. La prevención del embolismo graso se logra mejor con:",
+  "opts": [
+   "Heparina",
+   "Dextran",
+   "Esteroides",
+   "Fijación temprana de fracturas de huesos largos",
+   "Intubación profiláctica"
+  ],
+  "ans": null,
+  "why": "Sabiston dice que la fijación temprana (menos de 24 h) de las fracturas reduce la incidencia del síndrome de embolia grasa (SEG) y que la estabilización de los extremos móviles reduce la embolización de grasa. Pero el mismo libro cita un metaanálisis (Bederman) en que los corticoesteroides en fracturas múltiples de huesos largos redujeron la tasa de SEG en un 78 %. Con ello, tanto la opción D (fijación temprana) como la C (esteroides) tienen respaldo en la misma fuente y la pregunta pide la que 'mejor' previene, sin criterio para decidir. Heparina, dextrán e intubación profiláctica no aparecen como prevención.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 502-503 del PDF (síndrome de embolia grasa: fijación temprana y esteroides)"
+  ],
+  "tema": "trauma",
+  "nota": "Clave original: D, fijación temprana (resaltada); es la respuesta clásica del examen ABSITE y la que Sabiston describe primero, pero como el libro también respalda los esteroides se deja dudosa. Si en el aula virtual la clave fue D, es la que el examen esperaba."
+ },
+ {
+  "k": "f3a57e5d89",
+  "estado": "confirmada",
+  "stem": "Un hombre de 70 años con enfermedad pulmonar obstructiva crónica (EPOC) se presenta al servicio de urgencias tras una herida por arma blanca en la región toracoabdominal anterior izquierda. Sus signos vitales son estables. Desarrolla disnea progresiva y se inicia ventilación no invasiva con BiPAP por presunta exacerbación de EPOC. Posteriormente, su presión arterial cae bruscamente a 70/40 mmHg. ¿Cuál de las siguientes afirmaciones es verdadera?",
+  "opts": [
+   "Esta complicación podría haberse evitado con una mayor presión espiratoria en el BiPAP.",
+   "El compromiso cardiopulmonar probablemente se debe a un shock obstructivo.",
+   "Es obligatoria la intubación endotraqueal",
+   "El BiPAP está contraindicado en la EPOC.",
+   "Debió colocarse una sonda nasogástrica antes de iniciar el BiPAP."
+  ],
+  "ans": 1,
+  "why": "Una herida toracoabdominal izquierda penetrante puede producir un neumotórax. La ventilación no invasiva con presión positiva (BiPAP) aumenta la presión intratorácica y puede convertirlo en neumotórax a tensión, que reduce el retorno venoso y causa choque obstructivo, como en este paciente. La intubación también aumenta la presión intratorácica, por lo que no es obligatoria (C). Mayor presión espiratoria no lo evita (A). El BiPAP es de primera línea en la EPOC (D). La sonda nasogástrica no se relaciona (E).",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 237 del PDF (pregunta 15) y p. 242 del PDF (respuesta 15: B)"
+  ],
+  "tema": "trauma",
+  "nota": "Clave original: B (resaltada), coincide con el libro."
+ },
+ {
+  "k": "4b071865ac",
+  "estado": "confirmada",
+  "stem": "Un hombre de 21 años conductor en un choque frontal tiene pulso de 140 lpm, FR de 36, PA sistólica de 70 mmHg. La tráquea está desviada a la izquierda, hay enfisema subcutáneo y no se auscultan ruidos respiratorios en el hemitórax derecho. ¿Cuál es el siguiente paso en el manejo?",
+  "opts": [
+   "Toracotomía resucitativa",
+   "Ecografía o radiografía para confirmar",
+   "Intubación y ventilación",
+   "Toracostomía con tubo",
+   "Toracostomía con aguja"
+  ],
+  "ans": 4,
+  "why": "Hipotensión, taquicardia, desviación traqueal, enfisema subcutáneo y ausencia de ruidos respiratorios en un hemitórax son un neumotórax a tensión: diagnóstico clínico que no requiere confirmación por imagen (B). El tratamiento inicial es la toracostomía con aguja, seguida de la sonda torácica. No se debe intubar con presión positiva antes de descomprimir porque empeora la fisiología de tensión (C). La toracotomía de reanimación no está indicada (A).",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 239 del PDF (pregunta 22) y p. 245 del PDF (respuesta 22: E)",
+   "Sabiston 21.ª ed., p. 417 del PDF (neumotórax a tensión: diagnóstico clínico, descompresión con aguja o toracostomía)"
+  ],
+  "tema": "trauma",
+  "nota": "Clave original: E (resaltada), coincide. En el libro la opción D es 'tube thoracostomy' y la E 'needle thoracostomy'; la clave del libro es la E."
+ },
+ {
+  "k": "475ae71aeb",
+  "estado": "confirmada",
+  "stem": "Un hombre de 45 años con insuficiencia cardíaca congestiva está siendo tratado en la UCI por sepsis secundaria a neumonía. En las últimas 24 horas ha recibido 11 L de cristaloides y se le han iniciado vasopresores por hipotensión. Su diuresis ha caído a 20 mL/hora. Los volúmenes corrientes suministrados por el ventilador mecánico también han disminuido significativamente. El examen físico revela un abdomen tenso, onda ascítica positiva y anasarca. La presión vesical actual es de 25 mm Hg. ¿Cuál es el manejo inicial más apropiado?",
+  "opts": [
+   "Bloqueo neuromuscular",
+   "Laparotomía descompresiva inmediata",
+   "Drenaje percutáneo del líquido intraabdominal",
+   "Terapia continua de reemplazo renal",
+   "Cambiar el fluido de resucitación a albúmina"
+  ],
+  "ans": 2,
+  "why": "Es un síndrome compartimental abdominal secundario (insuficiencia cardíaca con ascitis tensa tras 11 L de cristaloides, presión vesical de 25 mmHg, oliguria y menor volumen corriente). En el síndrome compartimental secundario, a diferencia del primario, pueden intentarse primero tratamientos no quirúrgicos; el drenaje percutáneo del líquido logró evitar la laparotomía en el 81 % de los pacientes en un estudio y las guías de la WSACS lo prefieren cuando es técnicamente posible. La laparotomía descompresiva (B) se reserva para causas intraabdominales primarias o si falla el drenaje; el bloqueo neuromuscular y la diuresis (A, D) no bastan con falla orgánica progresiva.",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 411 del PDF (pregunta) y p. 415 del PDF (respuesta 11: C)"
+  ],
+  "tema": "abdomen-agudo",
+  "nota": "Clave original: C (resaltada), coincide. En el libro la opción D es 'terapia continua de reemplazo renal' y la E albúmina."
+ },
+ {
+  "k": "b5e284207b",
+  "estado": "dudosa",
+  "stem": "Un estudiante universitario de 25 años llega al servicio de emergencias tras una pelea en un bar por su novia. Durante la pelea fue apuñalado en la parte superior del tórax. Está consciente, pero se queja de dificultad para tragar. Su temperatura es de 37.5°C, presión arterial de 135/90 mmHg, pulso de 110/min y respiración de 20/min. Al examen, hay una herida justo por encima de la escotadura esternal, levemente desviada del centro. Se escuchan crepitaciones al exhalar. Lateral a la herida, hay hinchazón importante con textura de \"papel tisú\". No hay otras heridas visibles. ¿Cuál es el siguiente mejor paso en el manejo?",
+  "opts": [
+   "Cricotiroidotomía",
+   "Broncoscopía con fibra óptica",
+   "Colocar dos líneas IV de gran calibre",
+   "Intubación orotraqueal",
+   "Radiografías del cuello"
+  ],
+  "ans": null,
+  "why": "Pasada a dudosa por el supervisor: el caso no está tal cual en los libros; la clave se dedujo de principios generales (INDIRECTA). (El revisor había propuesto la opción D.) Una herida penetrante cervicotorácica con crepitación al exhalar, enfisema subcutáneo y disfagia sugiere lesión de tráquea o esófago. Sabiston indica que en el trauma de cuello la prioridad máxima es asegurar la vía aérea (ATLS) porque el deterioro puede ser rápido, y que el enfisema subcutáneo es signo de lesión aerodigestiva. Por eso lo primero es asegurar la vía aérea con intubación orotraqueal, antes de líneas IV o estudios (radiografías, broncoscopia). La cricotiroidotomía se reserva si falla la intubación.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 426 del PDF (lesiones del cuello: prioridad máxima vía aérea segura; cricotiroidotomía/traqueotomía si se pierde)",
+   "de Virgilio ABSITE 3.ª ed., p. 267 del PDF (trauma penetrante de cuello: el primer paso es establecer la vía aérea)"
+  ],
+  "tema": "trauma",
+  "nota": "INDIRECTA: ningún libro trae este caso exacto; se deduce de la regla 'vía aérea primero'. Sabiston advierte que intentar intubar puede empeorar la lesión si no hay plan de respaldo (broncoscopia fibroóptica o vía aérea quirúrgica). Clave original: D (resaltada), coincide."
+ },
+ {
+  "k": "fc452c022b",
+  "estado": "dudosa",
+  "stem": "Un hombre blanco de 45 años llega inconsciente a emergencias. Saturación de oxígeno del 95% con 2 L, temperatura de 37.3°C, presión arterial 110/65 mmHg, pulso 100/min y respiraciones 20/min. No responde a órdenes. La tomografía muestra múltiples hemorragias intraparenquimatosas pequeñas en la unión sustancia gris-blanca y otras áreas hipodensas. ¿Cuál es el mecanismo más probable de lesión?",
+  "opts": [
+   "Sangrado tras caída en paciente anticoagulado",
+   "Accidente cerebrovascular hemorrágico",
+   "Conductor con cinturón en colisión a alta velocidad",
+   "Fractura de hueso temporal por trauma contundente",
+   "Lesión vascular de arterias carótidas"
+  ],
+  "ans": null,
+  "why": "Pasada a dudosa por el supervisor: el libro explica la lesión axonal difusa (fuerzas de rotación) pero no respalda la opción tal como está escrita (INDIRECTA). (El revisor había propuesto la opción C.) Las hemorragias puntiformes intraparenquimatosas en la unión sustancia gris-blanca con pérdida de la diferenciación entre ambas son el patrón de imagen de la lesión axonal difusa, que se produce por fuerzas rotacionales intensas (aceleración-desaceleración), típicas de una colisión a alta velocidad. El sangrado tras caída con anticoagulación daría hematoma subdural/intracerebral focal, el ictus hemorrágico un hematoma único, la fractura temporal un hematoma epidural y la lesión carotídea un infarto isquémico.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 421 del PDF (lesión axónica difusa: fuerzas rotacionales; la imagen muestra hemorragias puntiformes y pérdida de la diferenciación entre sustancia gris y blanca)"
+  ],
+  "tema": "trauma",
+  "nota": "INDIRECTA: Sabiston describe el mecanismo (fuerzas rotacionales) y los hallazgos, pero no menciona 'colisión con cinturón'; eso se deduce. Clave original: C (resaltada), coincide."
+ },
+ {
+  "k": "103d551974",
+  "estado": "dudosa",
+  "stem": "Una mujer de 26 años sufre una caída mientras escalaba y se fractura el fémur y la tibia derecha. Llega varias horas después con dolor intenso y parestesias en el pie. Su pierna está edematosa y fría. ¿Cuál es el siguiente paso más adecuado en el manejo?",
+  "opts": [
+   "Reparación urgente de fracturas",
+   "Fasciotomía",
+   "Morfina IV",
+   "Laboratorio completo",
+   "Radiografía de pierna"
+  ],
+  "ans": null,
+  "why": "Pasada a dudosa por el supervisor: la pierna fría también sugiere lesión vascular, así que hay dos opciones defendibles (INDIRECTA). (El revisor había propuesto la opción B.) Fractura de fémur y tibia con dolor intenso, parestesias, edema y pierna fría horas después es un síndrome compartimental agudo (o isquemia con riesgo de él), cuyo tratamiento es la fasciotomía. Sabiston dice que el diagnóstico es clínico (dolor desproporcionado, disestesias) y que el tratamiento es fasciotomía; el de Virgilio añade que se debe hacer fasciotomía si se sospecha isquemia de la extremidad por 6 horas o más. Reparar la fractura, dar morfina, pedir laboratorio o radiografía retrasan la descompresión.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 485-487 del PDF (síndrome compartimental agudo: diagnóstico clínico; tratamiento fasciotomía)",
+   "de Virgilio ABSITE 3.ª ed., p. 250 y p. 273 del PDF (fractura de huesos largos como factor de riesgo; fasciotomía si isquemia ≥ 6 h)"
+  ],
+  "tema": "trauma",
+  "nota": "INDIRECTA: el caso no está textual en los libros; se deduce de la descripción del síndrome compartimental. Que la pierna esté 'fría' sugiere también lesión vascular, pero igualmente se requiere descompresión. Clave original: B (resaltada), coincide."
+ },
+ {
+  "k": "0164b63a8e",
+  "estado": "dudosa",
+  "stem": "Un niño de 2 años fue atropellado por una camioneta manejada por su tía. Llega inconsciente. TA 60/35 mmHg, FC 144/min. Abdomen distendido con marca de llanta visible. Tras 2 L de solución salina, la TA solo sube a 65/40 mmHg. ¿Qué se debe hacer a continuación?",
+  "opts": [
+   "Tomografía de cráneo",
+   "Laparotomía de emergencia",
+   "Ecografía FAST",
+   "Lavado peritoneal",
+   "Masaje cardíaco"
+  ],
+  "ans": null,
+  "why": "Pasada a dudosa por el supervisor: el caso no está tal cual en los libros; la clave se dedujo de principios generales (INDIRECTA). (El revisor había propuesto la opción B.) Un niño con trauma cerrado de abdomen (marca de llanta), hipotensión grave y taquicardia que no mejora tras 2 L de solución salina es un no respondedor al choque hemorrágico. El de Virgilio dice que los no respondedores y respondedores transitorios deben considerarse con sangrado en curso y llevarse al quirófano para laparotomía exploradora. Tomografía, FAST o lavado peritoneal no se justifican en un paciente así de inestable; el masaje cardíaco no está indicado (tiene pulso).",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 265 del PDF (respuesta 27: no respondedores o transitorios, ir a quirófano para laparotomía)"
+  ],
+  "tema": "trauma",
+  "nota": "INDIRECTA: el libro trata un adulto con FAST positivo; aquí la conclusión (laparotomía en el paciente inestable que no responde) se extiende a este caso. Clave original: B (resaltada), coincide."
+ },
+ {
+  "k": "475aa8fcc8",
+  "estado": "dudosa",
+  "stem": "Un hombre de 47 años es llevado a la sala de emergencias después de haber sido atropellado por un coche. Está intubado en la escena. Tiene hematomas visibles en el abdomen, fracturas de extremidades y una fractura pélvica. En urgencias, su presión arterial es de 85/60 mmHg a pesar de la administración de 2 litros de solución salina normal. ¿Cuál es la fuente más probable de su sangrado?",
+  "opts": [
+   "Bazo",
+   "Fémur",
+   "Riñón",
+   "Retroperitoneo",
+   "Pelvis"
+  ],
+  "ans": null,
+  "why": "Sabiston enumera cinco sitios de exanguinación en el trauma: tórax, abdomen, retroperitoneo, pelvis y fracturas de huesos largos. En esta pregunta el paciente tiene hematomas abdominales (bazo, riñón o retroperitoneo posibles), fracturas de extremidades y una fractura pélvica, y las opciones 'retroperitoneo' y 'pelvis' se superponen: Sabiston dice que la hemorragia de la fractura pélvica es retroperitoneal (sangrado del plexo venoso pélvico y del hueso esponjoso). Ninguna fuente permite decidir cuál es 'la más probable' entre pelvis y retroperitoneo (ni descartar el bazo por los hematomas abdominales).",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 418 del PDF (cinco sitios de exanguinación)",
+   "Sabiston 21.ª ed., p. 490 del PDF (hemorragia retroperitoneal en fracturas pélvicas, mayor riesgo en compresión AP)"
+  ],
+  "tema": "trauma",
+  "nota": "Clave original: E, pelvis (resaltada). Es la respuesta que probablemente esperaba el examen (la fractura pélvica es la fuente mayor), pero 'retroperitoneo' también es defendible."
+ },
+ {
+  "k": "4c71ca0f21",
+  "estado": "dudosa",
+  "stem": "Un hombre de 42 años presenta dolor torácico luego de un accidente vehicular. Su radiografía muestra múltiples fracturas costales del lado derecho con un colapso parcial del pulmón en ese lado. Tiene dificultad respiratoria y dolor con la inspiración. ¿Cuál es la causa más probable de su dificultad respiratoria?",
+  "opts": [
+   "Hemotórax",
+   "Neumotórax a tensión",
+   "Contusión pulmonar",
+   "Fractura esternal",
+   "Taponamiento cardíaco"
+  ],
+  "ans": null,
+  "why": "El enunciado describe fracturas costales múltiples con 'colapso parcial del pulmón', es decir, un neumotórax o hemotórax, pero la opción 'neumotórax simple' no existe; las opciones son hemotórax, neumotórax a tensión (sin signos de tensión en el enunciado), contusión pulmonar, fractura esternal y taponamiento. El de Virgilio atribuye la insuficiencia respiratoria de las fracturas costales a la contusión pulmonar subyacente y el dolor, y Sabiston enumera el neumotórax a tensión, el hemotórax masivo y el tórax inestable con contusión como causas de problemas ventilatorios. Con el dato del colapso pulmonar, hemotórax y contusión son defendibles y ninguna fuente decide.",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 268 del PDF (respuesta 37: la falla respiratoria se debe a contusión pulmonar y dolor)",
+   "Sabiston 21.ª ed., p. 417 del PDF (causas de problema ventilatorio en el trauma de tórax)"
+  ],
+  "tema": "trauma",
+  "nota": "Clave original: C, contusión pulmonar (resaltada). El texto parece mal traducido ('colapso parcial' sugiere neumotórax/hemotórax)."
+ },
+ {
+  "k": "167ce418a6",
+  "estado": "dudosa",
+  "stem": "Un adolescente de 16 años recibe una cuchillada en el lado izquierdo del pecho, justo lateral al esternón, entre el cuarto y quinto espacio intercostal. Tiene TA de 75/45 mmHg, pulso de 135/min y distensión yugular. No hay ruido respiratorio en el lado izquierdo. ¿Cuál es el diagnóstico más probable?",
+  "opts": [
+   "Neumotórax a tensión",
+   "Hemotórax",
+   "Contusión cardíaca",
+   "Taponamiento cardíaco",
+   "Fractura costal con neumonía"
+  ],
+  "ans": null,
+  "why": "El enunciado reúne hipotensión, taquicardia, ingurgitación yugular y ausencia de ruidos respiratorios en el lado izquierdo tras una herida penetrante junto al esternón. Giménez describe exactamente el neumotórax a tensión como disnea, taquicardia, hipotensión, ingurgitación yugular y falta de entrada de aire del lado afectado (opción A). Pero la localización (4.º-5.º espacio intercostal paraesternal, 'caja cardíaca') es la de una lesión cardíaca, y Sabiston dice que el taponamiento (hipotensión, venas del cuello distendidas) apunta a lesión cardíaca; el taponamiento puro no abole los ruidos respiratorios de un hemitórax. Ninguna fuente decide entre A y D con estos datos.",
+  "fuentes": [
+   "Giménez, Cirugía 2.ª ed., p. 768 del PDF (neumotórax a tensión: hipotensión, ingurgitación yugular, falta de entrada de aire)",
+   "Sabiston 21.ª ed., p. 433 del PDF (taponamiento: hipotensión y venas del cuello distendidas; herida precordial = lesión cardíaca)"
+  ],
+  "tema": "trauma",
+  "nota": "Clave original: D, taponamiento cardíaco (resaltada). Probablemente el examen esperaba taponamiento por la localización, pero el dato 'sin ruidos respiratorios a la izquierda' favorece el neumotórax a tensión."
+ },
+ {
+  "k": "e22a73097d",
+  "estado": "dudosa",
+  "stem": "Un hombre de 28 años sufre un accidente de motocicleta y es trasladado en helicóptero al hospital. Está consciente pero confundido. En la sala de emergencias presenta hipopresión persistente a pesar de haber recibido 2 L de solución salina. Tiene una fractura diafisaria femoral izquierda evidente. ¿Cuál es el sitio más probable de sangrado?",
+  "opts": [
+   "Cavidad abdominal",
+   "Pelvis",
+   "Fémur",
+   "Tórax",
+   "Retroperitoneo"
+  ],
+  "ans": null,
+  "why": "Pasada a dudosa por el supervisor: el caso no está tal cual en los libros; la clave se dedujo de principios generales (INDIRECTA). (El revisor había propuesto la opción C.) Una fractura diafisaria de fémur causa una hemorragia importante: Sabiston dice que por la geometría del muslo pueden perderse varias unidades de sangre en los tejidos con poca evidencia externa, y la incluye entre los cinco sitios de exanguinación (tórax, abdomen, retroperitoneo, pelvis y huesos largos). El único hallazgo localizador del enunciado es la fractura femoral evidente, así que es la fuente más probable de la hipotensión que persiste tras 2 L. Las otras opciones no tienen ningún dato que las respalde.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 498-499 del PDF (fractura de diáfisis femoral: varias unidades de sangre en el muslo)",
+   "Sabiston 21.ª ed., p. 418 del PDF (cinco sitios de exanguinación)"
+  ],
+  "tema": "trauma",
+  "nota": "INDIRECTA: el enunciado no da FAST ni radiografías; se elige el fémur por ser la única lesión descrita. Clave original: C (resaltada), coincide."
+ },
+ {
+  "k": "203c2a884b",
+  "estado": "confirmada",
+  "stem": "Un hombre de 44 años presenta dificultad respiratoria luego de un accidente de tráfico. Su radiografía de tórax muestra desviación traqueal, colapso pulmonar izquierdo y aumento del espacio pleural izquierdo. ¿Cuál es el diagnóstico más probable?",
+  "opts": [
+   "Neumotórax simple",
+   "Neumotórax a tensión",
+   "Hemotórax",
+   "Atelectasia",
+   "Contusión pulmonar"
+  ],
+  "ans": 1,
+  "why": "Disnea tras trauma con desviación traqueal, colapso pulmonar y aumento del espacio pleural del mismo lado corresponde a un neumotórax a tensión. Sabiston y Giménez indican que la desviación de la tráquea con ruidos respiratorios ausentes o disminuidos de un lado y compromiso cardiopulmonar debe hacer sospechar neumotórax a tensión de inmediato. El neumotórax simple no desvía la tráquea; el hemotórax y la atelectasia no aumentan el espacio pleural con desviación contraria; la contusión no colapsa el pulmón.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 417 del PDF (desviación traqueal + ruidos ausentes = neumotórax a tensión)",
+   "Giménez, Cirugía 2.ª ed., p. 768 del PDF (neumotórax hipertensivo: desviación traqueal)"
+  ],
+  "tema": "trauma",
+  "nota": "Clave original: B (resaltada), coincide. Sabiston habla de desviación hacia el lado contrario; el enunciado dice 'desviación traqueal' sin lado."
+ },
+ {
+  "k": "09a54f5862",
+  "estado": "dudosa",
+  "stem": "Un hombre de 29 años sufre una herida por arma blanca en la región torácica izquierda, línea medio clavicular, 5.º espacio intercostal. Está consciente pero pálido, TA 85/55 mmHg, pulso 132/min. ¿Cuál de los siguientes estudios confirmará el diagnóstico más rápidamente?",
+  "opts": [
+   "Radiografía de tórax",
+   "Tomografía computarizada",
+   "Ultrasonido (FAST)",
+   "ECG",
+   "Gases arteriales"
+  ],
+  "ans": null,
+  "why": "Pasada a dudosa por el supervisor: el enunciado no da el diagnóstico y la clave se dedujo (INDIRECTA). (El revisor había propuesto la opción C.) Un herido por arma blanca en el 5.º espacio intercostal izquierdo, línea medioclavicular, con hipotensión y taquicardia, está en la zona de la 'caja cardíaca'. Sabiston indica que la ecografía es una herramienta valiosa para valorar rápidamente el pericardio y debe hacerse en todos los pacientes con inestabilidad hemodinámica tras un trauma penetrante; también valora líquido intraperitoneal. Es el estudio más rápido a pie de cama; la radiografía es útil para hemotórax pero no valora el pericardio, y la tomografía exige trasladar a un paciente inestable.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 433 del PDF (ecografía para valorar el pericardio en pacientes inestables con herida penetrante)",
+   "Sabiston 21.ª ed., p. 418 del PDF (FAST: modalidad rápida)"
+  ],
+  "tema": "trauma",
+  "nota": "INDIRECTA: el enunciado no nombra el diagnóstico (¿taponamiento, hemotórax?); la respuesta se apoya en que la FAST/ecografía es el estudio rápido en este escenario. Clave original: C (resaltada), coincide."
+ },
+ {
+  "k": "06022764d2",
+  "estado": "dudosa",
+  "stem": "Una mujer de 34 años es atropellada por un auto mientras cruza la calle. Tiene múltiples fracturas de costillas del lado derecho y dificultad respiratoria. El examen muestra inestabilidad en la pared torácica derecha. ¿Cuál es el manejo inicial más apropiado?",
+  "opts": [
+   "Toracostomía con tubo",
+   "Intubación endotraqueal y ventilación con presión positiva",
+   "Anestesia epidural",
+   "Analgesia con opiáceos y oxigenoterapia",
+   "Cirugía torácica"
+  ],
+  "ans": null,
+  "why": "El de Virgilio dice que la mayoría de los pacientes con tórax inestable se manejan sin intubación, que el control del dolor es lo más importante (analgesia controlada por el paciente, medicación oral y catéter epidural continuo) y que la parálisis paradójica por sí sola no suele comprometer la ventilación; la falla respiratoria ocurre por contusión pulmonar y dolor. Por eso la intubación con presión positiva como manejo inicial (B) no está respaldada. Pero las opciones C (anestesia epidural) y D (opiáceos más oxígeno) corresponden ambas al control del dolor que menciona el libro y el enunciado no da datos (SatO2, GCS, pCO2) para decidir entre ellas ni para saber si ya hay falla respiratoria que obligue a intubar.",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 268 del PDF (respuesta 37: la mayoría se maneja sin intubación; el control del dolor es lo principal; analgesia y epidural)"
+  ],
+  "tema": "trauma",
+  "nota": "Clave original: B, intubación y ventilación con presión positiva (resaltada). La fuente no la respalda como manejo inicial. Posible clave real: D o C (analgesia)."
+ },
+ {
+  "k": "df766b117d",
+  "estado": "dudosa",
+  "stem": "Un joven de 19 años cae de una motocicleta sin casco. En la evaluación neurológica presenta pupilas desiguales y no responde a órdenes verbales. Tiene signos vitales estables. ¿Cuál es el siguiente paso más apropiado?",
+  "opts": [
+   "Administración de manitol",
+   "Intubación orotraqueal",
+   "Tomografía de cráneo sin contraste",
+   "Monitoreo de presión intracraneal",
+   "Exploración quirúrgica"
+  ],
+  "ans": null,
+  "why": "El enunciado no da el Glasgow ni el estado de la vía aérea. Sabiston dice que tras un TCE el control de la vía aérea y el soporte ventilatorio son vitales de inmediato, que primero se hace ABC y que después la tomografía sin contraste es el estudio diagnóstico más importante; el de Virgilio señala que un Glasgow ≤ 8 es TCE grave y debe considerarse intubación. Como el paciente no responde a órdenes verbales y tiene anisocoria (posible herniación), podría tener Glasgow ≤ 8 y la intubación (B) iría antes de la tomografía (C), pero sin el Glasgow no se puede decidir entre ambas. Manitol, monitoreo de PIC y cirugía vendrían después.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 421-422 del PDF (TCE: ABC primero; TC sin contraste después)",
+   "de Virgilio ABSITE 3.ª ed., p. 385 del PDF (GCS ≤ 8 = TCE grave, considerar intubación)"
+  ],
+  "tema": "trauma",
+  "nota": "Clave original: C, tomografía de cráneo (resaltada). Falta el Glasgow (dato que decide). Si el examen daba una puntuación mayor a 8, la tomografía sería correcta."
+ }
+]

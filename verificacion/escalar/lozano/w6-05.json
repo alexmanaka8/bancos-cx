@@ -1,0 +1,272 @@
+[
+ {
+  "k": "44d33483ca",
+  "sec": "Politraumatizados",
+  "stem": "Un niño de 10 años se presenta a urgencias con dolor abdominal severo tras caerse sobre el manubrio de su bicicleta al intentar un truco y sufrir un trauma abdominal cerrado. Una tomografía computarizada muestra extravasación de contraste oral hacia el retroperitoneo desde la parte posterior del duodeno. ¿Cuál es la mejor recomendación para el manejo?",
+  "opts": [
+   "Laparoscopía",
+   "Laparotomía exploradora",
+   "Observación",
+   "Endoscopia alta para confirmar la lesión",
+   "Drenaje guiado por tomografía"
+  ],
+  "clave_original": 1,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 58,
+  "motivo": "semana 6",
+  "tema": "trauma"
+ },
+ {
+  "k": "2bdf382f5e",
+  "sec": "Politraumatizados",
+  "stem": "Una niña de 5 años llega a urgencias con náuseas, vómitos y dolor abdominal desde hace un día. No tiene antecedentes médicos relevantes, pero su madre refiere que estuvo involucrada en un accidente automovilístico hace un mes. Estaba en su asiento de seguridad y sufrió un trauma abdominal cerrado. No presentó síntomas en ese momento, y fue dada de alta luego de algunas horas. Actualmente, su presión arterial es 112/82 mmHg, pulso de 90/min y frecuencia respiratoria de 28/min. Su radiografía de tórax se muestra a continuación (Fig. A.1). ¿Cuál es el diagnóstico más probable?",
+  "opts": [
+   "Gastroenteritis",
+   "Hernia diafragmática",
+   "Ruptura esplénica tardía",
+   "Contusión torácica con hemotórax",
+   "Neumonía"
+  ],
+  "clave_original": 1,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 59,
+  "motivo": "semana 6",
+  "tema": "trauma"
+ },
+ {
+  "k": "255d2ea954",
+  "sec": "Politraumatizados",
+  "stem": "Una mujer de 32 años es apuñalada en el cuello lateral derecho, 1 cm por encima de la clavícula. Presenta un hematoma en expansión y dificultad para hablar. No se auscultan ruidos respiratorios en el lado derecho. Se observa enfisema subcutáneo en el cuello. ¿Cuál es el siguiente paso en el manejo?",
+  "opts": [
+   "Intubación",
+   "Colocación de tubo torácico",
+   "Ecografía Doppler carotídea",
+   "Reparación quirúrgica",
+   "Esofagoscopia"
+  ],
+  "clave_original": 0,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 59,
+  "motivo": "semana 6",
+  "tema": "trauma"
+ },
+ {
+  "k": "d91445264b",
+  "sec": "Politraumatizados",
+  "stem": "Un hombre de 25 años llega al servicio de urgencias con una herida por arma blanca lateral al ombligo, luego de una pelea en un bar en estado de ebriedad. Se percibe olor a alcohol en su aliento y está poco cooperativo durante el examen. Su temperatura es 99.2 °F, presión arterial de 90/60 mmHg y pulso de 120/min. Su abdomen está blando, no doloroso, sin rebote ni defensa. ¿Cuál es el siguiente paso más apropiado en el manejo?",
+  "opts": [
+   "Laparotomía exploradora",
+   "Exploración local de la herida",
+   "Tomografía computarizada del abdomen",
+   "Exámenes físicos seriados",
+   "Examen FAST"
+  ],
+  "clave_original": 0,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 59,
+  "motivo": "semana 6",
+  "tema": "trauma"
+ },
+ {
+  "k": "b383f679c5",
+  "sec": "Politraumatizados",
+  "stem": "Un hombre de 30 años, conductor sin cinturón de seguridad, es traído por paramédicos tras una colisión a alta velocidad. En urgencias, su frecuencia cardíaca es 110/min, presión arterial 104/75 mmHg que desciende a 92/68 mmHg durante la inspiración. La taquicardia e hipotensión persisten a pesar de una reanimación agresiva con líquidos. Luce pálido y presenta venas del cuello distendidas. Tiene múltiples equimosis en el tórax y abdomen. La radiografía de tórax es normal. ¿Cuál es el diagnóstico más probable?",
+  "opts": [
+   "Transección aórtica",
+   "Taponamiento cardíaco",
+   "Contusión pulmonar grave",
+   "Neumotórax a tensión",
+   "Lesión diafragmática"
+  ],
+  "clave_original": 1,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 59,
+  "motivo": "semana 6",
+  "tema": "trauma"
+ },
+ {
+  "k": "13c7142f68",
+  "sec": "Politraumatizados",
+  "stem": "Un obrero de construcción de 38 años con obesidad llega a la sala de trauma tras ser atropellado accidentalmente por una excavadora en su lugar de trabajo. En urgencias, su estado mental está alterado, con una puntuación de Glasgow de 10. Su presión arterial es de 80/66 mmHg y su pulso de 112/min. Recibe 2 litros de fluidos intravenosos, pero su presión arterial y pulso no mejoran. El examen FAST es inconcluso. La radiografía de tórax portátil es negativa, y la radiografía de pelvis muestra fracturas bilaterales de las ramas púbicas. ¿Cuál es el mejor siguiente paso en el manejo?",
+  "opts": [
+   "Lavado peritoneal diagnóstico (DPL)",
+   "Angiografía pélvica con posible embolización",
+   "Laparotomía exploradora",
+   "Tomografía computarizada de cráneo",
+   "Tomografía abdominal"
+  ],
+  "clave_original": 0,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 59,
+  "motivo": "semana 6",
+  "tema": "trauma"
+ },
+ {
+  "k": "c8851e7813",
+  "sec": "Politraumatizados",
+  "stem": "Un hombre de 25 años se encuentra en una fiesta en la piscina y está fuertemente intoxicado. Se lanza de cabeza a la parte poco profunda de la piscina y posteriormente lo encuentran flotando boca abajo. Es llevado a urgencias por paramédicos con collar cervical. En urgencias abre los ojos, asiente apropiadamente a las preguntas y sus pupilas son iguales, redondas y reactivas a la luz. Sin embargo, no mueve los brazos ni las piernas. No hay signos de sangrado externo. Su presión arterial es 85/45 mmHg y su frecuencia cardíaca es 70/min. ¿Cuál de los siguientes hallazgos se asociaría con mayor probabilidad a esta lesión?",
+  "opts": [
+   "Gasto cardíaco disminuido",
+   "Resistencia vascular sistémica elevada",
+   "Priapismo",
+   "Bloqueo parasimpático",
+   "Lesión en la columna torácica"
+  ],
+  "clave_original": 2,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 60,
+  "motivo": "semana 6",
+  "tema": "trauma"
+ },
+ {
+  "k": "24932fafb1",
+  "sec": "Politraumatizados",
+  "stem": "Un niño de 7 años se presenta al pediatra con el antebrazo tenso, doloroso, débil y acortado, con una deformidad en garra en la mano. La madre refiere que un año antes el niño cayó hacia atrás sobre su brazo extendido y sufrió una fractura supracondílea, que fue tratada con reducción cerrada e inmovilización. ¿Cuál es la causa más probable de los hallazgos actuales?",
+  "opts": [
+   "Atrapamiento nervioso",
+   "Tenosinovitis supurativa",
+   "Isquemia/necrosis de los músculos del antebrazo",
+   "Síndrome de dolor regional complejo",
+   "Fractura mal reducida"
+  ],
+  "clave_original": 2,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 60,
+  "motivo": "semana 6",
+  "tema": "trauma"
+ },
+ {
+  "k": "7fd9743b6b",
+  "sec": "Politraumatizados",
+  "stem": "Un hombre de 18 años llega al servicio de urgencias agitado y con disnea severa tras haber sufrido una herida por arma blanca en el tórax. Su presión arterial es 94/76 mmHg, pulso 120/min y frecuencia respiratoria 28/min. El examen físico revela una herida de 2 cm en el hemitórax izquierdo. Los campos pulmonares izquierdos tienen ruidos respiratorios disminuidos y son hiperresonantes a la percusión. Las venas del cuello están distendidas. Se inserta una aguja en el segundo espacio intercostal izquierdo en la línea medioclavicular, extrayéndose un chorro de aire. Se administra un litro de solución salina, mejorando la presión arterial a 120/70 mmHg y disminuyendo el pulso a 100/min. ¿Cuál es el siguiente mejor paso en el manejo?",
+  "opts": [
+   "Transfusión de sangre tipo O negativa",
+   "Colocación de tubo de tórax",
+   "Radiografía de tórax",
+   "Tomografía computarizada del tórax",
+   "Traslado a quirófano para toracotomía"
+  ],
+  "clave_original": 1,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 60,
+  "motivo": "semana 6",
+  "tema": "trauma"
+ },
+ {
+  "k": "8bd7604a30",
+  "sec": "Politraumatizados",
+  "stem": "Un hombre de 25 años sufre una herida por arma de fuego en el muslo medio derecho. En el examen físico no hay hematoma, ni frémito palpable, ni sangrado visible. Los pulsos pedios derechos están disminuidos pero presentes; en la pierna izquierda son normales. El examen neurológico es normal. El índice tobillo-brazo derecho es 0.8 y en la pierna izquierda es 1.0. ¿Cuál es el siguiente paso en el manejo?",
+  "opts": [
+   "Exploración quirúrgica de la pierna",
+   "Angiografía por tomografía computarizada",
+   "Angiografía formal",
+   "Observación",
+   "Heparinización sistémica"
+  ],
+  "clave_original": 1,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 60,
+  "motivo": "semana 6",
+  "tema": "trauma"
+ },
+ {
+  "k": "0b43e63154",
+  "sec": "Politraumatizados",
+  "stem": "Un hombre de 58 años en estado de ebriedad y sin hogar llega al servicio de urgencias tras ser atropellado. Su presión arterial al ingreso era 98/55 mmHg y su pulso 120/min. Luego de la reanimación con líquidos, su presión mejora a 120/70 mmHg y su pulso baja a 80/min. El abdomen está distendido y levemente doloroso, sin fuente evidente de sangrado. Una tomografía abdominal y pélvica no muestra líquido intraperitoneal, pero sí fracturas pélvicas bilaterales y una gran colección líquida pélvica con extravasación de contraste. ¿Cuál es el mejor siguiente paso en el manejo?",
+  "opts": [
+   "Pantalones militares antishock (MAST)",
+   "Fijación externa de pelvis",
+   "Reducción abierta y fijación interna de la fractura pélvica",
+   "Laparotomía exploradora",
+   "Angiografía de emergencia con embolización"
+  ],
+  "clave_original": 4,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 60,
+  "motivo": "semana 6",
+  "tema": "trauma"
+ },
+ {
+  "k": "afa6c91f14",
+  "sec": "Politraumatizados",
+  "stem": "Un hombre de 30 años llega al servicio de urgencias con una herida por arma de fuego en el tórax derecho, justo por encima del pezón. Se queja de disnea y dolor torácico severo. Su presión arterial es 110/70 mmHg, pulso 100/min y frecuencia respiratoria 20/min. La auscultación muestra ruidos respiratorios algo disminuidos en el lado derecho. La tráquea está en línea media. Las venas del cuello están planas. El abdomen no es doloroso. Los pulsos de las extremidades superiores son normales. La radiografía de tórax muestra un hemoneumotórax moderado derecho. Se observa la bala en la parte superior del tórax. Se inserta un tubo de tórax con salida inmediata de 500 cc de sangre oscura, luego la hemorragia disminuye. ¿Cuál es el siguiente paso en el manejo?",
+  "opts": [
+   "Toracotomía exploradora derecha",
+   "Cirugía toracoscópica videoasistida (VATS)",
+   "Ingreso a UCI para observación",
+   "Repetir radiografía de tórax",
+   "Tomografía de tórax y abdomen"
+  ],
+  "clave_original": 3,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 60,
+  "motivo": "semana 6",
+  "tema": "trauma"
+ },
+ {
+  "k": "eed708f294",
+  "sec": "Politraumatizados",
+  "stem": "Un hombre de 28 años llega al servicio de urgencias tras una colisión vehicular a alta velocidad. Presenta dolor intenso y respiración rápida y superficial. Su presión arterial es 80/60 mmHg, pulso 120/min y frecuencia respiratoria 30/min. Un segmento de la pared torácica anterolateral derecha muestra movimiento paradójico (inverso) con la inspiración. A pesar del oxígeno suplementario, la frecuencia respiratoria no cambia. Los ruidos respiratorios son iguales en ambos lados y la tráquea está en línea media. ¿Cuál es el siguiente mejor paso en el manejo?",
+  "opts": [
+   "Bolo de 2 litros de solución salina",
+   "Toracostomía con aguja en el lado derecho",
+   "Intubación endotraqueal",
+   "Transfusión de dos unidades de sangre O negativa",
+   "Colocación de tubo de tórax derecho"
+  ],
+  "clave_original": 2,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 61,
+  "motivo": "semana 6",
+  "tema": "trauma"
+ },
+ {
+  "k": "e487d32976",
+  "sec": "Politraumatizados",
+  "stem": "¿Cuál de los siguientes escenarios clínicos es la mejor indicación para realizar fasciotomías de los cuatro compartimentos en la extremidad inferior?",
+  "opts": [
+   "Tras una lesión por aplastamiento con fractura abierta de tibia y peroné",
+   "Después de una revascularización exitosa de una pierna isquémica por más de 6 horas",
+   "Tras la reparación de una lesión en la arteria femoral secundaria a una herida por arma de fuego en la pierna",
+   "Después de reparar una lesión combinada de arteria y vena poplíteas por arma de fuego",
+   "Tras una quemadura eléctrica con pierna tensa, dolorosa y entumecimiento en el primer espacio interdigital"
+  ],
+  "clave_original": 4,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 61,
+  "motivo": "semana 6",
+  "tema": "trauma"
+ },
+ {
+  "k": "977deed89a",
+  "sec": "Politraumatizados",
+  "stem": "Un hombre de 22 años se presenta al departamento de emergencias (ED) tras una herida de bala (GSW) en el abdomen. Está hipotenso. ¿Cuál de las siguientes vías intravenosas (IV) es la más adecuada para administrar una reanimación rápida con líquidos?",
+  "opts": [
+   "Catéter periférico calibre 18",
+   "Catéter periférico calibre 20",
+   "Catéter central de 6 French en vena femoral",
+   "Catéter central de 7 French en vena subclavia",
+   "Catéter central de 7 French en vena yugular interna"
+  ],
+  "clave_original": 0,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 61,
+  "motivo": "semana 6",
+  "tema": "trauma"
+ }
+]

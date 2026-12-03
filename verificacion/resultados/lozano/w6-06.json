@@ -1,0 +1,290 @@
+[
+ {
+  "k": "26a3d09f70",
+  "estado": "confirmada",
+  "stem": "¿Cuál de las siguientes es la principal causa de muerte en pacientes con trauma que llegan vivos al hospital?",
+  "opts": [
+   "Lesión cerebral",
+   "Shock hemorrágico",
+   "Falla multiorgánica",
+   "Sepsis",
+   "Lesión cardíaca"
+  ],
+  "ans": 0,
+  "why": "La lesión cerebral (TCE) es la mayor causa individual de muerte por trauma (casi la mitad) y la causa más común en pacientes que llegan vivos al hospital. El shock hemorrágico es la causa más común de muerte dentro de la primera hora, no en los que llegan vivos en general. Falla multiorgánica, sepsis y lesión cardíaca no son la causa principal.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 261 del PDF (respuesta 10); pregunta p. 253"
+  ],
+  "tema": "trauma",
+  "nota": "Clave original A (resaltado) coincide con el libro."
+ },
+ {
+  "k": "de4ce34bb5",
+  "estado": "confirmada",
+  "stem": "Un hombre de 35 años es llevado al ED tras ser apuñalado en el abdomen derecho. Se queja de dolor abdominal mínimo sin rebote ni rigidez. Durante la exploración local de la herida (LWE), parece que la fascia anterior no está violada. Sus signos vitales son normales. ¿Cuál es la conducta más apropiada?",
+  "opts": [
+   "Admisión para observación de 24 horas",
+   "Alta después de 6 horas si el examen abdominal no cambia",
+   "Tomografía computarizada (CT) de abdomen y pelvis",
+   "Evaluación focalizada con ecografía en trauma (FAST)",
+   "Alta a casa"
+  ],
+  "ans": 4,
+  "why": "En el paciente estable sin peritonitis, si la exploración local de la herida es negativa (fascia anterior no violada), el paciente puede ser dado de alta desde urgencias. Observación 24 h, alta tras 6 h, TC y FAST son opciones para cuando la exploración es positiva o no se hace.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 262 del PDF (respuesta 11); pregunta p. 253"
+  ],
+  "tema": "trauma",
+  "nota": "Clave original E (resaltado) coincide con el libro."
+ },
+ {
+  "k": "5439c258b3",
+  "estado": "dudosa",
+  "stem": "Un hombre de 45 años se presenta con náuseas, vómitos y disnea. Antecedente de accidente automovilístico (MVC) hace 5 años, hospitalizado sin cirugía. Hay disminución de los ruidos respiratorios en el lado izquierdo. Radiografía de tórax muestra elevación del hemidiafragma izquierdo, borramiento del ángulo costofrénico y múltiples burbujas de gas en el hemitórax izquierdo. Leucocitos: 18,000. ¿Cuál es la mejor recomendación de manejo?",
+  "opts": [
+   "Toracostomía con tubo izquierdo",
+   "Catéter pig tail izquierdo",
+   "Toracoscopía videoasistida (VATS)",
+   "Antibióticos intravenosos",
+   "Laparotomía exploradora"
+  ],
+  "ans": null,
+  "why": "Pasada a dudosa por el supervisor: ningún libro trata este caso exacto; el cambio de clave (de VATS a laparotomía) se dedujo, y no se cambia una clave sin una fuente directa (INDIRECTA). (El revisor había propuesto la opción E.) Es una hernia diafragmática traumática tardía: el trauma antiguo y las burbujas de gas del hemitórax izquierdo con hemidiafragma elevado indican asas intestinales herniadas, y los vómitos y leucocitosis sugieren compromiso intestinal. Sabiston explica que estas lesiones diafragmáticas se manifiestan meses o años después y la historia natural es la herniación progresiva de vísceras abdominales al tórax. El ABSITE indica que en la reparación diafragmática se prefiere el abordaje transabdominal sobre el transtorácico para evaluar el intestino. Por eso la conducta es laparotomía exploradora. Tubo de tórax o pigtail arriesgan perforar el intestino herniado; antibióticos solos no resuelven la hernia; VATS no permite evaluar el intestino.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 435 del PDF (lesiones diafragmáticas, hernia diferida)",
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 248 del PDF (diaphragmatic injury: transabdominal approach favored over transthoracic to evaluate bowel)",
+   "Giménez, Cirugía 2.ª ed., p. 770 del PDF (las hernias diafragmáticas traumáticas son de resolución quirúrgica)"
+  ],
+  "tema": "trauma",
+  "nota": "INDIRECTA: ningún libro resuelve exactamente este caso (hernia diafragmática crónica con leucocitosis); la respuesta se deduce del abordaje transabdominal preferido y de la sospecha de compromiso intestinal. Clave original C (VATS, resaltado); ningún libro respalda VATS para este cuadro. Esta pregunta no se encontró en el capítulo de trauma del ABSITE."
+ },
+ {
+  "k": "ff0050afd6",
+  "estado": "confirmada",
+  "stem": "Una mujer alcohólica de 33 años se presenta al servicio de urgencias tras un accidente automovilístico a alta velocidad. Está ebria, combativa y se la intuba de inmediato. En la tomografía computarizada (CT) se encuentra una fractura de Chance en L1, líquido libre en el abdomen, pero sin evidencia de lesión de órgano sólido. Sus signos vitales son estables. ¿Cuál es el siguiente paso en el manejo?",
+  "opts": [
+   "Admisión a UCI para monitoreo estrecho",
+   "Resonancia magnética (RM) de columna",
+   "Laparotomía exploradora",
+   "Ecografía FAST",
+   "Repetir la tomografía abdominal en 6 horas"
+  ],
+  "ans": 2,
+  "why": "Una fractura de Chance se asocia con lesión intraabdominal (sobre todo víscera hueca y páncreas). Con líquido libre en la TC sin lesión de órgano sólido y un examen abdominal no confiable (ebria, intubada), debe sospecharse lesión de víscera hueca y está indicada la laparotomía. La RM, la UCI, la FAST o repetir la TC no son apropiadas si se sospecha víscera hueca.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 263 del PDF (respuesta 18); pregunta p. 254"
+  ],
+  "tema": "trauma",
+  "nota": "Clave original C (resaltado) coincide con el libro."
+ },
+ {
+  "k": "01d69ed96a",
+  "estado": "confirmada",
+  "stem": "Una mujer de 42 años se presenta al servicio de emergencias con dolor abdominal tras un accidente automovilístico. La tomografía muestra extravasación de contraste en el bazo y un hemoperitoneo significativo. La frecuencia cardíaca es de 120 lpm y la presión arterial de 90/70 mm Hg. La hemoglobina es de 7.1 g/dL. Es Testigo de Jehová y rechaza transfusiones de sangre. ¿Cuál es el siguiente paso más apropiado en el manejo?",
+  "opts": [
+   "Documentar el rechazo y administrar solución salina para mantener la PA por encima de 100 mm Hg",
+   "Documentar el rechazo y realizar esplenectomía",
+   "Documentar el rechazo y realizar angiografía con embolización",
+   "Documentar el rechazo y consultar al comité de ética del hospital",
+   "Administrar 2 unidades de glóbulos rojos por la situación de amenaza vital y realizar esplenectomía"
+  ],
+  "ans": 1,
+  "why": "En un adulto testigo de Jehová con inestabilidad hemodinámica, extravasación esplénica, anemia y hemoperitoneo, hay poco margen de error: se documenta el rechazo y se hace esplenectomía. Se respeta su autonomía (no transfundir, E es incorrecta). La angioembolización es para pacientes estables con extravasación (C); no hay tiempo para el comité de ética (D); solo solución salina no controla la hemorragia (A).",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 263 del PDF (respuesta 19); pregunta p. 254"
+  ],
+  "tema": "trauma",
+  "nota": "MAL HECHA: en el texto extraído la opción B quedó cortada (\"Documentar el rechazo y realizar\"); en el original continúa en la siguiente columna con \"esplenectomía\". Texto reparado. Clave original B (resaltado) coincide con el libro."
+ },
+ {
+  "k": "28a14b6fcc",
+  "estado": "confirmada",
+  "stem": "Un hombre de 29 años llega al ED después de un accidente vehicular a alta velocidad con una escala de coma de Glasgow (GCS) de 4. Tiene collar cervical colocado por el equipo de emergencias. Se lo intuba y se le realiza una tomografía, que muestra un hematoma subdural grande y hemorragias puntiformes difusas sin evidencia de lesión en la columna cervical. Es admitido a UCI. En relación con el manejo del collar cervical, ¿cuál es la recomendación?",
+  "opts": [
+   "Retirarlo inmediatamente",
+   "RM de columna cervical y retirar el collar si no hay lesiones",
+   "Mantener el collar hasta poder evaluarlo clínicamente",
+   "Cambiar el collar rígido por uno blando",
+   "Cambiar el collar por uno blando y ordenar RM cervical"
+  ],
+  "ans": 0,
+  "why": "Según el ABSITE y la guía EAST, en el paciente adulto obtuso por TCE con TC de columna cervical negativa, el collar se retira tras la TC sola. El collar rígido prolongado puede comprimir las yugulares y aumentar la PIC, y la RM no ofrece beneficio (más complicaciones y estancia en UCI). Mantener el collar (C) aumenta complicaciones; no hay estudios que respalden cambiar a collar blando (D, E).",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 264 del PDF (respuesta 20); pregunta p. 254"
+  ],
+  "tema": "trauma",
+  "nota": "Clave original A (resaltado) coincide con el libro."
+ },
+ {
+  "k": "c667b773e5",
+  "estado": "nueva",
+  "stem": "¿Cuál de las siguientes afirmaciones es correcta respecto al neumotórax en el paciente con trauma?",
+  "opts": [
+   "Un neumotórax pequeño y asintomático en TAC se resolverá en 24 h con oxígeno al 100%",
+   "Un neumotórax pequeño y asintomático debe tratarse con tubo de tórax si el paciente recibirá anestesia general",
+   "Un neumotórax pequeño y asintomático en paciente ventilado debe tratarse con tubo torácico",
+   "Una fuga aérea persistente al día 3 postinjuria se maneja mejor con VATS",
+   "Las lesiones penetrantes con neumotórax rara vez se asocian a hemotórax"
+  ],
+  "ans": 3,
+  "why": "EAST recomienda evaluar con VATS una fuga aérea persistente al día 3 postlesión, pues puede indicar lesión bronquial o fístula broncopleural. Un neumotórax oculto pequeño puede observarse en paciente estable, incluso bajo anestesia general (B falsa) o ventilado asintomático (C falsa). Se reabsorbe cerca de 1.25% del volumen por 24 h y el O2 al 100% es controvertido (A falsa). El neumotórax penetrante se acompaña de hemotórax hasta en el 80% (E falsa).",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 264 del PDF (respuesta 21); pregunta p. 255"
+  ],
+  "tema": "trauma",
+  "nota": "El original no traía clave (D y E aparecían resaltadas). El libro respalda solo D; la E es falsa. Opción A truncada en el original (\"oxígeno al 100%\") sin cambiar la respuesta."
+ },
+ {
+  "k": "47e404c1e2",
+  "estado": "confirmada",
+  "stem": "Una mujer obesa de 31 años llega al servicio de emergencias luego de que un refrigerador le cayera encima. Se queja de dolor intenso en las caderas. Hemoglobina: 7.9 g/dL. Frecuencia cardíaca: 128 lpm. Presión arterial sistólica: 105 mm Hg. No hay lesiones visibles en las extremidades. Los pulsos distales son normales. Tiene pelvis inestable, por lo que se le coloca un fijador. Se inicia protocolo de transfusión masiva y se lleva a angiografía para embolización. Al día siguiente, los niveles de CPK suben a 40,000 y la orina se torna rojiza. ¿Cuál es el origen más probable del daño muscular?",
+  "opts": [
+   "Muslos",
+   "Glúteos",
+   "Pared abdominal",
+   "Brazos",
+   "Pantorrillas"
+  ],
+  "ans": 1,
+  "why": "El cuadro es rabdomiólisis (CPK 40,000 y orina rojiza). En la paciente en decúbito supino con embolización pélvica, los músculos glúteos son los más comprimidos y la embolización pélvica es un riesgo conocido de isquemia o necrosis glútea; la obesidad lo agrava. Hay que voltear a la paciente e inspeccionar los glúteos.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 264 del PDF (respuesta 22); pregunta p. 255"
+  ],
+  "tema": "trauma",
+  "nota": "Clave original B (resaltado) coincide con el libro."
+ },
+ {
+  "k": "5b9cd97fb1",
+  "estado": "confirmada",
+  "stem": "Una mujer de 46 años se presenta hemodinámicamente estable tras un accidente automovilístico. TAC abdominal muestra hematoma perinéfrico derecho con laceración profunda en la porción inferior del parénquima renal y extravasación urinaria localizada. ¿Cuál es el manejo adecuado?",
+  "opts": [
+   "Observación",
+   "Nefrectomía derecha",
+   "Intento de nefrectomía parcial",
+   "Salvamento renal con sutura del parénquima",
+   "Colocación de nefrostomía"
+  ],
+  "ans": 0,
+  "why": "Es una lesión renal grado IV (laceración profunda hacia el sistema colector) por trauma cerrado en paciente hemodinámicamente estable: se maneja de forma no operatoria (cerca del 90% de las lesiones renales cerradas). La extravasación de orina suele resolverse sola; si persiste o hay sepsis se usan técnicas endourológicas o percutáneas. Nefrectomía, reparación o nefrostomía no están indicadas de entrada.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., pp. 264-265 del PDF (respuesta 23); pregunta p. 255"
+  ],
+  "tema": "trauma",
+  "nota": "Clave original A (resaltado) coincide con el libro."
+ },
+ {
+  "k": "d8e13a886d",
+  "estado": "confirmada",
+  "stem": "Un hombre de 30 años se presenta a urgencias tras un accidente de alta velocidad, quejándose de dolor torácico. Se encuentra un hemotórax derecho y se realiza una toracostomía con tubo. Tras la inserción inicial, se drenan 400 cc de sangre. Al día siguiente, la radiografía muestra evidencia de hemotórax retenido. ¿Cuál es el siguiente paso?",
+  "opts": [
+   "Continuar con el tubo torácico actual",
+   "Retirar el tubo actual e insertar uno nuevo un espacio intercostal más arriba",
+   "Colocar un segundo tubo torácico",
+   "Toracoscopía asistida por video (VATS)",
+   "Iniciar antibióticos IV"
+  ],
+  "ans": 3,
+  "why": "Un hemotórax residual que no se resuelve tras el tubo de tórax debe considerarse candidato a drenaje por VATS, que acorta el drenaje y la estancia; el hemotórax retenido tiene 33% de riesgo de empiema y la VATS se ubica óptimamente en los días 3-7. El ABSITE lista el hemotórax retenido: lavado por VATS, y decorticación si el pulmón está atrapado. Más tubos o antibióticos no evacuan el coágulo.",
+  "fuentes": [
+   "Sabiston 21.ª ed., pp. 431-432 del PDF (hemotórax residual, VATS)",
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 319 del PDF (hemothorax retained: VATS washout)"
+  ],
+  "tema": "trauma",
+  "nota": "Clave original D (resaltado) coincide con Sabiston y ABSITE. La pregunta no está literalmente en el capítulo de trauma del ABSITE."
+ },
+ {
+  "k": "dadcb26320",
+  "estado": "confirmada",
+  "stem": "Un hombre de 45 años se presenta al servicio de urgencias tras un accidente automovilístico a alta velocidad con fracturas faciales severas y deformidades en ambas extremidades inferiores. Los paramédicos reportan sangre significativa en la vía aérea, y el paciente está siendo ventilado con bolsa-válvula-mascarilla. En el examen, está hemodinámicamente estable, saturación de O₂ de 85% con mascarilla de no reinhalación y GCS de 7. Los intentos de intubación rápida fallan por sangrado activo que impide visualizar la vía aérea. Se hace más difícil ventilarlo. ¿Cuál es el siguiente mejor paso?",
+  "opts": [
+   "Cricotirotomía con aguja",
+   "Intubación nasotraqueal",
+   "Cricotirotomía quirúrgica",
+   "Intubación asistida con broncoscopio flexible",
+   "Oxigenación apneica"
+  ],
+  "ans": 2,
+  "why": "En el escenario de \"no se puede intubar ni ventilar\", se hace de inmediato una cricotirotomía quirúrgica. La cricotirotomía con aguja se reserva a niños menores de 12 años; la intubación nasotraqueal está contraindicada en fracturas faciales graves y requiere respiración espontánea; con tanto sangrado la broncoscopia flexible no sirve; la oxigenación apneica no sustituye una vía aérea definitiva.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 265 del PDF (respuesta 26); pregunta p. 255"
+  ],
+  "tema": "trauma",
+  "nota": "Clave original C (resaltado) coincide con el libro."
+ },
+ {
+  "k": "3e36f7f032",
+  "estado": "confirmada",
+  "stem": "Un hombre de 36 años es llevado al servicio de urgencias tras una colisión frontal de alta velocidad. La extricación del paciente tomó casi 4 horas. A su llegada, se queja de dolor en el costado izquierdo del tórax y abdomen. Su PA sistólica es de 80 mm Hg y FC de 120 lpm. Los ruidos respiratorios están presentes y simétricos. El abdomen es doloroso a la palpación. La radiografía simple muestra un mediastino ensanchado de 10 cm. La pelvis es normal. FAST es positiva para líquido libre. Después de 2 L de cristaloides, la PA no mejora. ¿Cuál es el siguiente paso más apropiado?",
+  "opts": [
+   "Administrar un bolo de ácido tranexámico (TXA) y continuar infusión camino al quirófano para laparotomía exploradora",
+   "Llevar al paciente al quirófano para laparotomía exploradora y administrar TXA intraoperatoriamente",
+   "Llevar al paciente al quirófano para laparotomía exploradora sin administrar TXA",
+   "Ecocardiografía transtorácica",
+   "Reparación endovascular de la lesión torácica seguida de laparotomía exploradora"
+  ],
+  "ans": 2,
+  "why": "Paciente inestable, no respondedor a cristaloides, con FAST positiva: va a quirófano para laparotomía exploradora. El TXA se beneficia dentro de la primera hora y no sirve después de 3 horas (incluso puede aumentar la mortalidad); el accidente fue hace más de 4 h, así que no se da. El mediastino ensanchado sugiere lesión aórtica, pero la inestabilidad se debe al sangrado abdominal, por lo que no se hace ecocardiografía ni reparación endovascular primero.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., pp. 265-266 del PDF (respuesta 27); pregunta p. 256"
+  ],
+  "tema": "trauma",
+  "nota": "Clave original C (resaltado) coincide con el libro. El texto en español habla de extricación de 4 horas, el original dice accidente hace más de 4 horas; la respuesta no cambia."
+ },
+ {
+  "k": "42e9e098ba",
+  "estado": "confirmada",
+  "stem": "Un hombre de 22 años sufre una GSW en la pierna derecha, debajo de la rodilla. Signos vitales normales. El examen físico revela una única herida en la cara lateral de la pierna con mínima inflamación y sin deformidades. El pulso está disminuido en comparación con el lado contralateral. ¿Cuál es el siguiente paso más apropiado?",
+  "opts": [
+   "Angiotomografía (CT angiograma)",
+   "Quirófano y angiografía",
+   "Administración de papaverina IV",
+   "Angiografía formal",
+   "Índice de presión arterial (API)"
+  ],
+  "ans": 4,
+  "why": "Un pulso disminuido es un signo blando de lesión vascular: no requiere operación inmediata, sino estudio con índice de presión arterial (API/ITB). Un ITB menor de 0.9 indica lesión y lleva a angiotomografía; mayor de 0.9 la descarta con VPN 99%. El API compara la presión arterial distal a la lesión con el lado contralateral. La papaverina no está indicada.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 266 del PDF (respuesta 28); pregunta p. 256"
+  ],
+  "tema": "trauma",
+  "nota": "Clave original E (resaltado) coincide con el libro."
+ },
+ {
+  "k": "cf354a7e20",
+  "estado": "confirmada",
+  "stem": "Un hombre de 60 años se presenta a urgencias tras un accidente automovilístico como pasajero con cinturón de seguridad. La tomografía revela lesión esplénica grado III con extravasación activa y hemoperitoneo leve. La PA sistólica inicial fue de 90 mm Hg, pero mejoró a 110 mm Hg después de 2 L de solución salina. La hemoglobina es estable en 12 g/dL. ¿Cuál es el mejor siguiente paso?",
+  "opts": [
+   "Laparotomía con esplenectomía",
+   "Laparotomía con intento de esplenorrafia",
+   "Angiografía con embolización",
+   "Exámenes abdominales seriados y hematocrito en UCI",
+   "Esplenectomía laparoscópica"
+  ],
+  "ans": 2,
+  "why": "En esplenectomía no operatoria, la angiografía con embolización se considera cuando hay grado mayor de III, blush de contraste, hemoperitoneo moderado o sangrado activo, siempre que el paciente esté hemodinámicamente estable (este mejoró con cristaloides). Los exámenes seriados serían inapropiados con extravasación activa. La esplenectomía abierta o laparoscópica y la esplenorrafia son alternativas si no hay angioembolización.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 266 del PDF (respuesta 29); pregunta p. 256"
+  ],
+  "tema": "trauma",
+  "nota": "Clave original C (resaltado) coincide con el libro. En el original el hemoperitoneo es de bajo volumen y el paciente recibió 1 L de solución salina (la traducción dice 2 L); la respuesta no cambia."
+ },
+ {
+  "k": "f7e0d0222f",
+  "estado": "confirmada",
+  "stem": "Un hombre de 18 años es llevado al servicio de urgencias tras un accidente en motocicleta. Está hemodinámicamente estable, pero se queja de dolor pélvico severo. El examen revela sangre en el meato uretral, equimosis escrotal y hematoma escrotal. La radiografía pélvica confirma fractura. ¿Cuál es el siguiente paso diagnóstico más apropiado?",
+  "opts": [
+   "Colocación de sonda Foley",
+   "Tomografía abdominal con contraste IV",
+   "Uretrograma retrógrado (RUG)",
+   "Cistograma",
+   "Pielograma intravenoso"
+  ],
+  "ans": 2,
+  "why": "Sangre en el meato uretral, equimosis y hematoma escrotal con fractura pélvica sugieren lesión uretral; la sospecha clínica obliga a un uretrograma retrógrado (RUG) para ver su presencia y ubicación. Colocar a ciegas una sonda Foley está contraindicado; la TC con contraste, el cistograma y el pielograma IV no evalúan la uretra.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 266 del PDF (respuesta 30); pregunta p. 256"
+  ],
+  "tema": "trauma",
+  "nota": "Clave original C (resaltado) coincide con el libro."
+ }
+]

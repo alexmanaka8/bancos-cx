@@ -258,6 +258,35 @@ def unir_bancos(lista):
     print(f'Repetidas: {len(quitar)} copias quitadas · {len(grupos)} preguntas o temas que se repiten (alto valor)')
 
 
+def repetidas_finales(lista):
+    """Segunda pasada, más amplia, sobre las preguntas que salen en la app: la misma pregunta traducida
+    con otras palabras o con un enunciado corto. Se queda una copia (la del banco prioritario) y las
+    variantes (mismo enunciado, otra respuesta) llevan 'g' para que la app no ponga dos en una sesión."""
+    orden = sorted(lista, key=lambda x: PRIORIDAD.index(x[0]['id']) if x[0]['id'] in PRIORIDAD else len(PRIORIDAD))
+    nombres = {b['id']: b['nombre'] for b, _ in orden}
+    porid = {b['id']: d['preguntas'] for b, d in orden}
+    grupos = repetidas.grupos([(b['id'], d['preguntas']) for b, d in orden], suelto=True)
+    quitar = set()
+    for g in grupos:
+        base = porid[g[0][0]][g[0][1]]
+        gid = f"{g[0][0]}|{base['id']}"
+        quedan = [(bid, i) for bid, i, tipo in g if tipo != 'misma']
+        for bid, i, tipo in g:
+            if tipo == 'misma':
+                quitar.add((bid, i))
+        bancos_g = list(dict.fromkeys(nombres[bid] for bid, _, _ in g))
+        for bid, i in quedan:
+            q = porid[bid][i]
+            if len(quedan) > 1:
+                q['g'] = gid
+            if not q.get('rep'):
+                q['rep'] = {'n': len(g), 'en': bancos_g}
+    for b, d in orden:
+        d['preguntas'] = [q for i, q in enumerate(d['preguntas']) if (b['id'], i) not in quitar]
+    print(f'Repetidas (2.ª pasada): {len(quitar)} copias quitadas · '
+          f'{sum(1 for g in grupos if sum(t != "misma" for _, _, t in g) > 1)} grupos de variantes')
+
+
 # ---------- bancos HTML ----------
 FUENTES_CSS = os.path.join(DOCS, 'fuentes', 'fuentes.css')
 UA = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 14_0) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15'
@@ -442,6 +471,7 @@ def main():
         for _, datos in leidos:
             datos['preguntas'] = [q for q in datos['preguntas'] if q.get('ver', {}).get('e') in ('confirmada', 'corregida', 'nueva')]
         leidos = [(b, d) for b, d in leidos if d['preguntas']]
+        repetidas_finales(leidos)
         print(f'Solo verificadas: {sum(len(d["preguntas"]) for _, d in leidos)} preguntas en {len(leidos)} bancos')
     for b, datos in leidos:
         if b['tipo'] == 'html':

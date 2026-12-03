@@ -1,0 +1,305 @@
+[
+ {
+  "k": "bc0de22eeb",
+  "estado": "confirmada",
+  "stem": "Tras un accidente automovilístico, una adolescente de 17 años con trauma abdominal cerrado presenta líquido libre en TAC sin lesiones hepáticas ni esplénicas. Está hemodinámicamente estable pero con dolor abdominal difuso. En cirugía se encuentra una lesión que compromete el 75% de la circunferencia luminal de la primera porción del duodeno. ¿Cuál es el manejo quirúrgico?",
+  "opts": [
+   "Exclusión pilórica",
+   "Diverticulización duodenal",
+   "Reparación primaria del duodeno",
+   "Resección tipo Whipple",
+   "Resección con duodenoduodenostomía"
+  ],
+  "ans": 4,
+  "why": "En lesiones duodenales de grado II-IV con más del 50% de la circunferencia se requiere resección. Si la lesión está en la primera, tercera o cuarta porción, se hace resección con duodenoduodenostomía (o duodenoyeyunostomía). La reparación primaria se reserva para lesiones menores del 50%. La exclusión pilórica es rara (reparaciones frágiles), la diverticulización no es habitual y la Whipple se considera solo en lesiones grado V o combinadas con páncreas.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 271 del PDF (respuesta 45, E)",
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 258 del PDF (pregunta 45)",
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 249 del PDF (resumen lesiones duodenales)"
+  ],
+  "tema": "trauma",
+  "nota": "Clave original E (resaltado); el ABSITE da la misma pregunta con respuesta E."
+ },
+ {
+  "k": "838af3ea66",
+  "estado": "dudosa",
+  "stem": "Un niño de 10 años se presenta con vómitos recurrentes 2 días después de un accidente en motocicleta. TAC abdominal con contraste oral e IV es negativa para líquido libre. Sin embargo, se observa engrosamiento de la pared en la segunda porción del duodeno y leve estriación retroperitoneal. No hay aire extraluminal ni extravasación de contraste. ¿Cuál afirmación es verdadera sobre esta condición?",
+  "opts": [
+   "El paciente debe someterse a laparotomía exploradora",
+   "Este tipo de lesión es más común en adultos que en niños",
+   "El procedimiento quirúrgico de elección es un bypass intestinal",
+   "Puede desarrollarse sin trauma en pacientes con hemofilia",
+   "Rara vez se necesita nutrición parenteral total"
+  ],
+  "ans": null,
+  "why": "Pasada a dudosa por el supervisor: la clave sale por descarte: ningún libro dice que el hematoma duodenal aparezca sin trauma en la hemofilia (el artículo citado habla de anticoagulantes y von Willebrand). (El revisor había propuesto la opción D.) Los hallazgos (engrosamiento de pared de D2, estriación retroperitoneal, sin aire ni extravasación) corresponden a un hematoma duodenal intramural. Se trata sin cirugía: descompresión gástrica y nutrición parenteral; la exploración solo si la obstrucción persiste unos 14 días. Por eso A (laparotomía), C (bypass) y E (rara vez NPT) son falsas. Es típico de niños tras trauma cerrado, por lo que B es falsa. D es la única que queda: puede ser espontáneo en coagulopatías.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 444 del PDF (hematoma duodenal: descompresión, NPT, exploración si persiste ~14 días)",
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 271 del PDF (hematoma duodenal manejado sin cirugía con SNG y nutrición parenteral)",
+   "Europe PMC PMID 24222967: hematoma duodenal intramural, más frecuente tras trauma cerrado en niños; casos espontáneos ligados a anticoagulantes y coagulopatía (enfermedad de von Willebrand)",
+   "Sabiston 21.ª ed., p. 1903 del PDF"
+  ],
+  "tema": "trauma",
+  "nota": "INDIRECTA: ningún libro de la carpeta menciona hemofilia con hematoma duodenal; D se apoya en que A, C y E son refutadas directamente por Sabiston y ABSITE, y B por la literatura (más frecuente en niños), y en casos espontáneos en coagulopatías (PMID 24222967; hemofilia con hematoma intramural intestinal, PMID 37176534)."
+ },
+ {
+  "k": "76b8099b57",
+  "estado": "dudosa",
+  "stem": "Una mujer de 36 años sufre una GSW en el cuadrante superior derecho y presenta dolor abdominal severo. En cirugía se halla una lesión por explosión con casi sección completa del duodeno en su segunda porción y laceración profunda en la cabeza del páncreas. Al explorar la herida pancreática, se observa sección del conducto pancreático principal y del colédoco intrapancreático. ¿Cuál es el manejo?",
+  "opts": [
+   "Reparación primaria del duodeno y derivación en Y de Roux pancreatoyeyunal y coledocoyeyunal",
+   "Pancreatoduodenectomía (procedimiento de Whipple)",
+   "Derivación duodenoyeyunal en Y de Roux y reparación primaria del colédoco y conducto pancreático",
+   "Reparación primaria del duodeno y drenaje",
+   "Exclusión pilórica"
+  ],
+  "ans": null,
+  "why": "Pasada a dudosa por el supervisor: ningún libro trata este caso exacto y falta un dato que decide: si la paciente está estable. Sabiston dice que solo los pacientes con fisiología normalizada son candidatos al Whipple. (El revisor había propuesto la opción B.) Es una lesión combinada pancreatoduodenal grave: casi sección de D2 más cabeza de páncreas con sección del conducto principal y del colédoco intrapancreático (grado V). Sabiston indica que la destrucción de la cabeza pancreática (grado V) o las lesiones pancreáticas y duodenales combinadas pueden requerir pancreatoduodenectomía (Whipple), y ABSITE la considera en lesiones grado V o combinadas. Reparar solo el duodeno con drenaje o la exclusión pilórica no resuelven la lesión ductal; no hay respaldo para las reconstrucciones en Y de Roux ofrecidas en A y C en este escenario.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 445 del PDF (Whipple en grado V o lesiones pancreáticas y duodenales combinadas)",
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 271 del PDF (Whipple en grado V o lesiones combinadas páncreas-duodeno)",
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 249 del PDF"
+  ],
+  "tema": "trauma",
+  "nota": "INDIRECTA: ningún libro describe exactamente este caso. Además falta el dato hemodinámico: Sabiston dice que solo los pacientes con fisiología normalizada son candidatos a Whipple (los inestables reciben cirugía abreviada con reconstrucción posterior). Clave original B (resaltado)."
+ },
+ {
+  "k": "fc44ca577d",
+  "estado": "confirmada",
+  "stem": "Un hombre de 29 años presenta una GSW en el cuadrante superior derecho. El abdomen es doloroso. En cirugía, se encuentra 500 mL de hemoperitoneo y una herida transfixiante en el lóbulo derecho hepático, sin sangrado activo. ¿Cuál es el manejo posterior más adecuado?",
+  "opts": [
+   "Cierre de la lesión con sutura hepática",
+   "Empaquetamiento de la lesión con epiplón",
+   "Aplicación de sellante de fibrina",
+   "No se requiere manejo adicional",
+   "Drenaje con sonda Penrose"
+  ],
+  "ans": 3,
+  "why": "Una herida hepática transfixiante que ya no sangra no requiere ningún manejo adicional. Las suturas hepáticas son innecesarias y aumentan el riesgo de necrosis, el epiplón sirve en lesiones estrelladas grandes, el sellante no es necesario si no hay sangrado y los drenajes no se recomiendan en heridas pequeñas (los abiertos se evitan por infección).",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 271 del PDF (respuesta 46, D)",
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 258 del PDF (pregunta 46)"
+  ],
+  "tema": "trauma",
+  "nota": "Clave original D (resaltado); coincide con el ABSITE."
+ },
+ {
+  "k": "c3442c9a5e",
+  "estado": "confirmada",
+  "stem": "Un hombre obeso mórbido de 20 años sufre una GSW abdominal. Su PA es de 110/70 mm Hg y FC de 100 lpm. En cirugía se encuentra una lesión por explosión en el colon sigmoide que compromete el 75% de su circunferencia, con contaminación fecal moderada. ¿Cuál es la mejor opción?",
+  "opts": [
+   "Colectomía sigmoidea con anastomosis primaria y ileostomía de derivación",
+   "Reparación primaria del colon sigmoide",
+   "Colectomía sigmoidea con anastomosis primaria",
+   "Reparación primaria del colon sigmoide con exteriorización",
+   "Colectomía sigmoidea con colostomía proximal y cierre del muñón rectal"
+  ],
+  "ans": 2,
+  "why": "La lesión destructiva del colon (más del 50% de la circunferencia) se resecciona; en un paciente estable, sin inestabilidad hemodinámica, se hace anastomosis primaria. En la obesidad mórbida el estoma es difícil, se isquemia con facilidad y su cierre es más complicado, por lo que se favorece la anastomosis primaria. La reparación primaria solo se usa si compromete menos del 50%; la ileostomía de protección y la colostomía no están indicadas aquí.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 271-272 del PDF (respuesta 47, C)",
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 258 del PDF (pregunta 47)",
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 249 del PDF"
+  ],
+  "tema": "trauma",
+  "nota": "Clave original C (resaltado); coincide con el ABSITE."
+ },
+ {
+  "k": "f7e4bc3a70",
+  "estado": "confirmada",
+  "stem": "Un hombre de 25 años presenta una GSW en los glúteos. El examen abdominal es normal y está hemodinámicamente estable. La proctoscopía revela sangre y heces en el recto distal, pero no se identifica la lesión. La tomografía con contraste rectal es normal. ¿Cuál es la mejor opción de manejo?",
+  "opts": [
+   "Antibióticos IV y observación estrecha",
+   "Colostomía de derivación proximal",
+   "Laparotomía exploradora con cierre primario de la lesión rectal, colostomía derivativa, irrigación rectal distal y drenaje presacro",
+   "Drenaje presacro y antibióticos IV",
+   "Resección abdominoperineal"
+  ],
+  "ans": 1,
+  "why": "En una herida de glúteo con sangre y heces en el recto distal en la proctoscopía, la lesión rectal extraperitoneal no identificada se trata con colostomía de derivación proximal. La TAC no descarta una lesión rectal distal; la sangre en la proctoscopía basta para derivar. El lavado rectal distal y el drenaje presacro no son necesarios, la resección abdominoperineal no está indicada y los antibióticos solos no bastan.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 260 del PDF (respuesta 3, B)",
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 252 del PDF (pregunta 3)",
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 249 del PDF (lesiones extraperitoneales del recto: derivación proximal sola)"
+  ],
+  "tema": "trauma",
+  "nota": "Clave original B (resaltado); coincide con el ABSITE."
+ },
+ {
+  "k": "077e360634",
+  "estado": "confirmada",
+  "stem": "Una mujer de 50 años presenta dolor abdominal en el cuadrante superior derecho que irradia al hombro derecho. Tiene náuseas, fiebre y vómitos. El examen revela signo de Murphy positivo. ¿Cuál es el diagnóstico más probable?",
+  "opts": [
+   "Apendicitis",
+   "Pancreatitis",
+   "Colecistitis aguda",
+   "Colangitis",
+   "Hepatitis"
+  ],
+  "ans": 2,
+  "why": "Dolor en hipocondrio derecho con náuseas, vómitos, fiebre y signo de Murphy positivo corresponde a colecistitis aguda. El ABSITE cita fiebre y signo de Murphy positivo entre los signos que apuntan a colecistitis aguda. La apendicitis, pancreatitis, colangitis (tríada de Charcot con ictericia) y hepatitis no explican el Murphy positivo.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 54 del PDF (respuesta 1)",
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 47 del PDF (colecistitis aguda calculosa)"
+  ],
+  "tema": "vesicula",
+  "nota": "Clave original C (resaltado)."
+ },
+ {
+  "k": "75eb876f05",
+  "estado": "confirmada",
+  "stem": "Una mujer de 44 años presenta dolor abdominal en el cuadrante superior derecho, fiebre y escalofríos. Su piel está ictérica. En urgencias, TA 90/60 mmHg, FC 120/min. ¿Cuál es el diagnóstico más probable?",
+  "opts": [
+   "Hepatitis aguda",
+   "Colecistitis aguda",
+   "Pancreatitis aguda",
+   "Colangitis ascendente",
+   "Apendicitis retrocecal"
+  ],
+  "ans": 3,
+  "why": "Dolor en hipocondrio derecho, fiebre e ictericia forman la tríada de Charcot de la colangitis ascendente; al sumar hipotensión (90/60) y taquicardia se acerca a la pentada de Reynolds, que añade hipotensión y confusión. El tratamiento es antibióticos, líquidos y luego CPRE o drenaje transhepático. La colecistitis, hepatitis, pancreatitis y apendicitis no cursan con esta tríada.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 47 del PDF (colangitis ascendente aguda)"
+  ],
+  "tema": "via-biliar",
+  "nota": "Clave original D (resaltado)."
+ },
+ {
+  "k": "1f3b6cf516",
+  "estado": "confirmada",
+  "stem": "Una mujer de 63 años acude con dolor súbito en epigastrio, náuseas, vómitos y fiebre. El laboratorio revela lipasa sérica muy elevada. ¿Cuál es la causa más común de este cuadro?",
+  "opts": [
+   "Alcoholismo",
+   "Trauma abdominal",
+   "Cálculos biliares",
+   "Hipertrigliceridemia",
+   "Cirugía reciente"
+  ],
+  "ans": 2,
+  "why": "Dolor epigástrico súbito con lipasa muy elevada es pancreatitis aguda. La causa más común es la litiasis biliar (cálculos); el alcohol es la segunda. La hipertriglicéridemia es menos frecuente que ambas; el trauma y la cirugía reciente son causas poco comunes.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 75 del PDF (causa más común de pancreatitis aguda: cálculo biliar, #2 alcohol)",
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 88 del PDF (respuesta 17)"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "Clave original C (resaltado)."
+ },
+ {
+  "k": "7f999a3410",
+  "estado": "confirmada",
+  "stem": "Una mujer de 52 años con antecedentes de litias biliar se presenta con ictericia, fiebre y dolor en hipocondrio derecho. La ecografía muestra cálculos y dilatación de la vía biliar. ¿Cuál es el siguiente paso más apropiado?",
+  "opts": [
+   "Colecistectomía laparoscópica urgente",
+   "Antibióticos solamente",
+   "CPRE (colangiopancreatografía retrógrada endoscópica)",
+   "Drenaje percutáneo de la vesícula",
+   "TAC abdominal"
+  ],
+  "ans": 2,
+  "why": "Ictericia, fiebre y dolor en hipocondrio derecho con cálculos y vía biliar dilatada indican colangitis por coledocolitiasis. El tratamiento de la coledocolitiasis es la CPRE (seguida de colecistectomía laparoscópica) y en la colangitis se hacen antibióticos y líquidos seguidos de CPRE o drenaje transhepático. La colecistectomía va después, en el mismo ingreso; los antibióticos solos no desobstruyen; no hay colecistitis para drenar la vesícula y la TAC no trata.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 47 del PDF (coledocolitiasis y colangitis ascendente)"
+  ],
+  "tema": "via-biliar",
+  "nota": "Clave original C (resaltado). El enunciado no menciona antibióticos, pero entre las opciones la CPRE es la que respalda el libro."
+ },
+ {
+  "k": "58c4b1d224",
+  "estado": "confirmada",
+  "stem": "Un hombre de 30 años acude por dolor epigástrico agudo tras una comida copiosa. Tiene antecedentes de cálculos biliares. El examen revela dolor en epigastrio que irradia hacia la espalda. ¿Cuál es el estudio diagnóstico inicial más útil?",
+  "opts": [
+   "TAC abdominal",
+   "Ecografía abdominal",
+   "CPRE",
+   "Amilasa urinaria",
+   "Endoscopía digestiva alta"
+  ],
+  "ans": 1,
+  "why": "Ante sospecha de pancreatitis aguda biliar, el primer paso del estudio es amilasa/lipasa y ecografía abdominal; el diagnóstico es clínico y la TAC solo se pide si se sospecha complicación. La CPRE no se usa de rutina por su riesgo de pancreatitis. La amilasa urinaria y la endoscopía no son el estudio inicial de imagen recomendado.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 75 del PDF (primer paso: amilasa/lipasa y ecografía abdominal)",
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 85 del PDF (CPRE rutinaria no recomendada)"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "MAL HECHA: error de tipeo 'Tien' en el enunciado (corregido a 'Tiene'), no cambia la respuesta. Clave original B (resaltado)."
+ },
+ {
+  "k": "a882326974",
+  "estado": "confirmada",
+  "stem": "Un hombre de 50 años acude por dolor abdominal en epigastrio, pérdida de peso y evacuaciones aceitosas y malolientes. Tiene antecedentes de pancreatitis aguda recurrente. ¿Cuál es la causa más probable de sus síntomas actuales?",
+  "opts": [
+   "Insuficiencia pancreática exocrina",
+   "Cáncer de páncreas",
+   "Estenosis pilórica",
+   "Colelitiasis",
+   "Obstrucción del conducto colédoco"
+  ],
+  "ans": 0,
+  "why": "En la pancreatitis crónica de larga duración aparece insuficiencia exocrina (80-90% de los casos) y, sin reposición enzimática, puede haber esteatorrea (heces aceitosas y malolientes), malabsorción y desnutrición; la esteatorrea solo aparece al perderse cerca del 90% de la glándula. Los antecedentes de pancreatitis recurrente y esteatorrea orientan a insuficiencia pancreática exocrina. Las otras opciones no explican la esteatorrea con ese antecedente.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1567 del PDF (insuficiencia exocrina en pancreatitis crónica, esteatorrea)",
+   "Sabiston 21.ª ed., p. 1568 del PDF (esteatorrea por falta de reposición enzimática)"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "INDIRECTA: los libros describen la insuficiencia exocrina y la esteatorrea en pancreatitis crónica, pero no resuelven este caso exacto; el cáncer de páncreas también causa pérdida de peso, aunque el cuadro con esteatorrea y pancreatitis recurrente apunta a la insuficiencia. Clave original A (resaltado)."
+ },
+ {
+  "k": "eb2c9a4c94",
+  "estado": "confirmada",
+  "stem": "¿Cuál de las siguientes afirmaciones es cierta sobre la colangiografía durante la colecistectomía laparoscópica?",
+  "opts": [
+   "Ayuda a prevenir incisión inadvertida del conducto biliar común.",
+   "Identifica todos los cálculos clínicamente significativos en el colédoco.",
+   "Se justifica su uso rutinario para identificar anomalías anatómicas.",
+   "Asegura la remoción completa de vesícula y conducto cístico.",
+   "El uso rutinario es innecesario."
+  ],
+  "ans": 4,
+  "why": "El uso rutinario de la colangiografía intraoperatoria es controvertido y la mayoría de cirujanos considera que es innecesario. Probablemente no previene la lesión del colédoco (A), y las sospechas de cálculos en el colédoco se plantean antes de operar por pruebas hepáticas anormales, colédoco dilatado o antecedente de pancreatitis biliar (B). No se usa de rutina para asegurar la remoción de vesícula y cístico ni para identificar anomalías (C, D).",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 57 del PDF (respuesta 18, E)",
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 52 del PDF (pregunta 18)"
+  ],
+  "tema": "via-biliar",
+  "nota": "MAL HECHA: el texto venía cortado ('es c', 'identific', 'vesícu'); reparado con la imagen original ('es cierta', 'identificar', 'vesícula y'). Clave original E (resaltado)."
+ },
+ {
+  "k": "91fa6b52c9",
+  "estado": "confirmada",
+  "stem": "¿Cuál es la complicación más frecuente después de una CPRE?",
+  "opts": [
+   "Pseudoquiste",
+   "Duodenitis",
+   "Pancreatitis",
+   "Perforación",
+   "Hemorragia"
+  ],
+  "ans": 2,
+  "why": "La pancreatitis aguda es la complicación más frecuente de la CPRE (hasta 5% de los pacientes, hasta 15% en alto riesgo). Perforación, hemorragia y duodenitis son menos frecuentes y el pseudoquiste no es una complicación típica de la CPRE.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1559 del PDF (pancreatitis inducida por CPRE)",
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 85 del PDF (riesgo de pancreatitis por CPRE)"
+  ],
+  "tema": "vesicula",
+  "nota": "Clave original C (resaltado)."
+ },
+ {
+  "k": "9f66f138bf",
+  "estado": "confirmada",
+  "stem": "Paciente con obstrucción intestinal por cálculo biliar. ¿Fístula más frecuente?",
+  "opts": [
+   "Colecistocolónica",
+   "Colecistoduodenal",
+   "Colecistogástrica",
+   "Colecistoileal",
+   "Colecistoyeyunal"
+  ],
+  "ans": 1,
+  "why": "En el íleo biliar el cálculo erosiona la vesícula hacia el duodeno adyacente y forma una fístula colecistoduodenal, que es el tipo más común de fístula biliar. Menos común es la fístula entre vesícula y colon o estómago.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 55 del PDF (respuesta 7: íleo biliar, fístula colecistoduodenal la más común)"
+  ],
+  "tema": "vesicula",
+  "nota": "MAL HECHA: el enunciado venía recortado ('c biliar'), reparado a 'cálculo biliar' con la imagen original; no cambia la respuesta. Clave original B (resaltado)."
+ }
+]

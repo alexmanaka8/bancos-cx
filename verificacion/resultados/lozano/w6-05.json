@@ -1,0 +1,297 @@
+[
+ {
+  "k": "44d33483ca",
+  "estado": "dudosa",
+  "stem": "Un niño de 10 años se presenta a urgencias con dolor abdominal severo tras caerse sobre el manubrio de su bicicleta al intentar un truco y sufrir un trauma abdominal cerrado. Una tomografía computarizada muestra extravasación de contraste oral hacia el retroperitoneo desde la parte posterior del duodeno. ¿Cuál es la mejor recomendación para el manejo?",
+  "opts": [
+   "Laparoscopía",
+   "Laparotomía exploradora",
+   "Observación",
+   "Endoscopia alta para confirmar la lesión",
+   "Drenaje guiado por tomografía"
+  ],
+  "ans": null,
+  "why": "Pasada a dudosa por el supervisor: ningún libro dice que la extravasación duodenal indique laparotomía; se dedujo (INDIRECTA). (El revisor había propuesto la opción B.) La extravasación de contraste hacia el retroperitoneo desde la pared posterior del duodeno indica una perforación duodenal, que se trata operando. Sabiston describe la lesión duodenal contusa por manillar de bicicleta en niños y dice que las perforaciones de la pared duodenal se reparan quirúrgicamente (cierre en uno o dos planos con maniobra de Kocher). Giménez incluye el retroneumoperitoneo y el líquido retroperitoneal como signos que obligan a la exploración quirúrgica. Laparoscopía, observación, endoscopia o drenaje por TC no resuelven una perforación retroperitoneal.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 443 y 444 del PDF",
+   "Giménez 2.ª ed., p. 790 del PDF"
+  ],
+  "tema": "trauma",
+  "nota": "INDIRECTA: ningún libro dice textualmente 'extravasación de contraste duodenal = laparotomía'; se apoya en que Sabiston trata la perforación duodenal con reparación quirúrgica y Giménez pide exploración quirúrgica ante retroneumoperitoneo. Clave original B (resaltado) coincide."
+ },
+ {
+  "k": "2bdf382f5e",
+  "estado": "dudosa",
+  "stem": "Una niña de 5 años llega a urgencias con náuseas, vómitos y dolor abdominal desde hace un día. No tiene antecedentes médicos relevantes, pero su madre refiere que estuvo involucrada en un accidente automovilístico hace un mes. Estaba en su asiento de seguridad y sufrió un trauma abdominal cerrado. No presentó síntomas en ese momento, y fue dada de alta luego de algunas horas. Actualmente, su presión arterial es 112/82 mmHg, pulso de 90/min y frecuencia respiratoria de 28/min. Su radiografía de tórax se muestra a continuación (Fig. A.1). ¿Cuál es el diagnóstico más probable?",
+  "opts": [
+   "Gastroenteritis",
+   "Hernia diafragmática",
+   "Ruptura esplénica tardía",
+   "Contusión torácica con hemotórax",
+   "Neumonía"
+  ],
+  "ans": null,
+  "why": "El cuadro (vómitos y dolor abdominal un mes después de un trauma cerrado por cinturón en un niño, con una radiografía de tórax) es compatible con una hernia diafragmática traumática de presentación tardía: Sabiston dice que alrededor del 1% de los niños con trauma torácico cerrado tienen rotura diafragmática con herniación de estómago e intestino, y Giménez indica que la hernia diafragmática se sospecha por la radiografía (elevación del diafragma, dilatación gástrica, sonda nasogástrica en el tórax) y se resuelve quirúrgicamente. Pero la respuesta depende de la imagen (Fig. A.1), que no aparece en el texto ni en la página original, y ningún libro consultado describe la presentación tardía a un mes. Sin ver la radiografía no se puede distinguir entre hernia diafragmática, neumonía, hemotórax y las demás opciones.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1903 del PDF",
+   "Giménez 2.ª ed., p. 770 del PDF"
+  ],
+  "tema": "trauma",
+  "nota": "Clave original B (resaltado), probablemente la correcta si la figura muestra vísceras en el tórax, pero falta el dato que decide la respuesta (la figura no está en el original). MAL HECHA: la pregunta depende de una imagen ausente."
+ },
+ {
+  "k": "255d2ea954",
+  "estado": "dudosa",
+  "stem": "Una mujer de 32 años es apuñalada en el cuello lateral derecho, 1 cm por encima de la clavícula. Presenta un hematoma en expansión y dificultad para hablar. No se auscultan ruidos respiratorios en el lado derecho. Se observa enfisema subcutáneo en el cuello. ¿Cuál es el siguiente paso en el manejo?",
+  "opts": [
+   "Intubación",
+   "Colocación de tubo torácico",
+   "Ecografía Doppler carotídea",
+   "Reparación quirúrgica",
+   "Esofagoscopia"
+  ],
+  "ans": null,
+  "why": "Pasada a dudosa por el supervisor: los ruidos ausentes a la derecha hacen defendible también el tubo de tórax; la clave se dedujo (INDIRECTA). (El revisor había propuesto la opción A.) En una herida penetrante de cuello con hematoma en expansión, dificultad para hablar y enfisema subcutáneo hay riesgo de pérdida inminente de la vía aérea; de Virgilio dice que el primer paso del algoritmo es asegurar la vía aérea, sobre todo ante un hematoma en expansión, y Sabiston indica intubación inmediata en ese contexto (con plan de respaldo). La colocación de tubo torácico, la Doppler carotídea, la reparación quirúrgica y la esofagoscopia vienen después de asegurar la vía aérea.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 267 del PDF",
+   "Sabiston 21.ª ed., p. 426 del PDF"
+  ],
+  "tema": "trauma",
+  "nota": "INDIRECTA: los ruidos respiratorios ausentes a la derecha sugieren neumotórax/hemotórax (tubo torácico), pero las fuentes ponen la vía aérea primero (A antes de B en ATLS) y la pregunta no menciona shock; el tubo torácico sería el paso siguiente. Clave original A (resaltado) coincide."
+ },
+ {
+  "k": "d91445264b",
+  "estado": "confirmada",
+  "stem": "Un hombre de 25 años llega al servicio de urgencias con una herida por arma blanca lateral al ombligo, luego de una pelea en un bar en estado de ebriedad. Se percibe olor a alcohol en su aliento y está poco cooperativo durante el examen. Su temperatura es 99.2 °F, presión arterial de 90/60 mmHg y pulso de 120/min. Su abdomen está blando, no doloroso, sin rebote ni defensa. ¿Cuál es el siguiente paso más apropiado en el manejo?",
+  "opts": [
+   "Laparotomía exploradora",
+   "Exploración local de la herida",
+   "Tomografía computarizada del abdomen",
+   "Exámenes físicos seriados",
+   "Examen FAST"
+  ],
+  "ans": 0,
+  "why": "Sabiston dice que los pacientes con herida punzante abdominal e inestabilidad hemodinámica, peritonitis o evisceración requieren laparotomía inmediata. Este paciente tiene presión 90/60 y pulso 120/min (inestabilidad hemodinámica), de modo que el abdomen blando no doloroso (poco fiable por la intoxicación) no cambia la indicación. La exploración local de la herida, la TC, los exámenes seriados y el FAST son para el paciente estable.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 437 del PDF",
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 262 del PDF"
+  ],
+  "tema": "trauma",
+  "nota": "Clave original A (resaltado) coincide."
+ },
+ {
+  "k": "b383f679c5",
+  "estado": "dudosa",
+  "stem": "Un hombre de 30 años, conductor sin cinturón de seguridad, es traído por paramédicos tras una colisión a alta velocidad. En urgencias, su frecuencia cardíaca es 110/min, presión arterial 104/75 mmHg que desciende a 92/68 mmHg durante la inspiración. La taquicardia e hipotensión persisten a pesar de una reanimación agresiva con líquidos. Luce pálido y presenta venas del cuello distendidas. Tiene múltiples equimosis en el tórax y abdomen. La radiografía de tórax es normal. ¿Cuál es el diagnóstico más probable?",
+  "opts": [
+   "Transección aórtica",
+   "Taponamiento cardíaco",
+   "Contusión pulmonar grave",
+   "Neumotórax a tensión",
+   "Lesión diafragmática"
+  ],
+  "ans": null,
+  "why": "Pasada a dudosa por el supervisor: el libro da la tríada de Beck, pero no el pulso paradójico ni descarta las otras opciones (INDIRECTA). (El revisor había propuesto la opción B.) Hipotensión persistente pese a líquidos, venas del cuello distendidas y caída de la presión con la inspiración (pulso paradójico) tras un trauma cerrado con radiografía de tórax normal indican taponamiento cardíaco. Sabiston define la tríada de Beck (hipotensión, venas del cuello distendidas, ruidos cardíacos apagados) como indicador de taponamiento pericárdico. El neumotórax a tensión daría una radiografía anormal o ruidos abolidos, la transección aórtica mediastino ensanchado y la contusión pulmonar infiltrados.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 433 del PDF",
+   "Giménez 2.ª ed., p. 752 del PDF"
+  ],
+  "tema": "trauma",
+  "nota": "INDIRECTA: los libros dan la tríada de Beck y el taponamiento como causa de shock obstructivo, pero no describen el pulso paradójico ni detallan por qué se descartan las otras opciones; esa parte es razonamiento. Clave original B (resaltado) coincide."
+ },
+ {
+  "k": "13c7142f68",
+  "estado": "dudosa",
+  "stem": "Un obrero de construcción de 38 años con obesidad llega a la sala de trauma tras ser atropellado accidentalmente por una excavadora en su lugar de trabajo. En urgencias, su estado mental está alterado, con una puntuación de Glasgow de 10. Su presión arterial es de 80/66 mmHg y su pulso de 112/min. Recibe 2 litros de fluidos intravenosos, pero su presión arterial y pulso no mejoran. El examen FAST es inconcluso. La radiografía de tórax portátil es negativa, y la radiografía de pelvis muestra fracturas bilaterales de las ramas púbicas. ¿Cuál es el mejor siguiente paso en el manejo?",
+  "opts": [
+   "Lavado peritoneal diagnóstico (DPL)",
+   "Angiografía pélvica con posible embolización",
+   "Laparotomía exploradora",
+   "Tomografía computarizada de cráneo",
+   "Tomografía abdominal"
+  ],
+  "ans": null,
+  "why": "Pasada a dudosa por el supervisor: ningún libro da el DPL como \"siguiente paso\"; Sabiston también propone angiografía (INDIRECTA). (El revisor había propuesto la opción A.) En un politraumatizado hipotenso que no responde a líquidos con fractura pélvica, hay que saber si el sangrado es intraperitoneal o pélvico. Sabiston dice que el FAST carece de sensibilidad para la hemorragia intraperitoneal en fractura pélvica y que el lavado peritoneal diagnóstico es más sensible; Giménez indica EFAST o lavado peritoneal diagnóstico cuando hay dudas con el EFAST. Como el FAST es inconcluso, el siguiente paso es el DPL; la laparotomía o la angiografía se deciden según su resultado, y la TC no se hace en un paciente inestable.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 471 y 449 del PDF",
+   "Giménez 2.ª ed., p. 754 del PDF"
+  ],
+  "tema": "trauma",
+  "nota": "INDIRECTA: ningún libro nombra textualmente el DPL como 'siguiente paso' en este escenario; Sabiston p. 449 (algoritmo de pelvis, la figura no se lee en el texto) también propone angiografía/embolización si la inestabilidad continúa tras comprimir la pelvis, por lo que la secuencia se deduce de las fuentes. Clave original A (resaltado) coincide."
+ },
+ {
+  "k": "c8851e7813",
+  "estado": "confirmada",
+  "stem": "Un hombre de 25 años se encuentra en una fiesta en la piscina y está fuertemente intoxicado. Se lanza de cabeza a la parte poco profunda de la piscina y posteriormente lo encuentran flotando boca abajo. Es llevado a urgencias por paramédicos con collar cervical. En urgencias abre los ojos, asiente apropiadamente a las preguntas y sus pupilas son iguales, redondas y reactivas a la luz. Sin embargo, no mueve los brazos ni las piernas. No hay signos de sangrado externo. Su presión arterial es 85/45 mmHg y su frecuencia cardíaca es 70/min. ¿Cuál de los siguientes hallazgos se asociaría con mayor probabilidad a esta lesión?",
+  "opts": [
+   "Gasto cardíaco disminuido",
+   "Resistencia vascular sistémica elevada",
+   "Priapismo",
+   "Bloqueo parasimpático",
+   "Lesión en la columna torácica"
+  ],
+  "ans": 2,
+  "why": "Tetraplejía tras zambullida con hipotensión y frecuencia cardíaca relativamente baja (70/min) corresponde a shock neurógeno por lesión medular alta. de Virgilio lista como hallazgos hipotensión con bradicardia relativa, extremidades calientes y priapismo (erección sostenida por estimulación parasimpática sin oposición). Sabiston añade que hay disminución de la resistencia vascular (no elevada) y bradicardia en lesiones de C5 o superiores. Por eso la resistencia vascular elevada es falsa, el parasimpático queda sin oposición (no bloqueado) y la lesión es cervical, no torácica.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 246 y 247 del PDF",
+   "Sabiston 21.ª ed., p. 550 del PDF"
+  ],
+  "tema": "trauma",
+  "nota": "Clave original C (resaltado) coincide. El gasto cardíaco disminuido (A) no está respaldado como hallazgo por las fuentes consultadas (la tabla de parámetros del ABSITE perdió sus valores en el texto)."
+ },
+ {
+  "k": "24932fafb1",
+  "estado": "confirmada",
+  "stem": "Un niño de 7 años se presenta al pediatra con el antebrazo tenso, doloroso, débil y acortado, con una deformidad en garra en la mano. La madre refiere que un año antes el niño cayó hacia atrás sobre su brazo extendido y sufrió una fractura supracondílea, que fue tratada con reducción cerrada e inmovilización. ¿Cuál es la causa más probable de los hallazgos actuales?",
+  "opts": [
+   "Atrapamiento nervioso",
+   "Tenosinovitis supurativa",
+   "Isquemia/necrosis de los músculos del antebrazo",
+   "Síndrome de dolor regional complejo",
+   "Fractura mal reducida"
+  ],
+  "ans": 2,
+  "why": "Tras una fractura supracondílea, el antebrazo tenso, doloroso, acortado con deformidad en garra de la mano un año después corresponde a contractura isquémica de Volkmann, secuela de isquemia o síndrome compartimental con necrosis de los músculos del antebrazo. de Virgilio vincula la fractura supracondílea con Volkmann y explica que se desarrolla en el contexto de isquemia o síndrome compartimental. El atrapamiento nervioso, la tenosinovitis, el dolor regional complejo y la mala reducción no producen esta deformidad.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 261 y 249 del PDF"
+  ],
+  "tema": "trauma",
+  "nota": "Clave original C (resaltado) coincide."
+ },
+ {
+  "k": "7fd9743b6b",
+  "estado": "dudosa",
+  "stem": "Un hombre de 18 años llega al servicio de urgencias agitado y con disnea severa tras haber sufrido una herida por arma blanca en el tórax. Su presión arterial es 94/76 mmHg, pulso 120/min y frecuencia respiratoria 28/min. El examen físico revela una herida de 2 cm en el hemitórax izquierdo. Los campos pulmonares izquierdos tienen ruidos respiratorios disminuidos y son hiperresonantes a la percusión. Las venas del cuello están distendidas. Se inserta una aguja en el segundo espacio intercostal izquierdo en la línea medioclavicular, extrayéndose un chorro de aire. Se administra un litro de solución salina, mejorando la presión arterial a 120/70 mmHg y disminuyendo el pulso a 100/min. ¿Cuál es el siguiente mejor paso en el manejo?",
+  "opts": [
+   "Transfusión de sangre tipo O negativa",
+   "Colocación de tubo de tórax",
+   "Radiografía de tórax",
+   "Tomografía computarizada del tórax",
+   "Traslado a quirófano para toracotomía"
+  ],
+  "ans": null,
+  "why": "Pasada a dudosa por el supervisor: ningún libro dice directamente \"después de la aguja, tubo de tórax\" (INDIRECTA). (El revisor había propuesto la opción B.) El paciente tenía neumotórax a tensión por herida penetrante, ya descomprimido con aguja y con mejoría hemodinámica. La descompresión con aguja es una medida temporal: Sabiston acepta la aguja o la toracostomía con sonda como descompresión inicial, de Virgilio recuerda que el neumotórax penetrante se acompaña de hemotórax hasta en el 80% y Sabiston indica que todo neumotórax o hemotórax visible se trata con toracostomía con sonda. Por tanto, el siguiente paso es el tubo de tórax; la transfusión, la radiografía, la TC y la toracotomía no son lo inmediato en un paciente que mejoró.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 417 y 431 del PDF",
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 264 del PDF"
+  ],
+  "tema": "trauma",
+  "nota": "INDIRECTA: ningún libro dice textualmente 'tras la aguja, colocar tubo de tórax'; se deduce de que la aguja es temporal y el neumotórax penetrante requiere toracostomía con sonda. Clave original B (resaltado) coincide."
+ },
+ {
+  "k": "8bd7604a30",
+  "estado": "confirmada",
+  "stem": "Un hombre de 25 años sufre una herida por arma de fuego en el muslo medio derecho. En el examen físico no hay hematoma, ni frémito palpable, ni sangrado visible. Los pulsos pedios derechos están disminuidos pero presentes; en la pierna izquierda son normales. El examen neurológico es normal. El índice tobillo-brazo derecho es 0.8 y en la pierna izquierda es 1.0. ¿Cuál es el siguiente paso en el manejo?",
+  "opts": [
+   "Exploración quirúrgica de la pierna",
+   "Angiografía por tomografía computarizada",
+   "Angiografía formal",
+   "Observación",
+   "Heparinización sistémica"
+  ],
+  "ans": 1,
+  "why": "Herida por arma de fuego en el muslo sin signos duros de lesión vascular (sin hematoma, frémito ni sangrado), con pulsos disminuidos (signo blando) e índice tobillo-brazo 0.8. de Virgilio explica que sin signos duros se hace estudio adicional, que un ITB menor de 0.9 sugiere lesión vascular y obliga a una angiografía por TC. La exploración quirúrgica es para signos duros, y la observación o la heparinización no son lo indicado con ITB anormal.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 266 del PDF"
+  ],
+  "tema": "trauma",
+  "nota": "Clave original B (resaltado) coincide. La angiografía formal (C) no es la primera opción porque la angio-TC la reemplaza."
+ },
+ {
+  "k": "0b43e63154",
+  "estado": "dudosa",
+  "stem": "Un hombre de 58 años en estado de ebriedad y sin hogar llega al servicio de urgencias tras ser atropellado. Su presión arterial al ingreso era 98/55 mmHg y su pulso 120/min. Luego de la reanimación con líquidos, su presión mejora a 120/70 mmHg y su pulso baja a 80/min. El abdomen está distendido y levemente doloroso, sin fuente evidente de sangrado. Una tomografía abdominal y pélvica no muestra líquido intraperitoneal, pero sí fracturas pélvicas bilaterales y una gran colección líquida pélvica con extravasación de contraste. ¿Cuál es el mejor siguiente paso en el manejo?",
+  "opts": [
+   "Pantalones militares antishock (MAST)",
+   "Fijación externa de pelvis",
+   "Reducción abierta y fijación interna de la fractura pélvica",
+   "Laparotomía exploradora",
+   "Angiografía de emergencia con embolización"
+  ],
+  "ans": null,
+  "why": "Pasada a dudosa por el supervisor: el paciente respondió a líquidos y las fuentes hablan de embolizar en inestabilidad persistente (INDIRECTA). (El revisor había propuesto la opción E.) Paciente con fracturas pélvicas bilaterales que mejora con líquidos pero cuya TC muestra extravasación de contraste (sangrado arterial activo) y sin líquido intraperitoneal: Sabiston indica que la inestabilidad continuada en una fractura pélvica apunta a una fuente arterial que se aborda con angiografía y embolización, y describe la embolización de arteria pélvica como el tratamiento del sangrado pélvico que no cede con la faja. La laparotomía no se justifica sin sangrado intraperitoneal, los MAST y la fijación externa no tratan el sangrado arterial, y la fijación interna abierta no es una maniobra de control hemorrágico.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 449 y 492 del PDF"
+  ],
+  "tema": "trauma",
+  "nota": "INDIRECTA: Sabiston habla de inestabilidad persistente (aquí el paciente respondió a líquidos); que la extravasación en la TC justifique la embolización aun con estabilidad no figura textualmente en los libros, se deduce de que el contraste extravasado indica sangrado arterial activo. La fijación externa (B) es un complemento que Sabiston coloca después del control arterial. Clave original E (resaltado) coincide."
+ },
+ {
+  "k": "afa6c91f14",
+  "estado": "dudosa",
+  "stem": "Un hombre de 30 años llega al servicio de urgencias con una herida por arma de fuego en el tórax derecho, justo por encima del pezón. Se queja de disnea y dolor torácico severo. Su presión arterial es 110/70 mmHg, pulso 100/min y frecuencia respiratoria 20/min. La auscultación muestra ruidos respiratorios algo disminuidos en el lado derecho. La tráquea está en línea media. Las venas del cuello están planas. El abdomen no es doloroso. Los pulsos de las extremidades superiores son normales. La radiografía de tórax muestra un hemoneumotórax moderado derecho. Se observa la bala en la parte superior del tórax. Se inserta un tubo de tórax con salida inmediata de 500 cc de sangre oscura, luego la hemorragia disminuye. ¿Cuál es el siguiente paso en el manejo?",
+  "opts": [
+   "Toracotomía exploradora derecha",
+   "Cirugía toracoscópica videoasistida (VATS)",
+   "Ingreso a UCI para observación",
+   "Repetir radiografía de tórax",
+   "Tomografía de tórax y abdomen"
+  ],
+  "ans": null,
+  "why": "Tras colocar el tubo con 500 cc de sangre y descenso del sangrado, no hay criterio de toracotomía (Sabiston: más de 1500 ml con la inserción, 150-200 ml/h durante 2-4 h o inestabilidad persistente; Giménez: más de 1000-1500 ml iniciales), y la VATS es para el hemotórax retenido que no se resuelve tras el tubo. Sin embargo, ninguno de los libros consultados dice cuál es el paso siguiente entre repetir la radiografía de tórax (clave original), la TC de tórax y abdomen (útil para delinear la trayectoria de una herida por arma de fuego en un paciente estable, según Sabiston p. 437 para heridas abdominales) y el ingreso a UCI. No se encontró fuente que decida entre ellas.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 431 y 432 del PDF",
+   "Giménez 2.ª ed., p. 752 y 768 del PDF"
+  ],
+  "tema": "trauma",
+  "nota": "Clave original D (repetir radiografía), resaltada. Quedan descartadas por fuente la toracotomía (A) y la VATS (B), pero la elección entre D, E y C no está respaldada directamente por los libros."
+ },
+ {
+  "k": "eed708f294",
+  "estado": "dudosa",
+  "stem": "Un hombre de 28 años llega al servicio de urgencias tras una colisión vehicular a alta velocidad. Presenta dolor intenso y respiración rápida y superficial. Su presión arterial es 80/60 mmHg, pulso 120/min y frecuencia respiratoria 30/min. Un segmento de la pared torácica anterolateral derecha muestra movimiento paradójico (inverso) con la inspiración. A pesar del oxígeno suplementario, la frecuencia respiratoria no cambia. Los ruidos respiratorios son iguales en ambos lados y la tráquea está en línea media. ¿Cuál es el siguiente mejor paso en el manejo?",
+  "opts": [
+   "Bolo de 2 litros de solución salina",
+   "Toracostomía con aguja en el lado derecho",
+   "Intubación endotraqueal",
+   "Transfusión de dos unidades de sangre O negativa",
+   "Colocación de tubo de tórax derecho"
+  ],
+  "ans": null,
+  "why": "Pasada a dudosa por el supervisor: el ABSITE dice que muchos con tórax inestable no necesitan intubación, y la hipotensión no se resuelve en las fuentes (INDIRECTA). (El revisor había propuesto la opción C.) Segmento de pared torácica con movimiento paradójico (tórax inestable), taquipnea de 30/min que no mejora con oxígeno y compromiso hemodinámico, con ruidos simétricos y tráquea central (sin neumotórax a tensión). Giménez dice que la clave del manejo del tórax inestable es instituir un soporte respiratorio temprano, con ventilación mecánica según el deterioro, y evitar la sobrecarga de líquidos; de Virgilio señala que la insuficiencia respiratoria se debe al dolor y a la contusión pulmonar subyacente, no solo al movimiento paradójico. La falla de oxigenación pese a oxígeno indica intubación. La toracostomía con aguja y el tubo de tórax no corresponden sin neumotórax y el bolo de 2 litros empeora la contusión pulmonar.",
+  "fuentes": [
+   "Giménez 2.ª ed., p. 752 del PDF",
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 268 del PDF"
+  ],
+  "tema": "trauma",
+  "nota": "INDIRECTA: las fuentes dicen que muchos pacientes con tórax inestable no necesitan intubación (de Virgilio) y que el soporte ventilatorio se da 'según el deterioro' (Giménez); aquí la taquipnea persistente tras oxígeno se interpreta como deterioro. La presión de 80/60 también exigiría reposición, pero las fuentes no dan una prioridad explícita. Clave original C (resaltado) coincide."
+ },
+ {
+  "k": "e487d32976",
+  "estado": "dudosa",
+  "stem": "¿Cuál de los siguientes escenarios clínicos es la mejor indicación para realizar fasciotomías de los cuatro compartimentos en la extremidad inferior?",
+  "opts": [
+   "Tras una lesión por aplastamiento con fractura abierta de tibia y peroné",
+   "Después de una revascularización exitosa de una pierna isquémica por más de 6 horas",
+   "Tras la reparación de una lesión en la arteria femoral secundaria a una herida por arma de fuego en la pierna",
+   "Después de reparar una lesión combinada de arteria y vena poplíteas por arma de fuego",
+   "Tras una quemadura eléctrica con pierna tensa, dolorosa y entumecimiento en el primer espacio interdigital"
+  ],
+  "ans": null,
+  "why": "Dos opciones tienen respaldo en el mismo libro. de Virgilio describe el síndrome compartimental con dolor desproporcionado, tensión, y entumecimiento del primer espacio interdigital por el nervio peroneo profundo en el compartimento anterior, con fasciotomía de cuatro compartimentos si hay sospecha o presión superior a 30 mmHg; ese cuadro (opción E, clave original) es compartimental clínico establecido y en quemadura eléctrica de alto voltaje. Pero el mismo libro indica 'realizar fasciotomía si se sospecha isquemia del miembro por 6 horas o más' (opción B) y lista como factores de riesgo las lesiones por aplastamiento con fractura abierta, la isquemia mayor de 6 horas con reperfusión y la lesión combinada arteria-vena (opciones A, B, D). Como la pregunta pide la 'mejor indicación' y no define si se refiere a fasciotomía profiláctica o terapéutica, las fuentes no deciden entre E y B.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 250, 269 y 273 del PDF"
+  ],
+  "tema": "trauma",
+  "nota": "Clave original E (resaltado). E es la que tiene el cuadro clínico completo, pero B también es una indicación textual del ABSITE, por lo que se deja dudosa."
+ },
+ {
+  "k": "977deed89a",
+  "estado": "confirmada",
+  "stem": "Un hombre de 22 años se presenta al departamento de emergencias (ED) tras una herida de bala (GSW) en el abdomen. Está hipotenso. ¿Cuál de las siguientes vías intravenosas (IV) es la más adecuada para administrar una reanimación rápida con líquidos?",
+  "opts": [
+   "Catéter periférico calibre 18",
+   "Catéter periférico calibre 20",
+   "Catéter central de 6 French en vena femoral",
+   "Catéter central de 7 French en vena subclavia",
+   "Catéter central de 7 French en vena yugular interna"
+  ],
+  "ans": 0,
+  "why": "Para reanimación rápida con líquidos en un trauma hipotenso, la vía más rápida y mejor es un catéter periférico grueso: el flujo es proporcional al área de sección y a la cuarta potencia del radio, por lo que el calibre 18 supera al 20. Las vías centrales son lentas, con más complicaciones y las venas colapsadas por la hipovolemia dificultan su colocación, por eso no son de primera elección en la fase inicial del trauma.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 261 del PDF (pregunta 9 del capítulo Trauma)"
+  ],
+  "tema": "trauma",
+  "nota": "Clave original A (resaltado) coincide; es la misma pregunta del ABSITE (pregunta 9, capítulo 16)."
+ }
+]

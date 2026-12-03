@@ -1,0 +1,308 @@
+[
+ {
+  "k": "768c5ba8c8",
+  "sec": "Politraumatizados",
+  "stem": "Una mujer de 40 años sufre una lesión por aplastamiento en la pierna tras quedar atrapada bajo escombros. Luego de rescatarla, presenta taquicardia, TA baja, confusión y orina de color marrón oscuro. ¿Cuál es el diagnóstico más probable?",
+  "opts": [
+   "Necrosis tubular aguda",
+   "Rabdomiólisis",
+   "Síndrome compartimental",
+   "Hipovolemia",
+   "Sepsis"
+  ],
+  "clave_original": 1,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 52,
+  "motivo": "semana 6",
+  "tema": "trauma"
+ },
+ {
+  "k": "ca6c7f411a",
+  "sec": "Politraumatizados",
+  "stem": "Un joven de 24 años llega inconsciente después de recibir una paliza. En la evaluación, se encuentra TA de 100/60 mmHg, pulso 110/min, Glasgow 7. Tiene fractura de base de cráneo y fractura femoral izquierda. Se canaliza y se estabiliza, pero permanece hipotenso a pesar de líquidos. ¿Cuál es la causa más probable de su shock?",
+  "opts": [
+   "Lesión de la médula espinal",
+   "Hemorragia intracraneal",
+   "Hemorragia secundaria a fractura de fémur",
+   "Sangrado intraabdominal",
+   "Sepsis temprana"
+  ],
+  "clave_original": 3,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 52,
+  "motivo": "semana 6",
+  "tema": "trauma"
+ },
+ {
+  "k": "2a318470b3",
+  "sec": "Politraumatizados",
+  "stem": "Paciente joven, hipotenso, normocárdico, con pies rosados tras trauma. ¿Manejo inicial?",
+  "opts": [
+   "Fenilefrina",
+   "Cristaloides",
+   "Dobutamina",
+   "Epinefrina",
+   "Norepinefrina"
+  ],
+  "clave_original": 1,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 52,
+  "motivo": "semana 6",
+  "tema": "trauma"
+ },
+ {
+  "k": "b72898bf63",
+  "sec": "Politraumatizados",
+  "stem": "Varón politraumatizado con fracturas faciales, ventilado con bolsa-mascarilla. Intubación fallida por sangrado. ¿Mejor siguiente paso?",
+  "opts": [
+   "Cricotiroidotomía quirúrgica",
+   "Oxigenación apneica",
+   "Intubación con fibrobroncoscopio",
+   "Intubación nasotraqueal",
+   "Cricotiroidotomía con aguja"
+  ],
+  "clave_original": 0,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 52,
+  "motivo": "semana 6",
+  "tema": "trauma"
+ },
+ {
+  "k": "8efab21439",
+  "sec": "Politraumatizados",
+  "stem": "Un hombre de 55 años sufre un accidente de tránsito. Está hemodinámicamente estable, pero presenta hematuria macroscópica. La cistografía por TAC revela aire en la vejiga y acumulación de contraste en el canal paracólico derecho. ¿Cuál es la mejor opción de tratamiento?",
+  "opts": [
+   "Drenaje con sonda Foley",
+   "Reparación abierta de la lesión vesical",
+   "Colocación de una cistostomía suprapúbica",
+   "Obtención de una cistostomía suprapúbica",
+   "Obtención de un cistograma formal"
+  ],
+  "clave_original": 1,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 52,
+  "motivo": "semana 6",
+  "tema": "trauma"
+ },
+ {
+  "k": "e4e94bcac1",
+  "sec": "Politraumatizados",
+  "stem": "¿Cuál de las siguientes NO corresponde al neumotórax a tensión?",
+  "opts": [
+   "Ingurgitación yugular bilateral",
+   "Ausencia de ruidos respiratorios en el lado afectado",
+   "Desviación de la tráquea hacia el lado afectado",
+   "Desviación contralateral del mediastino",
+   "Hipotensión arterial"
+  ],
+  "clave_original": 2,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 52,
+  "motivo": "semana 6",
+  "tema": "trauma"
+ },
+ {
+  "k": "0df4f8927f",
+  "sec": "Politraumatizados",
+  "stem": "Un hombre de 25 años se presenta con una herida por arma de fuego en la región glútea. El examen abdominal no revela hallazgos patológicos y el paciente está hemodinámicamente estable. La tomografía computarizada (TC) de abdomen y pelvis es normal. La proctoscopía muestra sangre y heces en el recto distal, pero no se identifica ninguna lesión. ¿Cuál de las siguientes es la mejor opción de manejo?",
+  "opts": [
+   "Antibióticos intravenosos con observación estrecha",
+   "Colostomía derivativa proximal para una lesión rectal extraperitoneal distal",
+   "Cierre primario de la lesión rectal",
+   "Drenaje presacro y antibióticos intravenosos",
+   "Resección abdominoperineal"
+  ],
+  "clave_original": 1,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 52,
+  "motivo": "semana 6",
+  "tema": "trauma"
+ },
+ {
+  "k": "b31c660305",
+  "sec": "Politraumatizados",
+  "stem": "Un hombre de 25 años se presenta al servicio de urgencias después de un accidente automovilístico a alta velocidad; está inconsciente y tiene una pupila derecha dilatada (blown pupil). La TC de urgencia muestra un gran hematoma epidural derecho, múltiples fracturas costales, una contusión pulmonar y ausencia de opacificación del riñón derecho, de tamaño normal. No hay líquido libre en el abdomen. El riñón izquierdo sí se opacifica. El paciente es llevado a quirófano para una craneotomía. El manejo del riñón consiste en:",
+  "opts": [
+   "Reparación de la arteria renal con injerto de vena safena",
+   "Reparación de la arteria renal con injerto",
+   "Colocación de un stent endovascular",
+   "Nefrectomía",
+   "Observación"
+  ],
+  "clave_original": 4,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 53,
+  "motivo": "semana 6",
+  "tema": "trauma"
+ },
+ {
+  "k": "01268e771e",
+  "sec": "Politraumatizados",
+  "stem": "Un hombre de 30 años sufre una herida por arma de fuego en el abdomen y llega al servicio de urgencias con una presión arterial sistólica de 60 mm Hg. La laparotomía revela 2 litros de hemoperitoneo por lesiones en la vena cava inferior y vena ilíaca derecha, ambas reparadas exitosamente. Se encuentra además una lesión ureteral distal derecha por debajo de los vasos ilíacos, con un defecto de 2 cm. Tras 10 unidades de hemoderivados, su presión arterial es 80/60 mm Hg, su frecuencia cardíaca 110 lpm y su temperatura de 35.5°C. ¿Cuál es la mejor opción de manejo?",
+  "opts": [
+   "Ligadura proximal y distal del uréter",
+   "Ureteroureterostomía",
+   "Transureteroureterostomía",
+   "\"Psoas hitch\"",
+   "Ureteroneocistostomía"
+  ],
+  "clave_original": 0,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 53,
+  "motivo": "semana 6",
+  "tema": "trauma"
+ },
+ {
+  "k": "6cfd113a55",
+  "sec": "Politraumatizados",
+  "stem": "¿Cuál de las siguientes afirmaciones es verdadera respecto a la paciente embarazada con trauma?",
+  "opts": [
+   "El volumen sanguíneo aumenta proporcionalmente menos que el volumen de glóbulos rojos",
+   "La paciente embarazada suele tener una",
+   "El uso de radiografías es inseguro para el feto en el tercer trimestre",
+   "El nivel de 2,3-difosfoglicerato está aumentado",
+   "La tasa de filtración glomerular disminuye"
+  ],
+  "clave_original": 3,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 53,
+  "motivo": "semana 6",
+  "tema": "trauma"
+ },
+ {
+  "k": "93d0f8d372",
+  "sec": "Politraumatizados",
+  "stem": "Un hombre de 55 años es traído a urgencias después de un accidente vehicular de alta velocidad. Está hemodinámicamente estable y presenta hematuria macroscópica. La cistografía por TC revela aire en la vejiga y acumulación de contraste en el flanco derecho. El manejo consiste en:",
+  "opts": [
+   "Drenaje con sonda de Foley",
+   "Cistostomía suprapúbica",
+   "Reparación abierta de una lesión",
+   "Obtención de una cistografía formal",
+   "Reparación abierta de una lesión"
+  ],
+  "clave_original": 2,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 53,
+  "motivo": "semana 6",
+  "tema": "trauma"
+ },
+ {
+  "k": "c1b5cf40de",
+  "sec": "Politraumatizados",
+  "stem": "Un hombre de 30 años es llevado al servicio de urgencias después de una caída desde una altura de 6 metros. Se observa que habla con palabras inapropiadas, retira la extremidad al dolor y abre los ojos solo ante estímulos dolorosos. La puntuación de la escala de coma de Glasgow de este paciente es:",
+  "opts": [
+   "10",
+   "9",
+   "8",
+   "7",
+   "6"
+  ],
+  "clave_original": 1,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 53,
+  "motivo": "semana 6",
+  "tema": "trauma"
+ },
+ {
+  "k": "076b5b675c",
+  "sec": "Politraumatizados",
+  "stem": "Todas las siguientes afirmaciones sobre el traumatismo craneoencefálico son verdaderas, EXCEPTO:",
+  "opts": [
+   "Los hematomas epidurales se asocian a un intervalo lúcido",
+   "Los hematomas subdurales son causados por laceraciones de las venas puente",
+   "Los hematomas epidurales suelen estar",
+   "Algunos hematomas subdurales pequeños",
+   "Los hematomas epidurales generalmente"
+  ],
+  "clave_original": 4,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 53,
+  "motivo": "semana 6",
+  "tema": "trauma"
+ },
+ {
+  "k": "79ca277298",
+  "sec": "Politraumatizados",
+  "stem": "¿Cuál de las siguientes afirmaciones es verdadera respecto a la contusión miocárdica?",
+  "opts": [
+   "La medición seriada de creatina quinasa fracción MB no es sensible",
+   "Comúnmente causa arritmias ventriculares",
+   "Usualmente es consecuencia de una",
+   "Comúnmente resulta en falla de bomba",
+   "Debe sospecharse en pacientes con"
+  ],
+  "clave_original": 0,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 53,
+  "motivo": "semana 6",
+  "tema": "trauma"
+ },
+ {
+  "k": "c24220651b",
+  "sec": "Politraumatizados",
+  "stem": "Un hombre de 28 años sufre una herida por arma de fuego justo por encima de la clavícula derecha, sin orificio de salida. A su llegada, su presión sistólica es de 60 mm Hg y se encuentra agitado. ¿Cuál de los siguientes es el siguiente paso indicado en su manejo?",
+  "opts": [
+   "Intubación endotraqueal",
+   "Toracostomía con tubo en el lado derecho",
+   "Hidratación con solución salina",
+   "Toracotomía en sala de urgencias",
+   "Esternotomía media"
+  ],
+  "clave_original": 0,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 54,
+  "motivo": "semana 6",
+  "tema": "trauma"
+ },
+ {
+  "k": "42422180ed",
+  "sec": "Politraumatizados",
+  "stem": "Un niño de 11 meses se presenta al servicio de urgencias con hipotensión tras un accidente automovilístico. Tiene deformidades evidentes en ambas piernas por debajo de las rodillas. Se han realizado múltiples intentos fallidos de acceso venoso en las fosas antecubitales. La mejor opción para establecer acceso para administración de líquidos es:",
+  "opts": [
+   "Línea central en la vena yugular interna",
+   "Cortar la vena safena distal",
+   "Línea central en la vena femoral",
+   "Canulación intraósea de la tibia proximal",
+   "Canulación intraósea del fémur distal"
+  ],
+  "clave_original": 4,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 54,
+  "motivo": "semana 6",
+  "tema": "trauma"
+ },
+ {
+  "k": "52de5d74cc",
+  "sec": "Politraumatizados",
+  "stem": "La exposición de diversas lesiones vasculares tras trauma puede ser particularmente desafiante para el cirujano. Se han desarrollado maniobras específicas para permitir una adecuada exposición. ¿Cuál de las siguientes combinaciones de lesión y maniobra es incorrecta o inapropiada?",
+  "opts": [
+   "Maniobra de Cattell para la vena cava inferior media",
+   "Transectar el cuello del páncreas para exponer la confluencia de las venas mesentérica superior, esplénica y porta",
+   "Maniobra de Mattox para la aorta suprarrenal",
+   "Maniobra de Kocher para el eje celíaco",
+   "Seccionar la arteria ilíaca común derecha para exponer la bifurcación de la vena cava distal y vena ilíaca común"
+  ],
+  "clave_original": 3,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 54,
+  "motivo": "semana 6",
+  "tema": "trauma"
+ }
+]

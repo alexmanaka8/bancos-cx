@@ -1,0 +1,272 @@
+[
+ {
+  "k": "4da31a5c60",
+  "sec": "Politraumatizados",
+  "stem": "Una mujer de 90 años se presenta al ED tras una caída a nivel del suelo. Su GCS es 13 (E4 V4 M5). Tiene fibrilación auricular y toma warfarina. INR: 4.0. La tomografía revela hematoma subdural derecho y contusiones frontales intraparenquimatosas. ¿Cuál es el siguiente paso más adecuado?",
+  "opts": [
+   "Colocación de monitor de presión intracraneal",
+   "Administración de plasma fresco congelado (PFC)",
+   "Administración de complejo de protrombina (PCC)",
+   "Repetir TAC de cráneo en 4-6 h",
+   "Administración de factor VII recombinante activado"
+  ],
+  "clave_original": 2,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 64,
+  "motivo": "semana 6",
+  "tema": "trauma"
+ },
+ {
+  "k": "956e239aa1",
+  "sec": "Politraumatizados",
+  "stem": "Un hombre de 28 años sufre una GSW en el área supraclavicular derecha sin salida. A su llegada, la PA sistólica es de 60 mm Hg y está confuso y combativo. ¿Cuál es el siguiente paso más apropiado en el manejo?",
+  "opts": [
+   "Intubación endotraqueal",
+   "Toracostomía derecha",
+   "Bolo de solución salina",
+   "Toracotomía de resucitación en sala de emergencias",
+   "Esternotomía media"
+  ],
+  "clave_original": 0,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 64,
+  "motivo": "semana 6",
+  "tema": "trauma"
+ },
+ {
+  "k": "9c488105ba",
+  "sec": "Politraumatizados",
+  "stem": "Un hombre de 30 años sufre una GSW en la parte media del cuello izquierdo. Al llegar a urgencias, su PA sistólica es de 70 mm Hg, FC de 120/min y GCS de 5. Se le asegura la vía aérea y se administran líquidos IV, pero sigue hipotenso. No hay hematoma cervical, sangrado activo ni soplo. ¿Cuál es el siguiente paso más apropiado?",
+  "opts": [
+   "TAC de cráneo",
+   "Angiotomografía de cuello",
+   "Arteriografía estándar de cuatro vasos",
+   "Exploración quirúrgica del cuello",
+   "Triple endoscopía"
+  ],
+  "clave_original": 3,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 64,
+  "motivo": "semana 6",
+  "tema": "trauma"
+ },
+ {
+  "k": "f7dc6e295c",
+  "sec": "Politraumatizados",
+  "stem": "¿Cuál de las siguientes es la mejor indicación para una toracotomía de resucitación en sala de emergencias?",
+  "opts": [
+   "Trauma abdominal y craneal cerrado grave con paro súbito en urgencias",
+   "Herida por arma blanca en abdomen sin signos de vida (SOL) en el lugar, RCP en camino",
+   "Trauma cerrado con pérdida de pulso en el lugar, RCP en camino",
+   "Herida por arma blanca en el tórax con respiración agónica durante el transporte, sin",
+   "GSW en abdomen con asistolia como ritmo de presentación y sin taponamiento pericárdico en FAST"
+  ],
+  "clave_original": 3,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 64,
+  "motivo": "semana 6",
+  "tema": "trauma"
+ },
+ {
+  "k": "d0ebd4e3ab",
+  "sec": "Politraumatizados",
+  "stem": "Un niño de 11 meses se presenta al servicio de emergencias con hipotensión tras un accidente de tráfico. Tiene deformidades evidentes en ambas piernas por debajo de las rodillas. Se intentan múltiples accesos venosos en la fosa antecubital sin éxito. ¿Cuál es la mejor opción para administrar líquidos?",
+  "opts": [
+   "Línea central yugular interna",
+   "Disección venosa de safena distal",
+   "Línea central femoral",
+   "Canalización intraósea (IO) de la tibia proximal",
+   "Canalización intraósea del fémur distal"
+  ],
+  "clave_original": 4,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 64,
+  "motivo": "semana 6",
+  "tema": "trauma"
+ },
+ {
+  "k": "88f1c4e218",
+  "sec": "Politraumatizados",
+  "stem": "¿Cuál de las siguientes afirmaciones es verdadera respecto a la paciente embarazada traumatizada?",
+  "opts": [
+   "El volumen sanguíneo aumenta proporcionalmente menos que el volumen de glóbulos rojos",
+   "La paciente embarazada tiende a tener acidosis respiratoria leve",
+   "El uso de radiografías es inseguro para el feto en el tercer trimestre",
+   "El nivel de 2,3-difosfoglicerato (2,3-DPG) está aumentado",
+   "La tasa de filtración glomerular disminuye"
+  ],
+  "clave_original": 3,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 64,
+  "motivo": "semana 6",
+  "tema": "trauma"
+ },
+ {
+  "k": "e6cfabf532",
+  "sec": "Politraumatizados",
+  "stem": "Un hombre de 30 años sufre una GSW en el hemitórax derecho. Su presión arterial en emergencias es de 70/40 mm Hg. Se coloca un tubo de tórax con salida inicial de 500 mL. La radiografía de tórax muestra opacificación completa del pulmón derecho. En quirófano, se encuentra una herida transfixiante en el lóbulo inferior derecho con fuga aérea activa y sangrado persistente. ¿Cuál debe ser el manejo quirúrgico?",
+  "opts": [
+   "Lobectomía inferior derecha formal",
+   "Neumonectomía",
+   "Cierre de ambos defectos parenquimatosos con suturas interrumpidas",
+   "Tractotomía pulmonar",
+   "Ligadura de la arteria pulmonar del lóbulo inferior derecho"
+  ],
+  "clave_original": 3,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 64,
+  "motivo": "semana 6",
+  "tema": "trauma"
+ },
+ {
+  "k": "eb4dbb277c",
+  "sec": "Politraumatizados",
+  "stem": "¿Cuál de las siguientes afirmaciones es verdadera con respecto a tórax inestable (flail chest)?",
+  "opts": [
+   "La radiografía inicial predice adecuadamente insuficiencia pulmonar posterior",
+   "La insuficiencia respiratoria se debe principalmente al movimiento paradójico del tórax",
+   "La estabilización quirúrgica del tórax en pacientes sin contusión pulmonar puede acortar la intubación",
+   "La reanimación hídrica agresiva es esencial en el tratamiento",
+   "Una vez diagnosticado, debe intubarse al paciente"
+  ],
+  "clave_original": 2,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 65,
+  "motivo": "semana 6",
+  "tema": "trauma"
+ },
+ {
+  "k": "4379b3541b",
+  "sec": "Politraumatizados",
+  "stem": "¿Cuál de las siguientes afirmaciones es verdadera respecto a la lesión cardíaca cerrada (blunt cardiac injury)?",
+  "opts": [
+   "La determinación de CK-MB carece de sensibilidad",
+   "Produce comúnmente arritmias ventriculares graves",
+   "Suele causar trombosis traumática de ramas coronarias",
+   "La presencia de fractura esternal predice la existencia de lesión cardíaca",
+   "Debe sospecharse en pacientes con taquicardia sinusal transitoria"
+  ],
+  "clave_original": 0,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 65,
+  "motivo": "semana 6",
+  "tema": "trauma"
+ },
+ {
+  "k": "96422805b6",
+  "sec": "Politraumatizados",
+  "stem": "Un hombre de 55 años llega a urgencias tras una GSW en el hemitórax izquierdo, justo debajo del pezón. Su PA es de 100/60 mm Hg, FC 120 lpm, FR 14, y GCS de 14. En el examen se observan venas yugulares distendidas, ruidos cardíacos apagados y murmullo vesicular conservado bilateralmente. ¿Cuál es el siguiente paso más adecuado?",
+  "opts": [
+   "Intubación endotraqueal",
+   "Toracostomía izquierda",
+   "Pericardiocentesis",
+   "Ecografía FAST",
+   "Esternotomía media"
+  ],
+  "clave_original": 3,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 65,
+  "motivo": "semana 6",
+  "tema": "trauma"
+ },
+ {
+  "k": "1486990bb9",
+  "sec": "Politraumatizados",
+  "stem": "¿Cuál de las siguientes maniobras quirúrgicas es la más correcta para exponer el vaso indicado?",
+  "opts": [
+   "Rotación visceral medial izquierda o maniobra de Mattox para la vena cava inferior media",
+   "Transectionar el cuello pancreático para la arteria mesentérica superior",
+   "Rotación visceral medial derecha o maniobra de Cattell para la aorta suprarrenal",
+   "Maniobra de Kocher para el tronco celíaco",
+   "Dividir la arteria ilíaca común derecha para exponer la bifurcación cava e ilíaca"
+  ],
+  "clave_original": 4,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 65,
+  "motivo": "semana 6",
+  "tema": "trauma"
+ },
+ {
+  "k": "fcefa357f8",
+  "sec": "Politraumatizados",
+  "stem": "En un paciente con una extremidad destrozada (mangled extremity), debe considerarse fuertemente la amputación primaria si hay una extremidad inferior sin pulso y fracturas abiertas de tibia y peroné combinadas con:",
+  "opts": [
+   "Transección de la vena poplítea",
+   "Tiempo de isquemia de 2 horas",
+   "Transección del nervio peroneo profundo",
+   "Presión arterial persistentemente menor de 90 mm Hg",
+   "Incapacidad para dorsiflexionar el pie"
+  ],
+  "clave_original": 3,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 65,
+  "motivo": "semana 6",
+  "tema": "trauma"
+ },
+ {
+  "k": "dfe9418889",
+  "sec": "Politraumatizados",
+  "stem": "Un joven de 17 años es traído al servicio de emergencias después de un accidente en motocicleta a alta velocidad. Está hipotenso con una presión sistólica de 60 mm Hg. El ultrasonido FAST es positivo. En la laparotomía, se encuentra un sangrado masivo detrás del hígado. La maniobra de Pringle no controla el sangrado. Se colocan gasas de empaquetamiento y el sangrado disminuye. La presión sistólica sube a 110 mm Hg tras reanimación agresiva. El pH es 7.06 y la temperatura 34 °C. ¿Cuál es el siguiente mejor paso en el manejo?",
+  "opts": [
+   "Controlar la VCI por encima y por debajo del hígado",
+   "Esternotomía media para colocar un shunt atriocaval",
+   "Cierre de control de daños y traslado a UCI",
+   "Cierre de control de daños y traslado a radiología intervencionista para embolización hepática",
+   "Controlar la aorta en el hiato diafragmático"
+  ],
+  "clave_original": 2,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 65,
+  "motivo": "semana 6",
+  "tema": "trauma"
+ },
+ {
+  "k": "f33522e6a1",
+  "sec": "Politraumatizados",
+  "stem": "Un hombre de 55 años es llevado a urgencias tras un accidente automovilístico a alta velocidad. Está hemodinámicamente estable. Hay hematuria macroscópica. La cistografía por TAC muestra aire en la vejiga y acumulación de contraste en la gotera paracólica derecha. ¿Cuál es el mejor manejo?",
+  "opts": [
+   "Drenaje con sonda Foley",
+   "Colocación de cistostomía suprapúbica",
+   "Reparación abierta de la lesión vesical intraperitoneal con sutura de catgut crómico",
+   "Realización de cistograma formal",
+   "Reparación abierta de la lesión vesical intraperitoneal con sutura de seda"
+  ],
+  "clave_original": 2,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 65,
+  "motivo": "semana 6",
+  "tema": "trauma"
+ },
+ {
+  "k": "9d8596ad48",
+  "sec": "Politraumatizados",
+  "stem": "Un hombre de 30 años sufre una GSW en el abdomen y se presenta con presión sistólica de 60 mm Hg. La laparotomía urgente revela 2 L de hemoperitoneo con lesión en la VCI y vena ilíaca derecha, ambas reparadas con éxito. Se halla además una lesión ureteral distal derecha por debajo de los vasos ilíacos, con defecto de 3 cm. Tras 10 unidades de hemoderivados, la PA es 80/60 mm Hg, FC 110 lpm y temperatura de 96 °F. ¿Cuál es el mejor manejo?",
+  "opts": [
+   "Ligadura proximal y distal del uréter",
+   "Ureteroureterostomía",
+   "Transureteroureterostomía",
+   "Técnica de psoas hitch",
+   "Ureteroneocistostomía"
+  ],
+  "clave_original": 0,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 66,
+  "motivo": "semana 6",
+  "tema": "trauma"
+ }
+]

@@ -1,0 +1,272 @@
+[
+ {
+  "k": "57d068a91b",
+  "sec": "Politraumatizados",
+  "stem": "Un hombre de 30 años sufre una herida de bala en el cuello medio izquierdo. A su llegada al servicio de urgencias, el paciente parece comatoso. Se establece una vía aérea de inmediato y se administran líquidos intravenosos. Su presión arterial sistólica es de 70 mm Hg y su frecuencia cardíaca es de 120 lpm. No hay hematoma en el cuello, ni sangrado activo, ni soplo. ¿Cuál es el siguiente paso más apropiado en el manejo?",
+  "opts": [
+   "Tomografía computarizada (TC) de cráneo",
+   "Angiografía por TC del cuello",
+   "Arteriografía estándar de los cuatro vasos",
+   "Exploración quirúrgica del cuello",
+   "Triple endoscopía"
+  ],
+  "clave_original": 3,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 56,
+  "motivo": "semana 6",
+  "tema": "trauma"
+ },
+ {
+  "k": "beeae0f66b",
+  "sec": "Politraumatizados",
+  "stem": "¿Cuál de las siguientes afirmaciones es verdadera respecto al tórax inestable?",
+  "opts": [
+   "La radiografía de tórax inicial predice con precisión la insuficiencia pulmonar futura.",
+   "La insuficiencia respiratoria se debe",
+   "La estabilización quirúrgica del tórax en",
+   "La reanimación agresiva con líquidos es una intervención esencial.",
+   "Una vez hecho el diagnóstico, el paciente debe ser intubado."
+  ],
+  "clave_original": 2,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 56,
+  "motivo": "semana 6",
+  "tema": "trauma"
+ },
+ {
+  "k": "5a6ca62fd6",
+  "sec": "Politraumatizados",
+  "stem": "Una mujer de 30 años se presenta al servicio de urgencias con equimosis periorbitaria (\"ojo de mapache\") y hemotímpano derecho tras un accidente automovilístico. Al día siguiente desarrolla hinchazón ocular marcada, edema conjuntival, diplopía y exoftalmos pulsátil. El manejo consiste en:",
+  "opts": [
+   "Exploración quirúrgica directa del ojo",
+   "Tratamiento médico para reducir la presión intraocular",
+   "Reparación de la fractura orbitaria y",
+   "Observación estrecha",
+   "Embolización endovascular"
+  ],
+  "clave_original": 4,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 56,
+  "motivo": "semana 6",
+  "tema": "trauma"
+ },
+ {
+  "k": "f6f806a207",
+  "sec": "Politraumatizados",
+  "stem": "¿Cuál de las siguientes afirmaciones es verdadera con respecto a las lesiones nerviosas periféricas traumáticas?",
+  "opts": [
+   "La axonotmesis es el grado más severo de lesión nerviosa.",
+   "La dislocación posterior de rodilla es la causa más común de lesión nerviosa periférica traumática.",
+   "La neurotmesis requiere reparación quirúrgica.",
+   "En el miembro superior, el nervio mediano es el más frecuentemente lesionado.",
+   "La regeneración nerviosa ocurre a una"
+  ],
+  "clave_original": 2,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 56,
+  "motivo": "semana 6",
+  "tema": "trauma"
+ },
+ {
+  "k": "90c4dcb4fb",
+  "sec": "Politraumatizados",
+  "stem": "Una mujer de 36 años sufre una herida de bala en el cuadrante superior derecho del abdomen y presenta marcada sensibilidad abdominal. En la cirugía se encuentra una lesión por explosión con transección casi completa de la segunda porción del duodeno y una laceración profunda en la cabeza del páncreas. Al explorar la herida pancreática, se observa que el conducto pancreático principal y la porción intrapancreática del conducto colédoco están transectados. El manejo consiste en:",
+  "opts": [
+   "Reparación primaria del duodeno y derivación pancreatoyeyunal en Y de Roux junto con coledocoyeyunostomía",
+   "Pancreatoduodenectomía (procedimiento de Whipple)",
+   "Duodenoyeyunostomía en Y de Roux y",
+   "Reparación primaria del duodeno y drenaje",
+   "Exclusión pilórica"
+  ],
+  "clave_original": 1,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 57,
+  "motivo": "semana 6",
+  "tema": "trauma"
+ },
+ {
+  "k": "c2fdfee57e",
+  "sec": "Politraumatizados",
+  "stem": "Un hombre de 55 años se presenta al servicio de urgencias con una herida por arma blanca en el lado izquierdo del tórax justo debajo del pezón. Su presión arterial es de 100/60 mm Hg, frecuencia cardíaca 120 lpm, y frecuencia respiratoria 14 rpm. Tiene venas del cuello distendidas y los ruidos cardíacos están apagados. El siguiente paso en el manejo es:",
+  "opts": [
+   "Intubación endotraqueal",
+   "Toracostomía izquierda con tubo",
+   "Pericardiocentesis",
+   "Líquidos intravenosos",
+   "Esternotomía media"
+  ],
+  "clave_original": 3,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 57,
+  "motivo": "semana 6",
+  "tema": "trauma"
+ },
+ {
+  "k": "e109c426cb",
+  "sec": "Politraumatizados",
+  "stem": "Un hombre de 25 años llega al servicio de urgencias tras un accidente automovilístico, con múltiples abrasiones en el abdomen. Su presión arterial es de 90/60 mmHg y su pulso es de 120/min. Después de la evaluación primaria, se realiza un examen FAST. ¿Cuál de los siguientes hallazgos es el que el examen FAST detecta con menor eficacia?",
+  "opts": [
+   "Derrame pericárdico",
+   "Neumotórax unilateral",
+   "Líquido libre en el espacio hepatorrenal (bolsa de Morrison)",
+   "Líquido retroperitoneal",
+   "Líquido libre en el espacio periesplénico"
+  ],
+  "clave_original": 3,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 57,
+  "motivo": "semana 6",
+  "tema": "trauma"
+ },
+ {
+  "k": "857854813f",
+  "sec": "Politraumatizados",
+  "stem": "Un hombre de 23 años es llevado al servicio de urgencias por paramédicos tras recibir un disparo en el cuello lateral a nivel del cartílago tiroideo. El paciente está hemodinámicamente estable y puede hablar. El examen físico no muestra hematoma, sangrado pulsátil, frémito ni soplo. ¿Cuál es el siguiente paso más apropiado en el manejo?",
+  "opts": [
+   "Exploración quirúrgica",
+   "Cierre de la herida",
+   "Angiografía por tomografía computarizada (CTA)",
+   "Intubación",
+   "Angiografía formal"
+  ],
+  "clave_original": 2,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 57,
+  "motivo": "semana 6",
+  "tema": "trauma"
+ },
+ {
+  "k": "346555ca9a",
+  "sec": "Politraumatizados",
+  "stem": "Un paciente de 41 años se presenta a urgencias tras una herida punzocortante en el tórax, justo encima de la línea del pezón izquierdo. En el examen inicial, su presión arterial es 94/70 mmHg y la frecuencia respiratoria es 16/min. Tiene venas del cuello distendidas y ruidos cardíacos apagados. Un examen FAST muestra líquido en el saco pericárdico. ¿Cuál es el primer signo característico de esta condición?",
+  "opts": [
+   "Alternancia eléctrica",
+   "Llenado diastólico deteriorado",
+   "Imagen en “botella de agua” en radiografía de tórax",
+   "Hipotensión",
+   "Venas del cuello distendidas"
+  ],
+  "clave_original": 1,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 57,
+  "motivo": "semana 6",
+  "tema": "trauma"
+ },
+ {
+  "k": "ccd8ae9d58",
+  "sec": "Politraumatizados",
+  "stem": "Una mujer embarazada en su segundo trimestre llega a urgencias después de un accidente automovilístico menor. No presenta lesiones ni molestias, pero está preocupada por su embarazo. Un test sin estrés muestra dos aceleraciones de la frecuencia cardíaca fetal, cada una de al menos 15 latidos por minuto por encima de la línea base y de al menos 15 segundos de duración. No hay contracciones, sangrado vaginal ni dolor abdominal. El examen FAST es negativo. ¿Cuál es el siguiente mejor paso en el manejo?",
+  "opts": [
+   "Monitorizar a la paciente durante la noche",
+   "Perfil biofísico",
+   "Alta con seguimiento en 2 semanas",
+   "Tomografía computarizada del abdomen",
+   "Resonancia magnética del abdomen"
+  ],
+  "clave_original": 2,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 57,
+  "motivo": "semana 6",
+  "tema": "trauma"
+ },
+ {
+  "k": "a931f4e17a",
+  "sec": "Politraumatizados",
+  "stem": "Un hombre de 40 años cae desde una altura de aproximadamente tres pisos en un intento de suicidio. Los servicios de emergencia llegan a la escena en menos de 5 minutos y lo trasladan a urgencias, pero pierde signos vitales en el trayecto y llega sin vida. ¿Cuál es la causa de muerte más probable?",
+  "opts": [
+   "Transección de la aorta torácica",
+   "Neumotórax a tensión",
+   "Transección de la aorta abdominal",
+   "Ruptura esplénica",
+   "Transección de la arteria pulmonar secundaria a una costilla astillada"
+  ],
+  "clave_original": 0,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 57,
+  "motivo": "semana 6",
+  "tema": "trauma"
+ },
+ {
+  "k": "7484585d5c",
+  "sec": "Politraumatizados",
+  "stem": "Un jugador de fútbol americano de 25 años llega a urgencias tras una fuerte tacleada y una hiperextensión de la rodilla derecha. La rodilla parece estar luxada posteriormente y la pierna está hinchada. Los pulsos pedios derechos están disminuidos pero presentes, mientras que en la pierna izquierda son normales. El resto del examen no revela signos evidentes de sangrado. ¿Cuál es el siguiente paso apropiado en el manejo?",
+  "opts": [
+   "Fasciotomía de los cuatro compartimentos de la pierna",
+   "Angiografía por tomografía computarizada",
+   "Heparinización inmediata",
+   "Radiografía simple de la rodilla, seguida de reducción de la luxación",
+   "Resonancia magnética de la rodilla"
+  ],
+  "clave_original": 3,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 58,
+  "motivo": "semana 6",
+  "tema": "trauma"
+ },
+ {
+  "k": "c243eead06",
+  "sec": "Politraumatizados",
+  "stem": "Un hombre de 30 años llega a urgencias después de haber sido golpeado en el abdomen por un carrito de golf durante unas vacaciones con su familia. No presenta traumatismo craneal y solo se queja de un dolor abdominal leve. Sus signos vitales son normales y estables. La tomografía computarizada no revela hallazgos anormales, y es dado de alta ese mismo día. Tres días después, regresa a urgencias con fiebre, náuseas, pérdida de apetito y dolor abdominal. Una nueva tomografía muestra una laceración en el cuello del páncreas con interrupción del conducto pancreático. ¿Cuál es el mejor siguiente paso en el manejo?",
+  "opts": [
+   "Solicitar amilasa sérica",
+   "Colangiopancreatografía retrógrada endoscópica (CPRE)",
+   "Drenaje guiado por tomografía",
+   "Colangiopancreatografía por resonancia magnética (MRCP)",
+   "Laparotomía exploradora"
+  ],
+  "clave_original": 4,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 58,
+  "motivo": "semana 6",
+  "tema": "trauma"
+ },
+ {
+  "k": "1291f82f4b",
+  "sec": "Politraumatizados",
+  "stem": "Un hombre de 40 años sufre una colisión frontal con un conductor ebrio y es llevado al servicio de urgencias. Tiene un hematoma oscuro por el cinturón de seguridad en el lado izquierdo del cuello. En el examen físico, está neurológicamente intacto. Sin embargo, su párpado izquierdo está caído y su pupila izquierda está contraída en comparación con la derecha. La tomografía computarizada con contraste demuestra una disección de la arteria carótida interna izquierda que se extiende hasta la base del cráneo. Las tomografías de cráneo y abdomen son negativas. ¿Cuál de las siguientes es la mejor opción de manejo?",
+  "opts": [
+   "Exploración quirúrgica del cuello izquierdo",
+   "Administración intravenosa de heparina",
+   "Colocación de stent carotídeo",
+   "Terapia trombolítica",
+   "Observación"
+  ],
+  "clave_original": 1,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 58,
+  "motivo": "semana 6",
+  "tema": "trauma"
+ },
+ {
+  "k": "da560a4ac4",
+  "sec": "Politraumatizados",
+  "stem": "Un hombre de 22 años llega al servicio de urgencias con una herida por arma de fuego en el cuadrante superior derecho del abdomen. Está ansioso y se queja de dolor cerca de la herida. Su temperatura es 99.1 °F, presión arterial 114/78 mmHg, y su pulso es 90/min. Su abdomen está blando y no presenta rebote ni defensa. Una radiografía portátil de tórax es normal, y la sonda nasogástrica muestra líquido claro sin sangre. El tacto rectal no muestra sangre. ¿Cuál es el siguiente paso más apropiado en el manejo?",
+  "opts": [
+   "Exámenes físicos seriados",
+   "Laparotomía exploradora",
+   "Tomografía computarizada del abdomen",
+   "Lavado peritoneal diagnóstico",
+   "Examen FAST"
+  ],
+  "clave_original": 2,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 58,
+  "motivo": "semana 6",
+  "tema": "trauma"
+ }
+]

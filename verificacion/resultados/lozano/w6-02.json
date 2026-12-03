@@ -1,0 +1,337 @@
+[
+ {
+  "k": "768c5ba8c8",
+  "estado": "dudosa",
+  "stem": "Una mujer de 40 años sufre una lesión por aplastamiento en la pierna tras quedar atrapada bajo escombros. Luego de rescatarla, presenta taquicardia, TA baja, confusión y orina de color marrón oscuro. ¿Cuál es el diagnóstico más probable?",
+  "opts": [
+   "Necrosis tubular aguda",
+   "Rabdomiólisis",
+   "Síndrome compartimental",
+   "Hipovolemia",
+   "Sepsis"
+  ],
+  "ans": null,
+  "why": "Pasada a dudosa por el supervisor: ninguna fuente describe este cuadro tal cual; la clave se dedujo (INDIRECTA). (El revisor había propuesto la opción B.) La lesión por aplastamiento de una extremidad con orina de color marrón oscuro apunta a rabdomiólisis: Sabiston explica que en los traumatismos con aplastamiento la liberación de mioglobina del músculo lesionado daña el riñón, y el ABSITE añade que el hallazgo de hemo en orina sin glóbulos rojos significativos indica rabdomiólisis. La hipovolemia (D) y la necrosis tubular aguda (A) son consecuencias o complicaciones, no la causa de la orina oscura; el síndrome compartimental (C) y la sepsis (E) no explican la orina marrón.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 281 del PDF",
+   "absite p. 475 del PDF (respuesta 21)"
+  ],
+  "tema": "trauma",
+  "nota": "INDIRECTA: ninguna fuente describe exactamente este cuadro (aplastamiento, hipotensión, orina marrón); la respuesta se apoya en que aplastamiento + mioglobina/orina oscura corresponde a rabdomiólisis. Clave original B (resaltado)."
+ },
+ {
+  "k": "ca6c7f411a",
+  "estado": "dudosa",
+  "stem": "Un joven de 24 años llega inconsciente después de recibir una paliza. En la evaluación, se encuentra TA de 100/60 mmHg, pulso 110/min, Glasgow 7. Tiene fractura de base de cráneo y fractura femoral izquierda. Se canaliza y se estabiliza, pero permanece hipotenso a pesar de líquidos. ¿Cuál es la causa más probable de su shock?",
+  "opts": [
+   "Lesión de la médula espinal",
+   "Hemorragia intracraneal",
+   "Hemorragia secundaria a fractura de fémur",
+   "Sangrado intraabdominal",
+   "Sepsis temprana"
+  ],
+  "ans": null,
+  "why": "El enunciado pide la causa más probable de shock persistente en un paciente con fractura de base de cráneo y fractura femoral. La clave original es 'sangrado intraabdominal', pero Sabiston dice que las fracturas de la diáfisis femoral frecuentemente causan hemorragia importante y que por la geometría del muslo pueden perderse varias unidades de sangre, de modo que la opción C también es defendible. Ninguna fuente de la carpeta decide entre C y D con los datos dados (no hay FAST, abdomen ni pelvis descritos), por lo que no se puede fijar una sola respuesta.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 498 del PDF",
+   "Sabiston 21.ª ed., p. 418 del PDF"
+  ],
+  "tema": "trauma",
+  "nota": "Clave original: D (sangrado intraabdominal, resaltado). Falta en el enunciado un dato que decide la respuesta (FAST/examen abdominal). No se encontró en los libros el texto que sustente la respuesta D frente a C."
+ },
+ {
+  "k": "2a318470b3",
+  "estado": "confirmada",
+  "stem": "Paciente joven, hipotenso, normocárdico, con pies rosados tras trauma. ¿Manejo inicial?",
+  "opts": [
+   "Fenilefrina",
+   "Cristaloides",
+   "Dobutamina",
+   "Epinefrina",
+   "Norepinefrina"
+  ],
+  "ans": 1,
+  "why": "En el ABSITE el shock neurogénico se reconoce por hipotensión con bradicardia relativa, extremidades calientes y bien perfundidas (pies rosados) y priapismo, y su tratamiento inicial, una vez asegurada la vía aérea, es la reanimación con líquidos; los vasoconstrictores (fenilefrina, norepinefrina, epinefrina) solo se consideran si no responde a líquidos y se descartó hipovolemia. Dobutamina no es el tratamiento inicial de la hipotensión por pérdida del tono simpático.",
+  "fuentes": [
+   "absite p. 246 del PDF (respuesta 33)"
+  ],
+  "tema": "trauma",
+  "nota": "MAL HECHA: el enunciado está acortado y dice 'normocárdico', mientras el ABSITE describe bradicardia relativa, priapismo y lesión medular alta; con el texto dado igualmente los cristaloides son el manejo inicial de la hipotensión postrauma. Clave original B (resaltado)."
+ },
+ {
+  "k": "b72898bf63",
+  "estado": "confirmada",
+  "stem": "Varón politraumatizado con fracturas faciales, ventilado con bolsa-mascarilla. Intubación fallida por sangrado. ¿Mejor siguiente paso?",
+  "opts": [
+   "Cricotiroidotomía quirúrgica",
+   "Oxigenación apneica",
+   "Intubación con fibrobroncoscopio",
+   "Intubación nasotraqueal",
+   "Cricotiroidotomía con aguja"
+  ],
+  "ans": 0,
+  "why": "En el paciente que no se puede intubar ni ventilar (aquí por sangrado maxilofacial), el ABSITE indica realizar de inmediato una cricotiroidotomía quirúrgica; la cricotiroidotomía con aguja se reserva a menores de 12 años, la intubación nasotraqueal está contraindicada en fracturas maxilofaciales graves, el fibrobroncoscopio no sirve con sangrado importante y la oxigenación apneica no reemplaza una vía aérea definitiva.",
+  "fuentes": [
+   "absite p. 265 del PDF (respuesta 26)"
+  ],
+  "tema": "trauma",
+  "nota": "Clave original A (resaltado). Coincide con el ABSITE."
+ },
+ {
+  "k": "8efab21439",
+  "estado": "confirmada",
+  "stem": "Un hombre de 55 años sufre un accidente de tránsito. Está hemodinámicamente estable, pero presenta hematuria macroscópica. La cistografía por TAC revela aire en la vejiga y acumulación de contraste en el canal paracólico derecho. ¿Cuál es la mejor opción de tratamiento?",
+  "opts": [
+   "Drenaje con sonda Foley",
+   "Reparación abierta de la lesión vesical intraperitoneal con suturas absorbibles",
+   "Colocación de una cistostomía suprapúbica",
+   "Obtención de una cistostomía suprapúbica",
+   "Obtención de un cistograma formal"
+  ],
+  "ans": 1,
+  "why": "El contraste en el canal paracólico es extravasación intraperitoneal; el ABSITE dice que las lesiones intraperitoneales de vejiga se manejan con cirugía abierta transabdominal con suturas absorbibles, mientras que el drenaje con Foley es para las extraperitoneales y la cistostomía suprapúbica generalmente no hace falta. El cistograma formal solo se necesita si la TC es equívoca.",
+  "fuentes": [
+   "absite p. 270 del PDF (respuesta 43)",
+   "absite p. 364 del PDF"
+  ],
+  "tema": "trauma",
+  "nota": "MAL HECHA: las opciones C y D son prácticamente iguales (cistostomía suprapúbica, 'colocación' y 'obtención'). Clave original B (resaltado). En el original la opción B dice 'con suturas absorbibles'."
+ },
+ {
+  "k": "e4e94bcac1",
+  "estado": "confirmada",
+  "stem": "¿Cuál de las siguientes NO corresponde al neumotórax a tensión?",
+  "opts": [
+   "Ingurgitación yugular bilateral",
+   "Ausencia de ruidos respiratorios en el lado afectado",
+   "Desviación de la tráquea hacia el lado afectado",
+   "Desviación contralateral del mediastino",
+   "Hipotensión arterial"
+  ],
+  "ans": 2,
+  "why": "En el neumotórax a tensión la tráquea se desvía hacia el lado opuesto al problema (Sabiston: la desviación traqueal revela tensión intratorácica en el lado opuesto a la tráquea), con ausencia de ruidos en el lado afectado, hipotensión e ingurgitación yugular; por eso 'desviación de la tráquea hacia el lado afectado' NO corresponde. Las demás opciones sí son hallazgos de la entidad (Giménez: disnea, hipotensión, desviación traqueal, falta de entrada de aire del lado comprometido, ingurgitación yugular).",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 429 del PDF",
+   "Giménez 2.ª ed., p. 768 del PDF",
+   "Sabiston 21.ª ed., p. 417 del PDF"
+  ],
+  "tema": "trauma",
+  "nota": "Clave original C (resaltado)."
+ },
+ {
+  "k": "0df4f8927f",
+  "estado": "confirmada",
+  "stem": "Un hombre de 25 años se presenta con una herida por arma de fuego en la región glútea. El examen abdominal no revela hallazgos patológicos y el paciente está hemodinámicamente estable. La tomografía computarizada (TC) de abdomen y pelvis es normal. La proctoscopía muestra sangre y heces en el recto distal, pero no se identifica ninguna lesión. ¿Cuál de las siguientes es la mejor opción de manejo?",
+  "opts": [
+   "Antibióticos intravenosos con observación estrecha",
+   "Colostomía derivativa proximal para una lesión rectal extraperitoneal distal",
+   "Cierre primario de la lesión rectal extraperitoneal proximal, colostomía derivativa, irrigación rectal distal y drenaje presacral",
+   "Drenaje presacral y antibióticos intravenosos",
+   "Resección abdominoperineal"
+  ],
+  "ans": 1,
+  "why": "En lesión rectal extraperitoneal no identificada con sangre en la proctoscopia, el ABSITE indica derivación proximal con colostomía: la TC no basta para descartar una lesión distal y la sangre en la proctoscopia es suficiente para derivar. El irrigado distal y el drenaje presacral de rutina no son necesarios (opciones C y D), no basta con antibióticos solos (A) y la resección abdominoperineal no está indicada (E).",
+  "fuentes": [
+   "absite p. 260 del PDF (respuesta 3)"
+  ],
+  "tema": "trauma",
+  "nota": "Clave original B (resaltado). Texto de la opción C reparado según el original: 'Cierre primario de la lesión rectal extraperitoneal proximal, colostomía derivativa, irrigación rectal distal y drenaje presacral'."
+ },
+ {
+  "k": "b31c660305",
+  "estado": "dudosa",
+  "stem": "Un hombre de 25 años se presenta al servicio de urgencias después de un accidente automovilístico a alta velocidad; está inconsciente y tiene una pupila derecha dilatada (blown pupil). La TC de urgencia muestra un gran hematoma epidural derecho, múltiples fracturas costales, una contusión pulmonar y ausencia de opacificación del riñón derecho, de tamaño normal. No hay líquido libre en el abdomen. El riñón izquierdo sí se opacifica. El paciente es llevado a quirófano para una craneotomía. El manejo del riñón consiste en:",
+  "opts": [
+   "Reparación de la arteria renal con injerto de vena safena",
+   "Reparación de la arteria renal con injerto sintético",
+   "Colocación de un stent endovascular",
+   "Nefrectomía",
+   "Observación"
+  ],
+  "ans": null,
+  "why": "Sabiston indica que las lesiones de la arteria renal tras traumatismo contuso son raras y pueden tratarse de manera conservadora, con involución previsible del riñón, o con nefrectomía, y que es infrecuente rescatar la función con reconstrucción vascular; el tratamiento depende del estado general, el tiempo de isquemia caliente y la necesidad de laparotomía. Eso descarta razonablemente la reparación (A, B) y el stent (C), pero deja a la observación y a la nefrectomía como opciones que el libro menciona por igual; ninguna fuente de la carpeta elige una sobre otra para este caso.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1829 del PDF",
+   "Sabiston 21.ª ed., p. 2104 del PDF"
+  ],
+  "tema": "trauma",
+  "nota": "Clave original: E, observación (resaltado); es probable que sea la respuesta esperada por el examen (paciente que va a craniectomía, riñón contralateral normal), pero Sabiston también menciona la nefrectomía. Opción B corregida según el original: 'con injerto sintético'."
+ },
+ {
+  "k": "01268e771e",
+  "estado": "confirmada",
+  "stem": "Un hombre de 30 años sufre una herida por arma de fuego en el abdomen y llega al servicio de urgencias con una presión arterial sistólica de 60 mm Hg. La laparotomía revela 2 litros de hemoperitoneo por lesiones en la vena cava inferior y vena ilíaca derecha, ambas reparadas exitosamente. Se encuentra además una lesión ureteral distal derecha por debajo de los vasos ilíacos, con un defecto de 2 cm. Tras 10 unidades de hemoderivados, su presión arterial es 80/60 mm Hg, su frecuencia cardíaca 110 lpm y su temperatura de 35.5°C. ¿Cuál es la mejor opción de manejo?",
+  "opts": [
+   "Ligadura proximal y distal del uréter",
+   "Ureteroureterostomía",
+   "Transureteroureterostomía",
+   "\"Psoas hitch\"",
+   "Ureteroneocistostomía"
+  ],
+  "ans": 0,
+  "why": "En un paciente exsanguinado, hipotérmico (35,5 °C) y con presión de 80/60 tras 10 unidades, el ABSITE indica control de daños: ligar el uréter proximal y distalmente y colocar luego una nefrostomía percutánea, dejando la reparación definitiva (psoas hitch u otra) para una reintervención. Ureteroneocistostomía, psoas hitch, ureteroureterostomía y transureteroureterostomía son reparaciones definitivas que no corresponden a un paciente inestable.",
+  "fuentes": [
+   "absite p. 271 del PDF (respuesta 44)"
+  ],
+  "tema": "trauma",
+  "nota": "Clave original A (resaltado). El ABSITE original habla de un defecto de 3 cm y aquí dice 2 cm; no cambia la respuesta porque lo que decide es la inestabilidad."
+ },
+ {
+  "k": "6cfd113a55",
+  "estado": "confirmada",
+  "stem": "¿Cuál de las siguientes afirmaciones es verdadera respecto a la paciente embarazada con trauma?",
+  "opts": [
+   "El volumen sanguíneo aumenta proporcionalmente menos que el volumen de glóbulos rojos",
+   "La paciente embarazada suele tener una acidosis respiratoria leve",
+   "El uso de radiografías es inseguro para el feto en el tercer trimestre",
+   "El nivel de 2,3-difosfoglicerato está aumentado",
+   "La tasa de filtración glomerular disminuye"
+  ],
+  "ans": 3,
+  "why": "En el embarazo el 2,3-DPG aumenta para favorecer la liberación de oxígeno al feto. El volumen sanguíneo aumenta más (~50%) que el volumen de glóbulos rojos (~30%) (A falsa), hay alcalosis respiratoria leve y no acidosis (B falsa), las radiografías se consideran seguras después de las 20 semanas (C falsa) y la filtración glomerular aumenta (E falsa).",
+  "fuentes": [
+   "absite p. 268 del PDF (respuesta 35)"
+  ],
+  "tema": "trauma",
+  "nota": "Clave original D (resaltado). Opción B reparada según el original: 'La paciente embarazada suele tener una acidosis respiratoria leve'."
+ },
+ {
+  "k": "93d0f8d372",
+  "estado": "confirmada",
+  "stem": "Un hombre de 55 años es traído a urgencias después de un accidente vehicular de alta velocidad. Está hemodinámicamente estable y presenta hematuria macroscópica. La cistografía por TC revela aire en la vejiga y acumulación de contraste en el flanco derecho. El manejo consiste en:",
+  "opts": [
+   "Drenaje con sonda de Foley",
+   "Cistostomía suprapúbica",
+   "Reparación abierta de una lesión intraperitoneal de la vejiga con suturas de catgut crómico",
+   "Obtención de una cistografía formal",
+   "Reparación abierta de una lesión intraperitoneal de la vejiga con suturas de seda"
+  ],
+  "ans": 2,
+  "why": "El contraste en el canal paracólico es extravasación intraperitoneal; el ABSITE indica reparación abierta con suturas absorbibles. La seda (suturas permanentes) en la vejiga es inapropiada porque es litogénica; la cistostomía suprapúbica no suele requerirse y el cistograma formal solo se hace si la TC es equívoca; el Foley es para lesiones extraperitoneales.",
+  "fuentes": [
+   "absite p. 270 del PDF (respuesta 43)"
+  ],
+  "tema": "trauma",
+  "nota": "MAL HECHA: en el banco la opción E se leía como la C; según el original, C es 'con suturas de catgut crómico' y E 'con suturas de seda'. Clave original C (resaltado). El enunciado dice 'flanco derecho' donde el ABSITE dice canal paracólico derecho."
+ },
+ {
+  "k": "c1b5cf40de",
+  "estado": "confirmada",
+  "stem": "Un hombre de 30 años es llevado al servicio de urgencias después de una caída desde una altura de 6 metros. Se observa que habla con palabras inapropiadas, retira la extremidad al dolor y abre los ojos solo ante estímulos dolorosos. La puntuación de la escala de coma de Glasgow de este paciente es:",
+  "opts": [
+   "10",
+   "9",
+   "8",
+   "7",
+   "6"
+  ],
+  "ans": 1,
+  "why": "Según la escala de Glasgow del ABSITE: apertura ocular al dolor = 2, mejor respuesta verbal 'palabras inapropiadas' = 3 y respuesta motora de retirada (flexión-retirada) = 4. Total 2 + 3 + 4 = 9.",
+  "fuentes": [
+   "absite p. 389 del PDF (respuesta 4)"
+  ],
+  "tema": "trauma",
+  "nota": "Clave original B (resaltado)."
+ },
+ {
+  "k": "076b5b675c",
+  "estado": "dudosa",
+  "stem": "Todas las siguientes afirmaciones sobre el traumatismo craneoencefálico son verdaderas, EXCEPTO:",
+  "opts": [
+   "Los hematomas epidurales se asocian a un intervalo lúcido",
+   "Los hematomas subdurales son causados por laceraciones de las venas puente",
+   "Los hematomas epidurales suelen estar asociados a fractura de cráneo",
+   "Algunos hematomas subdurales pequeños pueden manejarse sin cirugía",
+   "Los hematomas epidurales generalmente tienen peor pronóstico que los subdurales"
+  ],
+  "ans": null,
+  "why": "Pasada a dudosa por el supervisor: pregunta tipo EXCEPTO en la que otra opción (D) solo se deduce, sin respaldo directo del libro (INDIRECTA). (El revisor había propuesto la opción E.) Es falso que los hematomas epidurales tengan peor pronóstico que los subdurales: Sabiston explica que en el epidural el tejido encefálico subyacente a menudo no está gravemente dañado, a diferencia de los subdurales, que suelen asociarse con lesión grave del encéfalo subyacente. Son verdaderas el intervalo lúcido del epidural, el origen del subdural en venas puente y la asociación del epidural con fractura de cráneo (arteria meníngea).",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 421 del PDF",
+   "Sabiston 21.ª ed., p. 1923 del PDF",
+   "absite p. 247 del PDF"
+  ],
+  "tema": "trauma",
+  "nota": "INDIRECTA: el libro no compara el pronóstico con esas palabras y la opción D (hematomas subdurales pequeños sin cirugía) solo se deduce de que el ABSITE indica craniectomía por encima de ciertos tamaños (SDH >10 mm). Clave original E (resaltado). Opciones C, D y E reparadas según el original."
+ },
+ {
+  "k": "79ca277298",
+  "estado": "confirmada",
+  "stem": "¿Cuál de las siguientes afirmaciones es verdadera respecto a la contusión miocárdica?",
+  "opts": [
+   "La medición seriada de creatina quinasa fracción MB no es sensible",
+   "Comúnmente causa arritmias ventriculares graves",
+   "Usualmente es consecuencia de una trombosis traumática de una rama coronaria",
+   "Comúnmente resulta en falla de bomba cardíaca",
+   "Debe sospecharse en pacientes con taquicardia sinusal transitoria"
+  ],
+  "ans": 0,
+  "why": "El ABSITE dice que la lesión cardíaca contusa se identifica mal con CK-MB, medicina nuclear y ecocardiografía porque carecen de sensibilidad; el ECG y la troponina son las herramientas recomendadas. Pocos pacientes desarrollan arritmias o falla cardíaca (B, D falsas), la trombosis coronaria es muy rara (C falsa) y la fractura esternal no predice lesión (la opción E, sospecha por taquicardia sinusal transitoria, no la respalda el libro como respuesta).",
+  "fuentes": [
+   "absite p. 268 del PDF (respuesta 38)",
+   "absite p. 269 del PDF"
+  ],
+  "tema": "trauma",
+  "nota": "Clave original A (resaltado). Opciones B-E reparadas según el original."
+ },
+ {
+  "k": "c24220651b",
+  "estado": "dudosa",
+  "stem": "Un hombre de 28 años sufre una herida por arma de fuego justo por encima de la clavícula derecha, sin orificio de salida. A su llegada, su presión sistólica es de 60 mm Hg y se encuentra agitado. ¿Cuál de los siguientes es el siguiente paso indicado en su manejo?",
+  "opts": [
+   "Intubación endotraqueal",
+   "Toracostomía con tubo en el lado derecho",
+   "Hidratación con solución salina",
+   "Toracotomía en sala de urgencias",
+   "Esternotomía media"
+  ],
+  "ans": null,
+  "why": "En el ABSITE 3.ª ed. esta pregunta (GSW supraclavicular derecho, TA 60, confuso) tiene como respuesta transfundir sangre: en penetrantes con hipotensión grave se pasa de ABC a CAB, porque la intubación con ventilación a presión positiva puede empeorar la hipotensión; la toracostomía es solo si hay neumotórax/hemotórax y la toracotomía de urgencia no está indicada sin paro. La clave original es intubación (A), que el libro descarta, y la opción que se acerca a la del libro (C) dice solución salina, no sangre, por lo que la respuesta del libro no está entre las opciones tal como están escritas.",
+  "fuentes": [
+   "absite p. 266 del PDF (respuesta 31)",
+   "absite p. 267 del PDF"
+  ],
+  "tema": "trauma",
+  "nota": "Clave original A (intubación, resaltado); el ABSITE respalda transfundir sangre, y la opción C del banco dice 'Hidratación con solución salina' (traducción diferente de 'Transfuse blood'). La respuesta del libro no está entre las opciones."
+ },
+ {
+  "k": "42422180ed",
+  "estado": "confirmada",
+  "stem": "Un niño de 11 meses se presenta al servicio de urgencias con hipotensión tras un accidente automovilístico. Tiene deformidades evidentes en ambas piernas por debajo de las rodillas. Se han realizado múltiples intentos fallidos de acceso venoso en las fosas antecubitales. La mejor opción para establecer acceso para administración de líquidos es:",
+  "opts": [
+   "Línea central en la vena yugular interna",
+   "Cortar la vena safena distal",
+   "Línea central en la vena femoral",
+   "Canulación intraósea de la tibia proximal",
+   "Canulación intraósea del fémur distal"
+  ],
+  "ans": 4,
+  "why": "Tras dos intentos periféricos fallidos en un lactante se usa acceso intraóseo; la tibia proximal es el sitio preferido, pero si hay deformidad en las tibias (como aquí) el siguiente sitio es el fémur distal justo por encima de los cóndilos. La disección de safena no es apropiada en menores de 1 año con deformidad en piernas y la vía femoral es más difícil y con más riesgo de trombosis.",
+  "fuentes": [
+   "absite p. 267 del PDF (respuesta 34)",
+   "absite p. 268 del PDF"
+  ],
+  "tema": "trauma",
+  "nota": "Clave original E (resaltado)."
+ },
+ {
+  "k": "52de5d74cc",
+  "estado": "confirmada",
+  "stem": "La exposición de diversas lesiones vasculares tras trauma puede ser particularmente desafiante para el cirujano. Se han desarrollado maniobras específicas para permitir una adecuada exposición. ¿Cuál de las siguientes combinaciones de lesión y maniobra es incorrecta o inapropiada?",
+  "opts": [
+   "Maniobra de Cattell para la vena cava inferior media",
+   "Transectar el cuello del páncreas para exponer la confluencia de las venas mesentérica superior, esplénica y porta",
+   "Maniobra de Mattox para la aorta suprarrenal",
+   "Maniobra de Kocher para el eje celíaco",
+   "Seccionar la arteria ilíaca común derecha para exponer la bifurcación de la vena cava distal y vena ilíaca común"
+  ],
+  "ans": 3,
+  "why": "El ABSITE dice que la maniobra de Kocher no sirve para exponer el eje celíaco (se usa Mattox con sección del pilar izquierdo del diafragma). Las demás combinaciones son correctas: Cattell expone la cava y estructuras retroperitoneales derechas, Mattox (rotación visceral medial izquierda) expone la aorta, se puede dividir el cuello del páncreas para la confluencia mesentérica superior-esplénica-porta y dividir la ilíaca común derecha para la bifurcación de la cava distal.",
+  "fuentes": [
+   "absite p. 269 del PDF (respuesta 39)",
+   "absite p. 251 del PDF"
+  ],
+  "tema": "trauma",
+  "nota": "Clave original D (resaltado). El ABSITE usa 'aorta suprarrenal' en la opción de Cattell y aquí la versión traducida difiere ligeramente; no cambia la respuesta."
+ }
+]

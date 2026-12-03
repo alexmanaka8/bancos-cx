@@ -1,0 +1,300 @@
+[
+ {
+  "k": "45c5cd9f83",
+  "estado": "confirmada",
+  "stem": "Hombre de 41 años alcohólico ingresado a UCI por pancreatitis aguda. Tres criterios de Ranson al ingreso, dos más a las 48 h. Requirió líquidos IV agresivos por hipotensión. Al tercer día desarrolla taquipnea, taquicardia e hipoxia con SatO₂ del 89 %. PVC 8 mmHg. Con cánula nasal no mejora la oxigenación. T° 98.9 °F, FC 104/min, TA 129/73 mmHg. RX tórax: infiltrados bilaterales. Gases arteriales: pH 7.44, PaO₂ 66 mmHg, PaCO₂ 36 mmHg. ¿Diagnóstico más probable?",
+  "opts": [
+   "Síndrome de distrés respiratorio agudo (SDRA)",
+   "Tromboembolismo pulmonar",
+   "Neumonía intrahospitalaria",
+   "Sobrecarga de líquidos (edema pulmonar)",
+   "Atelectasia"
+  ],
+  "ans": 0,
+  "why": "La definición de Berlín del SDRA pide inicio en menos de 7 días tras la agresión, opacidades bilaterales en radiografía o TC, hipoxemia (PaO2/FiO2 menor de 300 con PEEP mínimo de 5) y que no se explique por completo por falla cardiaca o sobrecarga de líquidos. El paciente tiene infiltrados bilaterales, hipoxemia que no mejora con cánula nasal al tercer día de una pancreatitis grave, y una PVC de 8 mmHg que no sugiere sobrecarga de volumen. Por eso no es sobrecarga de líquidos (D). Tromboembolismo (B), neumonía (C) y atelectasia (E) no explican infiltrados bilaterales con esta hipoxemia, y el cuadro no trae datos de infección pulmonar.",
+  "fuentes": [
+   "ABSITE (de Virgilio), 3.ª ed., p. 233 del PDF (definición de Berlín del SDRA)"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "Clave original: A (resaltado). La PVC de 8 mmHg no se compara con un valor de referencia en la fuente; la exclusión de sobrecarga se apoya en el criterio de Berlín (no explicado por falla cardiaca o sobrecarga de líquidos). Las opciones B, C y E se descartan por el cuadro, sin cita directa del libro."
+ },
+ {
+  "k": "3b7e5c6052",
+  "estado": "dudosa",
+  "stem": "¿Cuál de los siguientes hallazgos de laboratorio es consistente con ictericia obstructiva?",
+  "opts": [
+   "Urobilinógeno urinario elevado",
+   "Bilirrubina conjugada elevada en orina",
+   "Estercobilina elevada en heces",
+   "Hiperbilirrubinemia indirecta mayor que directa",
+   "Elevación de transaminasas desproporcionada respecto a la fosfatasa alcalina"
+  ],
+  "ans": null,
+  "why": "Pasada a dudosa por el supervisor: clave deducida: los libros dicen bilirrubina conjugada alta en sangre y orina oscura, pero no dicen 'bilirrubina conjugada elevada en orina'. (El revisor había propuesto la opción B.) En la obstrucción biliar entra menos bilirrubina al intestino: se forma menos urobilinógeno (baja en orina) y menos estercobilina (heces pálidas). Se espera bilirrubina conjugada elevada, orina oscura, heces acólicas y dilatación del colédoco. Por eso A (urobilinógeno elevado), C (estercobilina elevada) y D (indirecta mayor que directa, propia de hemólisis) son falsas. La bilirrubina conjugada elevada que pasa a la orina es la opción coherente con la obstrucción. En la colestasis lo que predomina es la fosfatasa alcalina y la bilirrubina, no una elevación de transaminasas desproporcionada (E).",
+  "fuentes": [
+   "ABSITE (de Virgilio), 3.ª ed., p. 54 y 55 del PDF (respuestas 1 y 8, Abdomen-Biliar)",
+   "Sabiston 21.ª ed., p. 1517 del PDF (colestasis: aumento de bilirrubina y fosfatasa alcalina)",
+   "Sabiston 21.ª ed., p. 1524 del PDF (oscurecimiento de la orina y decoloración de las heces en ictericia obstructiva)"
+  ],
+  "tema": "vesicula",
+  "nota": "INDIRECTA: Clave original: B (resaltado). Los libros dicen bilirrubina conjugada elevada en sangre, orina oscura y heces acólicas, pero no escriben textualmente 'bilirrubina conjugada elevada en orina'; la clave se apoya en que la bilirrubina conjugada hidrosoluble aparece en orina (orina oscura). MAL HECHA: las opciones D y E estaban cortadas en el texto; en el original dicen 'Hiperbilirrubinemia indirecta mayor que directa' y 'Elevación de transaminasas desproporcionada respecto a la fosfatasa alcalina'."
+ },
+ {
+  "k": "09e0a3c9ff",
+  "estado": "confirmada",
+  "stem": "Una mujer de 60 años llega al servicio de urgencias con hematemesis. Antecedentes de hipertensión y pancreatitis grave por alcohol 1 año atrás; desde entonces tiene pancreatitis crónica. T° 98.6 °F, TA 110/88 mmHg, pulso 88/min. Endoscopía: sangrado de várices gástricas aisladas. ¿Cuál de los siguientes tratamientos es más probable que controle el sangrado con éxito?",
+  "opts": [
+   "Trasplante hepático",
+   "Bandas endoscópicas para várices",
+   "Escleroterapia endoscópica",
+   "Derivación portosistémica transyugular",
+   "Esplenectomía"
+  ],
+  "ans": 4,
+  "why": "Las várices gástricas aisladas, sin várices esofágicas, indican trombosis de la vena esplénica; su causa más común es la pancreatitis crónica. Es la hipertensión portal izquierda (sinistral) y la esplenectomía es curativa. Las derivaciones (como la TIPS) tienen más morbilidad y no corrigen el problema de fondo; el trasplante no está indicado, y las bandas o la escleroterapia son para várices esofágicas por cirrosis.",
+  "fuentes": [
+   "ABSITE (de Virgilio), 3.ª ed., p. 68 del PDF (respuesta 4, Hígado)",
+   "ABSITE (de Virgilio), 3.ª ed., p. 131 del PDF (respuesta 32: várices gástricas aisladas tras pancreatitis)"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "Clave original: E (resaltado). El libro desaconseja la esplenectomía profiláctica en pacientes asintomáticos, pero aquí hay sangrado activo, por lo que se aplica. Las opciones B y C no figuran en la fuente como tratamiento de várices gástricas aisladas por trombosis esplénica; se descartan por el mismo texto (solo la esplenectomía es curativa)."
+ },
+ {
+  "k": "57890607b9",
+  "estado": "dudosa",
+  "stem": "Un hombre de 45 años se presenta con 1 día de dolor en hipocondrio derecho, náuseas y vómitos. Examen físico: dolor marcado en hipocondrio derecho con defensa. Leucocitos: 12 ×10³/μL con 10 % de bandas, bilirrubina total 1.2 mg/dL, AST 110 μ/L, ALT 120 μ/L, fosfatasa alcalina 90 μ/L. Ecografía: múltiples cálculos, engrosamiento de la pared vesicular y colédoco normal. El manejo óptimo consiste en:",
+  "opts": [
+   "Programar colecistectomía laparoscópica ambulatoria",
+   "Ingreso, antibióticos IV, colecistectomía laparoscópica dentro de las 48 h",
+   "Ingreso, antibióticos IV por 4–5 días y luego colecistectomía laparoscópica",
+   "Ingreso, antibióticos IV hasta que normalicen leucocitos, luego colecistectomía ambulatoria",
+   "Ingreso, antibióticos IV, CPRE, luego colecistectomía laparoscópica"
+  ],
+  "ans": null,
+  "why": "Pasada a dudosa por el supervisor: los libros solo dicen colecistectomía laparoscópica precoz (dentro de la primera semana); el plazo de 48 h no está, y la opción C (antibióticos 4–5 días y luego cirugía) también cae dentro de esa semana. (El revisor había propuesto la opción B.) Es una colecistitis aguda litiásica (dolor en hipocondrio derecho con defensa, leucocitosis con bandas, cálculos, pared engrosada) sin signos de coledocolitiasis ni colangitis: bilirrubina 1.2 y colédoco normal. El manejo es ingreso, antibióticos IV y colecistectomía laparoscópica. Sabiston señala que la operación laparoscópica precoz (primera semana) tiene morbimortalidad y estancia equivalentes o mejores, y que la colecistectomía diferida fracasó en cerca del 20% de los pacientes. Programar de forma ambulatoria (A, D) o esperar 4 a 5 días (C) no se respalda, y la CPRE (E) se reserva para sospecha de coledocolitiasis o colangitis.",
+  "fuentes": [
+   "ABSITE (de Virgilio), 3.ª ed., p. 47 y 54 del PDF (colecistitis aguda litiásica: reposo, antibióticos IV, colecistectomía laparoscópica; CPRE solo si hay sospecha de coledocolitiasis o colangitis)",
+   "Sabiston 21.ª ed., p. 1524 del PDF (colecistectomía precoz en la primera semana)"
+  ],
+  "tema": "vesicula",
+  "nota": "INDIRECTA: Clave original: B (resaltado). Los libros respaldan ingreso, antibióticos y colecistectomía laparoscópica precoz (primera semana); el plazo exacto 'dentro de las 48 h' no figura en ellos. MAL HECHA: en el texto, la opción B estaba cortada y la E incompleta; en el original B dice '...colecistectomía laparoscópica dentro de las 48 h' y E '...CPRE, luego colecistectomía laparoscópica'."
+ },
+ {
+  "k": "0882f31dfc",
+  "estado": "confirmada",
+  "stem": "Mujer de 40 años con dolor epigástrico moderado. Historia de dolor postprandial en hipocondrio derecho tras comidas grasosas. Afebril, FC 100/min, TA 110/70 mmHg. Dolor epigástrico moderado a la palpación. Laboratorios: leucocitos 11 ×10³/μL (3 % de bandas), bilirrubina total 1.2 mg/dL, AST 250 μ/L, ALT 300 μ/L, FA 150 μ/L, amilasa 1300 μ/L, lipasa 1100 μ/L. Ecografía: múltiples microlitos, pared vesicular normal, colédoco de 0.4 mm. Al segundo día hospitalario, el dolor ha cedido, afebril, FC normal, leucocitos normalizados. Amilasa disminuyó a 350 μ/L. ¿Cuál es el manejo óptimo?",
+  "opts": [
+   "Colecistectomía laparoscópica con colangiografía intraoperatoria",
+   "Esperar 4–5 días hasta que la amilasa se normalice completamente, luego colecistectomía",
+   "CPRE seguida de colecistectomía en la misma hospitalización",
+   "Programar colecistectomía laparoscópica ambulatoria",
+   "Solo CPRE"
+  ],
+  "ans": 0,
+  "why": "Es una pancreatitis aguda biliar leve (amilasa y lipasa elevadas, cálculos, cuadro que mejora al segundo día). En pancreatitis leve a moderada el momento de la cirugía no es crítico y la colecistectomía precoz (en 48 h) es segura; esperar mucho produce hasta 30% de recurrencia. La CPRE de rutina es innecesaria, porque la probabilidad de cálculos residuales es baja y la CPRE puede inducir pancreatitis; se reserva para colangitis u obstrucción franca. Lo correcto es hacer una colangiografía intraoperatoria y, si hay cálculo en el colédoco, exploración laparoscópica o CPRE posoperatoria. Sabiston recomienda la colecistectomía en la misma hospitalización, antes del alta.",
+  "fuentes": [
+   "ABSITE (de Virgilio), 3.ª ed., p. 85 del PDF (respuesta 4, páncreas: pancreatitis biliar leve)",
+   "Sabiston 21.ª ed., p. 1526 del PDF (colecistectomía en la misma hospitalización)"
+  ],
+  "tema": "vesicula",
+  "nota": "Clave original: A (resaltado). MAL HECHA: el 'colédoco de 0.4 mm' en el original dice 0.4 (probablemente 4 mm, sin impacto en la respuesta) y las opciones C y D quedaron cortadas; en el original C dice 'CPRE seguida de colecistectomía en la misma hospitalización' y D 'Programar colecistectomía laparoscópica ambulatoria'."
+ },
+ {
+  "k": "fd6f9252c6",
+  "estado": "dudosa",
+  "stem": "Hombre diabético de 50 años con dolor en hipocondrio derecho y fiebre. T° 103.5 °F, TA 100/60 mmHg, FC 120/min. Dolor severo a la palpación en HCD. Leucocitos 20 ×10³/μL (10 % bandas), bilirrubina total 1.0 mg/dL, amilasa 90 μ/L, FA 90 μ/L, AST 110 μ/L, ALT 140 μ/L. Ecografía: colelitiasis, colédoco normal, burbujas de gas en la pared vesicular. Se administran líquidos y antibióticos IV. ¿Cuál es el siguiente paso?",
+  "opts": [
+   "Colecistectomía inmediata",
+   "Ingreso a UCI 24–48 h con antibióticos y monitoreo",
+   "Colecistostomía",
+   "Tomografía abdominal",
+   "CPRE"
+  ],
+  "ans": null,
+  "why": "Es un paciente diabético con colecistitis y gas en la pared (colecistitis enfisematosa). El libro dice que es de pronóstico grave (gangrena en tres cuartas partes, perforación en más del 20%), que si el paciente está inestable o no es apto para anestesia general (por ejemplo con vasopresores o múltiples problemas médicos) se hace colecistostomía percutánea primero, y que si está más estable se prefiere la colecistectomía. El enunciado da FC 120, TA 100/60 y T 103.5 °F tras líquidos y antibióticos, pero no dice si responde a los líquidos ni si hay vasopresores o falla orgánica. Ese dato decide entre colecistectomía inmediata (A) y colecistostomía (C), así que la evidencia no alcanza para marcar una.",
+  "fuentes": [
+   "ABSITE (de Virgilio), 3.ª ed., p. 58 del PDF (respuesta 19, colecistitis enfisematosa)"
+  ],
+  "tema": "via-biliar",
+  "nota": "Clave original: A (resaltado). El libro respalda A si el paciente está estable y C si está inestable; falta ese dato en el enunciado."
+ },
+ {
+  "k": "4a403f6b5d",
+  "estado": "confirmada",
+  "stem": "Mujer de 58 años sufrió un accidente vehicular hace un mes. No tuvo lesiones intraabdominales y fue dada de alta. En la TC se halló incidentalmente una vesícula muy calcificada. Está sana, sin dolor abdominal. Tiene hipertensión leve. ¿Cuál es la mejor recomendación?",
+  "opts": [
+   "Tranquilizarla, no se requiere seguimiento",
+   "Repetir TC en 1 año",
+   "Colecistectomía laparoscópica",
+   "Medir calcio sérico y niveles de PTH",
+   "CPRE con cepillado"
+  ],
+  "ans": 2,
+  "why": "Una vesícula muy calcificada (de porcelana) tiene mayor riesgo de cáncer de vesícula y, según Sabiston, debe plantearse la colecistectomía. Tranquilizar sin seguimiento (A), repetir la TC (B), medir calcio y PTH (D) o hacer CPRE con cepillado (E) no tienen respaldo en las fuentes para este hallazgo. El ABSITE matiza que el riesgo se asocia a la calcificación mucosa selectiva y no a la transmural, que el riesgo real es menor de lo que se pensaba y que históricamente se operaba a todos.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1522 y 1540 del PDF (vesícula de porcelana: mayor riesgo de cáncer; debería plantearse la colecistectomía; cáncer en menos del 10%)",
+   "ABSITE (de Virgilio), 3.ª ed., p. 54 del PDF (respuesta 4: colecistectomía profiláctica en calcificación mucosa selectiva)"
+  ],
+  "tema": "vesicula",
+  "nota": "Clave original: C (resaltado). Matiz: el ABSITE restringe la indicación a la calcificación mucosa selectiva; el enunciado no dice el patrón, pero ninguna otra opción tiene respaldo."
+ },
+ {
+  "k": "0843c66fe1",
+  "estado": "dudosa",
+  "stem": "Un hombre de 45 años con antecedentes de colecistitis y colecistectomía reciente acude a urgencias por 4 días de escalofríos con temblores y fiebre. También refiere dolor abdominal en aumento. T°: 39.1 °C. Perdió 5 kg desde su cirugía. Está letárgico, con dolor a la palpación en hipocondrio derecho sin rebote. La RM muestra una imagen representativa. ¿Cuál es el tratamiento de elección?",
+  "opts": [
+   "Resección quirúrgica y antibióticos",
+   "Drenaje percutáneo solamente",
+   "Solo antibióticos",
+   "Resección quirúrgica",
+   "Drenaje percutáneo y antibióticos"
+  ],
+  "ans": null,
+  "why": "El cuadro (escalofríos, fiebre, dolor en hipocondrio derecho, pérdida de peso 4 días tras colecistectomía) sugiere una colección o absceso hepático, pero el enunciado depende de una imagen de RM que no está en el original. Para el absceso piógeno el libro indica drenaje percutáneo si es mayor de 5 cm con antibióticos, y solo antibióticos si es menor de 5 cm. Sin el tamaño ni el tipo de lesión no se puede decidir entre 'drenaje percutáneo y antibióticos' (E) y 'solo antibióticos' (C).",
+  "fuentes": [
+   "ABSITE (de Virgilio), 3.ª ed., p. 62 del PDF (tabla de masas hepáticas: absceso piógeno, drenaje percutáneo si más de 5 cm)",
+   "ABSITE (de Virgilio), 3.ª ed., p. 72 del PDF (respuesta 18: absceso piógeno, antibióticos IV con aspiración percutánea con o sin catéter)"
+  ],
+  "tema": "higado",
+  "nota": "Clave original: E (resaltado). Se abrió la imagen del original: el enunciado dice 'La RM muestra una imagen representativa' pero no incluye la imagen; falta el dato (tamaño y tipo de lesión) que decide la respuesta."
+ },
+ {
+  "k": "54bf5d96e8",
+  "estado": "dudosa",
+  "stem": "Un hombre de 45 años acude al médico por nuevo dolor en hombro derecho sin trauma. También ha sudado por las noches y ha perdido 10 lb el último mes. Ha viajado mucho y tuvo diarrea del viajero. T°: 38.1 °C, FC: 96. Abdomen blando, doloroso a la palpación profunda en HCD, con hepatomegalia. Ecografía: lesión ocupante de espacio ecogénica en lóbulo hepático derecho. ¿Cuál es el tratamiento inicial de elección?",
+  "opts": [
+   "Metronidazol",
+   "Drenaje percutáneo",
+   "Mebendazol",
+   "Resección quirúrgica",
+   "Antibióticos de amplio espectro IV"
+  ],
+  "ans": null,
+  "why": "Pasada a dudosa por el supervisor: el diagnóstico de absceso amebiano se deduce del cuadro; ningún libro trata este caso, y el drenaje o los antibióticos de amplio espectro serían la respuesta si fuera piógeno. (El revisor había propuesto la opción A.) Es un absceso hepático amebiano: viajero con diarrea del viajero, fiebre, dolor en hipocondrio derecho con hepatomegalia, dolor referido al hombro derecho y lesión ocupante en el lóbulo derecho. El libro indica que el tratamiento de elección es metronidazol (7 a 10 días), con respuesta rápida, por lo que el drenaje o la aspiración no es necesario en la mayoría. Mebendazol (C) es para helmintos, la resección (D) y los antibióticos de amplio espectro (E) no son de elección, y el drenaje percutáneo (B) solo se reserva si hay duda diagnóstica o falta de respuesta.",
+  "fuentes": [
+   "ABSITE (de Virgilio), 3.ª ed., p. 69 del PDF (respuesta 6, absceso amebiano: metronidazol)",
+   "ABSITE (de Virgilio), 3.ª ed., p. 58 y 62 del PDF (metronidazol de elección en absceso hepático amebiano)"
+  ],
+  "tema": "higado",
+  "nota": "INDIRECTA: Clave original: A (resaltado). El dolor en hombro derecho y el antecedente de viaje no se mencionan literalmente en la fuente; el diagnóstico de absceso amebiano se infiere del cuadro."
+ },
+ {
+  "k": "010c98e82a",
+  "estado": "dudosa",
+  "stem": "Mujer de 32 años, emigrada de Nicaragua, con dolor constante en HCD. Abdomen blando, doloroso, con masa palpable. Ecografía: múltiples quistes pequeños dentro de un quiste grande con borde hiperecogénico. ¿Cuál es el tratamiento de elección?",
+  "opts": [
+   "Aspiración percutánea",
+   "Mebendazol",
+   "Metronidazol",
+   "Radioterapia focal",
+   "Embolización"
+  ],
+  "ans": null,
+  "why": "Los quistes pequeños dentro de un quiste grande, en una persona de zona endémica, corresponden a un quiste hidatídico con vesículas hijas. El ABSITE afirma en una página que el tratamiento de elección es la pericistectomía quirúrgica total con albendazol antes y después, y que el tratamiento solo con fármacos cura a pocos pacientes; en su tabla, el manejo inicial es albendazol y, si falla, PAIR. Sabiston dice que la cirugía sigue siendo de elección, que PAIR tiene éxito similar en pacientes muy seleccionados y que albendazol o mebendazol reducen los quistes en muchos pero rara vez los eliminan. La cirugía no está entre las opciones, y la elección entre aspiración percutánea (A) y mebendazol (B) depende del texto que se tome.",
+  "fuentes": [
+   "ABSITE (de Virgilio), 3.ª ed., p. 71 del PDF (respuesta 16: pericistectomía total con albendazol de elección; fármacos solos curan a pocos)",
+   "ABSITE (de Virgilio), 3.ª ed., p. 62 del PDF (tabla: albendazol y, si falla, PAIR)",
+   "Sabiston 21.ª ed., p. 1485 del PDF (cirugía de elección; PAIR; albendazol o mebendazol)"
+  ],
+  "tema": "higado",
+  "nota": "Clave original: B (resaltado). Los dos libros no coinciden entre sí y la respuesta del libro (cirugía) no está entre las opciones."
+ },
+ {
+  "k": "38056b6c4d",
+  "estado": "confirmada",
+  "stem": "Mujer de 34 años referida por lesión hepática solitaria de 3 cm en ecografía. Toma anticonceptivos orales y levotiroxina. Abdomen blando, sin masas. Pruebas de laboratorio y AFP normales. ¿Qué manejo es más adecuado para esta lesión?",
+  "opts": [
+   "Observación y ecografía de control en 6 meses",
+   "Suspensión de anticonceptivos orales",
+   "Embolización",
+   "Biopsia percutánea del adenoma",
+   "Resección quirúrgica"
+  ],
+  "ans": 1,
+  "why": "Una lesión hepática solitaria en una mujer joven que toma anticonceptivos orales es compatible con adenoma hepático, y los adenomas pueden regresar al suspender los anticonceptivos. El ABSITE recomienda resecar de forma selectiva (solo si es sintomático, mayor de 5 cm o si sigue creciendo pese a suspender los anticonceptivos), porque el riesgo de ruptura y transformación maligna es bajo en los menores de 5 cm. Esta lesión mide 3 cm, es asintomática y con AFP normal, por lo que lo adecuado es suspender los anticonceptivos y vigilar. Embolización y resección no se justifican, y la biopsia percutánea no figura como paso de manejo.",
+  "fuentes": [
+   "ABSITE (de Virgilio), 3.ª ed., p. 71 del PDF (respuesta 15: resección selectiva del adenoma; suspender anticonceptivos)",
+   "Sabiston 21.ª ed., p. 2061 del PDF (los adenomas pueden resolverse tras suspender anticonceptivos orales)"
+  ],
+  "tema": "higado",
+  "nota": "INDIRECTA: Clave original: B (resaltado). El enunciado no dice que sea adenoma (solo opción D lo nombra) y el libro no escribe literalmente 'suspender los anticonceptivos es el manejo de un adenoma de 3 cm'; se deduce de la regla de resecar solo si es mayor de 5 cm, sintomático o crece tras suspender. La opción A en el original dice 'Observación y ecografía de control en 6 meses' (sin suspender anticonceptivos)."
+ },
+ {
+  "k": "4a32e81eec",
+  "estado": "confirmada",
+  "stem": "Mujer de 29 años con lesión hepática solitaria hallada incidentalmente por TC. Se encuentra asintomática. Abdomen blando, sin masas. Pruebas hepáticas normales. TC muestra patrón clásico de cicatriz estrellada. ¿Cuál es el diagnóstico?",
+  "opts": [
+   "Hemangioma cavernoso",
+   "Adenoma hepático",
+   "Hiperplasia nodular focal",
+   "Carcinoma hepatocelular",
+   "Carcinoma fibrolamelar"
+  ],
+  "ans": 2,
+  "why": "La hiperplasia nodular focal es el segundo tumor hepático benigno más común, hiperrealza en fase arterial en la TC y tiene la cicatriz central característica. El adenoma se asocia a anticonceptivos orales o esteroides y no tiene ese patrón, el hemangioma tiene realce nodular periférico y el carcinoma hepatocelular muestra realce arterial rápido con lavado. El carcinoma fibrolamelar también tiene cicatriz central, pero esta no realza, a diferencia de la hiperplasia nodular focal, donde la cicatriz sí realza (es vascular).",
+  "fuentes": [
+   "ABSITE (de Virgilio), 3.ª ed., p. 61 y 62 del PDF (tabla de masas hepáticas)",
+   "ABSITE (de Virgilio), 3.ª ed., p. 72 del PDF (respuesta 20: la cicatriz de la HNF realza; la del fibrolamelar no)"
+  ],
+  "tema": "higado",
+  "nota": "Clave original: C (resaltado)."
+ },
+ {
+  "k": "41bc6263a8",
+  "estado": "dudosa",
+  "stem": "Lactante de 3 meses con ictericia de inicio reciente. Previamente ganaba peso bien. Ahora irritable, T°: 37.4 °C. Abdomen firme y distendido. Bilirrubina total: 14.1, directa: 12. AST/ALT levemente elevadas. TC muestra estructura quística. ¿Cuál es el tratamiento de elección?",
+  "opts": [
+   "Fototerapia con luz UV",
+   "Cambio a fórmula hidrolizada",
+   "Hepaticoyeyunostomía con resección de las estructuras quísticas",
+   "CPRE",
+   "Observación"
+  ],
+  "ans": null,
+  "why": "Pasada a dudosa por el supervisor: el enunciado no dice el tipo de quiste de colédoco, y el tratamiento depende del tipo. (El revisor había propuesto la opción C.) Un lactante con ictericia de predominio directo (14.1 total, 12 directa), abdomen distendido y estructura quística en la TC corresponde a un quiste de colédoco. El libro indica que el tratamiento es quirúrgico; para el tipo I (el más común) se hace escisión del quiste con hepaticoyeyunostomía en Y de Roux y colecistectomía. La fototerapia (A) es para hiperbilirrubinemia indirecta, la fórmula hidrolizada (B) y la observación (E) no tratan la obstrucción, y la CPRE (D) no es el tratamiento.",
+  "fuentes": [
+   "ABSITE (de Virgilio), 3.ª ed., p. 48 del PDF (quistes de colédoco: manejo por tipo de Todani)"
+  ],
+  "tema": "via-biliar",
+  "nota": "INDIRECTA: Clave original: C (resaltado). El enunciado no indica el tipo de Todani; la clave se apoya en que el tipo I es el más común y se trata con escisión y hepaticoyeyunostomía. Las opciones A, B, D y E se descartan por razonamiento, sin cita directa del libro."
+ },
+ {
+  "k": "5f0c4a9dfb",
+  "estado": "confirmada",
+  "stem": "Hombre de 57 años con dolor abdominal intenso de 2 horas de duración, post comida copiosa. Refiere distensión habitual postprandial. Examen: afebril, abdomen benigno. Ecografía: múltiples cálculos biliares. ¿La arteria cística es rama de cuál de las siguientes arterias?",
+  "opts": [
+   "Arteria hepática común",
+   "Arteria hepática propia",
+   "Arteria hepática izquierda",
+   "Arteria gastroduodenal",
+   "Arteria hepática derecha"
+  ],
+  "ans": 4,
+  "why": "Sabiston indica que la arteria cística suele originarse en la arteria hepática derecha, dentro del triángulo de Calot. La hepática común, la propia, la izquierda y la gastroduodenal no son su origen habitual.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1456 del PDF (pie de figura: la arteria cística suele originarse en la arteria hepática derecha)"
+  ],
+  "tema": "vesicula",
+  "nota": "Clave original: E (resaltado)."
+ },
+ {
+  "k": "1f9bd3bbf8",
+  "estado": "confirmada",
+  "stem": "Hombre de 52 años llama a su médico por dolor abdominal post cena. También refiere distensión. T°: 99.2 °F. El médico sospecha contracción vesicular. ¿Qué hormona es responsable de la contracción de la vesícula biliar?",
+  "opts": [
+   "Secretina",
+   "Colecistoquinina",
+   "Somatostatina",
+   "Gastrina",
+   "Péptido intestinal vasoactivo (VIP)"
+  ],
+  "ans": 1,
+  "why": "La colecistocinina (CCK), segregada por la mucosa intestinal, provoca la contracción de la pared de la vesícula biliar y aumenta la eliminación de bilis al intestino. La secretina estimula la bicarbonato y la bilis hepática, y la gastrina, la somatostatina y el VIP no son las hormonas que contraen la vesícula.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1516 del PDF (la CCK provoca la contracción de la pared de la vesícula)",
+   "ABSITE (de Virgilio), 3.ª ed., p. 133 del PDF (CCK: contracción de la vesícula biliar; secretina: aumenta el bicarbonato pancreático y la bilis)"
+  ],
+  "tema": "vesicula",
+  "nota": "Clave original: B (resaltado). Para gastrina, somatostatina y VIP no se leyó una cita directa; se descartan porque la fuente atribuye la contracción a la CCK."
+ }
+]
