@@ -1,0 +1,263 @@
+[
+ {
+  "k": "70df36c315",
+  "sec": "Pancreas",
+  "stem": "Todas las siguientes son verdaderas sobre la púrpura trombocitopénica trombótica (PTT), EXCEPTO:",
+  "opts": [
+   "No produce hemólisis",
+   "Se asocia con insuficiencia renal",
+   "Las petequias en extremidades inferiores son la presentación más común",
+   "El test de Coombs es negativo",
+   "Las complicaciones neurológicas como convulsiones y coma son posibles"
+  ],
+  "clave_original": 0,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 114,
+  "motivo": "semana 6",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "3fdfdc8efa",
+  "sec": "Pancreas",
+  "stem": "Todas las siguientes son características de sepsis postsplenectomía, EXCEPTO:",
+  "opts": [
+   "Células blanco (target cells)",
+   "Esquistocitos",
+   "Cuerpos de Pappenheimer",
+   "Cuerpos de Howell-Jolly",
+   "Leucocitosis que puede persistir por meses"
+  ],
+  "clave_original": 1,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 114,
+  "motivo": "semana 6",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "f02d7e49b3",
+  "sec": "Pancreas",
+  "stem": "La causa más común de absceso esplénico es:",
+  "opts": [
+   "Diseminación hematógena",
+   "Infección secundaria de un hematoma",
+   "Infección secundaria de un quiste",
+   "Extensión local de una perforación colónica",
+   "Extensión local de un absceso pancreático"
+  ],
+  "clave_original": 0,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 114,
+  "motivo": "semana 6",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "213959eed2",
+  "sec": "Pancreas",
+  "stem": "Tras esplenectomía por un trastorno mieloproliferativo, una mujer de 40 años se presenta con anorexia, dolor abdominal y fiebre leve. Su conteo de leucocitos es 14,000/μL y su conteo plaquetario es 500,000/μL. Una TC no contrastada muestra edema difuso de la pared intestinal y ascitis leve. ¿Cuál es el diagnóstico más probable?",
+  "opts": [
+   "Infección postsplenectomía abrumadora",
+   "Trombosis de la vena porta",
+   "Peritonitis primaria",
+   "Colitis isquémica",
+   "Úlcera duodenal perforada"
+  ],
+  "clave_original": 1,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 114,
+  "motivo": "semana 6",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "09db09187e",
+  "sec": "Pancreas",
+  "stem": "En pacientes con leucemia de células peludas, la remisión se logra mejor con el uso de:",
+  "opts": [
+   "Leustatin (cladribina)",
+   "Radioterapia",
+   "Interferón-alfa",
+   "5-Fluorouracilo",
+   "Rituximab"
+  ],
+  "clave_original": 0,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 114,
+  "motivo": "semana 6",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "e9f8a56110",
+  "sec": "Pancreas",
+  "stem": "El organismo más comúnmente asociado a sepsis abrumadora postsplenectomía es:",
+  "opts": [
+   "Estreptococo grupo A",
+   "Haemophilus influenzae",
+   "Streptococcus pneumoniae",
+   "Neisseria meningitidis",
+   "Babesia microti"
+  ],
+  "clave_original": 2,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 114,
+  "motivo": "semana 6",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "f6ebfd2c31",
+  "sec": "Pancreas",
+  "stem": "Hombre de 28 años que sufrió un accidente de tránsito. Presenta dolor en el cuadrante superior izquierdo del abdomen, hipotensión y taquicardia. La ecografía abdominal muestra líquido libre en el espacio peritoneal. ¿Cuál es la conducta más adecuada?",
+  "opts": [
+   "Observación y control hemodinámico",
+   "Laparotomía exploradora urgente",
+   "TAC abdominal con contraste",
+   "Manejo conservador con antibióticos"
+  ],
+  "clave_original": 1,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 114,
+  "motivo": "semana 6",
+  "tema": "trauma"
+ },
+ {
+  "k": "bf27495047",
+  "sec": "Pancreas",
+  "stem": "Mujer de 45 años con antecedentes de linfoma no Hodgkin. Presenta esplenomegalia progresiva, anemia y leucocitosis. ¿Cuál es la indicación quirúrgica más apropiada?",
+  "opts": [
+   "Esplenectomía parcial",
+   "Esplenectomía total",
+   "Quimioterapia adyuvante",
+   "Radioterapia local"
+  ],
+  "clave_original": 1,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 114,
+  "motivo": "semana 6",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "b8d7cad9ff",
+  "sec": "Pancreas",
+  "stem": "Hombre de 30 años que sufrió un golpe en el abdomen durante un partido de fútbol. Se encuentra hemodinámicamente estable. La ecografía muestra un hematoma subcapsular esplénico. ¿Cuál es el manejo inicial recomendado?",
+  "opts": [
+   "Esplenectomía laparoscópica",
+   "Manejo conservador con observación",
+   "TAC abdominal urgente",
+   "Laparoscopía exploratoria"
+  ],
+  "clave_original": 1,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 114,
+  "motivo": "semana 6",
+  "tema": "trauma"
+ },
+ {
+  "k": "fb450dae35",
+  "sec": "Pancreas",
+  "stem": "Mujer de 50 años con antecedentes de cirrosis hepática. Presenta pancitopenia, esplenomegalia y aumento de la actividad de la médula ósea. ¿Cuál es la causa más probable de su condición?",
+  "opts": [
+   "Hiperesplenismo",
+   "Leucemia mieloide crónica",
+   "Linfoma esplénico",
+   "Anemia megaloblástica"
+  ],
+  "clave_original": 0,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 115,
+  "motivo": "semana 6",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "4f7fcc3f61",
+  "sec": "Pancreas",
+  "stem": "Hombre de 60 años con diabetes mellitus tipo 2 mal controlada. Fiebre, dolor en el cuadrante superior izquierdo y leucocitosis. La TAC muestra colección hipoatenuante en el bazo con deterioro clínico. ¿Cuál es el tratamiento de elección?",
+  "opts": [
+   "Antibióticos IV de amplio espectro",
+   "Drenaje percutáneo guiado por imagen",
+   "Esplenectomía",
+   "Observación y control clínico"
+  ],
+  "clave_original": 2,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 115,
+  "motivo": "semana 6",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "0dee4ea122",
+  "sec": "Pancreas",
+  "stem": "Varón con historia de trauma abdominal cerrado hace 2 semanas. TAC revela un hematoma subcapsular esplénico en reabsorción. Presenta dolor en cuadrante superior izquierdo y está hemodinámicamente estable. ¿Cuál es la conducta más adecuada?",
+  "opts": [
+   "Alta inmediata",
+   "Seguimiento ambulatorio con imagen",
+   "Esplenectomía diferida",
+   "Laparotomía exploradora"
+  ],
+  "clave_original": 1,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 115,
+  "motivo": "semana 6",
+  "tema": "trauma"
+ },
+ {
+  "k": "87cf505bef",
+  "sec": "Pancreas",
+  "stem": "Hombre de 65 años con sepsis por neumococo fulminante 3 años después de esplenectomía por trauma. ¿Cuál es el diagnóstico más probable?",
+  "opts": [
+   "Endocarditis bacteriana",
+   "Infección nosocomial",
+   "Sepsis postsplenectomía por germen encapsulado",
+   "Neumonía bacteriana comunitaria"
+  ],
+  "clave_original": 2,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 115,
+  "motivo": "semana 6",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "39d6b97662",
+  "sec": "Pancreas",
+  "stem": "Mujer de 31 años con dolor abdominal difuso y náuseas crónicas. Ecografía muestra una masa quística que compromete el 70% del parénquima esplénico. ¿Cuál es el tratamiento recomendado?",
+  "opts": [
+   "Esplenectomía",
+   "Drenaje percutáneo del quiste",
+   "Observación y seguimiento",
+   "Quistectomía laparoscópica"
+  ],
+  "clave_original": 0,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 115,
+  "motivo": "semana 6",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "137a276c73",
+  "sec": "Pancreas",
+  "stem": "Hombre de 60 años con leucemia linfocítica crónica. Presenta esplenomegalia progresiva y pancitopenia refractaria al tratami tratamiento de elección?",
+  "opts": [
+   "Quimioterapia",
+   "Esplenectomía subtotal",
+   "Esplenectomía total",
+   "Trasplante de células madre he"
+  ],
+  "clave_original": 2,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 115,
+  "motivo": "semana 6",
+  "tema": "pancreas-bazo"
+ }
+]

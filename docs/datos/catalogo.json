@@ -42,7 +42,7 @@
    "conClave": 161,
    "secciones": 0,
    "verificadas": 161,
-   "altoValor": 59
+   "altoValor": 60
   },
   {
    "id": "banco-traducido",
@@ -60,11 +60,11 @@
    "nombre": "Banco Lozano",
    "tipo": "preguntas",
    "url": "banco.html?id=lozano",
-   "n": 630,
-   "conClave": 630,
-   "secciones": 20,
-   "verificadas": 630,
-   "altoValor": 125
+   "n": 649,
+   "conClave": 649,
+   "secciones": 21,
+   "verificadas": 649,
+   "altoValor": 126
   },
   {
    "id": "simulacros",
@@ -347,7 +347,7 @@
    "nombre": "Colelitiasis, colecistitis y coledocolitiasis",
    "clase": "28",
    "semana": 6,
-   "n": 80,
+   "n": 84,
    "alto": 15
   },
   {
@@ -363,8 +363,8 @@
    "nombre": "Pancreatitis aguda y patología del bazo",
    "clase": "30",
    "semana": 6,
-   "n": 125,
-   "alto": 30
+   "n": 132,
+   "alto": 32
   },
   {
    "id": "trauma",
@@ -374,7 +374,7 @@
     6,
     7
    ],
-   "n": 106,
+   "n": 113,
    "alto": 12
   },
   {
@@ -438,7 +438,7 @@
    "nombre": "Hemostasia, coagulación y transfusión",
    "clase": "fuera del sílabo",
    "semana": null,
-   "n": 13,
+   "n": 14,
    "alto": 5
   },
   {

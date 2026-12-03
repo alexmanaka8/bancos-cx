@@ -1,0 +1,287 @@
+[
+ {
+  "k": "70df36c315",
+  "estado": "dudosa",
+  "stem": "Todas las siguientes son verdaderas sobre la púrpura trombocitopénica trombótica (PTT), EXCEPTO:",
+  "opts": [
+   "No produce hemólisis",
+   "Se asocia con insuficiencia renal",
+   "Las petequias en extremidades inferiores son la presentación más común",
+   "El test de Coombs es negativo",
+   "Las complicaciones neurológicas como convulsiones y coma son posibles"
+  ],
+  "ans": null,
+  "why": "Pasada a dudosa por el supervisor: Pregunta EXCEPTO: la opción C (petequias como presentación más común) no tiene respaldo en la fuente; no se puede decidir cuál es la falsa. (El revisor había propuesto la opción A.) La PTT cursa con anemia hemolítica microangiopática: las luces de los vasos pequeños están estrechadas, aumenta el estrés de cizallamiento y los glóbulos rojos se lisan, por eso 'No produce hemólisis' es la afirmación falsa. El libro describe además insuficiencia renal, convulsiones y coma, petequias, y que el test de Coombs es negativo en la PTT (a diferencia de la anemia hemolítica autoinmune).",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 99 del PDF (respuesta 8)",
+   "de Virgilio ABSITE 3.ª ed., p. 96 del PDF (pregunta 8)"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "INDIRECTA: la clave (A) está directamente contradicha por el libro. La opción C ('petequias en miembros inferiores son la presentación más común') no aparece así en el libro; solo lista petequias entre los signos. Clave original A (resaltado)."
+ },
+ {
+  "k": "3fdfdc8efa",
+  "estado": "confirmada",
+  "stem": "Todas las siguientes son características de sepsis postsplenectomía, EXCEPTO:",
+  "opts": [
+   "Células blanco (target cells)",
+   "Esquistocitos",
+   "Cuerpos de Pappenheimer",
+   "Cuerpos de Howell-Jolly",
+   "Leucocitosis que puede persistir por meses"
+  ],
+  "ans": 1,
+  "why": "Tras la esplenectomía se ven células en diana, cuerpos de Howell-Jolly, cuerpos de Pappenheimer (eritrocitos con depósitos de hierro) y leucocitosis que puede durar hasta varios meses. Los esquistocitos (glóbulos rojos fragmentados) son patológicos e indican CID o anemia hemolítica traumática (como la PTT), no son efecto de la asplenia.",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 99 del PDF (respuesta 9)"
+  ],
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "f02d7e49b3",
+  "estado": "confirmada",
+  "stem": "La causa más común de absceso esplénico es:",
+  "opts": [
+   "Diseminación hematógena",
+   "Infección secundaria de un hematoma",
+   "Infección secundaria de un quiste",
+   "Extensión local de una perforación colónica",
+   "Extensión local de un absceso pancreático"
+  ],
+  "ans": 0,
+  "why": "Sabiston indica que aproximadamente el 70 % de los abscesos esplénicos se deben a diseminación hematógena desde otro foco (endocarditis, osteomielitis, uso de drogas IV); la extensión por contigüidad (colon, riñón, páncreas) es la vía menos frecuente. El ABSITE también cita la bacteriemia como primera etiología.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1599 del PDF",
+   "de Virgilio ABSITE 3.ª ed., p. 93 del PDF"
+  ],
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "213959eed2",
+  "estado": "confirmada",
+  "stem": "Tras esplenectomía por un trastorno mieloproliferativo, una mujer de 40 años se presenta con anorexia, dolor abdominal y fiebre leve. Su conteo de leucocitos es 14,000/μL y su conteo plaquetario es 500,000/μL. Una TC no contrastada muestra edema difuso de la pared intestinal y ascitis leve. ¿Cuál es el diagnóstico más probable?",
+  "opts": [
+   "Infección postsplenectomía abrumadora",
+   "Trombosis de la vena porta",
+   "Peritonitis primaria",
+   "Colitis isquémica",
+   "Úlcera duodenal perforada"
+  ],
+  "ans": 1,
+  "why": "Tras esplenectomía por trastorno mieloproliferativo, la fiebre/dolor abdominal con anorexia, leucocitosis y trombocitosis hace sospechar trombosis de la vena porta; la hipercoagulabilidad por trombocitosis más el trastorno mieloproliferativo es el factor de riesgo. Se diagnostica con TC contrastada y se trata con anticoagulación inmediata. La OPSI es infrecuente en este escenario.",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 97 del PDF (pregunta 16)",
+   "de Virgilio ABSITE 3.ª ed., p. 99-100 del PDF (respuesta 16)"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "Pregunta tomada casi textual del ABSITE (pregunta 16, respuesta B). Clave original B."
+ },
+ {
+  "k": "09db09187e",
+  "estado": "confirmada",
+  "stem": "En pacientes con leucemia de células peludas, la remisión se logra mejor con el uso de:",
+  "opts": [
+   "Leustatin (cladribina)",
+   "Radioterapia",
+   "Interferón-alfa",
+   "5-Fluorouracilo",
+   "Rituximab"
+  ],
+  "ans": 0,
+  "why": "En la leucemia de células peludas el tratamiento de las citopenias/esplenomegalia empieza con quimioterapia con análogos de purina; la cladribina (Leustatin) es uno de los dos análogos de purina de primera línea (junto con pentostatina). La esplenectomía y la inmunoterapia quedan para casos refractarios; el interferón-alfa solo tiene actividad parcial y fue desplazado.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1597 del PDF",
+   "Sabiston 21.ª ed., p. 716 del PDF",
+   "SFH 2014, Recommendations for hairy cell leukaemia (PMID 24994538, Europe PMC)"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "El Sabiston dice 'análogos de purina' sin nombrar el fármaco; la guía SFH (PMID 24994538) nombra cladribina o pentostatina como primera línea. 'Leustatin' es el nombre comercial de la cladribina (dato de la pregunta, no de las fuentes). Clave original A."
+ },
+ {
+  "k": "e9f8a56110",
+  "estado": "confirmada",
+  "stem": "El organismo más comúnmente asociado a sepsis abrumadora postsplenectomía es:",
+  "opts": [
+   "Estreptococo grupo A",
+   "Haemophilus influenzae",
+   "Streptococcus pneumoniae",
+   "Neisseria meningitidis",
+   "Babesia microti"
+  ],
+  "ans": 2,
+  "why": "La mayoría de los casos de sepsis postesplenectomía (OPSI) se deben a Streptococcus pneumoniae, seguido de H. influenzae tipo b, N. meningitidis y estreptococo del grupo A. Babesia es un parásito, no el organismo más común.",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 99 del PDF (respuesta 12)"
+  ],
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "f6ebfd2c31",
+  "estado": "confirmada",
+  "stem": "Hombre de 28 años que sufrió un accidente de tránsito. Presenta dolor en el cuadrante superior izquierdo del abdomen, hipotensión y taquicardia. La ecografía abdominal muestra líquido libre en el espacio peritoneal. ¿Cuál es la conducta más adecuada?",
+  "opts": [
+   "Observación y control hemodinámico",
+   "Laparotomía exploradora urgente",
+   "TAC abdominal con contraste",
+   "Manejo conservador con antibióticos"
+  ],
+  "ans": 1,
+  "why": "En trauma abdominal cerrado con hipotensión, taquicardia y FAST positivo (líquido libre) el paciente está inestable con hemorragia intraabdominal: se lleva a quirófano para laparotomía exploradora. Los que no responden a la reanimación con líquido libre en FAST requieren exploración. La observación, la TC o los antibióticos son para pacientes estables.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 439 del PDF",
+   "de Virgilio ABSITE 3.ª ed., p. 265-266 del PDF (respuesta 27)"
+  ],
+  "tema": "trauma",
+  "nota": "No se menciona respuesta a la reanimación con líquidos en el enunciado, pero hipotensión + taquicardia + FAST positivo se corresponde con el escenario de las fuentes. Clave original B."
+ },
+ {
+  "k": "bf27495047",
+  "estado": "dudosa",
+  "stem": "Mujer de 45 años con antecedentes de linfoma no Hodgkin. Presenta esplenomegalia progresiva, anemia y leucocitosis. ¿Cuál es la indicación quirúrgica más apropiada?",
+  "opts": [
+   "Esplenectomía parcial",
+   "Esplenectomía total",
+   "Quimioterapia adyuvante",
+   "Radioterapia local"
+  ],
+  "ans": null,
+  "why": "Pasada a dudosa por el supervisor: Falta en el enunciado si hay esplenomegalia masiva sintomática o hiperesplenismo, que es lo que según Sabiston indica la esplenectomía. (El revisor había propuesto la opción B.) Sabiston indica esplenectomía en el linfoma no hodgkiniano con esplenomegalia masiva sintomática y también cuando hay anemia, neutropenia o trombocitopenia por hiperesplenismo. Entre las opciones quirúrgicas, el libro no menciona esplenectomía parcial en este contexto; la quimioterapia y la radioterapia no son indicaciones quirúrgicas.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1597 del PDF"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "INDIRECTA: el enunciado no dice 'esplenomegalia masiva' ni cuantifica el hiperesplenismo; la clave se apoya en que 'esplenectomía total' es la única opción quirúrgica que el libro respalda para esta indicación. Clave original B."
+ },
+ {
+  "k": "b8d7cad9ff",
+  "estado": "dudosa",
+  "stem": "Hombre de 30 años que sufrió un golpe en el abdomen durante un partido de fútbol. Se encuentra hemodinámicamente estable. La ecografía muestra un hematoma subcapsular esplénico. ¿Cuál es el manejo inicial recomendado?",
+  "opts": [
+   "Esplenectomía laparoscópica",
+   "Manejo conservador con observación",
+   "TAC abdominal urgente",
+   "Laparoscopía exploratoria"
+  ],
+  "ans": null,
+  "why": "Pasada a dudosa por el supervisor: Las fuentes no tratan el hematoma subcapsular en concreto y la opción C (TC) también es defendible. (El revisor había propuesto la opción B.) En trauma esplénico contuso con paciente hemodinámicamente estable el tratamiento es no quirúrgico (observación); la mayoría se autolimita y la tasa de éxito del manejo no quirúrgico es de ~90 % en centros de alto volumen. La esplenectomía o la laparoscopía exploradora se reservan para inestabilidad o fracaso. La TC es útil para caracterizar la lesión, pero no es el manejo de la lesión.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 438-440 del PDF",
+   "de Virgilio ABSITE 3.ª ed., p. 266 del PDF (respuesta 29)"
+  ],
+  "tema": "trauma",
+  "nota": "INDIRECTA: las fuentes no tratan específicamente el hematoma subcapsular, sino el manejo no quirúrgico en el paciente estable. Sabiston también considera la TC con contraste el estudio de mayor valor para caracterizar lesiones, por lo que la opción C es defendible como estudio, no como manejo. Clave original B."
+ },
+ {
+  "k": "fb450dae35",
+  "estado": "dudosa",
+  "stem": "Mujer de 50 años con antecedentes de cirrosis hepática. Presenta pancitopenia, esplenomegalia y aumento de la actividad de la médula ósea. ¿Cuál es la causa más probable de su condición?",
+  "opts": [
+   "Hiperesplenismo",
+   "Leucemia mieloide crónica",
+   "Linfoma esplénico",
+   "Anemia megaloblástica"
+  ],
+  "ans": null,
+  "why": "Pasada a dudosa por el supervisor: El libro no describe la médula ósea hiperactiva en la cirrosis; la clave solo se deduce. (El revisor había propuesto la opción A.) En el paciente cirrótico las citopenias se atribuyen a hiperesplenismo (secuestro esplénico por esplenomegalia/hipertensión portal), con médula ósea hiperactiva compensadora. La LMC no se relaciona con cirrosis y cursa con leucocitosis; el linfoma esplénico y la anemia megaloblástica no explican el contexto.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1509 del PDF",
+   "Sabiston 21.ª ed., p. 1595 del PDF",
+   "de Virgilio ABSITE 3.ª ed., p. 95 y 98 del PDF"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "INDIRECTA: el libro asocia cirrosis con citopenias por hiperesplenismo, pero no describe 'médula ósea hiperactiva' ni la pancitopenia completa; la clave se apoya en que las otras opciones no encajan con el cuadro. Clave original A."
+ },
+ {
+  "k": "4f7fcc3f61",
+  "estado": "dudosa",
+  "stem": "Hombre de 60 años con diabetes mellitus tipo 2 mal controlada. Fiebre, dolor en el cuadrante superior izquierdo y leucocitosis. La TAC muestra colección hipoatenuante en el bazo con deterioro clínico. ¿Cuál es el tratamiento de elección?",
+  "opts": [
+   "Antibióticos IV de amplio espectro",
+   "Drenaje percutáneo guiado por imagen",
+   "Esplenectomía",
+   "Observación y control clínico"
+  ],
+  "ans": null,
+  "why": "Las fuentes no coinciden en el tratamiento del absceso esplénico. El ABSITE dice antibióticos IV seguidos de esplenectomía (patrón oro), y drenaje percutáneo si es mal candidato quirúrgico con absceso unilocular de pared gruesa. Sabiston dice que los abscesos uniloculares suelen tratarse con drenaje percutáneo más antibióticos con alto éxito, y los multiloculares con esplenectomía. El enunciado no dice si el absceso es unilocular ni multilocular, dato que decide entre B y C.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1599 del PDF",
+   "de Virgilio ABSITE 3.ª ed., p. 93 del PDF"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "Dudosa: falta en el enunciado el dato de loculación y los dos libros no coinciden en la conducta de elección. Clave original C (esplenectomía, resaltado)."
+ },
+ {
+  "k": "0dee4ea122",
+  "estado": "dudosa",
+  "stem": "Varón con historia de trauma abdominal cerrado hace 2 semanas. TAC revela un hematoma subcapsular esplénico en reabsorción. Presenta dolor en cuadrante superior izquierdo y está hemodinámicamente estable. ¿Cuál es la conducta más adecuada?",
+  "opts": [
+   "Alta inmediata",
+   "Seguimiento ambulatorio con imagen",
+   "Esplenectomía diferida",
+   "Laparotomía exploradora"
+  ],
+  "ans": null,
+  "why": "Pasada a dudosa por el supervisor: La guía WSES recomienda la imagen de control solo de forma selectiva y con evidencia muy baja; la clave no está respaldada directamente. (El revisor había propuesto la opción B.) El paciente está estable con un hematoma subcapsular en reabsorción: no hay indicación quirúrgica. El consenso WSES 2022 recomienda seguimiento clínico ambulatorio y seguimiento por imagen selectivo (por ejemplo a 1, 3 y 6 meses según factores de riesgo y actividad) tras el alta; el manejo es no quirúrgico y por eso la laparotomía y la esplenectomía no están indicadas. El alta sin seguimiento no es adecuada porque existe riesgo de complicaciones tardías.",
+  "fuentes": [
+   "WSES 2022, Follow-up strategies for splenic trauma managed non-operatively (PMC9560023, Europe PMC)",
+   "Sabiston 21.ª ed., p. 439-440 del PDF"
+  ],
+  "tema": "trauma",
+  "nota": "INDIRECTA: WSES recomienda imagen de seguimiento de forma selectiva y reconoce que el rol de la imagen tras el alta no está aclarado (evidencia muy baja); el síntoma de dolor y la reabsorción del hematoma apoyan el seguimiento con imagen frente a las otras opciones. Clave original B."
+ },
+ {
+  "k": "87cf505bef",
+  "estado": "confirmada",
+  "stem": "Hombre de 65 años con sepsis por neumococo fulminante 3 años después de esplenectomía por trauma. ¿Cuál es el diagnóstico más probable?",
+  "opts": [
+   "Endocarditis bacteriana",
+   "Infección nosocomial",
+   "Sepsis postsplenectomía por germen encapsulado",
+   "Neumonía bacteriana comunitaria"
+  ],
+  "ans": 2,
+  "why": "La OPSI puede aparecer muchos años después de la esplenectomía, y la mayoría de los casos se deben a Streptococcus pneumoniae, un germen encapsulado, por la pérdida de IgM. El cuadro fulminante por neumococo años después de una esplenectomía es la presentación típica, no una endocarditis ni una infección nosocomial.",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 99 del PDF (respuesta 12)",
+   "de Virgilio ABSITE 3.ª ed., p. 94 del PDF"
+  ],
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "39d6b97662",
+  "estado": "dudosa",
+  "stem": "Mujer de 31 años con dolor abdominal difuso y náuseas crónicas. Ecografía muestra una masa quística que compromete el 70% del parénquima esplénico. ¿Cuál es el tratamiento recomendado?",
+  "opts": [
+   "Esplenectomía",
+   "Drenaje percutáneo del quiste",
+   "Observación y seguimiento",
+   "Quistectomía laparoscópica"
+  ],
+  "ans": null,
+  "why": "Pasada a dudosa por el supervisor: Las fuentes indican esplenectomía total o parcial; no mencionan la quistectomía laparoscópica de la clave. (El revisor había propuesto la opción A.) Un quiste esplénico sintomático (dolor, náuseas) se trata con esplenectomía total o parcial; la observación solo es para quistes asintomáticos y la aspiración/drenaje percutáneo tiene alta recurrencia. Con un quiste que compromete el 70 % del parénquima la esplenectomía es la opción respaldada de la lista.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1599 del PDF",
+   "de Virgilio ABSITE 3.ª ed., p. 93 y 99 del PDF"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "INDIRECTA: las fuentes dicen 'esplenectomía total o parcial' para quistes sintomáticos; no mencionan la 'quistectomía laparoscópica' ni usan el 70 % como criterio. Clave original A."
+ },
+ {
+  "k": "137a276c73",
+  "estado": "dudosa",
+  "stem": "Hombre de 60 años con leucemia linfocítica crónica. Presenta esplenomegalia progresiva y pancitopenia refractaria al tratamiento. ¿Cuál es el tratamiento de elección?",
+  "opts": [
+   "Quimioterapia",
+   "Esplenectomía subtotal",
+   "Esplenectomía total",
+   "Trasplante de células madre hematopoyéticas"
+  ],
+  "ans": null,
+  "why": "Ninguna fuente decide. Sabiston dice que la LLC se trata con quimioterapia/inmunoterapia (fludarabina, ciclofosfamida, rituximab; anti-CD20 con clorambucilo o ibrutinib) y que la indicación de esplenectomía en la LLC ha disminuido dramáticamente y raramente se realiza. El enunciado no aclara a qué es refractaria la pancitopenia, y ninguna fuente respalda la esplenectomía total como tratamiento de elección ni descarta el trasplante.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1597-1598 del PDF"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "MAL HECHA: el enunciado está cortado en la extracción ('tratami tratamiento de elección?') y la opción D ('Trasplante de células madre he'); reparados con la imagen original (p. 115) como 'refractaria al tratamiento' y 'hematopoyéticas'. Dudosa: la clave original C (esplenectomía total) no tiene respaldo directo y Sabiston dice que la esplenectomía en LLC raramente se hace."
+ }
+]

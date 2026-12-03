@@ -1,0 +1,92 @@
+[
+ {
+  "k": "cf555c161f",
+  "sec": "Anatomía",
+  "stem": "Un niño de 4 años ingresa en el hospital con vómitos graves. La exploración radiológica y la historia clínica revelan que el niño tiene un páncreas anular. ¿Cuál de las siguientes estructuras es la que está más específicamente obstruida por esta patología?",
+  "opts": [
+   "Píloro gástrico.",
+   "Primera porción del duodeno.",
+   "Segunda porción del duodeno.",
+   "Tercera porción del duodeno.",
+   "Yeyuno.Segunda porción del duodeno."
+  ],
+  "clave_original": 2,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 176,
+  "motivo": "semana 6",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "9727bb90f7",
+  "sec": "Anatomía",
+  "stem": "Durante una colecistectomía laparoscópica programada en una mujer de 47 años, el residente pinzó accidentalmente el ligamento hepatoduodenal en vez de la arteria cística. ¿Cuál de los siguientes vasos estaría muy probablemente ocluido en esta lesión iatrogénica?",
+  "opts": [
+   "Arteria mesentérica superior.",
+   "Arteria hepática propia.",
+   "Arteria esplénica.",
+   "Arteria hepática común.",
+   "Vena cava inferior."
+  ],
+  "clave_original": 1,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 176,
+  "motivo": "semana 6",
+  "tema": "vesicula"
+ },
+ {
+  "k": "2833bf2e04",
+  "sec": "Anatomía",
+  "stem": "Una mujer de 61 años se ha programado para una colecistectomía. Durante la intervención, las tijeras del residente de cirugía entraron accidentalmente en los tejidos inmediatamente posteriores al orificio omental u epiploico (su límite posterior). El campo quirúrgico se llenó inmediatamente de un gran volumen de sangre. ¿En cuál de los siguientes vasos se originó muy probablemente la hemorragia?",
+  "opts": [
+   "Aorta.",
+   "Vena cava inferior.",
+   "Vena porta.",
+   "Arteria renal derecha.",
+   "Vena mesentérica superior."
+  ],
+  "clave_original": 1,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 178,
+  "motivo": "semana 6",
+  "tema": "vesicula"
+ },
+ {
+  "k": "f69ac5275e",
+  "sec": "Anatomía",
+  "stem": "Una mujer obesa de 45 años con fiebre alta acude a la consulta con náuseas y dolor agudo e intermitente en el cuadrante superior derecho del abdomen de 2 días de duración. Tiene una historia de ictericia de 24 horas. Tiene antecedentes de litiasis biliar. ¿Cuál de las siguientes estructuras está muy probablemente obstruida por un cálculo biliar?",
+  "opts": [
+   "Conducto colédoco.",
+   "Conducto cístico.",
+   "Conducto hepático izquierdo.",
+   "Conducto pancreático.",
+   "Conducto hepático derecho"
+  ],
+  "clave_original": 0,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 178,
+  "motivo": "semana 6",
+  "tema": "vesicula"
+ },
+ {
+  "k": "69d5f7fb2e",
+  "sec": "Anatomía",
+  "stem": "Un hombre de 36 años fue llevado a urgencias con una herida de bala en el abdomen. La bala penetró en la pared abdominal anterior por encima del ombligo. Si la bala pasó directamente posterior a la línea media, ¿cuál de las siguientes estructuras fue muy probablemente tocada primero por la bala?",
+  "opts": [
+   "Aorta abdominal.",
+   "Colon transverso.",
+   "Estómago.",
+   "Vesícula biliar.",
+   "Páncreas."
+  ],
+  "clave_original": 1,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 178,
+  "motivo": "semana 6",
+  "tema": "trauma"
+ }
+]

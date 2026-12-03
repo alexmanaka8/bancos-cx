@@ -19968,5 +19968,685 @@
   ],
   "tema": "pancreas-bazo",
   "nota": "Clave original B (resaltado) respaldada."
+ },
+ "70df36c315": {
+  "k": "70df36c315",
+  "estado": "dudosa",
+  "stem": "Todas las siguientes son verdaderas sobre la púrpura trombocitopénica trombótica (PTT), EXCEPTO:",
+  "opts": [
+   "No produce hemólisis",
+   "Se asocia con insuficiencia renal",
+   "Las petequias en extremidades inferiores son la presentación más común",
+   "El test de Coombs es negativo",
+   "Las complicaciones neurológicas como convulsiones y coma son posibles"
+  ],
+  "ans": null,
+  "why": "Pasada a dudosa por el supervisor: Pregunta EXCEPTO: la opción C (petequias como presentación más común) no tiene respaldo en la fuente; no se puede decidir cuál es la falsa. (El revisor había propuesto la opción A.) La PTT cursa con anemia hemolítica microangiopática: las luces de los vasos pequeños están estrechadas, aumenta el estrés de cizallamiento y los glóbulos rojos se lisan, por eso 'No produce hemólisis' es la afirmación falsa. El libro describe además insuficiencia renal, convulsiones y coma, petequias, y que el test de Coombs es negativo en la PTT (a diferencia de la anemia hemolítica autoinmune).",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 99 del PDF (respuesta 8)",
+   "de Virgilio ABSITE 3.ª ed., p. 96 del PDF (pregunta 8)"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "INDIRECTA: la clave (A) está directamente contradicha por el libro. La opción C ('petequias en miembros inferiores son la presentación más común') no aparece así en el libro; solo lista petequias entre los signos. Clave original A (resaltado)."
+ },
+ "3fdfdc8efa": {
+  "k": "3fdfdc8efa",
+  "estado": "confirmada",
+  "stem": "Todas las siguientes son características de sepsis postsplenectomía, EXCEPTO:",
+  "opts": [
+   "Células blanco (target cells)",
+   "Esquistocitos",
+   "Cuerpos de Pappenheimer",
+   "Cuerpos de Howell-Jolly",
+   "Leucocitosis que puede persistir por meses"
+  ],
+  "ans": 1,
+  "why": "Tras la esplenectomía se ven células en diana, cuerpos de Howell-Jolly, cuerpos de Pappenheimer (eritrocitos con depósitos de hierro) y leucocitosis que puede durar hasta varios meses. Los esquistocitos (glóbulos rojos fragmentados) son patológicos e indican CID o anemia hemolítica traumática (como la PTT), no son efecto de la asplenia.",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 99 del PDF (respuesta 9)"
+  ],
+  "tema": "pancreas-bazo"
+ },
+ "f02d7e49b3": {
+  "k": "f02d7e49b3",
+  "estado": "confirmada",
+  "stem": "La causa más común de absceso esplénico es:",
+  "opts": [
+   "Diseminación hematógena",
+   "Infección secundaria de un hematoma",
+   "Infección secundaria de un quiste",
+   "Extensión local de una perforación colónica",
+   "Extensión local de un absceso pancreático"
+  ],
+  "ans": 0,
+  "why": "Sabiston indica que aproximadamente el 70 % de los abscesos esplénicos se deben a diseminación hematógena desde otro foco (endocarditis, osteomielitis, uso de drogas IV); la extensión por contigüidad (colon, riñón, páncreas) es la vía menos frecuente. El ABSITE también cita la bacteriemia como primera etiología.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1599 del PDF",
+   "de Virgilio ABSITE 3.ª ed., p. 93 del PDF"
+  ],
+  "tema": "pancreas-bazo"
+ },
+ "213959eed2": {
+  "k": "213959eed2",
+  "estado": "confirmada",
+  "stem": "Tras esplenectomía por un trastorno mieloproliferativo, una mujer de 40 años se presenta con anorexia, dolor abdominal y fiebre leve. Su conteo de leucocitos es 14,000/μL y su conteo plaquetario es 500,000/μL. Una TC no contrastada muestra edema difuso de la pared intestinal y ascitis leve. ¿Cuál es el diagnóstico más probable?",
+  "opts": [
+   "Infección postsplenectomía abrumadora",
+   "Trombosis de la vena porta",
+   "Peritonitis primaria",
+   "Colitis isquémica",
+   "Úlcera duodenal perforada"
+  ],
+  "ans": 1,
+  "why": "Tras esplenectomía por trastorno mieloproliferativo, la fiebre/dolor abdominal con anorexia, leucocitosis y trombocitosis hace sospechar trombosis de la vena porta; la hipercoagulabilidad por trombocitosis más el trastorno mieloproliferativo es el factor de riesgo. Se diagnostica con TC contrastada y se trata con anticoagulación inmediata. La OPSI es infrecuente en este escenario.",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 97 del PDF (pregunta 16)",
+   "de Virgilio ABSITE 3.ª ed., p. 99-100 del PDF (respuesta 16)"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "Pregunta tomada casi textual del ABSITE (pregunta 16, respuesta B). Clave original B."
+ },
+ "09db09187e": {
+  "k": "09db09187e",
+  "estado": "confirmada",
+  "stem": "En pacientes con leucemia de células peludas, la remisión se logra mejor con el uso de:",
+  "opts": [
+   "Leustatin (cladribina)",
+   "Radioterapia",
+   "Interferón-alfa",
+   "5-Fluorouracilo",
+   "Rituximab"
+  ],
+  "ans": 0,
+  "why": "En la leucemia de células peludas el tratamiento de las citopenias/esplenomegalia empieza con quimioterapia con análogos de purina; la cladribina (Leustatin) es uno de los dos análogos de purina de primera línea (junto con pentostatina). La esplenectomía y la inmunoterapia quedan para casos refractarios; el interferón-alfa solo tiene actividad parcial y fue desplazado.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1597 del PDF",
+   "Sabiston 21.ª ed., p. 716 del PDF",
+   "SFH 2014, Recommendations for hairy cell leukaemia (PMID 24994538, Europe PMC)"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "El Sabiston dice 'análogos de purina' sin nombrar el fármaco; la guía SFH (PMID 24994538) nombra cladribina o pentostatina como primera línea. 'Leustatin' es el nombre comercial de la cladribina (dato de la pregunta, no de las fuentes). Clave original A."
+ },
+ "e9f8a56110": {
+  "k": "e9f8a56110",
+  "estado": "confirmada",
+  "stem": "El organismo más comúnmente asociado a sepsis abrumadora postsplenectomía es:",
+  "opts": [
+   "Estreptococo grupo A",
+   "Haemophilus influenzae",
+   "Streptococcus pneumoniae",
+   "Neisseria meningitidis",
+   "Babesia microti"
+  ],
+  "ans": 2,
+  "why": "La mayoría de los casos de sepsis postesplenectomía (OPSI) se deben a Streptococcus pneumoniae, seguido de H. influenzae tipo b, N. meningitidis y estreptococo del grupo A. Babesia es un parásito, no el organismo más común.",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 99 del PDF (respuesta 12)"
+  ],
+  "tema": "pancreas-bazo"
+ },
+ "f6ebfd2c31": {
+  "k": "f6ebfd2c31",
+  "estado": "confirmada",
+  "stem": "Hombre de 28 años que sufrió un accidente de tránsito. Presenta dolor en el cuadrante superior izquierdo del abdomen, hipotensión y taquicardia. La ecografía abdominal muestra líquido libre en el espacio peritoneal. ¿Cuál es la conducta más adecuada?",
+  "opts": [
+   "Observación y control hemodinámico",
+   "Laparotomía exploradora urgente",
+   "TAC abdominal con contraste",
+   "Manejo conservador con antibióticos"
+  ],
+  "ans": 1,
+  "why": "En trauma abdominal cerrado con hipotensión, taquicardia y FAST positivo (líquido libre) el paciente está inestable con hemorragia intraabdominal: se lleva a quirófano para laparotomía exploradora. Los que no responden a la reanimación con líquido libre en FAST requieren exploración. La observación, la TC o los antibióticos son para pacientes estables.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 439 del PDF",
+   "de Virgilio ABSITE 3.ª ed., p. 265-266 del PDF (respuesta 27)"
+  ],
+  "tema": "trauma",
+  "nota": "No se menciona respuesta a la reanimación con líquidos en el enunciado, pero hipotensión + taquicardia + FAST positivo se corresponde con el escenario de las fuentes. Clave original B."
+ },
+ "bf27495047": {
+  "k": "bf27495047",
+  "estado": "dudosa",
+  "stem": "Mujer de 45 años con antecedentes de linfoma no Hodgkin. Presenta esplenomegalia progresiva, anemia y leucocitosis. ¿Cuál es la indicación quirúrgica más apropiada?",
+  "opts": [
+   "Esplenectomía parcial",
+   "Esplenectomía total",
+   "Quimioterapia adyuvante",
+   "Radioterapia local"
+  ],
+  "ans": null,
+  "why": "Pasada a dudosa por el supervisor: Falta en el enunciado si hay esplenomegalia masiva sintomática o hiperesplenismo, que es lo que según Sabiston indica la esplenectomía. (El revisor había propuesto la opción B.) Sabiston indica esplenectomía en el linfoma no hodgkiniano con esplenomegalia masiva sintomática y también cuando hay anemia, neutropenia o trombocitopenia por hiperesplenismo. Entre las opciones quirúrgicas, el libro no menciona esplenectomía parcial en este contexto; la quimioterapia y la radioterapia no son indicaciones quirúrgicas.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1597 del PDF"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "INDIRECTA: el enunciado no dice 'esplenomegalia masiva' ni cuantifica el hiperesplenismo; la clave se apoya en que 'esplenectomía total' es la única opción quirúrgica que el libro respalda para esta indicación. Clave original B."
+ },
+ "b8d7cad9ff": {
+  "k": "b8d7cad9ff",
+  "estado": "dudosa",
+  "stem": "Hombre de 30 años que sufrió un golpe en el abdomen durante un partido de fútbol. Se encuentra hemodinámicamente estable. La ecografía muestra un hematoma subcapsular esplénico. ¿Cuál es el manejo inicial recomendado?",
+  "opts": [
+   "Esplenectomía laparoscópica",
+   "Manejo conservador con observación",
+   "TAC abdominal urgente",
+   "Laparoscopía exploratoria"
+  ],
+  "ans": null,
+  "why": "Pasada a dudosa por el supervisor: Las fuentes no tratan el hematoma subcapsular en concreto y la opción C (TC) también es defendible. (El revisor había propuesto la opción B.) En trauma esplénico contuso con paciente hemodinámicamente estable el tratamiento es no quirúrgico (observación); la mayoría se autolimita y la tasa de éxito del manejo no quirúrgico es de ~90 % en centros de alto volumen. La esplenectomía o la laparoscopía exploradora se reservan para inestabilidad o fracaso. La TC es útil para caracterizar la lesión, pero no es el manejo de la lesión.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 438-440 del PDF",
+   "de Virgilio ABSITE 3.ª ed., p. 266 del PDF (respuesta 29)"
+  ],
+  "tema": "trauma",
+  "nota": "INDIRECTA: las fuentes no tratan específicamente el hematoma subcapsular, sino el manejo no quirúrgico en el paciente estable. Sabiston también considera la TC con contraste el estudio de mayor valor para caracterizar lesiones, por lo que la opción C es defendible como estudio, no como manejo. Clave original B."
+ },
+ "fb450dae35": {
+  "k": "fb450dae35",
+  "estado": "dudosa",
+  "stem": "Mujer de 50 años con antecedentes de cirrosis hepática. Presenta pancitopenia, esplenomegalia y aumento de la actividad de la médula ósea. ¿Cuál es la causa más probable de su condición?",
+  "opts": [
+   "Hiperesplenismo",
+   "Leucemia mieloide crónica",
+   "Linfoma esplénico",
+   "Anemia megaloblástica"
+  ],
+  "ans": null,
+  "why": "Pasada a dudosa por el supervisor: El libro no describe la médula ósea hiperactiva en la cirrosis; la clave solo se deduce. (El revisor había propuesto la opción A.) En el paciente cirrótico las citopenias se atribuyen a hiperesplenismo (secuestro esplénico por esplenomegalia/hipertensión portal), con médula ósea hiperactiva compensadora. La LMC no se relaciona con cirrosis y cursa con leucocitosis; el linfoma esplénico y la anemia megaloblástica no explican el contexto.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1509 del PDF",
+   "Sabiston 21.ª ed., p. 1595 del PDF",
+   "de Virgilio ABSITE 3.ª ed., p. 95 y 98 del PDF"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "INDIRECTA: el libro asocia cirrosis con citopenias por hiperesplenismo, pero no describe 'médula ósea hiperactiva' ni la pancitopenia completa; la clave se apoya en que las otras opciones no encajan con el cuadro. Clave original A."
+ },
+ "4f7fcc3f61": {
+  "k": "4f7fcc3f61",
+  "estado": "dudosa",
+  "stem": "Hombre de 60 años con diabetes mellitus tipo 2 mal controlada. Fiebre, dolor en el cuadrante superior izquierdo y leucocitosis. La TAC muestra colección hipoatenuante en el bazo con deterioro clínico. ¿Cuál es el tratamiento de elección?",
+  "opts": [
+   "Antibióticos IV de amplio espectro",
+   "Drenaje percutáneo guiado por imagen",
+   "Esplenectomía",
+   "Observación y control clínico"
+  ],
+  "ans": null,
+  "why": "Las fuentes no coinciden en el tratamiento del absceso esplénico. El ABSITE dice antibióticos IV seguidos de esplenectomía (patrón oro), y drenaje percutáneo si es mal candidato quirúrgico con absceso unilocular de pared gruesa. Sabiston dice que los abscesos uniloculares suelen tratarse con drenaje percutáneo más antibióticos con alto éxito, y los multiloculares con esplenectomía. El enunciado no dice si el absceso es unilocular ni multilocular, dato que decide entre B y C.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1599 del PDF",
+   "de Virgilio ABSITE 3.ª ed., p. 93 del PDF"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "Dudosa: falta en el enunciado el dato de loculación y los dos libros no coinciden en la conducta de elección. Clave original C (esplenectomía, resaltado)."
+ },
+ "0dee4ea122": {
+  "k": "0dee4ea122",
+  "estado": "dudosa",
+  "stem": "Varón con historia de trauma abdominal cerrado hace 2 semanas. TAC revela un hematoma subcapsular esplénico en reabsorción. Presenta dolor en cuadrante superior izquierdo y está hemodinámicamente estable. ¿Cuál es la conducta más adecuada?",
+  "opts": [
+   "Alta inmediata",
+   "Seguimiento ambulatorio con imagen",
+   "Esplenectomía diferida",
+   "Laparotomía exploradora"
+  ],
+  "ans": null,
+  "why": "Pasada a dudosa por el supervisor: La guía WSES recomienda la imagen de control solo de forma selectiva y con evidencia muy baja; la clave no está respaldada directamente. (El revisor había propuesto la opción B.) El paciente está estable con un hematoma subcapsular en reabsorción: no hay indicación quirúrgica. El consenso WSES 2022 recomienda seguimiento clínico ambulatorio y seguimiento por imagen selectivo (por ejemplo a 1, 3 y 6 meses según factores de riesgo y actividad) tras el alta; el manejo es no quirúrgico y por eso la laparotomía y la esplenectomía no están indicadas. El alta sin seguimiento no es adecuada porque existe riesgo de complicaciones tardías.",
+  "fuentes": [
+   "WSES 2022, Follow-up strategies for splenic trauma managed non-operatively (PMC9560023, Europe PMC)",
+   "Sabiston 21.ª ed., p. 439-440 del PDF"
+  ],
+  "tema": "trauma",
+  "nota": "INDIRECTA: WSES recomienda imagen de seguimiento de forma selectiva y reconoce que el rol de la imagen tras el alta no está aclarado (evidencia muy baja); el síntoma de dolor y la reabsorción del hematoma apoyan el seguimiento con imagen frente a las otras opciones. Clave original B."
+ },
+ "87cf505bef": {
+  "k": "87cf505bef",
+  "estado": "confirmada",
+  "stem": "Hombre de 65 años con sepsis por neumococo fulminante 3 años después de esplenectomía por trauma. ¿Cuál es el diagnóstico más probable?",
+  "opts": [
+   "Endocarditis bacteriana",
+   "Infección nosocomial",
+   "Sepsis postsplenectomía por germen encapsulado",
+   "Neumonía bacteriana comunitaria"
+  ],
+  "ans": 2,
+  "why": "La OPSI puede aparecer muchos años después de la esplenectomía, y la mayoría de los casos se deben a Streptococcus pneumoniae, un germen encapsulado, por la pérdida de IgM. El cuadro fulminante por neumococo años después de una esplenectomía es la presentación típica, no una endocarditis ni una infección nosocomial.",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 99 del PDF (respuesta 12)",
+   "de Virgilio ABSITE 3.ª ed., p. 94 del PDF"
+  ],
+  "tema": "pancreas-bazo"
+ },
+ "39d6b97662": {
+  "k": "39d6b97662",
+  "estado": "dudosa",
+  "stem": "Mujer de 31 años con dolor abdominal difuso y náuseas crónicas. Ecografía muestra una masa quística que compromete el 70% del parénquima esplénico. ¿Cuál es el tratamiento recomendado?",
+  "opts": [
+   "Esplenectomía",
+   "Drenaje percutáneo del quiste",
+   "Observación y seguimiento",
+   "Quistectomía laparoscópica"
+  ],
+  "ans": null,
+  "why": "Pasada a dudosa por el supervisor: Las fuentes indican esplenectomía total o parcial; no mencionan la quistectomía laparoscópica de la clave. (El revisor había propuesto la opción A.) Un quiste esplénico sintomático (dolor, náuseas) se trata con esplenectomía total o parcial; la observación solo es para quistes asintomáticos y la aspiración/drenaje percutáneo tiene alta recurrencia. Con un quiste que compromete el 70 % del parénquima la esplenectomía es la opción respaldada de la lista.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1599 del PDF",
+   "de Virgilio ABSITE 3.ª ed., p. 93 y 99 del PDF"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "INDIRECTA: las fuentes dicen 'esplenectomía total o parcial' para quistes sintomáticos; no mencionan la 'quistectomía laparoscópica' ni usan el 70 % como criterio. Clave original A."
+ },
+ "137a276c73": {
+  "k": "137a276c73",
+  "estado": "dudosa",
+  "stem": "Hombre de 60 años con leucemia linfocítica crónica. Presenta esplenomegalia progresiva y pancitopenia refractaria al tratamiento. ¿Cuál es el tratamiento de elección?",
+  "opts": [
+   "Quimioterapia",
+   "Esplenectomía subtotal",
+   "Esplenectomía total",
+   "Trasplante de células madre hematopoyéticas"
+  ],
+  "ans": null,
+  "why": "Ninguna fuente decide. Sabiston dice que la LLC se trata con quimioterapia/inmunoterapia (fludarabina, ciclofosfamida, rituximab; anti-CD20 con clorambucilo o ibrutinib) y que la indicación de esplenectomía en la LLC ha disminuido dramáticamente y raramente se realiza. El enunciado no aclara a qué es refractaria la pancitopenia, y ninguna fuente respalda la esplenectomía total como tratamiento de elección ni descarta el trasplante.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1597-1598 del PDF"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "MAL HECHA: el enunciado está cortado en la extracción ('tratami tratamiento de elección?') y la opción D ('Trasplante de células madre he'); reparados con la imagen original (p. 115) como 'refractaria al tratamiento' y 'hematopoyéticas'. Dudosa: la clave original C (esplenectomía total) no tiene respaldo directo y Sabiston dice que la esplenectomía en LLC raramente se hace."
+ },
+ "3621644eee": {
+  "k": "3621644eee",
+  "estado": "confirmada",
+  "stem": "Paciente de 50 años con sospecha de esplenomegalia tumoral. Se considera esplenectomía diagnóstica. ¿Cuál es el mayor riesgo en esta cirugía?",
+  "opts": [
+   "Fístula pancreática",
+   "Hemorragia intraoperatoria",
+   "Peritonitis secundaria",
+   "Sepsis por gérmenes encapsulados"
+  ],
+  "ans": 1,
+  "why": "El ABSITE dice que, aunque la cola del páncreas está en riesgo de lesión, la complicación intraoperatoria más frecuente de la esplenectomía es la hemorragia durante la disección del hilio. Sabiston añade que las conversiones a cirugía abierta se deben sobre todo a hemorragia intraoperatoria y que el tamaño del bazo mayor de 19 cm predice mayores dificultades técnicas. La fístula pancreática es una complicación posible pero menos frecuente; la sepsis por gérmenes encapsulados es un riesgo tardío, no de la cirugía misma; la peritonitis secundaria no se describe como riesgo principal.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 99 del PDF",
+   "Sabiston 21.ª ed., p. 1599 y 1602 del PDF"
+  ],
+  "nota": "INDIRECTA: las fuentes hablan de esplenectomía en general (hemorragia como complicación intraoperatoria más frecuente), no específicamente de esplenomegalia tumoral. Texto reparado con la imagen original (la extracción estaba cortada). Clave original: B (resaltado).",
+  "tema": "pancreas-bazo"
+ },
+ "b12fa85242": {
+  "k": "b12fa85242",
+  "estado": "confirmada",
+  "stem": "Organismos más frecuentes en sepsis post-esplenectomía, EXCEPTO:",
+  "opts": [
+   "Neumococo + H. influenzae",
+   "H. influenzae",
+   "Neisseria meningitidis",
+   "Streptococcus pneumoniae",
+   "N.A"
+  ],
+  "ans": 4,
+  "why": "El ABSITE indica que la mayoría de los casos de sepsis post-esplenectomía (OPSI) se deben a Streptococcus pneumoniae, seguido de H. influenzae tipo b, Neisseria meningitidis y estreptococo del grupo A. Sabiston y el ABSITE listan S. pneumoniae, N. meningitidis y H. influenzae como los gérmenes encapsulados contra los que se vacuna. Como los cuatro primeros son todos gérmenes típicos, no hay ninguna excepción: la respuesta es N.A (ninguna).",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 99 y 93 del PDF",
+   "Sabiston 21.ª ed., p. 1600 del PDF"
+  ],
+  "nota": "MAL HECHA: pregunta tipo EXCEPTO cuya respuesta es 'N.A', y la opción A junta dos gérmenes (neumococo + H. influenzae). Clave original: E (resaltado).",
+  "tema": "pancreas-bazo"
+ },
+ "026c4a62e8": {
+  "k": "026c4a62e8",
+  "estado": "dudosa",
+  "stem": "Un hombre de 42 años es llevado al servicio de urgencias tras un accidente automovilístico. Tiene múltiples lesiones mayores y es llevado inmediatamente a quirófano. Durante la cirugía, se encuentra un segmento distal del intestino delgado lesionado, el cual es resecado. ¿Cuáles arterias probablemente irrigaban ese segmento?",
+  "opts": [
+   "Arteria celíaca y mesentérica superior",
+   "Arteria mesentérica inferior y mesentérica superior",
+   "Arterias cólica media y derecha",
+   "Arterias pancreatoduodenales y mesentérica superior",
+   "Arterias mesentérica superior y cólica izquierda"
+  ],
+  "ans": null,
+  "why": "Sabiston dice que la arteria mesentérica superior irriga el yeyuno-íleon y que la arteria ileocólica (rama terminal de la AMS) irriga la porción terminal del íleon. Por eso el íleon distal depende de la AMS y de su rama ileocólica, y esa combinación no aparece entre las opciones. La arteria mesentérica inferior da la cólica izquierda, sigmoideas y rectal superior (irriga colon, no intestino delgado), la celíaca irriga duodeno proximal, y las cólicas media y derecha son ramas para el colon. Todas las opciones incluyen la AMS más otra arteria que no irriga el íleon distal, así que la clave marcada (B, con la mesentérica inferior) no tiene respaldo en las fuentes.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1266 del PDF",
+   "Sabiston 21.ª ed., p. 1349 y 1382 del PDF"
+  ],
+  "nota": "Clave original: B (resaltado). Ninguna opción corresponde a lo que dicen los libros (AMS + ileocólica); no se puede confirmar B.",
+  "tema": "intestino"
+ },
+ "0a7530a407": {
+  "k": "0a7530a407",
+  "estado": "confirmada",
+  "stem": "El cuadro denominado íleo biliar produce:",
+  "opts": [
+   "Peritonitis biliar",
+   "Colangitis ascendente",
+   "Fístula biliar",
+   "Ictericia obstructiva",
+   "Obstrucción intestinal"
+  ],
+  "ans": 4,
+  "why": "El íleo biliar es un nombre inadecuado: en realidad es una obstrucción intestinal mecánica del intestino delgado causada por un cálculo grande que pasa de la vesícula al duodeno por una fístula (colecistoduodenal) y se atasca en el íleon distal. La fístula es la causa del cuadro, no lo que 'produce' el íleo biliar; las otras opciones (peritonitis, colangitis, ictericia obstructiva) no son su manifestación.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 55 del PDF",
+   "Sabiston 21.ª ed., p. 1526 del PDF"
+  ],
+  "nota": "Clave original: E (resaltado). La opción C (fístula biliar) es el mecanismo, no el efecto, por lo que la pregunta es algo ambigua pero la clave es la que dicen los libros.",
+  "tema": "vesicula"
+ },
+ "b513d53ace": {
+  "k": "b513d53ace",
+  "estado": "confirmada",
+  "stem": "Varón de 26 años sometido a laparotomía exploradora por herida de bala con múltiples lesiones intestinales y hepáticas. Se embolsó y se trasladó a UCI. ¿Cuál de los siguientes justifica una laparotomía descompresiva?",
+  "opts": [
+   "Disminución de la renina plasmática y aldosterona",
+   "Disminución de la resistencia vascular sistémica",
+   "Aumento del gasto cardíaco",
+   "Aumento de la presión de perfusión cerebral",
+   "Aumento de la presión máxima en las vías respiratorias"
+  ],
+  "ans": 4,
+  "why": "El síndrome compartimental abdominal se manifiesta con distensión abdominal progresiva, aumento de la presión máxima de la vía aérea, disminución del gasto cardíaco y oliguria; el tratamiento es la laparotomía descompresiva. El ABSITE explica que el aumento de la presión intraabdominal reduce la distensibilidad pulmonar y eleva las presiones de vía aérea. Las demás opciones van al revés: el gasto cardíaco disminuye, la presión de perfusión cerebral disminuye (la presión intracraneal sube) y no se describe una caída de renina/aldosterona ni de la resistencia vascular sistémica.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 246 y 262 del PDF",
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 24 del PDF"
+  ],
+  "nota": "Clave original: E (resaltado). INDIRECTA: la fuente no menciona la renina/aldosterona ni la resistencia sistémica; esas opciones se descartan por no estar respaldadas.",
+  "tema": "trauma"
+ },
+ "231f9f3f4f": {
+  "k": "231f9f3f4f",
+  "estado": "confirmada",
+  "stem": "Un hombre de 58 años, tras reparación de un aneurisma aórtico abdominal, desarrolla hipotensión, taquicardia, anuria y dificultad ventilatoria. Se mide una presión vesical de 30 mmHg. ¿Cuál es el siguiente paso en el manejo?",
+  "opts": [
+   "Inserción bilateral de tubos de toracostomía",
+   "Administración de un diurético",
+   "Administración de norepinefrina",
+   "Inicio de la transfusión de sangre",
+   "Descompresión con una laparotomía"
+  ],
+  "ans": 4,
+  "why": "La presión vesical sirve como medida de la presión intraabdominal; con más de 20 mmHg y falla de órgano (anuria) hay síndrome compartimental abdominal, que ocurre sobre todo tras cirugías con reanimación masiva y cierre a tensión (como la reparación de un AAA). El ABSITE indica que en casos refractarios y en todos los demás casos de síndrome compartimental abdominal se debe hacer una laparotomía descompresiva rápidamente para reducir la mortalidad. Toracostomía, diurético, vasopresor o transfusión no tratan la causa.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 24 del PDF",
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 262 del PDF"
+  ],
+  "nota": "Clave original: E (resaltado).",
+  "tema": "trauma"
+ },
+ "8984966691": {
+  "k": "8984966691",
+  "estado": "confirmada",
+  "stem": "Un día después de un accidente vehicular a alta velocidad, un hombre de 26 años presenta debilidad y adormecimiento en el brazo y pierna derechos. Está despierto y alerta. La tomografía computarizada (TC) de cráneo no muestra hallazgos. Todas las siguientes afirmaciones sobre esta condición son verdaderas, EXCEPTO:",
+  "opts": [
+   "Se indica una angiotomografía (CT angiography).",
+   "La anticoagulación sistémica puede ser beneficiosa.",
+   "El déficit neurológico probablemente se debe a una lesión por hiperextensión.",
+   "Si la arteria carótida está ocluida, se indica una intervención quirúrgica urgente.",
+   "La condición se asocia con el síndrome de Horner."
+  ],
+  "ans": 3,
+  "why": "Se trata de una lesión cerebrovascular contusa (carótida o vertebral). Sabiston: se debe hacer angiotomografía de cuello si se cumplen criterios de Denver, y el tratamiento es la anticoagulación (aspirina si no se puede anticoagular); las técnicas endovasculares tienen muy poca cabida. La lesión se produce por estiramiento o desgarro de la íntima con extensión o flexión extrema del cuello, y el ABSITE incluye el síndrome de Horner y la hemiparesia entre los signos de lesión cerebrovascular. Ninguna fuente indica cirugía urgente para una carótida ocluida en trauma cerrado, por eso D es la falsa.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1825 y 1826 del PDF",
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 248 del PDF"
+  ],
+  "nota": "INDIRECTA: las fuentes dan la anticoagulación como tratamiento, pero no dicen textualmente que la oclusión carotídea cerrada no se opere de urgencia. Clave original: D (resaltado).",
+  "tema": "trauma"
+ },
+ "a560245de2": {
+  "k": "a560245de2",
+  "estado": "dudosa",
+  "stem": "Un hombre de 40 años presenta una herida por arma de fuego en el cuello derecho justo por encima de la clavícula. La presión arterial sistólica inicial en emergencias es de 70 mmHg y aumenta a 90 mmHg con líquidos. El siguiente paso en el manejo sería:",
+  "opts": [
+   "Arteriografía urgente",
+   "Toracotomía anterolateral derecha",
+   "Esternotomía media",
+   "Exploración supraclavicular e infraclavicular derecha",
+   "Inserción de un globo de Foley en la herida por bala"
+  ],
+  "ans": null,
+  "why": "Sabiston indica que en las lesiones de la abertura torácica superior los pacientes inestables van de inmediato al quirófano y los estables se estudian con imagen (angiografía por TC o por catéter); el control quirúrgico puede requerir incisión supraclavicular, esternotomía o ambas, y se recurre a esternotomía en lesiones del tronco braquiocefálico, subclavia derecha y carótida derecha. El ABSITE menciona que el control proximal en el lado derecho se logra con esternotomía media y que el Foley en la herida es solo temporal si hay hemorragia exanguinante. Pero el enunciado no aclara si el paciente es estable (la presión sube a 90 con líquidos) y ninguna fuente dice cuál es el 'siguiente paso' entre arteriografía, esternotomía o exploración combinada; por eso no se puede decidir.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 426 y 428 del PDF",
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 267 del PDF"
+  ],
+  "nota": "Clave original: C (esternotomía media, resaltado). Falta el dato de estabilidad hemodinámica que decide entre imagen y quirófano.",
+  "tema": "trauma"
+ },
+ "691819c265": {
+  "k": "691819c265",
+  "estado": "dudosa",
+  "stem": "Una mujer de 85 años es traída por paramédicos tras un accidente vehicular a alta velocidad. Tiene una puntuación de 6 en la escala de coma de Glasgow con una pupila derecha dilatada. Una radiografía de tórax revela ensanchamiento mediastínico, múltiples fracturas costales (incluida la primera costilla) y campos pulmonares limpios. Una TC de cráneo revela hematoma subdural derecho con desviación de la línea media. La TC de tórax revela hematoma mediastinal y posible flap intimal en la aorta torácica. El manejo consiste en:",
+  "opts": [
+   "Craneotomía y toracotomía izquierda simultáneas",
+   "Craneotomía seguida de toracotomía izquierda",
+   "Craneotomía seguida de angiografía inmediata y, si es positiva para lesión aórtica, toracotomía izquierda",
+   "Solo craneotomía",
+   "Craneotomía seguida de reparación aórtica diferida"
+  ],
+  "ans": null,
+  "why": "Pasada a dudosa por el supervisor: Ninguna fuente trata este escenario (hematoma subdural más lesión aórtica); la secuencia de la clave solo se deduce. (El revisor había propuesto la opción E.) El hematoma subdural con desviación de la línea media y pupila dilatada es la urgencia inmediata (craneotomía). Sabiston indica que la lesión aórtica contusa suele evolucionar lentamente, lo que permite atender primero otras urgencias y que se controla el esfuerzo de la pared con betabloqueo hasta la reparación; el ABSITE señala que el manejo depende del grado de lesión y comienza con control de presión y dolor. Por eso se opera primero el cráneo y la aorta se repara de forma diferida. No hace falta angiografía adicional porque la TC ya mostró el flap, y 'solo craneotomía' deja sin tratar la lesión aórtica.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 433 del PDF",
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 266 del PDF"
+  ],
+  "nota": "INDIRECTA: las fuentes no tratan este escenario exacto (lesión cerebral + aórtica); se apoya en que la lesión aórtica permite diferir la reparación en las primeras 24 h. Clave original: E (resaltado).",
+  "tema": "trauma"
+ },
+ "6c77a614fa": {
+  "k": "6c77a614fa",
+  "estado": "confirmada",
+  "stem": "Un hombre de 25 años presenta una herida de bala en la región cervical media izquierda y hemiparesia derecha. El manejo consiste en:",
+  "opts": [
+   "Arteriografía diagnóstica",
+   "Ecografía dúplex carotídea",
+   "Exploración inmediata del cuello con ligadura de la arteria carótida",
+   "Exploración inmediata del cuello con reparación de la arteria carótida",
+   "Reparación endovascular"
+  ],
+  "ans": 3,
+  "why": "En trauma penetrante de cuello, un déficit neurológico denso (como la hemiparesia) es un signo duro de lesión vascular y el paciente debe ir directo al quirófano. El ABSITE dice que reparar una lesión carotídea en un paciente con déficit neurológico se recomienda porque puede mejorar la función neurológica, mientras que la ligadura típicamente no lo hace; la reparación puede ser sutura primaria, resección con anastomosis o injerto. Arteriografía o dúplex retrasarían el tratamiento.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 267 del PDF"
+  ],
+  "nota": "Clave original: D (resaltado).",
+  "tema": "trauma"
+ },
+ "3e7450189c": {
+  "k": "3e7450189c",
+  "estado": "dudosa",
+  "stem": "Todas las siguientes afirmaciones son verdaderas respecto al manejo de hematomas retroperitoneales, EXCEPTO:",
+  "opts": [
+   "Los hematomas de zona I deben explorarse, ya sean por trauma cerrado o penetrante.",
+   "Los hematomas penetrantes de zona II deben explorarse.",
+   "Los hematomas de zona III por trauma cerrado deben observarse, incluso si se expanden rápidamente.",
+   "Los hematomas cerrados no expansivos de zona II deben observarse.",
+   "En los hematomas de zona I, el control proximal se logra mejor en el hiato aórtico."
+  ],
+  "ans": null,
+  "why": "Según el ABSITE: zona I se exploran todos; zona II se exploran selectivamente si el hematoma se expande (cerrado o penetrante); zona III se exploran los penetrantes y no los cerrados. Sabiston coincide: zona 1 se explora, zona 2 solo si se expande y sigue sangrando, zona 3 no se explora salvo hemorragia exanguinante evidente. Con esto, la opción D (zona II cerrada no expansiva se observa) es VERDADERA, así que no puede ser la excepción como marca la clave. Las opciones B (zona II penetrante se explora, sin condicionar a expansión) y C (zona III cerrada se observa 'incluso si se expande rápidamente', cuando Sabiston admite explorar si hay exanguinación) tienen cada una un matiz que choca con las fuentes, y ninguna fuente decide cuál es 'la' falsa.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 249 del PDF",
+   "Sabiston 21.ª ed., p. 447 del PDF"
+  ],
+  "nota": "Clave original: D (resaltado), pero D es verdadera según ABSITE y Sabiston. El matiz de B y C no permite elegir otra opción con seguridad. El punto sobre el control proximal en el hiato aórtico (E) no se pudo comprobar en las fuentes leídas.",
+  "tema": "trauma"
+ },
+ "c8d1607d5f": {
+  "k": "c8d1607d5f",
+  "estado": "confirmada",
+  "stem": "Un hombre de 30 años peatón presenta una luxación posterior de la rodilla tras ser atropellado por un automóvil. No tiene pulsos distales. ¿Cuál es el siguiente paso más apropiado en el manejo?",
+  "opts": [
+   "Llevar al paciente a sala de operaciones",
+   "Reducir la luxación",
+   "Solicitar una arteriografía",
+   "Medir el índice tobillo-brazo",
+   "Iniciar heparina"
+  ],
+  "ans": 1,
+  "why": "Sabiston indica que las luxaciones de rodilla deben evaluarse en busca de lesión de la arteria poplítea y que, si la rodilla se presenta luxada, debe reducirse de inmediato (con examen neurovascular antes y después de la reducción). Tras reducir se revalúan los pulsos; si siguen anormales, se pasa a imagen o quirófano. Llevar al paciente a quirófano, pedir arteriografía, medir ITB o heparinizar sin reducir antes no es el primer paso.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 497 del PDF",
+   "Sabiston 21.ª ed., p. 1830 del PDF"
+  ],
+  "nota": "INDIRECTA: la fuente dice reducir de inmediato, pero no compara explícitamente con ir a quirófano cuando faltan pulsos. Clave original: B (resaltado).",
+  "tema": "trauma"
+ },
+ "5089eb7649": {
+  "k": "5089eb7649",
+  "estado": "confirmada",
+  "stem": "¿En cuál de las siguientes situaciones estaría MENOS indicada una arteriografía?",
+  "opts": [
+   "Herida por arma de fuego transmediastinal",
+   "Herida por arma de fuego en la zona I del cuello",
+   "Herida por escopeta en la ingle",
+   "Herida por arma de fuego en la zona III del cuello",
+   "Herida por arma de fuego en el muslo medio con ausencia de pulsos pedios"
+  ],
+  "ans": 4,
+  "why": "Sabiston y el ABSITE indican que los hallazgos importantes de lesión vascular (entre ellos la ausencia de pulso) llevan directamente al quirófano; las imágenes vasculares se reservan para hallazgos leves o dudosos. Un muslo con ausencia de pulsos pedios es un signo duro, por lo que la arteriografía previa es la menos indicada (si acaso, se hace en quirófano). En cambio, el estudio vascular por imagen se usa en las lesiones de cuello estables, incluidas las zonas I y III, y en las lesiones de zonas de difícil acceso.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1818 del PDF",
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 266 del PDF"
+  ],
+  "nota": "INDIRECTA: las fuentes no listan una por una las demás opciones (transmediastinal, zona I y III del cuello, ingle) como indicaciones de arteriografía; se deduce por la regla de signos duros frente a leves. Clave original: E (resaltado).",
+  "tema": "trauma"
+ },
+ "79c23cfec8": {
+  "k": "79c23cfec8",
+  "estado": "dudosa",
+  "stem": "Una mujer de 44 años es llevada al servicio de urgencias después de ser golpeada lateralmente por un vehículo mientras conducía su motocicleta. Se queja de dolor en la pierna y rodilla derecha. La evaluación inicial muestra vía aérea, respiración y circulación estables. En el examen, el corazón tiene ritmo y frecuencia regulares; los pulmones están claros. No hay sensibilidad ni rebote abdominal. Tiene fuerza motora 0/5 en la dorsiflexión del pie y disminución de la sensibilidad al pinchazo en el dorso del pie. La extremidad está caliente y bien perfundida. Los pulsos pedio dorsal, tibial posterior y poplíteo son 2+ bilateralmente. ¿Cuál es la etiología más probable del déficit neurológico?",
+  "opts": [
+   "Lesión del nervio peroneo común",
+   "Síndrome compartimental",
+   "Trombosis arterial",
+   "Lesión del nervio peroneo profundo",
+   "Dolor secundario a fractura"
+  ],
+  "ans": null,
+  "why": "Pasada a dudosa por el supervisor: Las fuentes no describen este caso; el nervio de la clave se deduce de la distribución motora y sensitiva. (El revisor había propuesto la opción A.) El nervio peroneo común (ciático poplíteo externo) da la dorsiflexión y la eversión del pie y la sensibilidad del dorso del pie; su lesión produce pie caído. Sabiston dice que el peroneo profundo se evalúa con la sensibilidad del primer espacio interdigital dorsal y la dorsiflexión, y el peroneo superficial con la sensibilidad del dorso del pie y la eversión; que la arteria poplítea y los nervios peroneos están anclados a la rodilla y son proclives a distenderse. Aquí hay pérdida de dorsiflexión y de sensibilidad del dorso, por lo que están afectadas ambas ramas: es el tronco común. Pulsos normales y extremidad caliente descartan trombosis arterial; el síndrome compartimental no explica un déficit así con pulsos y perfusión normales y sin dolor referido.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 500 del PDF",
+   "Sabiston 21.ª ed., p. 497 y 2028 del PDF"
+  ],
+  "nota": "INDIRECTA: la fuente no describe este caso exacto; se deduce de la distribución motora y sensitiva del peroneo común. Clave original: A (resaltado).",
+  "tema": "trauma"
+ },
+ "35cd75cbeb": {
+  "k": "35cd75cbeb",
+  "estado": "confirmada",
+  "stem": "Una mujer de 29 años se somete a esplenectomía por púrpura trombocitopénica idiopática. Durante la movilización, el cirujano observa sangrado significativo en el hilio esplénico y desea detenerlo temporalmente con un agente hemostático. ¿Cuál de las siguientes opciones sería la menos efectiva para esta paciente?",
+  "opts": [
+   "Colágeno microfibrilar",
+   "Celulosa oxidada",
+   "Trombina",
+   "Sellador de fibrina",
+   "Péptido entrecruzado con glutaraldehído"
+  ],
+  "ans": 0,
+  "why": "El colágeno logra hemostasia ofreciendo una gran superficie para la adhesión plaquetaria y formación del trombo, pero no funciona bien en pacientes con trombocitopenia (como en la PTI). La celulosa oxidada actúa lisando glóbulos rojos y formando un coágulo artificial; la trombina usa el fibrinógeno de la sangre del paciente; el sellador de fibrina contiene fibrinógeno y trombina; el péptido entrecruzado con glutaraldehído forma un andamio para el coágulo.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 492 y 485 del PDF"
+  ],
+  "nota": "Clave original: A (resaltado). Tema reasignado a hemostasia por ser de agentes hemostáticos.",
+  "tema": "hemostasia"
+ },
+ "cf555c161f": {
+  "k": "cf555c161f",
+  "estado": "confirmada",
+  "stem": "Un niño de 4 años ingresa en el hospital con vómitos graves. La exploración radiológica y la historia clínica revelan que el niño tiene un páncreas anular. ¿Cuál de las siguientes estructuras es la que está más específicamente obstruida por esta patología?",
+  "opts": [
+   "Píloro gástrico.",
+   "Primera porción del duodeno.",
+   "Segunda porción del duodeno.",
+   "Tercera porción del duodeno.",
+   "Yeyuno."
+  ],
+  "ans": 2,
+  "why": "En el páncreas anular, la cabeza pancreática rodea la segunda porción (descendente) del duodeno por rotación incompleta de la yema pancreática ventral, y produce obstrucción duodenal con vómitos. El píloro, la primera y tercera porción del duodeno y el yeyuno no son la porción atrapada por el anillo.",
+  "fuentes": [
+   "ABSITE (de Virgilio, 3.ª ed.), p. 75 del PDF",
+   "Sabiston 21.ª ed., p. 1554 del PDF"
+  ],
+  "nota": "MAL HECHA: la opción E está pegada con texto de la C ('Yeyuno.Segunda porción del duodeno.'); la respuesta no cambia. Clave original C (resaltado).",
+  "tema": "pancreas-bazo"
+ },
+ "9727bb90f7": {
+  "k": "9727bb90f7",
+  "estado": "confirmada",
+  "stem": "Durante una colecistectomía laparoscópica programada en una mujer de 47 años, el residente pinzó accidentalmente el ligamento hepatoduodenal en vez de la arteria cística. ¿Cuál de los siguientes vasos estaría muy probablemente ocluido en esta lesión iatrogénica?",
+  "opts": [
+   "Arteria mesentérica superior.",
+   "Arteria hepática propia.",
+   "Arteria esplénica.",
+   "Arteria hepática común.",
+   "Vena cava inferior."
+  ],
+  "ans": 1,
+  "why": "Sabiston describe la arteria hepática en el borde lateral del ligamento hepatoduodenal, detrás de la vena porta y la vía biliar. Explica que la hepática común se llama propia después del origen de la gastroduodenal y que esta es la que asciende al hilio hepático. Por eso el vaso ocluido es la hepática propia (la común queda por debajo del ligamento). La mesentérica superior, la esplénica y la cava no están en el ligamento.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1453-1454 del PDF",
+   "Sabiston 21.ª ed., p. 442 del PDF (maniobra de Pringle rodea el ligamento hepatoduodenal)"
+  ],
+  "nota": "INDIRECTA: el libro ubica la arteria hepática en el ligamento hepatoduodenal y define la propia como el tramo tras la gastroduodenal, pero no enumera literalmente el contenido del ligamento. Clave original B (resaltado).",
+  "tema": "vesicula"
+ },
+ "2833bf2e04": {
+  "k": "2833bf2e04",
+  "estado": "confirmada",
+  "stem": "Una mujer de 61 años se ha programado para una colecistectomía. Durante la intervención, las tijeras del residente de cirugía entraron accidentalmente en los tejidos inmediatamente posteriores al orificio omental u epiploico (su límite posterior). El campo quirúrgico se llenó inmediatamente de un gran volumen de sangre. ¿En cuál de los siguientes vasos se originó muy probablemente la hemorragia?",
+  "opts": [
+   "Aorta.",
+   "Vena cava inferior.",
+   "Vena porta.",
+   "Arteria renal derecha.",
+   "Vena mesentérica superior."
+  ],
+  "ans": 1,
+  "why": "Latarjet indica que la vena cava inferior, cubierta por el peritoneo parietal posterior, forma la pared posterior del foramen omental (epiploico). La vena porta forma parte del límite anterior (ligamento hepatoduodenal), no del posterior. Aorta, arteria renal derecha y mesentérica superior no forman este límite.",
+  "fuentes": [
+   "Latarjet, Anatomía humana t. 2, p. 174 del PDF"
+  ],
+  "nota": "Clave original B (resaltado).",
+  "tema": "vesicula"
+ },
+ "f69ac5275e": {
+  "k": "f69ac5275e",
+  "estado": "confirmada",
+  "stem": "Una mujer obesa de 45 años con fiebre alta acude a la consulta con náuseas y dolor agudo e intermitente en el cuadrante superior derecho del abdomen de 2 días de duración. Tiene una historia de ictericia de 24 horas. Tiene antecedentes de litiasis biliar. ¿Cuál de las siguientes estructuras está muy probablemente obstruida por un cálculo biliar?",
+  "opts": [
+   "Conducto colédoco.",
+   "Conducto cístico.",
+   "Conducto hepático izquierdo.",
+   "Conducto pancreático.",
+   "Conducto hepático derecho"
+  ],
+  "ans": 0,
+  "why": "Dolor en hipocondrio derecho, fiebre e ictericia es la tríada de Charcot de la colangitis, que ocurre con un cálculo en el colédoco (coledocolitiasis: ictericia obstructiva con colédoco dilatado). Un cálculo en el cístico produce colecistitis sin ictericia. Los conductos hepáticos individuales y el pancreático no son sitios típicos de impactación de cálculos que den este cuadro.",
+  "fuentes": [
+   "ABSITE (de Virgilio, 3.ª ed.), p. 47 del PDF"
+  ],
+  "nota": "Clave original A (resaltado). La opción E carece de punto final (defecto menor).",
+  "tema": "vesicula"
+ },
+ "69d5f7fb2e": {
+  "k": "69d5f7fb2e",
+  "estado": "dudosa",
+  "stem": "Un hombre de 36 años fue llevado a urgencias con una herida de bala en el abdomen. La bala penetró en la pared abdominal anterior por encima del ombligo. Si la bala pasó directamente posterior a la línea media, ¿cuál de las siguientes estructuras fue muy probablemente tocada primero por la bala?",
+  "opts": [
+   "Aorta abdominal.",
+   "Colon transverso.",
+   "Estómago.",
+   "Vesícula biliar.",
+   "Páncreas."
+  ],
+  "ans": null,
+  "why": "Latarjet indica que el colon transverso está detrás de la pared abdominal anterior (forma y posición muy variables según la postura) y que el estómago se proyecta en el epigastrio, en el triángulo de Labbé, contra la pared. Ambos pueden ser la primera estructura detrás de la línea media supraumbilical. El enunciado no da el nivel exacto ni la posición, que deciden cuál se toca primero, y las fuentes no dan un orden fijo. Aorta y páncreas son retroperitoneales y más profundos.",
+  "fuentes": [
+   "Latarjet, Anatomía humana t. 2, p. 563 del PDF",
+   "Latarjet, Anatomía humana t. 2, p. 440 del PDF"
+  ],
+  "nota": "Clave original B (colon transverso, resaltado). Falta en el enunciado un dato que decide la respuesta (nivel exacto sobre el ombligo); ninguna fuente consultada establece cuál de colon transverso o estómago es el primero.",
+  "tema": "trauma"
  }
 }

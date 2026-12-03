@@ -33,7 +33,9 @@
   "2bdf382f5e": "La pregunta depende de una radiografía (Fig. A.1) que no está en el banco.",
   "0882f31dfc": "El enunciado dice 'colédoco de 0.4 mm' (también en el original); seguramente quiso decir 4 mm.",
   "7fdb23f9e4": "Depende de la pregunta anterior del banco (el mismo paciente hispano de 30 años con absceso hepático); sola no trae todos los datos del caso.",
-  "8b3d8d964e": "Usa el nombre antiguo 'absceso pancreático'; hoy una colección con gas tras pancreatitis se llama necrosis infectada. Es la única opción infectada, por eso la clave se mantiene."
+  "8b3d8d964e": "Usa el nombre antiguo 'absceso pancreático'; hoy una colección con gas tras pancreatitis se llama necrosis infectada. Es la única opción infectada, por eso la clave se mantiene.",
+  "cf555c161f": "La opción E venía pegada con texto de la C ('Yeyuno.Segunda porción del duodeno.').",
+  "b12fa85242": "Pregunta EXCEPTO cuya respuesta es 'Ninguna (N.A.)'; la opción A junta dos gérmenes en una sola opción."
  },
  "pretest-2024": {
   "f861052452": "La opción C está mal escrita en el original (repite 'calcio').",

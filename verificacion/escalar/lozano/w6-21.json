@@ -1,0 +1,271 @@
+[
+ {
+  "k": "3621644eee",
+  "sec": "Pancreas",
+  "stem": "Paciente de 50 años con sospech esplenomegalia tumoral. Se consi esplenectomía diagnóstica. ¿Cuá riesgo en esta cirugía?",
+  "opts": [
+   "Fístula pancreática",
+   "Hemorragia intraoperatoria",
+   "Peritonitis secundaria",
+   "Sepsis por gérmenes encapsul"
+  ],
+  "clave_original": 1,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 115,
+  "motivo": "semana 6",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "b12fa85242",
+  "sec": "Pancreas",
+  "stem": "Organismos más frecuentes en post-esplenectomía, EXCEPTO:",
+  "opts": [
+   "Neumococo + H. influenzae",
+   "H. influenzae",
+   "Neisseria meningitidis",
+   "Streptococcus pneumoniae",
+   "N.A"
+  ],
+  "clave_original": 4,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 115,
+  "motivo": "semana 6",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "026c4a62e8",
+  "sec": "Intestino delgado",
+  "stem": "Un hombre de 42 años es llevado al servicio de urgencias tras un accidente automovilístico. Tiene múltiples lesiones mayores y es llevado inmediatamente a quirófano. Durante la cirugía, se encuentra un segmento distal del intestino delgado lesionado, el cual es resecado. ¿Cuáles arterias probablemente irrigaban ese segmento?",
+  "opts": [
+   "Arteria celíaca y mesentérica superior",
+   "Arteria mesentérica inferior y mesentérica superior",
+   "Arterias cólica media y derecha",
+   "Arterias pancreatoduodenales y mesentérica superior",
+   "Arterias mesentérica superior y cólica izquierda"
+  ],
+  "clave_original": 1,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 131,
+  "motivo": "semana 6",
+  "tema": "trauma"
+ },
+ {
+  "k": "0a7530a407",
+  "sec": "Obstrucción intestinal",
+  "stem": "El cuadro denominado íleo biliar produce:",
+  "opts": [
+   "Peritonitis biliar",
+   "Colangitis ascendente",
+   "Fístula biliar",
+   "Ictericia obstructiva",
+   "Obstrucción intestinal"
+  ],
+  "clave_original": 4,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 149,
+  "motivo": "semana 6",
+  "tema": "vesicula"
+ },
+ {
+  "k": "b513d53ace",
+  "sec": "Compartimental",
+  "stem": "Varón de 26 años sometido a laparotomía exploradora por herida de bala con múltiples lesiones intestinales y hepáticas. Se embolsó y se trasladó a UCI. ¿Cuál de los siguientes justifica una laparotomía descompresiva?",
+  "opts": [
+   "Disminución de la renina plasmática y aldosterona",
+   "Disminución de la resistencia vascular sistémica",
+   "Aumento del gasto cardíaco",
+   "Aumento de la presión de perfusión cerebral",
+   "Aumento de la presión máxima en las vías respiratorias"
+  ],
+  "clave_original": 4,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 160,
+  "motivo": "semana 6",
+  "tema": "trauma"
+ },
+ {
+  "k": "231f9f3f4f",
+  "sec": "Compartimental",
+  "stem": "Un hombre de 58 años, tras reparación de un aneurisma aórtico abdominal, desarrolla hipotensión, taquicardia, anuria y dificultad ventilatoria. Se mide una presión vesical de 30 mmHg. ¿Cuál es el siguiente paso en el manejo?",
+  "opts": [
+   "Inserción bilateral de tubos de toracostomía",
+   "Administración de un diurético",
+   "Administración de norepinefrina",
+   "Inicio de la transfusión de sangre",
+   "Descompresión con una laparotomía"
+  ],
+  "clave_original": 4,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 160,
+  "motivo": "semana 6",
+  "tema": "trauma"
+ },
+ {
+  "k": "8984966691",
+  "sec": "Trauma vascular",
+  "stem": "Un día después de un accidente vehicular a alta velocidad, un hombre de 26 años presenta debilidad y adormecimiento en el brazo y pierna derechos. Está despierto y alerta. La tomografía computarizada (TC) de cráneo no muestra hallazgos. Todas las siguientes afirmaciones sobre esta condición son verdaderas, EXCEPTO:",
+  "opts": [
+   "Se indica una angiotomografía (CT angiography).",
+   "La anticoagulación sistémica puede ser beneficiosa.",
+   "El déficit neurológico probablemente se debe a una lesión por hiperextensión.",
+   "Si la arteria carótida está ocluida, se indica una intervención quirúrgica urgente.",
+   "La condición se asocia con el síndrome de Horner."
+  ],
+  "clave_original": 3,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 160,
+  "motivo": "semana 6",
+  "tema": "trauma"
+ },
+ {
+  "k": "a560245de2",
+  "sec": "Trauma vascular",
+  "stem": "Un hombre de 40 años presenta una herida por arma de fuego en el cuello derecho justo por encima de la clavícula. La presión arterial sistólica inicial en emergencias es de 70 mmHg y aumenta a 90 mmHg con líquidos. El siguiente paso en el manejo sería:",
+  "opts": [
+   "Arteriografía urgente",
+   "Toracotomía anterolateral derecha",
+   "Esternotomía media",
+   "Exploración supraclavicular e infraclavicular derecha",
+   "Inserción de un globo de Foley en la herida por bala"
+  ],
+  "clave_original": 2,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 160,
+  "motivo": "semana 6",
+  "tema": "trauma"
+ },
+ {
+  "k": "691819c265",
+  "sec": "Trauma vascular",
+  "stem": "Una mujer de 85 años es traída por paramédicos tras un accidente vehicular a alta velocidad. Tiene una puntuación de 6 en la escala de coma de Glasgow con una pupila derecha dilatada. Una radiografía de tórax revela ensanchamiento mediastínico, múltiples fracturas costales (incluida la primera costilla) y campos pulmonares limpios. Una TC de cráneo revela hematoma subdural derecho con desviación de la línea media. La TC de tórax revela hematoma mediastinal y posible flap intimal en la aorta torácica. El manejo consiste en:",
+  "opts": [
+   "Craneotomía y toracotomía izquierda simultáneas",
+   "Craneotomía seguida de toracotomía izquierda",
+   "Craneotomía seguida de angiografía inmediata y, si es positiva para lesión aórtica, toracotomía izquierda",
+   "Solo craneotomía",
+   "Craneotomía seguida de reparación aórtica diferida"
+  ],
+  "clave_original": 4,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 160,
+  "motivo": "semana 6",
+  "tema": "trauma"
+ },
+ {
+  "k": "6c77a614fa",
+  "sec": "Trauma vascular",
+  "stem": "Un hombre de 25 años presenta una herida de bala en la región cervical media izquierda y hemiparesia derecha. El manejo consiste en:",
+  "opts": [
+   "Arteriografía diagnóstica",
+   "Ecografía dúplex carotídea",
+   "Exploración inmediata del cuello con ligadura de la arteria carótida",
+   "Exploración inmediata del cuello con reparación de la arteria carótida",
+   "Reparación endovascular"
+  ],
+  "clave_original": 3,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 160,
+  "motivo": "semana 6",
+  "tema": "trauma"
+ },
+ {
+  "k": "3e7450189c",
+  "sec": "Trauma vascular",
+  "stem": "Todas las siguientes afirmaciones son verdaderas respecto al manejo de hematomas retroperitoneales, EXCEPTO:",
+  "opts": [
+   "Los hematomas de zona I deben explorarse, ya sean por trauma cerrado o penetrante.",
+   "Los hematomas penetrantes de zona II deben explorarse.",
+   "Los hematomas de zona III por trauma cerrado deben observarse, incluso si se expanden rápidamente.",
+   "Los hematomas cerrados no expansivos de zona II deben observarse.",
+   "En los hematomas de zona I, el control proximal se logra mejor en el hiato aórtico."
+  ],
+  "clave_original": 3,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 161,
+  "motivo": "semana 6",
+  "tema": "trauma"
+ },
+ {
+  "k": "c8d1607d5f",
+  "sec": "Trauma vascular",
+  "stem": "Un hombre de 30 años peatón presenta una luxación posterior de la rodilla tras ser atropellado por un automóvil. No tiene pulsos distales. ¿Cuál es el siguiente paso más apropiado en el manejo?",
+  "opts": [
+   "Llevar al paciente a sala de operaciones",
+   "Reducir la luxación",
+   "Solicitar una arteriografía",
+   "Medir el índice tobillo-brazo",
+   "Iniciar heparina"
+  ],
+  "clave_original": 1,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 162,
+  "motivo": "semana 6",
+  "tema": "trauma"
+ },
+ {
+  "k": "5089eb7649",
+  "sec": "Trauma vascular",
+  "stem": "¿En cuál de las siguientes situaciones estaría MENOS indicada una arteriografía?",
+  "opts": [
+   "Herida por arma de fuego transmediastinal",
+   "Herida por arma de fuego en la zona I del cuello",
+   "Herida por escopeta en la ingle",
+   "Herida por arma de fuego en la zona III del cuello",
+   "Herida por arma de fuego en el muslo medio con ausencia de pulsos pedios"
+  ],
+  "clave_original": 4,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 162,
+  "motivo": "semana 6",
+  "tema": "trauma"
+ },
+ {
+  "k": "79c23cfec8",
+  "sec": "Trauma vascular",
+  "stem": "Una mujer de 44 años es llevada al servicio de urgencias después de ser golpeada lateralmente por un vehículo mientras conducía su motocicleta. Se queja de dolor en la pierna y rodilla derecha. La evaluación inicial muestra vía aérea, respiración y circulación estables. En el examen, el corazón tiene ritmo y frecuencia regulares; los pulmones están claros. No hay sensibilidad ni rebote abdominal. Tiene fuerza motora 0/5 en la dorsiflexión del pie y disminución de la sensibilidad al pinchazo en el dorso del pie. La extremidad está caliente y bien perfundida. Los pulsos pedio dorsal, tibial posterior y poplíteo son 2+ bilateralmente. ¿Cuál es la etiología más probable del déficit neurológico?",
+  "opts": [
+   "Lesión del nervio peroneo común",
+   "Síndrome compartimental",
+   "Trombosis arterial",
+   "Lesión del nervio peroneo profundo",
+   "Dolor secundario a fractura"
+  ],
+  "clave_original": 0,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 164,
+  "motivo": "semana 6",
+  "tema": "trauma"
+ },
+ {
+  "k": "35cd75cbeb",
+  "sec": "Trauma vascular",
+  "stem": "Una mujer de 29 años se somete a esplenectomía por púrpura trombocitopénica idiopática. Durante la movilización, el cirujano observa sangrado significativo en el hilio esplénico y desea detenerlo temporalmente con un agente hemostático. ¿Cuál de las siguientes opciones sería la menos efectiva para esta paciente?",
+  "opts": [
+   "Colágeno microfibrilar",
+   "Celulosa oxidada",
+   "Trombina",
+   "Sellador de fibrina",
+   "Péptido entrecruzado con glutaraldehído"
+  ],
+  "clave_original": 0,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 171,
+  "motivo": "semana 6",
+  "tema": "pancreas-bazo"
+ }
+]
