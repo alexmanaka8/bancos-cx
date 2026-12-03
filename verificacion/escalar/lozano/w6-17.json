@@ -1,0 +1,272 @@
+[
+ {
+  "k": "227618f564",
+  "sec": "Pancreas",
+  "stem": "Un hombre de 50 años tiene un quiste esplénico no parasitario de 8 cm descubierto incidentalmente. ¿Cuál de las siguientes afirmaciones es cierta respecto a esta condición?",
+  "opts": [
+   "Se debe realizar una esplenectomía",
+   "La mayoría son sintomáticos y presentan dolor en el cuadrante superior izquierdo",
+   "Puede secretar CA 19-9",
+   "El paciente debe someterse a aspiración percutánea",
+   "Es un hallazgo incidental común"
+  ],
+  "clave_original": 2,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 110,
+  "motivo": "semana 6",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "392e5c53ee",
+  "sec": "Pancreas",
+  "stem": "Una niña de 7 años con anemia hemolítica, en quien el tratamiento conservador ha fallado, está programada para una esplenectomía electiva. ¿Cuál de las siguientes afirmaciones es cierta respecto a su condición?",
+  "opts": [
+   "Se debe realizar una ecografía preoperatoria del cuadrante superior derecho",
+   "No es necesaria la búsqueda intraoperatoria de tejido esplénico accesorio",
+   "La complicación intraoperatoria más común es la lesión pancreática",
+   "Se debe realizar una esplenectomía abierta",
+   "La cirugía debe retrasarse hasta los 10 años de edad"
+  ],
+  "clave_original": 0,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 110,
+  "motivo": "semana 6",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "63a03ea28c",
+  "sec": "Pancreas",
+  "stem": "Un hombre alcohólico de 35 años con VIH se somete a esplenectomía tras un accidente automovilístico. ¿Cuál de las siguientes afirmaciones es verdadera?",
+  "opts": [
+   "El mayor riesgo de infección posesplenectomía abrumadora (OPSI) ocurre dentro del primer año",
+   "La sospecha de OPSI debe tratarse inicialmente con una fluoroquinolona",
+   "La mayoría de casos de OPSI se deben a Haemophilus influenzae",
+   "Se recomienda profilaxis antibiótica diaria",
+   "La pérdida de IgG es el principal factor predisponente a OPSI"
+  ],
+  "clave_original": 3,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 110,
+  "motivo": "semana 6",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "27d2660d9e",
+  "sec": "Pancreas",
+  "stem": "Luego de una esplenectomía por trauma, ¿cuál es el momento óptimo para la administración de la vacuna neumocócica?",
+  "opts": [
+   "Día postoperatorio 1",
+   "Día postoperatorio 4",
+   "Día postoperatorio 7",
+   "Día postoperatorio 10",
+   "Día postoperatorio 14"
+  ],
+  "clave_original": 4,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 110,
+  "motivo": "semana 6",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "a70c56fe71",
+  "sec": "Pancreas",
+  "stem": "Mujer de 32 años con artritis reumatoide e infecciones recurrentes. Al examen físico presenta esplenomegalia, y los laboratorios muestran neutropenia marcada. ¿Cuál de las siguientes afirmaciones es verdadera respecto de esta condición?",
+  "opts": [
+   "La esplenectomía es el tratamiento inicial de elección",
+   "Existe tendencia a desarrollar úlceras en las extremidades superiores",
+   "El recuento de neutrófilos no mejora con intervención quirúrgica",
+   "Los pacientes tienen anticuerpos contra los núcleos de neutrófilos",
+   "Los corticosteroides están contraindicados"
+  ],
+  "clave_original": 3,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 110,
+  "motivo": "semana 6",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "8cdacca0f6",
+  "sec": "Pancreas",
+  "stem": "¿Cuál de las siguientes afirmaciones es cierta respecto al bazo ectópico o “errante”?",
+  "opts": [
+   "Es la presencia de un bazo accesorio en una ubicación inusual",
+   "Es más común en hombres",
+   "No requiere tratamiento quirúrgico incluso si es sintomático",
+   "Puede provocar torsión esplénica",
+   "Se diagnostica mejor con angiografía mesentérica"
+  ],
+  "clave_original": 3,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 110,
+  "motivo": "semana 6",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "d20c4e365b",
+  "sec": "Pancreas",
+  "stem": "¿Cuál de las siguientes afirmaciones es cierta sobre la esferocitosis hereditaria (HS)?",
+  "opts": [
+   "Se transmite como rasgo autosómico recesivo",
+   "El bazo suele ser más pequeño de lo normal",
+   "La esferocitosis desaparece en el frotis tras esplenectomía",
+   "Se asocia con úlceras en piernas",
+   "Un Coombs directo positivo confirma el diagnóstico"
+  ],
+  "clave_original": 3,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 110,
+  "motivo": "semana 6",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "e7008f1750",
+  "sec": "Pancreas",
+  "stem": "Niño de 12 años con equimosis, fiebre de 101.2°F, plaquetas en 30,000/μL, Hb 8.2 mg/dL, frotis con plaquetas grandes. Refiere infección respiratoria reciente. Su orina es rosada. Segunda admisión por estos síntomas. ¿Cuál de las siguientes afirmaciones es cierta respecto a su condición?",
+  "opts": [
+   "Si se requiere esplenectomía, deben administrarse plaquetas justo antes de la incisión",
+   "En niños, el tratamiento inicial es inmunoglobulina intravenosa",
+   "El bazo suele ser palpable",
+   "Todos los niños con plaquetas <50,000/μL deben hospitalizarse",
+   "En adultos, esta condición es más frecuente en mujeres"
+  ],
+  "clave_original": 4,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 110,
+  "motivo": "semana 6",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "5f28af3f33",
+  "sec": "Pancreas",
+  "stem": "¿Cuál de las siguientes condiciones representa la mejor indicación para esplenectomía?",
+  "opts": [
+   "Sarcoidosis",
+   "Enfermedad de Gaucher",
+   "Mielofibrosis",
+   "Leucemia de células pilosas con neutropenia",
+   "Hiperesplenismo secundario en un paciente cirrótico"
+  ],
+  "clave_original": 3,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 110,
+  "motivo": "semana 6",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "64752f831f",
+  "sec": "Pancreas",
+  "stem": "Radiografía abdominal de mujer de 30 años muestra calcificación en anillo de sello en el cuadrante superior izquierdo. La TC revela aneurisma de 2 cm en la arteria esplénica, justo distal al eje celíaco. El páncreas es normal. ¿Cuál de las siguientes afirmaciones es cierta respecto a esta condición?",
+  "opts": [
+   "Es un aneurisma visceral poco común",
+   "Es probablemente un pseudoaneurisma",
+   "Se asocia con fenómeno de doble ruptura",
+   "Suele surgir en la porción proximal de la arteria esplénica",
+   "La mayoría de pacientes requiere intervención"
+  ],
+  "clave_original": 2,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 110,
+  "motivo": "semana 6",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "53ef08a929",
+  "sec": "Pancreas",
+  "stem": "Dos meses después de esplenectomía por PTI, un paciente presenta petequias y disminución de plaquetas. Frotis sin cuerpos de Howell-Jolly. ¿Cuál es el siguiente mejor paso para el diagnóstico?",
+  "opts": [
+   "Tomografía computarizada de abdomen",
+   "Biopsia de médula ósea",
+   "No se necesitan estudios; administrar esteroides",
+   "Exploración con eritrocitos radiomarcados",
+   "No se necesita ningún estudio; administrar inmunoglobulina"
+  ],
+  "clave_original": 3,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 110,
+  "motivo": "semana 6",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "c22c4a7aba",
+  "sec": "Pancreas",
+  "stem": "¿Cuál de las siguientes afirmaciones es cierta respecto a la púrpura trombocitopénica inmunitaria (PTI)?",
+  "opts": [
+   "En adultos, la esplenectomía debe realizarse al momento del diagnóstico",
+   "Es más probable que se desarrolle una forma crónica en adultos que en niños",
+   "El diagnóstico se establece eficazmente con un frotis de sangre periférica",
+   "La inmunoglobulina no es eficaz para elevar el recuento plaquetario",
+   "En adultos, la esplenectomía debe retrasarse hasta después de la segunda recaída"
+  ],
+  "clave_original": 1,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 111,
+  "motivo": "semana 6",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "8198e81da6",
+  "sec": "Pancreas",
+  "stem": "¿Cuál de las siguientes afirmaciones es cierta respecto de la púrpura trombocitopénica trombótica (PTT)?",
+  "opts": [
+   "No provoca hemólisis",
+   "Se asocia a insuficiencia hepática",
+   "La esplenectomía es el tratamiento de primera línea en adultos",
+   "El test de Coombs es positivo",
+   "La causa más común de muerte es la hemorragia intracerebral"
+  ],
+  "clave_original": 4,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 111,
+  "motivo": "semana 6",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "ed77f2d8c0",
+  "sec": "Pancreas",
+  "stem": "¿Cuál de los siguientes hallazgos es menos probable en un paciente después de esplenectomía?",
+  "opts": [
+   "Eritrocitos con depósitos de hierro",
+   "Hematíes fragmentados e irregulares",
+   "Monocitosis persistente",
+   "Acantocitos",
+   "Eritrocitos con fragmentos nucleares"
+  ],
+  "clave_original": 1,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 111,
+  "motivo": "semana 6",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "6f288de40a",
+  "sec": "Pancreas",
+  "stem": "¿Cuál es la fuente más común de absceso esplénico?",
+  "opts": [
+   "Diseminación hematógena",
+   "Infección secundaria de un hematoma",
+   "Infección secundaria de un quiste",
+   "Extensión local de una perforación colónica",
+   "Extensión local de un absceso pancreático"
+  ],
+  "clave_original": 0,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 111,
+  "motivo": "semana 6",
+  "tema": "pancreas-bazo"
+ }
+]

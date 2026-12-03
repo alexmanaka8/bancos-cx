@@ -17582,5 +17582,2391 @@
   ],
   "tema": "vesicula",
   "nota": "Clave original: B (resaltado). Para gastrina, somatostatina y VIP no se leyó una cita directa; se descartan porque la fuente atribuye la contracción a la CCK."
+ },
+ "08288de091": {
+  "k": "08288de091",
+  "estado": "confirmada",
+  "stem": "Mujer de 49 años con dolor en hipocondrio derecho tras comidas abundantes. Ecografía: múltiples cálculos. ¿Qué comorbilidad aumenta la probabilidad de que sean cálculos pigmentarios negros?",
+  "opts": [
+   "Disfunción motora biliar",
+   "Anemia hemolítica",
+   "Infecciones parasitarias crónicas",
+   "Hipocalcemia",
+   "Anemia de enfermedad crónica"
+  ],
+  "ans": 1,
+  "why": "Los cálculos pigmentarios negros se asocian con trastornos hemolíticos (la hemólisis crónica aumenta la bilirrubina no conjugada que precipita como bilirrubinato de calcio) y se encuentran sobre todo dentro de la vesícula. Los pardos se relacionan con estasis biliar e infección (colangitis, parásitos). La disfunción motora, la hipocalcemia y la anemia de enfermedad crónica no se asocian con cálculos negros.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 55 del PDF (respuesta 5)",
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 54 del PDF (respuestas 1 y 4: hemólisis crónica y cálculos pigmentados)"
+  ],
+  "tema": "vesicula",
+  "nota": "Clave original B (resaltado), coincide con el libro."
+ },
+ "7743f8395c": {
+  "k": "7743f8395c",
+  "estado": "corregida",
+  "stem": "Mujer de 48 años con náuseas y dolor abdominal postprandial. Episodios previos similares, usualmente tras cenas dominicales. Afebril, sin leucocitosis. Ecografía: colelitiasis. ¿Cuál es el siguiente mejor paso?",
+  "opts": [
+   "Colecistostomía percutánea",
+   "CPRE",
+   "Prescribir Motrin y Phenergan",
+   "Colecistectomía laparoscópica",
+   "Colecistectomía abierta"
+  ],
+  "ans": 3,
+  "why": "Mujer con dolor postprandial recurrente y colelitiasis en la ecografía, sin fiebre ni leucocitosis: es colelitiasis sintomática (cólico biliar). Sabiston indica colecistectomía laparoscópica programada en pacientes con síntomas recurrentes o intensos (complicaciones de ~7 %/año). Colecistostomía percutánea y CPRE no están indicadas (no hay colecistitis ni sospecha de coledocolitiasis), la colecistectomía abierta no es la vía de elección y solo analgésico/antiemético no resuelve la enfermedad.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1523 del PDF (Tratamiento de la colecistitis crónica/cólico biliar)",
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 55 del PDF (el dolor postprandial por colelitiasis se llama colelitiasis sintomática)"
+  ],
+  "tema": "vesicula",
+  "nota": "Clave original C (Motrin y Phenergan), resaltada en el PDF del alumno. Las fuentes respaldan D (colecistectomía laparoscópica). Es probable que el resaltado sea un error del alumno; si en el aula virtual salió otra clave, prevalece la evidencia."
+ },
+ "7295f66949": {
+  "k": "7295f66949",
+  "estado": "dudosa",
+  "stem": "Hombre de 53 años con dolor abdominal agudo desde hace 4 horas, fiebre y leucocitosis. Firmó alta voluntaria. Regresa tras 3 días con dolor persistente. ¿Cuál es el siguiente mejor paso?",
+  "opts": [
+   "Colecistectomía urgente",
+   "Manejo médico conservador solo",
+   "Colecistostomía urgente",
+   "CPRE",
+   "Manejo médico conservador seguido de colecistectomía electiva"
+  ],
+  "ans": null,
+  "why": "El enunciado no da el diagnóstico ni el estado del paciente (no hay ecografía ni estabilidad hemodinámica). Si se asume colecistitis aguda, Sabiston dice que operar en la primera semana por laparoscopia tiene morbimortalidad y estancia equivalentes o mejores, pero también que el manejo conservador inicial sigue siendo viable en quien consulta tarde y que debe decidirse de forma individual. Por tanto la colecistectomía urgente (A) y el manejo conservador seguido de colecistectomía (E) son ambos defendibles y falta el dato que decide.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1524 del PDF (momento de la cirugía en colecistitis aguda)",
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 47 del PDF (colecistitis aguda: NPO, antibióticos, reanimación, colecistectomía laparoscópica)"
+  ],
+  "tema": "vesicula",
+  "nota": "Clave original E (resaltado). Faltan datos en el enunciado (diagnóstico, gravedad), por eso queda dudosa. Opción E reparada con el original."
+ },
+ "0a5d5bf51f": {
+  "k": "0a5d5bf51f",
+  "estado": "dudosa",
+  "stem": "Hombre de 58 años con episodios postprandiales de dolor en HCD. Se programa colecistectomía electiva. ¿Cuál es la ventaja de la colecistectomía laparoscópica sobre la abierta?",
+  "opts": [
+   "Menor estancia hospitalaria y menor mortalidad",
+   "Menor estancia hospitalaria y menor morbilidad",
+   "Menor morbilidad y menor mortalidad",
+   "Solo menor estancia hospitalaria",
+   "Solo menor mortalidad"
+  ],
+  "ans": null,
+  "why": "Sabiston describe la ventaja de la vía laparoscópica como incisiones más pequeñas, menos dolor y hospitalización más corta; da la morbilidad (2-3 %) y mortalidad (0,1-0,5 %) de la laparoscópica pero no afirma que sean menores que en la abierta. Eso hace compatible la opción D (solo menor estancia) y deja sin respaldo directo la B (menos morbilidad). En colecistitis aguda temprana el mismo libro habla de morbimortalidad 'equivalente o mejor'. La evidencia disponible no decide entre B y D.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1530 del PDF (colecistectomía laparoscópica: ventajas)",
+   "Sabiston 21.ª ed., p. 1524 del PDF (morbimortalidad equivalente o mejor en la primera semana)"
+  ],
+  "tema": "vesicula",
+  "nota": "Clave original B (resaltado). Opciones A y B estaban cortadas en la extracción; reparadas con el original."
+ },
+ "aa4c4d0ddc": {
+  "k": "aa4c4d0ddc",
+  "estado": "dudosa",
+  "stem": "Mujer de 61 años con dolor abdominal, fiebre y escalofríos. TA: 105/60 mmHg, FC: 113, T°: 38.9 °C. Mucosas secas, abdomen distendido, con defensa. Labs: leucocitosis, ácido láctico: 2.4 mmol/L. TC: aire en vesícula, pared engrosada, líquido pericolecístico. ¿Cuál es el siguiente mejor paso?",
+  "opts": [
+   "Colecistectomía laparoscópica",
+   "Colecistostomía percutánea",
+   "Bolo de líquidos IV",
+   "Antibióticos de amplio espectro",
+   "CPRE"
+  ],
+  "ans": null,
+  "why": "Cuadro de colecistitis enfisematosa con sepsis (fiebre, taquicardia, lactato 2,4, aire en la pared). Los libros indican NPO, líquidos IV y antibióticos de amplio espectro de inicio, y después colecistectomía si el paciente es estable o colecistostomía percutánea si está inestable. Ninguna fuente fija cuál de líquidos o antibióticos va primero, por lo que C (bolo de líquidos) y D (antibióticos) son ambas defendibles como 'siguiente paso'.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1524 del PDF (tratamiento inicial: dieta absoluta, líquidos IV, antibióticos)",
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 58 del PDF (respuesta 19: colecistitis enfisematosa, colecistostomía si inestable, colecistectomía si estable)"
+  ],
+  "tema": "via-biliar",
+  "nota": "Clave original C (bolo de líquidos IV, resaltado). No hay fuente que ordene líquidos antes que antibióticos; el paciente tiene PA 105/60 (no hay shock establecido)."
+ },
+ "610b5b3e3e": {
+  "k": "610b5b3e3e",
+  "estado": "confirmada",
+  "stem": "Hombre de 47 años traído por somnolencia y fiebre. T°: 38.7 °C, TA: 103/53 mmHg. Examen: ictericia, abdomen con defensa en HCD. Leucocitosis, bilirrubina: 8.2 mg/dL, FA: 350 U/L. ¿Cuál es el mejor tratamiento?",
+  "opts": [
+   "Líquidos IV y antibióticos",
+   "Líquidos IV, antibióticos y colecistectomía laparoscópica",
+   "Líquidos IV, antibióticos y colecistectomía abierta",
+   "Líquidos IV, antibióticos y CPRE",
+   "Líquidos IV y CPRE"
+  ],
+  "ans": 3,
+  "why": "Fiebre, ictericia, dolor en HCD y alteración del estado mental con hipotensión es la péntada de Reynolds (colangitis aguda grave). El tratamiento es reanimación con líquidos, antibióticos IV y descompresión urgente de la vía biliar, de preferencia endoscópica (CPRE). La colecistectomía no resuelve la obstrucción de la vía biliar y se difiere hasta estabilizar al paciente; solo líquidos y antibióticos no drenan, y omitir antibióticos (E) es incorrecto.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1539 del PDF (colangitis aguda: hidratación, antibióticos y descompresión urgente; drenaje endoscópico o percutáneo)",
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 47 del PDF (colangitis: antibióticos, líquidos, luego CPRE o PTC)"
+  ],
+  "tema": "via-biliar",
+  "nota": "Clave original D (resaltado), coincide. Opciones B y C estaban iguales en la extracción; reparadas con el original (laparoscópica / abierta)."
+ },
+ "e58a993520": {
+  "k": "e58a993520",
+  "estado": "confirmada",
+  "stem": "Hombre de 41 años con pérdida de peso y prurito. Tiene antecedentes de EII. Examen: escleróticas ictéricas. Labs: FA elevada, bilirrubina: 4.7 mg/dL. Se solicita CPRM. ¿Qué hallazgo es característico en CPRM?",
+  "opts": [
+   "Conducto biliar con áreas alternantes de dilatación y estenosis en \"rosario\"",
+   "Dilatación del conducto biliar proximal y estrechamiento distal",
+   "Dilatación del colédoco y conducto pancreático (\"signo del doble conducto\")",
+   "Dilatación del colédoco con defectos de llenado",
+   "Ectasia de ramas del conducto pancreático"
+  ],
+  "ans": 0,
+  "why": "Prurito, colestasis (FA alta) y enfermedad inflamatoria intestinal sugieren colangitis esclerosante primaria. La colangiografía muestra dilatación y estenosis multifocales difusas de los conductos intra y/o extrahepáticos (patrón 'arrosariado' o 'cadena de lagos'), característico de la CEP, y la CPRM es útil para su diagnóstico. El signo del doble conducto es de neoplasia de cabeza de páncreas/colédoco distal y los defectos de llenado son de coledocolitiasis.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1527 del PDF (colangitis esclerosante primaria, patrón arrosariado)"
+  ],
+  "tema": "via-biliar",
+  "nota": "Clave original A (resaltado), coincide. Opciones cortadas en la extracción; reparadas con el original. Las razones por las que B-E no corresponden (neoplasia, coledocolitiasis) están en Sabiston solo de forma parcial (p. 1525-1527)."
+ },
+ "4fceb89924": {
+  "k": "4fceb89924",
+  "estado": "corregida",
+  "stem": "Mujer de 57 años con ictericia progresiva. T°: 38.9 °C, dolor en HCD. Examen: blanda, defensa en HCD. Labs: bilirrubina: 6.2 mg/dL, FA: 290 U/L. ¿Cuál es el estudio diagnóstico inicial de elección?",
+  "opts": [
+   "Ecografía de HCD",
+   "Tomografía abdominal",
+   "CPRE",
+   "Colangiorresonancia magnética (MRCP)",
+   "Gammagrafía HIDA"
+  ],
+  "ans": 0,
+  "why": "Ictericia, fiebre y dolor en HCD sugieren colangitis/obstrucción biliar. Sabiston indica que la ecografía debe ser la primera prueba de cribado (suele mostrar dilatación del árbol biliar), y de Virgilio señala que en la ictericia obstructiva el primer estudio es la ecografía abdominal. La TC sirve para localizar el sitio de obstrucción, y la CPRE o la CTP son las más valiosas pero porque además son terapéuticas; la CPRM y la HIDA no son el estudio inicial.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1539 del PDF (colangitis aguda: la ecografía debería ser la primera prueba)",
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 87 del PDF (ictericia obstructiva: el primer estudio es la ecografía abdominal)"
+  ],
+  "tema": "via-biliar",
+  "nota": "Clave original B (tomografía, resaltado). Las fuentes respaldan A (ecografía de HCD). Si el aula virtual dio la TC, el Sabiston respalda la ecografía como estudio inicial."
+ },
+ "d88dbffcd6": {
+  "k": "d88dbffcd6",
+  "estado": "confirmada",
+  "stem": "Durante una colecistectomía laparoscópica por colelitiasis sintomática, el residente quirúrgico secciona inadvertidamente el CC. La mejor opción para reparación operatoria es:",
+  "opts": [
+   "Anastomosis término-terminal del conducto colédoco",
+   "Coledocoduodenostomía",
+   "Coledocoyeyunostomía",
+   "Hepaticoduodenostomía",
+   "Hepaticoyeyunostomía"
+  ],
+  "ans": 4,
+  "why": "Si el colédoco se secciona y hay un cirujano hepatobiliar experimentado, lo mejor es reparar de inmediato con una derivación bilioentérica: la hepaticoyeyunostomía en Y de Roux. La anastomosis término-terminal lleva a estenosis por la isquemia del conducto, y la hepaticoduodenostomía se abandonó por el reflujo entérico.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 56 del PDF (respuesta 14) y p. 51 (pregunta 14)"
+  ],
+  "tema": "via-biliar",
+  "nota": "Clave original E (resaltado), coincide. El enunciado dice 'el CC' (colédoco) y no menciona que haya un cirujano hepatobiliar experimentado, que el libro supone para la reparación inmediata. En el original también se lee 'CC' en vez de 'colédoco'."
+ },
+ "bcb5266660": {
+  "k": "bcb5266660",
+  "estado": "confirmada",
+  "stem": "Un paciente de 80 años se presenta con náuseas, fiebre y dolor en el cuadrante superior derecho. La ecografía revela cálculos biliares y aire en la pared de la vesícula. Tiene 39.7°C y presión arterial de 70/40 mmHg. Se inicia terapia médica y requiere vasopresores. ¿Cuál es la afirmación correcta sobre esta condición?",
+  "opts": [
+   "El metronidazol es un antibiótico importante.",
+   "Se indica colecistectomía de emergencia.",
+   "El drenaje percutáneo urgente se prefiere a la colecistectomía.",
+   "El organismo más común es un bacilo gramnegativo anaerobio.",
+   "La perforación de la vesícula es rara."
+  ],
+  "ans": 2,
+  "why": "Es colecistitis enfisematosa en un paciente inestable que necesita vasopresores: no es candidato a anestesia general y se debe hacer primero drenaje percutáneo (colecistostomía); la colecistectomía se prefiere si está más estable. El germen más común es Clostridium perfringens, un bacilo grampositivo anaerobio (no gramnegativo), por lo que se inicia penicilina en dosis altas y no metronidazol como antibiótico clave. La perforación ocurre en más del 20 % de los casos.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 58 del PDF (respuesta 19)",
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 52 del PDF (pregunta 19)"
+  ],
+  "tema": "vesicula",
+  "nota": "Clave original C (resaltado), coincide. Opción D reparada con el original."
+ },
+ "141227eb7a": {
+  "k": "141227eb7a",
+  "estado": "confirmada",
+  "stem": "Una mujer de 75 años se presenta al servicio de urgencias con 2 días de historia de náuseas, vómitos fecaloides y obstipación. Su presión arterial al ingreso es de 80/60 mmHg y su frecuencia cardíaca es de 120 latidos por minuto. Las radiografías simples muestran asas dilatadas de intestino delgado con niveles hidroaéreos, así como aire en el árbol biliar. Después de la reanimación, ¿cuál de las siguientes es la mejor opción de manejo?",
+  "opts": [
+   "Enterotomía de intestino delgado con extracción del cálculo biliar más colecistectomía y cierre de la fístula",
+   "Enterotomía de intestino delgado con extracción del cálculo biliar solamente",
+   "Colecistectomía con exploración del colédoco",
+   "Prolongada descompresión con sonda nasogástrica y antibióticos intravenosos",
+   "Lisis de adherencias más resección del intestino delgado"
+  ],
+  "ans": 1,
+  "why": "Anciana con obstrucción de intestino delgado y aire en la vía biliar: íleo biliar. El manejo inicial es aliviar la obstrucción con enterotomía proximal al cálculo y extracción, revisando el resto del intestino por un segundo cálculo; no se repara la fístula en la urgencia en un paciente mayor y con comorbilidades. La colecistectomía con cierre de fístula en el mismo acto se reserva para pacientes sanos, y la resección intestinal normalmente no es necesaria.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1526 del PDF (íleo biliar, tratamiento)",
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 55 del PDF (respuesta 7)"
+  ],
+  "tema": "vesicula",
+  "nota": "Clave original B (resaltado), coincide. Opciones A y B cortadas en la extracción; reparadas con el original."
+ },
+ "265b31d05d": {
+  "k": "265b31d05d",
+  "estado": "confirmada",
+  "stem": "¿Cuál de los siguientes es el emparejamiento correcto entre estructura anatómica y dirección de tracción durante una colecistectomía laparoscópica?",
+  "opts": [
+   "Fondo de la vesícula hacia lateral",
+   "Infundíbulo de la vesícula hacia lateral",
+   "Cuerpo de la vesícula hacia lateral",
+   "Infundíbulo de la vesícula hacia cefálico",
+   "Fondo de la vesícula hacia medial"
+  ],
+  "ans": 1,
+  "why": "En la colecistectomía laparoscópica se retrae el fondo hacia arriba (cefálico) y el infundíbulo lateralmente, lo que deja el conducto cístico perpendicular al colédoco y permite la vista crítica. La retracción excesiva del infundíbulo hacia cefálico alinea el cístico con el colédoco y es la causa más común de lesión del colédoco; el cuerpo no se usa para retraer.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 56 del PDF (respuesta 12)"
+  ],
+  "tema": "vesicula",
+  "nota": "Clave original B (resaltado), coincide."
+ },
+ "b2646ff3ab": {
+  "k": "b2646ff3ab",
+  "estado": "confirmada",
+  "stem": "La causa más común de una estenosis benigna del conducto biliar es:",
+  "opts": [
+   "Isquemia por lesión operatoria",
+   "Pancreatitis crónica",
+   "Cálculos en el conducto común",
+   "Colangitis aguda",
+   "Colangitis esclerosante"
+  ],
+  "ans": 0,
+  "why": "La mayoría de las estenosis benignas de la vía biliar son iatrogénicas por error técnico en la colecistectomía (cauterio, clip mal colocado, disección agresiva), con fibrosis y estenosis como respuesta final. Las otras causas son menos frecuentes.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 57 del PDF (respuesta 15)"
+  ],
+  "tema": "via-biliar",
+  "nota": "Clave original A (resaltado), coincide. El texto del enunciado estaba cortado en la extracción ('una e benigna'); reparado con el original ('estenosis')."
+ },
+ "0f1b3d6f65": {
+  "k": "0f1b3d6f65",
+  "estado": "confirmada",
+  "stem": "En la TC, un quiste coledociano tipo I parece adherido a la pared posterior de la vena porta. El manejo consiste en:",
+  "opts": [
+   "Resección parcial del quiste, dejando la pared posterior, y colecistectomía con hepaticoyeyunostomía en Y de Roux",
+   "Resección completa del quiste, colecistectomía y hepaticoyeyunostomía",
+   "Resección parcial del quiste, fulguración de la mucosa posterior del quiste y colecistectomía con hepaticoyeyunostomía en Y de Roux",
+   "Observación",
+   "Quistoyeyunostomía en Y de Roux"
+  ],
+  "ans": 2,
+  "why": "El quiste tipo I se trata con resección completa y derivación bilioentérica, pero si la pared posterior está adherida a la vena porta se deja esa pared in situ y se fulgura o cureta la mucosa (procedimiento de Lilly) para eliminar el riesgo de malignidad; luego colecistectomía y hepaticoyeyunostomía en Y de Roux. Dejar la pared sin tratar la mucosa (A) no elimina el riesgo, la resección completa (B) es riesgosa por la adhesión, y la observación o la quistoyeyunostomía sola (D, E) no son suficientes.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 60 del PDF (respuesta 26)",
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 53 del PDF (pregunta 26)"
+  ],
+  "tema": "via-biliar",
+  "nota": "Clave original C (resaltado), coincide. Enunciado y opciones cortados en la extracción; reparados con el original. Se asume que en la opción B del original dice solo colecistectomía y hepaticoyeyunostomía, como en el libro."
+ },
+ "9b46ef359e": {
+  "k": "9b46ef359e",
+  "estado": "confirmada",
+  "stem": "El término \"vesícula en fresa\" es una descripción macroscópica atribuida a:",
+  "opts": [
+   "Colesterolosis",
+   "Adenomiomatosis",
+   "Vesícula en porcelana",
+   "Colecistitis alitiásica",
+   "Colecistitis gangrenosa"
+  ],
+  "ans": 0,
+  "why": "La colesterolosis (acumulación de colesterol en macrófagos de la mucosa) es la 'vesícula en fresa'. Es una de las dos colecistosis hiperplásicas, junto con la adenomiomatosis, que se reconoce por invaginaciones epiteliales (senos de Rokitansky-Aschoff). Los depósitos moteados de colesterol en la pared son propios de la colesterolosis y no aumentan el riesgo de cáncer.",
+  "fuentes": [
+   "StatPearls, Adenomyomatosis (PMID 29489201; Europe PMC): 'cholesterolosis, also known as strawberry gallbladder'",
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 59 del PDF (respuesta 24: depósitos moteados de colesterol = colesterolosis)",
+   "Sabiston 21.ª ed., p. 1523 del PDF (colesterolosis: colesterol en macrófagos de la mucosa)"
+  ],
+  "tema": "vesicula",
+  "nota": "Clave original A (resaltado), coincide. Enunciado cortado en la extracción; reparado con el original."
+ },
+ "7f07b294b7": {
+  "k": "7f07b294b7",
+  "estado": "confirmada",
+  "stem": "La ictericia con ausencia de urobilinógeno en orina es más consistente con:",
+  "opts": [
+   "Hepatitis",
+   "Cirrosis",
+   "Hemólisis",
+   "Obstrucción biliar",
+   "Sepsis"
+  ],
+  "ans": 3,
+  "why": "En la obstrucción biliar llega menos bilirrubina al intestino, por lo que se produce menos urobilinógeno y casi no aparece en la orina (y las heces salen pálidas por menos estercobilina). La hemólisis, al contrario, aumenta la bilirrubina y el urobilinógeno intestinal y urinario. Hepatitis, cirrosis y sepsis no tienen un papel significativo en este mecanismo según el libro.",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 55 del PDF (respuesta 8) y p. 51 (enunciado)"
+  ],
+  "nota": "Clave original D (resaltado) coincide con el ABSITE. El texto de la extracción tenía una errata ('urobilinó orina'); se corrigió según el original.",
+  "tema": "vesicula"
+ },
+ "52b916d518": {
+  "k": "52b916d518",
+  "estado": "confirmada",
+  "stem": "Un hombre chino de 35 años se presenta con fiebre de 39.7 °C, dolor en el cuadrante superior derecho e ictericia. Laboratorio: leucocitosis de 15,000 células/L, fosfatasa alcalina 400 U/L, bilirrubina sérica 3.8 mg/dL. La colangiorresonancia magnética (MRCP) muestra un colédoco marcadamente dilatado, dilatación de los conductos intrahepáticos con múltiples estenosis y múltiples cálculos en todo el sistema biliar. ¿Cuál de las siguientes afirmaciones es verdadera respecto a esta condición?",
+  "opts": [
+   "Se asocia con contacto estrecho con perros y ovejas.",
+   "Se asocia más frecuentemente con cálculos pigmentarios negros que marrones.",
+   "Afecta más comúnmente a varones.",
+   "El metronidazol resuelve la mayoría de los casos.",
+   "El tratamiento inicial es con colangiopancreatografía retrógrada endoscópica y colangiografía transhepática."
+  ],
+  "ans": 4,
+  "why": "Es colangiohepatitis (colangitis piógena recurrente), endémica en Asia; el tratamiento inicial es CPRE y colangiografía transhepática, y suelen necesitarse varias intervenciones para limpiar la vía biliar (la derivación biliodigestiva no es el procedimiento inicial). Las demás son falsas: el contacto con perros y ovejas corresponde a la hidatidosis, los cálculos son marrones (no negros), afecta a ambos sexos por igual y el metronidazol es para el absceso amebiano.",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 58 del PDF (respuesta 21) y p. 52 (enunciado)",
+   "Sabiston 21.ª ed., p. 1485 del PDF (colangitis piógena recidivante: sin diferencias entre sexos)"
+  ],
+  "nota": "Clave original E (resaltado) coincide. La opción E venía cortada en la extracción; se completó con la imagen original.",
+  "tema": "via-biliar"
+ },
+ "e697c8c79e": {
+  "k": "e697c8c79e",
+  "estado": "confirmada",
+  "stem": "El hidrocole (hydrops) de la vesícula biliar:",
+  "opts": [
+   "Representa un riesgo significativamente aumentado de malignidad",
+   "Se debe a un cálculo impactado en el conducto cístico",
+   "Típicamente se inicia con una infección bacteriana entérica",
+   "Se asocia con dolor marcado en el cuadrante superior derecho",
+   "Resulta en una vesícula llena de líquido teñido de bilis"
+  ],
+  "ans": 1,
+  "why": "El hidrops se debe a un cálculo impactado en el conducto cístico sin infección aguda: la bilis se reabsorbe y el epitelio sigue secretando mucus, de modo que la vesícula se distiende con material mucinoso. No aumenta significativamente el riesgo de malignidad, no suele iniciarse por infección entérica, no produce signo de Murphy ni dolor marcado, y no se llena de líquido teñido de bilis.",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 56 del PDF (respuesta 13) y p. 51 (enunciado)"
+  ],
+  "nota": "Clave original B (resaltado) coincide. Opciones cortadas en la extracción; se completaron con la imagen original.",
+  "tema": "vesicula"
+ },
+ "dd0079b279": {
+  "k": "dd0079b279",
+  "estado": "dudosa",
+  "stem": "¿Cuál de los siguientes pacientes tiene la mejor indicación para una colecistectomía laparoscópica?",
+  "opts": [
+   "Hombre de 45 años asintomático con diabetes mellitus tipo 2 y colelitiasis incidental",
+   "Hombre de 25 años con trauma, ahora cuadripléjico, con colelitiasis incidental",
+   "Mujer de 22 años con 11 semanas de embarazo y colelitiasis sintomática",
+   "Niño de 4 años asintomático con colelitiasis incidental",
+   "Mujer de 38 años asintomática con pólipo vesicular de 3 mm"
+  ],
+  "ans": null,
+  "why": "Pasada a dudosa por el supervisor: el revisor cambió la clave (D → C) solo por deducción: ningún libro compara las cinco opciones, y no hay fuente para la opción del paciente cuadripléjico. No se cambia una clave sin fuente directa. (El revisor había propuesto la opción C.) La colelitiasis sintomática es la indicación habitual de colecistectomía, y en el embarazo Sabiston respalda la colecistectomía laparoscópica por cólico biliar sintomático en el primer o segundo trimestre, sin esperar al tercero ni al puerperio (las complicaciones del manejo conservador aumentan la mortalidad materno-fetal). Los pacientes asintomáticos (diabético, niño, pólipo de 3 mm) no tienen indicación: el ABSITE dice que la diabetes no es indicación sin síntomas, que en hemólisis la cirugía asintomática solo se hace si se opera por otra causa, y que el pólipo requiere cirugía si es sintomático, mayor de 6-10 mm o con otros criterios.",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 54 del PDF (respuesta 4) y p. 56 (respuesta 11, indicaciones en pólipos)",
+   "Sabiston 21.ª ed., p. 1521-1522 del PDF (cálculos asintomáticos) y p. 2061-2062 (colelitiasis en el embarazo)"
+  ],
+  "nota": "INDIRECTA: ninguna fuente compara estas cinco opciones; se deduce que la única con síntomas es la mejor indicación. Clave original D (niño de 4 años asintomático), resaltada: no tiene respaldo, el libro no recomienda operar cálculos asintomáticos en niños salvo que se opere por otra causa. Sobre el cuadripléjico con litiasis incidental no encontré apoyo en los libros. Con 11 semanas la paciente está en el primer trimestre; Sabiston prefiere el segundo trimestre pero respalda operar también en el primero.",
+  "tema": "vesicula"
+ },
+ "8afc47b14b": {
+  "k": "8afc47b14b",
+  "estado": "confirmada",
+  "stem": "¿Cuál de las siguientes afirmaciones es verdadera respecto a la bilis y la enfermedad vesicular?",
+  "opts": [
+   "Los ácidos biliares primarios se forman por descojugación.",
+   "Los ácidos biliares se absorben pasivamente en el íleon terminal.",
+   "Los ácidos biliares son responsables del color amarillo de la bilis.",
+   "Los cálculos en el conducto biliar que ocurren un año después de la colecistectomía se consideran cálculos primarios del colédoco.",
+   "Entre comidas, el vaciamiento vesicular es estimulado por la motilina."
+  ],
+  "ans": 4,
+  "why": "Durante el ayuno (entre comidas) el vaciamiento de la vesícula lo estimula la motilina. Los ácidos biliares secundarios (no los primarios) se forman por desconjugación bacteriana; en el íleon terminal se absorben de forma activa; el color amarillo lo da la biliverdina (los ácidos biliares son incoloros); y los cálculos del colédoco tras la colecistectomía se consideran primarios cuando aparecen después de 2 años.",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 55-56 del PDF (respuesta 9) y p. 51 (enunciado)"
+  ],
+  "nota": "Clave original E (resaltado) coincide. El libro redacta la opción D con '1 año' y su explicación habla de 2 años; no cambia la respuesta.",
+  "tema": "vesicula"
+ },
+ "5392e8233a": {
+  "k": "5392e8233a",
+  "estado": "confirmada",
+  "stem": "Una mujer de 42 años se sometió a una colecistectomía laparoscópica sin complicaciones. Dos semanas después se presenta en urgencias con dolor abdominal vago. Sus signos vitales son normales y estables. Bilirrubina total: 1.1 mg/dL. La TC muestra un gran biloma. ¿Cuál de las siguientes es la mejor opción para la intervención definitiva?",
+  "opts": [
+   "Drenaje guiado por TC",
+   "CPRE con colocación de stent biliar",
+   "Drenaje quirúrgico",
+   "Hepaticoyeyunostomía",
+   "Coledocoyeyunostomía"
+  ],
+  "ans": 1,
+  "why": "Un biloma tras colecistectomía suele venir de una fuga (por ejemplo, conducto de Luschka o muñón cístico). Se drena (percutáneo) para controlar la infección y luego la CPRE con esfinterotomía y endoprótesis favorece el flujo de bilis al duodeno y cierra la fuga sin cirugía. La hepaticoyeyunostomía y la coledocoyeyunostomía se reservan para lesiones mayores del colédoco; no se debe intentar reparar la fuga quirúrgicamente.",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 54 del PDF (respuesta 2: biloma se drena percutáneamente y CPRE con esfinterotomía y stent)",
+   "Sabiston 21.ª ed., p. 1538 del PDF"
+  ],
+  "nota": "INDIRECTA: las fuentes describen drenaje seguido de CPRE con endoprótesis, pero no usan la palabra 'definitivo'; se interpreta que el cierre de la fuga lo logra la endoprótesis, mientras que el drenaje solo controla la colección. Clave original B coincide.",
+  "tema": "via-biliar"
+ },
+ "60d23ce82a": {
+  "k": "60d23ce82a",
+  "estado": "confirmada",
+  "stem": "Un chico de 15 años se presenta con dolor en FID, fiebre de 40°C, BT 3 mg/dL, FA 250 IU/L. TAC: múltiples densidades en hígado derecho, absceso en FID, gas en vena mesentérica superior. ¿Cuál es el diagnóstico más probable?",
+  "opts": [
+   "Pileflebitis",
+   "Adenocarcinoma metastásico",
+   "Síndrome carcinoide",
+   "EII",
+   "Absceso hepático amebiano"
+  ],
+  "ans": 0,
+  "why": "La pileflebitis es la inflamación infecciosa del sistema venoso portal, que suele empezar en las venas pequeñas de un foco infeccioso abdominal, con apendicitis y diverticulitis como causas más frecuentes. El cuadro (foco en fosa ilíaca derecha, lesiones en el hígado derecho y gas alrededor de la vena mesentérica superior) la define; el libro lo plantea como diagnóstico frente a absceso amebiano, metástasis, carcinoide y EII.",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 161 del PDF (enunciado 41) y p. 170 (respuesta 41)",
+   "Sabiston 21.ª ed., p. 1477 del PDF (pileflebitis y absceso hepático)"
+  ],
+  "nota": "Clave original A (resaltado) coincide. Sabiston escribe 'pieloflebitis'.",
+  "tema": "higado"
+ },
+ "d8657ea96c": {
+  "k": "d8657ea96c",
+  "estado": "dudosa",
+  "stem": "Sobre pseudoquiste pancreático, todas son verdaderas excepto:",
+  "opts": [
+   "Mejor imagen: ingesta de bario",
+   "Puede ser indoloro",
+   "Cirugía si >6 semanas",
+   "Masa palpable",
+   "Pulsaciones transmitidas"
+  ],
+  "ans": null,
+  "why": "Sabiston dice que el diagnóstico se corrobora con TC o RM (no menciona el bario como mejor imagen), que hasta el 50% son sintomáticos (por tanto puede haber indoloros) y que la fibrosis de la cápsula tarda 4 a 8 semanas; el ABSITE habla de tratamiento definitivo si pasaron 6 semanas Y el pseudoquiste es sintomático o mayor de 6 cm. Ninguno de los libros menciona 'masa palpable' ni 'pulsaciones transmitidas', así que no se puede confirmar que esas opciones sean verdaderas; la opción A es la más probablemente falsa, pero la pregunta EXCEPTO no se puede cerrar con las fuentes.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1564 del PDF (seudoquistes pancreáticos)",
+   "de Virgilio ABSITE 3.ª ed., p. 85 del PDF (pseudoquiste >6 semanas y >6 cm)"
+  ],
+  "nota": "Clave original A (resaltado). Es tipo EXCEPTO y las opciones D y E no tienen respaldo en los libros; además la opción C se contradice parcialmente con el criterio actual (cirugía solo si sintomático o complicado). No se confirma por descarte.",
+  "tema": "pancreas-bazo"
+ },
+ "26f13a43b8": {
+  "k": "26f13a43b8",
+  "estado": "dudosa",
+  "stem": "Sobre la enfermedad hidatídica hepática, todas son ciertas excepto:",
+  "opts": [
+   "Múltiples quistes deben estar presentes",
+   "Riesgo de anafilaxia durante cirugía",
+   "La cirugía debe extraer la capa germinal",
+   "Un quiste puede comunicarse con vía biliar",
+   "El hombre es huésped intermediario"
+  ],
+  "ans": null,
+  "why": "Sabiston confirma que aproximadamente tres cuartas partes de los quistes son solitarios (la opción A es falsa), que la rotura puede causar anafilaxia, que el quiste puede abrirse a la vía biliar y que el ser humano es huésped intermedio accidental. Sin embargo, ninguna fuente dice explícitamente que 'la cirugía debe extraer la capa germinal'; Sabiston solo describe la extirpación del quiste o la pericistectomía, por lo que esa opción no tiene respaldo directo.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1484-1485 del PDF (quiste hidatídico)",
+   "de Virgilio ABSITE 3.ª ed., p. 72 del PDF (anafilaxia, huésped intermedio)"
+  ],
+  "nota": "Clave original A (resaltado), probablemente correcta (A contradice a Sabiston), pero al ser tipo EXCEPTO y quedar la opción C sin respaldo textual, se deja como dudosa según las reglas.",
+  "tema": "higado"
+ },
+ "7911c1936b": {
+  "k": "7911c1936b",
+  "estado": "corregida",
+  "stem": "Vía más común de infección en abscesos hepáticos piógenos:",
+  "opts": [
+   "Arteria hepática",
+   "Conductos biliares",
+   "Linfática",
+   "Extensión directa",
+   "Vena porta"
+  ],
+  "ans": 1,
+  "why": "Según el ABSITE, la etiología más frecuente del absceso hepático piógeno es el árbol biliar. Sabiston también dice que, junto con las infecciones criptógenas, las de origen biliar son hoy las causas más comunes (colangitis supurativa ascendente por obstrucción biliar). La vena porta (pileflebitis) fue más importante en la era preantibiótica y hoy es menos frecuente; la arteria hepática, la extensión directa y la linfática son menos frecuentes.",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 72 del PDF (respuesta 18)",
+   "Sabiston 21.ª ed., p. 1477 del PDF (patogenia)"
+  ],
+  "nota": "Clave original E (vena porta, resaltado): no la respalda la evidencia actual; sería la respuesta histórica (apendicitis no tratada). Si el aula virtual dio E, es posible que usara el criterio antiguo.",
+  "tema": "higado"
+ },
+ "473e2f0715": {
+  "k": "473e2f0715",
+  "estado": "dudosa",
+  "stem": "El mejor tratamiento para un quiste hidatídico tipo II (con material ecogénico flotante) en el lóbulo derecho medio del hígado es:",
+  "opts": [
+   "Albendazol oral a largo plazo",
+   "Mebendazol oral a largo plazo",
+   "Resección laparoscópica del quiste con omentoplastia",
+   "Lobectomía hepática abierta",
+   "Está contraindicada la aspiración percutánea con inyección de agentes escolicidas"
+  ],
+  "ans": null,
+  "why": "El ABSITE da como mejor tratamiento (menor recurrencia, morbilidad y mortalidad) la pericistectomía total quirúrgica con albendazol pre y postoperatorio, y esa opción no está entre las cinco. La resección laparoscópica con omentoplastia figura solo como una opción de tratamiento, no la mejor. La opción E (clave marcada) es falsa según Sabiston: la aspiración se consideró contraindicada en otras épocas, pero hoy se acepta la técnica PAIR en pacientes seleccionados (el ABSITE también la lista como opción).",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 71-72 del PDF (respuesta 16)",
+   "Sabiston 21.ª ed., p. 1485 del PDF"
+  ],
+  "nota": "Clave original E (resaltado); no la respalda la evidencia. La respuesta del libro (pericistectomía total) no está entre las opciones, por eso queda dudosa. Es tipo de pregunta adaptada de la 16 del ABSITE con las opciones cambiadas.",
+  "tema": "higado"
+ },
+ "00686eda88": {
+  "k": "00686eda88",
+  "estado": "confirmada",
+  "stem": "La fuente más comúnmente identificable de absceso hepático piógeno es:",
+  "opts": [
+   "Siembra desde la vena porta",
+   "El árbol biliar",
+   "Hematógena por endocarditis",
+   "Extensión directa de un foco cercano",
+   "Trauma"
+  ],
+  "ans": 1,
+  "why": "La etiología más frecuente del absceso hepático piógeno es el tracto biliar (obstrucción con colangitis ascendente). La siembra por la vena porta (diverticulitis, apendicitis, EII) y la vía hematógena por endocarditis son causas menos frecuentes, igual que la extensión directa y el trauma.",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 66 del PDF (enunciado 18) y p. 72 (respuesta 18)",
+   "Sabiston 21.ª ed., p. 1477 del PDF"
+  ],
+  "nota": "Clave original B (resaltado) coincide.",
+  "tema": "higado"
+ },
+ "7f208cedb2": {
+  "k": "7f208cedb2",
+  "estado": "corregida",
+  "stem": "Un hombre hispano de 30 años con antecedentes de alcoholismo se presenta con fiebre alta, dolor en hipocondrio derecho y leucocitosis. La ecografía muestra colección líquida de 5 cm en el lóbulo derecho hepático. TC: realce periférico del líquido. ¿Cuál estudio determinará con mayor probabilidad la causa?",
+  "opts": [
+   "Hemocultivos",
+   "Coprocultivos",
+   "Aspiración percutánea hepática",
+   "Pruebas serológicas",
+   "Pruebas de función hepática"
+  ],
+  "ans": 3,
+  "why": "El cuadro (hombre hispano joven, alcohol, colección única en lóbulo derecho con realce periférico) sugiere absceso hepático amebiano, cuyo mejor estudio diagnóstico es la serología (inmunoensayo enzimático). El cultivo del absceso o de heces habitualmente no da ameba, la aspiración solo se indica si no hay mejoría en 48-72 horas, las pruebas hepáticas son inespecíficas y los hemocultivos no están indicados.",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 69 del PDF (respuesta 5) y p. 64 (enunciado)",
+   "Sabiston 21.ª ed., p. 1479 del PDF (diferencial amebiano: serología)"
+  ],
+  "nota": "Clave original C (aspiración percutánea, resaltado): el ABSITE respalda D (pruebas serológicas).",
+  "tema": "higado"
+ },
+ "7fdb23f9e4": {
+  "k": "7fdb23f9e4",
+  "estado": "corregida",
+  "stem": "El tratamiento definitivo del paciente anterior consiste en:",
+  "opts": [
+   "Metronidazol oral",
+   "Antibióticos de amplio espectro y drenaje quirúrgico abierto",
+   "Antibióticos de amplio espectro y aspiración percutánea precoz del absceso",
+   "Antibióticos de amplio espectro y colocación percutánea de catéter guiado por TC",
+   "Antibióticos de amplio espectro y drenaje laparoscópico"
+  ],
+  "ans": 0,
+  "why": "El paciente anterior tiene un absceso hepático amebiano, que responde muy bien al metronidazol oral (7 a 10 días), por lo que el drenaje o la aspiración no son necesarios en la mayoría. La aspiración solo se indica si el diagnóstico es incierto o no hay respuesta en 48-72 horas. Las opciones B, C, D y E (antibióticos de amplio espectro más algún drenaje) corresponden al absceso piógeno.",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 69 del PDF (respuesta 6) y p. 64 (enunciado 6)"
+  ],
+  "nota": "MAL HECHA: el enunciado depende de la pregunta anterior (7f208cedb2, el hombre hispano de 30 años); las opciones B y E salían iguales en la extracción y se repararon con la imagen original (drenaje quirúrgico abierto / laparoscópico). Clave original D (resaltado): el ABSITE respalda A.",
+  "tema": "higado"
+ },
+ "2f94eec80c": {
+  "k": "2f94eec80c",
+  "estado": "confirmada",
+  "stem": "El tumor benigno más común del hígado es:",
+  "opts": [
+   "Hiperplasia nodular focal (HNF)",
+   "Adenoma hepático",
+   "Hemangioma",
+   "Hamartoma mesenquimatoso",
+   "Pseudotumor inflamatorio"
+  ],
+  "ans": 2,
+  "why": "Los hemangiomas son los tumores benignos más frecuentes del hígado; suelen ser hallazgos incidentales asintomáticos. La HNF, el adenoma (mujeres jóvenes con anticonceptivos), el hamartoma mesenquimatoso (neonatos y varones jóvenes) y el pseudotumor inflamatorio son menos frecuentes.",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 69 del PDF (respuesta 7)",
+   "Sabiston 21.ª ed., p. 2061 del PDF (los hemangiomas cavernosos son los tumores benignos más frecuentes del hígado)"
+  ],
+  "nota": "Clave original C (resaltado) coincide.",
+  "tema": "higado"
+ },
+ "742300cbb4": {
+  "k": "742300cbb4",
+  "estado": "confirmada",
+  "ans": 3,
+  "why": "En la poliquistosis hepática no existe tratamiento médico eficaz y los estrógenos se han ligado al crecimiento de los quistes, por lo que deben evitarse: la terapia con estrógenos orales NO es aceptable. Sí son opciones válidas la aspiración percutánea (con esclerosis), la fenestración laparoscópica, la resección hepática y, como último recurso, el trasplante hepático.",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 69 del PDF (respuesta 8: estrógenos ligados al crecimiento de quistes, evitarlos; fenestración laparoscópica preferida; aspiración/PAIR; lobectomía; trasplante)",
+   "Sabiston 21.ª ed., p. 1502 del PDF (tratamiento: aspiración percutánea con o sin escleroterapia, fenestración, resección, trasplante)"
+  ],
+  "nota": "Clave original D (resaltado) coincide. MAL HECHA: en el texto extraído la opción A estaba cortada; en el original dice 'Aspiración percutánea con instilación de alcohol y reaspiración'.",
+  "opts": [
+   "Aspiración percutánea con instilación de alcohol y reaspiración",
+   "Fenestración laparoscópica",
+   "Resección hepática abierta",
+   "Terapia con estrógenos orales",
+   "Trasplante hepático"
+  ],
+  "tema": "higado",
+  "stem": "Todos los siguientes son tratamientos aceptables para quistes hepáticos sintomáticos asociados a enfermedad poliquística hepática, EXCEPTO:"
+ },
+ "e8c817e095": {
+  "k": "e8c817e095",
+  "estado": "confirmada",
+  "ans": 3,
+  "why": "El ABSITE explica que una arteria hepática derecha reemplazada nace de la mesentérica superior (lo más común) y es posterolateral a la vena porta, y es la que reemplaza a la arteria hepática derecha que normalmente sale de la hepática propia. Las otras son falsas: la vena hepática media desemboca con la izquierda por un orificio común, el caudado drena directo a la cava, el ligamento redondo (no el venoso) marca la porta izquierda intrahepática, y la gastroduodenal sale de la hepática común.",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 72-73 del PDF (respuesta 23)"
+  ],
+  "nota": "Clave original D coincide. MAL HECHA: la opción B estaba cortada en el texto; en el original dice 'Las venas del lóbulo caudado drenan principalmente hacia la vena hepática derecha'. Además la opción D de este banco (arteria hepática derecha reemplazada) es una variante de la del ABSITE (que usa la hepática izquierda reemplazada), pero el libro la respalda igualmente.",
+  "opts": [
+   "La vena hepática media se une a la vena hepática derecha al entrar en la cava inferior",
+   "Las venas del lóbulo caudado drenan principalmente hacia la vena hepática derecha",
+   "El ligamento venoso marca la ubicación de la vena porta intrahepática",
+   "Una arteria hepática derecha reemplazada surge de la arteria mesentérica superior y pasa por detrás de la vena porta",
+   "La arteria hepática propia origina la arteria gastroduodenal en la mayoría de casos"
+  ],
+  "tema": "higado",
+  "stem": "¿Cuál de las siguientes afirmaciones es verdadera respecto a la irrigación sanguínea del hígado?"
+ },
+ "58e9ed4f6f": {
+  "k": "58e9ed4f6f",
+  "estado": "confirmada",
+  "ans": 3,
+  "why": "El tratamiento de elección del quiste hidatídico hepático es la periquistectomía total quirúrgica con albendazol pre y postoperatorio, que ha mostrado las menores tasas de recurrencia, morbilidad y mortalidad. El tratamiento farmacológico solo cura a un pequeño porcentaje; la excisión laparoscópica con omentoplastia y la aspiración percutánea (PAIR) son alternativas con peores resultados.",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 71 del PDF (respuesta 16)",
+   "de Virgilio ABSITE 3.ª ed., p. 65 del PDF (enunciado)"
+  ],
+  "nota": "Clave original D coincide. MAL HECHA: opciones C y D y E estaban cortadas en el texto; se repararon con el original ('...con omentoplastia', '...con albendazol pre y postoperatorio', '...agentes escolicidas').",
+  "opts": [
+   "Albendazol oral a largo plazo",
+   "Mebendazol oral a largo plazo",
+   "Resección laparoscópica del quiste con omentoplastia",
+   "Periquistectomía total quirúrgica con albendazol pre y postoperatorio",
+   "Aspiración percutánea e inyección de agentes escolicidas"
+  ],
+  "tema": "higado",
+  "stem": "¿Cuál de los siguientes tratamientos para un quiste hidatídico localizado en el lóbulo derecho medio del hígado se asocia con la menor tasa de recurrencia, morbilidad y mortalidad?"
+ },
+ "01f4e22065": {
+  "k": "01f4e22065",
+  "estado": "confirmada",
+  "ans": 1,
+  "why": "La causa más común de absceso hepático piógeno es el árbol biliar (la tríada clásica es la misma de Charcot: dolor en hipocondrio derecho, fiebre e ictericia). Los demás orígenes (siembra portal por diverticulitis o apendicitis, EII, endocarditis, extensión directa) son menos frecuentes; la siembra portal es más típica del absceso amebiano.",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 72 del PDF (respuesta 18)"
+  ],
+  "nota": "Clave original B coincide.",
+  "tema": "higado",
+  "stem": "La fuente más común identificable de un absceso hepático piógeno es:",
+  "opts": [
+   "Siembra desde la vena porta",
+   "El árbol biliar",
+   "Hematógena por endocarditis",
+   "Extensión directa de un foco cercano",
+   "Enfermedad inflamatoria intestinal"
+  ]
+ },
+ "0d9592f8af": {
+  "k": "0d9592f8af",
+  "estado": "dudosa",
+  "ans": null,
+  "why": "Pasada a dudosa por el supervisor: el revisor cambió la clave (A → B) por deducción: ningún libro habla del umbral de 2 cm. No se cambia una clave sin fuente directa. (El revisor había propuesto la opción B.) Según Sabiston, todos los casos de rotura espontánea del adenoma aparecen en lesiones de 5 cm o más, y el riesgo de malignidad es bajo en lesiones menores de 5 cm; el ABSITE dice lo mismo (rotura y transformación son raras por debajo de 5 cm). Por eso A es falsa (los tumores pequeños no son los que se rompen) y B es coherente con la fuente. C es falsa (el adenoma carece de células de Kupffer y no capta coloide), D no se asocia (la colangitis esclerosante es de la CEP) y E es falsa (el diagnóstico es por imagen y la biopsia casi nunca hace falta).",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1487 del PDF (rotura solo en ≥5 cm; riesgo de malignidad bajo en <5 cm; diagnóstico por imagen)",
+   "de Virgilio ABSITE 3.ª ed., p. 71 del PDF (respuesta 15: rotura y malignización raras en <5 cm; adenomas sin células de Kupffer)"
+  ],
+  "nota": "INDIRECTA: ninguna fuente menciona el umbral de 2 cm; B se apoya en que el riesgo es bajo por debajo de 5 cm (lo que incluye <2 cm). Clave original A (resaltado) contradice a los libros. MAL HECHA: el texto extraído tenía las opciones D y E cortadas; en el original son 'Se asocian con colangitis esclerosante primaria' y 'La biopsia percutánea está indicada para confirmar el diagnóstico antes de la resección'.",
+  "opts": [
+   "La ruptura es más común en pacientes con tumores múltiples pequeños.",
+   "El riesgo de transformación maligna es bajo si la lesión es inferior a 2 cm.",
+   "Tienen un alto contenido en células de Kupffer, lo que se refleja en la captación con tecnecio-coloide.",
+   "Se asocian con colangitis esclerosante primaria",
+   "La biopsia percutánea está indicada para confirmar el diagnóstico antes de la resección."
+  ],
+  "tema": "higado",
+  "stem": "¿Cuál de las siguientes afirmaciones es verdadera sobre el adenoma hepatocelular?"
+ },
+ "1277f0a790": {
+  "k": "1277f0a790",
+  "estado": "dudosa",
+  "ans": null,
+  "why": "Sabiston indica que todos los casos de rotura espontánea del adenoma aparecen en lesiones de 5 cm o más y que la hemorragia se asocia al subtipo con activación sonic hedgehog y obesidad; el uso de anticonceptivos orales se cita como factor de riesgo para desarrollar el adenoma, no para su rotura. La opción A (<3 cm) es falsa. Ni Sabiston ni el ABSITE respaldan directamente que los anticonceptivos orales, el subtipo inflamatorio, la localización central o la HNF coexistente aumenten el riesgo de rotura, y ninguna opción menciona el tamaño ≥5 cm, así que ninguna es decidible con las fuentes.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1487 del PDF",
+   "de Virgilio ABSITE 3.ª ed., p. 71 del PDF (respuesta 15)"
+  ],
+  "nota": "Clave original D (resaltado: anticonceptivos orales). Las fuentes de la carpeta no confirman ninguna opción como factor de rotura; no se elige por descarte.",
+  "tema": "higado",
+  "stem": "¿Cuál de los siguientes factores se asocia con un mayor riesgo de ruptura espontánea de un adenoma hepático?",
+  "opts": [
+   "Tamaño inferior a 3 cm",
+   "Localización central",
+   "Subtipo inflamatorio",
+   "Asociación con anticonceptivos orales",
+   "Hiperplasia nodular focal coexistente"
+  ]
+ },
+ "01dc2f7e22": {
+  "k": "01dc2f7e22",
+  "estado": "corregida",
+  "ans": 2,
+  "why": "En un hemangioma hepático confirmado y asintomático solo se requiere observación: nunca se ha descrito degeneración maligna y el riesgo de rotura es bajo. La resección se reserva para síntomas, rotura, crecimiento o síndrome de Kasabach-Merritt; la biopsia percutánea se desaconseja por riesgo e imprecisión. La radioterapia no figura como tratamiento y no hay indicación en un paciente asintomático.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1488 del PDF (hemangioma: asintomático con diagnóstico confirmado requiere simplemente observación)"
+  ],
+  "nota": "Clave original D (radioterapia externa, resaltado) no tiene respaldo; Sabiston respalda C. El tamaño de 15 cm no cambia la conducta en pacientes asintomáticos según Sabiston.",
+  "tema": "higado",
+  "stem": "¿Cuál es el tratamiento más adecuado para un hemangioma hepático de 15 cm en una mujer asintomática?",
+  "opts": [
+   "Embolización selectiva",
+   "Resección quirúrgica",
+   "Observación con seguimiento por imágenes",
+   "Radioterapia externa",
+   "Biopsia guiada por TC"
+  ]
+ },
+ "871a03e651": {
+  "k": "871a03e651",
+  "estado": "corregida",
+  "ans": 1,
+  "why": "Sabiston señala que el mayor riesgo de transformación maligna del adenoma hepático se observa en el subtipo con activación de beta-catenina (sobre todo con mutación del exón 3), y recomienda considerar cirugía temprana en ellos. El tamaño inferior a 5 cm se asocia, al contrario, con riesgo bajo; los anticonceptivos orales se asocian al desarrollo del adenoma, no se citan como el factor de malignización.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1487 del PDF"
+  ],
+  "nota": "Clave original C (tamaño <5 cm, resaltado) es lo opuesto a lo que dice Sabiston (riesgo de malignidad bajo en <5 cm).",
+  "tema": "higado",
+  "stem": "¿Qué factor se asocia más fuertemente con la transformación maligna de un adenoma hepático?",
+  "opts": [
+   "Asociación con obesidad",
+   "Subtipo beta-catenina positivo",
+   "Tamaño inferior a 5 cm",
+   "Uso previo de anticonceptivos orales",
+   "Localización en el segmento caudado"
+  ]
+ },
+ "c1b06df1d2": {
+  "k": "c1b06df1d2",
+  "estado": "corregida",
+  "ans": 1,
+  "why": "Una lesión hepática hipervascular homogénea con cicatriz central en una mujer joven que no toma anticonceptivos es característica de hiperplasia nodular focal: Sabiston la describe con cicatriz fibrosa central y fuerte realce en fase arterial. El adenoma suele ser heterogéneo (grasa, hemorragia, necrosis), con realce periférico y se asocia a anticonceptivos; el hemangioma muestra realce nodular periférico; el CHC y el colangiocarcinoma no encajan con la cicatriz central estable en una paciente sana.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1487 del PDF (HNF: cicatriz central, intensa vascularización en fase arterial; adenoma heterogéneo)",
+   "de Virgilio ABSITE 3.ª ed., p. 70 del PDF (respuesta 12: cicatriz central estrellada, hallazgo distintivo de HNF)"
+  ],
+  "nota": "Clave original A (adenoma, resaltado) no concuerda con los libros; la respalda B.",
+  "tema": "higado",
+  "stem": "Una mujer de 30 años presenta una masa hepática de 4 cm descubierta incidentalmente. Es asintomática y no usa anticonceptivos orales. La TC trifásica muestra una lesión hipervascular homogénea con cicatriz central y sin evidencia de cápsula. ¿Cuál es el diagnóstico más probable?",
+  "opts": [
+   "Adenoma hepático",
+   "Hiperplasia nodular focal",
+   "Hemangioma",
+   "Hepatocarcinoma",
+   "Colangiocarcinoma"
+  ]
+ },
+ "61a2588c60": {
+  "k": "61a2588c60",
+  "estado": "dudosa",
+  "ans": null,
+  "why": "Ni Sabiston ni el ABSITE ni Giménez de la carpeta tratan la colangiopatía del VIH. En la literatura revisada por pares (Europe PMC, informes PMID 37885561 y 42040584) se describe como estenosis y dilataciones de conductos biliares intra y extrahepáticos (aspecto de colangitis esclerosante secundaria, a menudo con estenosis papilar) en inmunosupresión avanzada, lo que haría defendibles tanto B como E; los cálculos pigmentarios (clave original A) no se mencionan. No hay una fuente que permita elegir entre B y E.",
+  "fuentes": [
+   "Europe PMC PMID 37885561 (MRCP en colangiopatía del SIDA: estenosis intra y extrahepáticas)",
+   "Europe PMC PMID 42040584 (colangiopatía del SIDA por Cryptosporidium)"
+  ],
+  "nota": "Clave original A (cálculos pigmentarios, resaltado) sin respaldo. Dos opciones defendibles (B y E) y los libros de la carpeta no cubren el tema.",
+  "tema": "via-biliar",
+  "stem": "¿Cuál es el hallazgo más típico de la colangiopatía del VIH?",
+  "opts": [
+   "Cálculos pigmentarios",
+   "Estenosis difusas del colédoco",
+   "Colecistitis enfisematosa",
+   "Várices gástricas",
+   "Colangitis esclerosante primaria"
+  ]
+ },
+ "35036c990b": {
+  "k": "35036c990b",
+  "estado": "dudosa",
+  "ans": null,
+  "why": "Sabiston dice que la rotura espontánea del hemangioma es rarísima y que la rotura constituye indicación de resección, pero no menciona la embolización arterial (clave original) ni da el manejo del hemoperitoneo con inestabilidad. Con las fuentes de la carpeta la resección queda respaldada y la embolización no; el enunciado además no indica el estado hemodinámico, dato que decide entre ambas.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1488 del PDF (rotura como indicación de resección)"
+  ],
+  "nota": "Clave original B (embolización arterial selectiva, resaltado). La fuente respalda A (resección) y falta el estado hemodinámico en el enunciado.",
+  "tema": "higado",
+  "stem": "¿Cuál es el tratamiento de elección para una rotura espontánea de hemangioma hepático con hemoperitoneo?",
+  "opts": [
+   "Resección hepática urgente",
+   "Embolización arterial selectiva",
+   "Drenaje percutáneo",
+   "Observación con líquidos y hemoderivados",
+   "Biopsia hepática"
+  ]
+ },
+ "d5722e10dd": {
+  "k": "d5722e10dd",
+  "estado": "confirmada",
+  "ans": 2,
+  "why": "El ácido ursodesoxicólico es el tratamiento médico estándar de primera línea de la colangitis biliar primaria y mejora la supervivencia. La colestiramina solo trata el prurito (secuestrante de ácidos biliares), no la enfermedad; los inmunosupresores (prednisona, azatioprina, tacrolimus) no son el tratamiento estándar.",
+  "fuentes": [
+   "Europe PMC PMID 41269525 (Optimizing Care in PBC: Treatments and the Second-Line Decision; UDCA primera línea)",
+   "Europe PMC PMID 42232646 (PBC-related pruritus: secuestrantes de ácidos biliares como primera línea del prurito)",
+   "Sabiston 21.ª ed., p. 640 del PDF (descripción de la colangitis biliar primaria; no detalla el tratamiento)"
+  ],
+  "nota": "Clave original C coincide. Los libros de la carpeta no detallan el tratamiento de la CBP; se apoya en revisiones revisadas por pares. La mención de prurito severo es un distractor hacia la colestiramina.",
+  "tema": "via-biliar",
+  "stem": "Una mujer de 45 años con enfermedad hepática autoinmune y prurito severo es diagnosticada con colangitis biliar primaria. ¿Cuál es el tratamiento médico estándar inicial?",
+  "opts": [
+   "Prednisona",
+   "Colestiramina",
+   "Ácido ursodesoxicólico",
+   "Azatioprina",
+   "Tacrolimus"
+  ]
+ },
+ "f0c731e33e": {
+  "k": "f0c731e33e",
+  "estado": "dudosa",
+  "ans": null,
+  "why": "Pasada a dudosa por el supervisor: el diagnóstico se deduce: las heces de color arcilla y la pérdida de 15 kg también apuntan a cáncer de páncreas (opciones C y D), y ningún libro resuelve este caso. (El revisor había propuesto la opción B.) El cuadro (alcohol, dolor epigástrico irradiado a la espalda que empeora con la comida, heces claras y pérdida de peso) corresponde a pancreatitis crónica con insuficiencia exocrina. La TC muestra con frecuencia calcificaciones pancreáticas (50%) y dilatación ductal (68%). La esteatorrea implica grasa fecal aumentada (>7 g/día), no disminuida. La amilasa y lipasa no se elevan de forma importante y el CA 19-9 muy alto o las lesiones neoplásicas apuntan a cáncer.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1567-1568 del PDF (manifestaciones, hallazgos de TC y grasa fecal >7 g/día)"
+  ],
+  "nota": "Clave original B coincide. La parte sobre amilasa/lipasa y CA 19-9 no está dicha textualmente en la fuente citada; la opción B es la que respalda directamente Sabiston.",
+  "tema": "pancreas-bazo",
+  "stem": "Un hombre de 45 años con antecedentes de alcoholismo se presenta con dolor abdominal persistente. Describe que el dolor empeora después de comer, lo localiza en la región epigástrica con irradiación hacia la espalda. Además, ha notado heces de color arcilla. Su temperatura hoy es de 37.1 °C, presión arterial 135/80 mmHg, pulso 80 lpm, y respiración 16 rpm. Su peso ha disminuido 15 kg respecto a la medición de hace 6 meses. El gastroenterólogo realiza una colangiopancreatografía por resonancia magnética (MRCP)¿Cuál de los siguientes resultados es más probable encontrar en la evaluación de este paciente?",
+  "opts": [
+   "Grasa fecal disminuida",
+   "Calcificaciones granulares en la tomografía",
+   "Aumento muy elevado de CA 19-9 sérico",
+   "Múltiples lesiones neoplásicas mal definidas en la tomografía",
+   "Aumento significativo de amilasa y lipasa sérica"
+  ]
+ },
+ "3a44f47273": {
+  "k": "3a44f47273",
+  "estado": "confirmada",
+  "ans": 4,
+  "why": "El páncreas divisum es la falta de fusión de los conductos de Wirsung (ventral) y Santorini (dorsal): la mayor parte del páncreas drena por el conducto de Santorini a la papila menor, lo que predispone a pancreatitis recurrente. La MRCP con dos conductos separados, dorsal y ventral, lo define. El páncreas anular, el quiste de colédoco y la unión pancreatobiliar anómala no se definen por dos conductos independientes.",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 86 del PDF (respuestas 8 y 9)",
+   "de Virgilio ABSITE 3.ª ed., p. 82 del PDF (enunciado)"
+  ],
+  "nota": "Clave original E coincide. La ictericia leve del enunciado es un distractor.",
+  "tema": "pancreas-bazo",
+  "stem": "Un hombre de 69 años presenta dolor abdominal recurrente diagnosticado como pancreatitis aguda en el pasado. Una historia clínica detallada no revela factores de riesgo. Al examen, hay ictericia leve. Los estudios de laboratorio muestran: Amilasa sérica: 310 U/L Lipasa sérica: 290 U/L Bilirrubina total: 3.3 mg/dL Bilirrubina directa: 1.5 mg/dL Una MRCP muestra dos conductos pancreáticos separados, uno dorsal y uno ventral. ¿Cuál es el diagnóstico más probable?",
+  "opts": [
+   "Páncreas anular",
+   "Unión pancreatobiliar anómala",
+   "Quiste de colédoco",
+   "Pancreatitis hereditaria",
+   "Divisum pancreático"
+  ]
+ },
+ "c41abd4b3f": {
+  "k": "c41abd4b3f",
+  "estado": "dudosa",
+  "ans": null,
+  "why": "Pasada a dudosa por el supervisor: el enunciado no da el diagnóstico (no dice pancreatitis ni lipasa), y los libros no coinciden: el ABSITE indica ayuno, pero Sabiston prefiere la nutrición enteral temprana. (El revisor había propuesto la opción D.) En la pancreatitis aguda los pilares del manejo son la hidratación intensiva con cristaloides, el control del dolor y la nutrición temprana. Los antibióticos profilácticos no reducen necrosis infectada ni mortalidad y solo se dan si hay infección o colecciones infectadas; la fiebre inicial es parte del SRIS. La CPRE de rutina no está indicada en la pancreatitis biliar aguda sin colangitis y la cirugía no es el paso inicial.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1561-1562 del PDF (tratamiento; antibióticos profilácticos no recomendados; CPRE)",
+   "de Virgilio ABSITE 3.ª ed., p. 75 del PDF (NPO, fluidos; antibióticos no de rutina)"
+  ],
+  "nota": "Clave original D coincide. MAL HECHA: el enunciado no menciona el diagnóstico de pancreatitis ni la lipasa, y Sabiston prefiere la nutrición enteral temprana en lugar del ayuno; el ABSITE sí indica NPO.",
+  "tema": "pancreas-bazo",
+  "stem": "Un hombre de 30 años presenta náuseas, vómitos y dolor abdominal intenso que ha empeorado en el último día. El dolor es peor al estar en decúbito y lo describe como punzante, irradiado a la espalda. No tiene antecedentes médicos relevantes ni consume alcohol, drogas o tabaco. Su temperatura es 38.3 °C, PA 140/87 mmHg, pulso 110 lpm. A la palpación, hay dolor y defensa epigástrica. ¿Cuál es el siguiente mejor paso en el manejo?",
+  "opts": [
+   "TAC abdominal",
+   "CPRE",
+   "Ayuno, hidratación IV, analgésicos y antibióticos",
+   "Ayuno, hidratación IV y analgésicos",
+   "Cirugía"
+  ]
+ },
+ "abb812e794": {
+  "k": "abb812e794",
+  "estado": "confirmada",
+  "stem": "Un hombre de 65 años con alcoholismo presenta náuseas, vómitos y dolor epigástrico punzante. Se le diagnostica pancreatitis aguda. ¿Cuál de los siguientes hallazgos de laboratorio forma parte de los criterios de Ranson al ingreso?",
+  "opts": [
+   "Edad > 45 años",
+   "Caída del hematocrito > 10%",
+   "Leucocitos > 16,000/mm³",
+   "Secuestro de líquidos > 6 L",
+   "Calcio sérico < 8.0 mg/dL"
+  ],
+  "ans": 2,
+  "why": "Los criterios de Ranson al ingreso (pancreatitis no biliar) son: edad > 55 años, glucemia > 200 mg/dl, leucocitos > 16.000/mm3, LDH > 350 UI/l y AST > 250 UI/l. Por eso la correcta es leucocitos > 16,000. La edad límite es 55 (no 45). Hematocrito (caída > 10%), calcio < 8 mg/dl y líquidos > 6 l se miden a las 48 h, no al ingreso.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1560 del PDF (cuadro 56.1, criterios de Ranson)"
+  ],
+  "tema": "pancreas-bazo"
+ },
+ "27f7e61a6b": {
+  "k": "27f7e61a6b",
+  "estado": "dudosa",
+  "stem": "Un hombre de 50 años presenta dolor epigástrico agudo tras una picadura de escorpión. Se sospecha pancreatitis. Se hospitaliza y se obtienen los siguientes laboratorios: glucosa 250 mg/dL, leucocitos 17,500/mm³, calcio sérico 8.5 mg/dL, calcio sérico 7.9 mg/dL. ¿Cuál es la mortalidad estimada según criterios de Ranson?",
+  "opts": [
+   "2%",
+   "5%",
+   "15%",
+   "40%",
+   "100%"
+  ],
+  "ans": null,
+  "why": "Pasada a dudosa por el supervisor: el enunciado trae dos valores de calcio (8.5 y 7.9) sin decir cuál es el de las 48 h, y eso cambia el puntaje de Ranson; además, la tabla de mortalidad no está en los libros. (El revisor había propuesto la opción C.) Con glucosa 250 (> 200) y leucocitos 17.500 (> 16.000) ya hay 2 criterios al ingreso; el calcio 7,9 mg/dl (< 8 a las 48 h) suma el tercero. Ranson = 3 puntos. Con 3-4 puntos la mortalidad estimada es de 15% (0-2: baja, 5-6: 40%, >= 7: casi 100%). Sabiston da los criterios de Ranson y define grave >= 3, pero no trae la tabla de mortalidad; esa tabla viene de una revisión revisada por pares.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1560 del PDF (cuadro 56.1, criterios de Ranson)",
+   "Europe PMC PMC10225832, 'Utility of Ranson score, CT severity index and CRP criteria...' (2023): puntajes 0-2, 3-4, 5-6, 7-11 = mortalidad 0-3%, 15%, 40%, casi 100%",
+   "Europe PMC PMC9727576, World J Gastrointest Surg 2022 (revisión de severidad en pancreatitis aguda): Ranson 3-4 = 15%"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "MAL HECHA: el texto del banco venía cortado ('5 mg/dL Ca sérico: 7.9 mg/dL'); se reparó con la imagen original (picadura de escorpión, glucosa 250, leucocitos 17,500, dos valores de calcio 8.5 y 7.9). El enunciado no dice cuál calcio es el de las 48 h; se asume que el 7.9 es el de 48 h (el calcio < 8 es criterio de 48 h). Clave original: C (15%), coincide."
+ },
+ "8f984340d7": {
+  "k": "8f984340d7",
+  "estado": "confirmada",
+  "stem": "Un hombre de 33 años con antecedentes de pancreatitis alcohólica se presenta con distensión abdominal y dolor persistente 4 semanas después de la última crisis. La tomografía computarizada revela una lesión redonda, bien delimitada, con contenido líquido, adyacente al cuerpo pancreático. ¿Cuál es el siguiente paso más adecuado en el manejo?",
+  "opts": [
+   "Resección quirúrgica",
+   "Biopsia con aguja fina",
+   "Drenaje quirúrgico abierto",
+   "Observación",
+   "Drenaje percutáneo con catéter"
+  ],
+  "ans": 3,
+  "why": "A las 4 semanas del episodio la lesión líquida redonda y bien delimitada corresponde a un seudoquiste, pero su pared fibrótica tarda al menos 4 a 8 semanas en formarse. El resumen de ABSITE indica manejo conservador al menos 6 semanas (se necesita pared madura para intervenir) y cirugía solo si han pasado >= 6 semanas y hay síntomas o tamaño > 6 cm. Por eso aún corresponde observar. Resección, biopsia y drenaje quirúrgico abierto no son el manejo inicial, y el drenaje percutáneo se reserva para el seudoquiste infectado en paciente séptico.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1564 del PDF (seudoquistes: pared tarda 4-8 semanas; drenaje percutáneo solo si infección)",
+   "de Virgilio ABSITE 3.ª ed., p. 76 del PDF (resumen de quistes pancreáticos: conservador >= 6 semanas, cirugía si >= 6 semanas y sintomático o > 6 cm)",
+   "de Virgilio ABSITE 3.ª ed., p. 87 del PDF (pregunta 14 y su explicación: manejo inicial del seudoquiste es la observación)"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "INDIRECTA: ninguna fuente trata exactamente este caso (sintomático a las 4 semanas, sin tamaño); la clave se apoya en la regla de esperar a la maduración de la pared (>= 6 semanas). Sabiston dice que los tratamientos cruentos se indican en los sintomáticos, pero no habla del tiempo mínimo; por eso se usa la regla de ABSITE. Clave original: D (Observación)."
+ },
+ "8b3d8d964e": {
+  "k": "8b3d8d964e",
+  "estado": "confirmada",
+  "stem": "Una mujer de 40 años con antecedentes de pancreatitis alcohólica presenta fiebre, leucocitosis y dolor epigástrico. La tomografía muestra una colección líquida pancreática con gas en su interior. ¿Cuál es el diagnóstico más probable?",
+  "opts": [
+   "Pseudoquiste pancreático",
+   "Necrosis pancreática estéril",
+   "Absceso pancreático",
+   "Pancreatitis crónica",
+   "Cáncer de páncreas"
+  ],
+  "ans": 2,
+  "why": "Una colección líquida pancreática con gas en su interior en una paciente con fiebre y leucocitosis es una colección infectada. Sabiston: la presencia de gas dentro de una acumulación de líquido en las pruebas de imagen es muy indicativa de infección. Entre las opciones, el absceso pancreático es la colección infectada; la necrosis estéril y el seudoquiste no explican el gas con fiebre, y la pancreatitis crónica o el cáncer no se presentan así.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1562 del PDF (acumulaciones de líquido infectadas: gas = muy indicativo de infección)",
+   "de Virgilio ABSITE 3.ª ed., p. 75 del PDF (gas extraluminal en la colección = pancreatitis necrosante infectada)",
+   "Sabiston 21.ª ed., p. 1561 del PDF (cuadro 56.4, Atlanta: 'Absceso' como complicación local)"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "INDIRECTA: los libros dicen 'colección infectada' o 'necrosis infectada' por gas, no usan la frase 'absceso pancreático' para este caso. MAL HECHA: en la nomenclatura actual (Atlanta 2012) se hablaría de necrosis infectada o necrosis encapsulada, y el enunciado no da el tiempo de evolución; la opción 'absceso' es la única que representa una colección infectada. Clave original: C."
+ },
+ "6df6abd841": {
+  "k": "6df6abd841",
+  "estado": "confirmada",
+  "stem": "Un hombre de 60 años con historia de pancreatitis crónica desarrolla una lesión quística pancreática de 5 cm en la cabeza del páncreas. Se le realiza aspiración por EUS (ultrasonido endoscópico), y el análisis revela niveles elevados de CEA. ¿Cuál es el diagnóstico más probable?",
+  "opts": [
+   "Pseudoquiste pancreático",
+   "Neoplasia mucinosa papilar intraductal (IPMN)",
+   "Cistoadenoma seroso",
+   "Quiste simple congénito",
+   "Absceso pancreático"
+  ],
+  "ans": 1,
+  "why": "Un quiste pancreático con CEA elevado es mucinoso. Según ABSITE, el IPMN tiene líquido mucinoso con CEA alto (y amilasa alta); el seudoquiste tiene amilasa alta y CEA bajo, y el cistoadenoma seroso CEA bajo. Sabiston también dice que el seudoquiste se caracteriza por amilasa alta y CEA bajo. Entre las opciones, solo el IPMN encaja; el antecedente de pancreatitis crónica no cambia la interpretación del CEA.",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 76 del PDF (tabla de lesiones quísticas pancreáticas: IPMN alta amilasa y alto CEA; seudoquiste y seroso bajo CEA)",
+   "Sabiston 21.ª ed., p. 1564 del PDF (seudoquiste: amilasa alta, CEA bajo)"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "La neoplasia quística mucinosa también tiene CEA alto, pero no está entre las opciones. Clave original: B, coincide."
+ },
+ "8880782d5d": {
+  "k": "8880782d5d",
+  "estado": "confirmada",
+  "stem": "Un hombre de 64 años con pancreatitis aguda desarrolla insuficiencia respiratoria. Presenta infiltrados bilaterales en la radiografía y PaO₂/FiO₂ de 180. ¿Cuál es el diagnóstico más probable?",
+  "opts": [
+   "Edema pulmonar cardiogénico",
+   "TEP",
+   "Neumonía por aspiración",
+   "SDRA (síndrome de distrés respiratorio agudo)",
+   "Neumonitis química"
+  ],
+  "ans": 3,
+  "why": "Infiltrados bilaterales en la radiografía y PaO2/FiO2 de 180 en un paciente con pancreatitis aguda corresponden a SDRA (criterios de Berlín: infiltrados bilaterales, PaO2/FiO2 < 300 con factor desencadenante en los 7 días previos, no explicado por causa cardiaca). Un valor de 180 es SDRA moderado (100-200). El edema cardiogénico, el TEP, la aspiración y la neumonitis química no cumplen esta definición.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 555 del PDF (definición de Berlín del SDRA)",
+   "de Virgilio ABSITE 3.ª ed., p. 243 del PDF (Berlín: leve 200-300, moderado 100-200, grave < 100)"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "El texto del banco venía sin enunciado; se reparó con la imagen original (hombre de 64 años con pancreatitis aguda, insuficiencia respiratoria, infiltrados bilaterales y PaO2/FiO2 de 180). Clave original: D, coincide."
+ },
+ "69e7763266": {
+  "k": "69e7763266",
+  "estado": "confirmada",
+  "stem": "Un paciente con pancreatitis severa desarrolla signos de sepsis y falla multiorgánica. La TAC revela necrosis pancreática con burbujas de gas. ¿Cuál es el siguiente paso más adecuado?",
+  "opts": [
+   "Antibioticoterapia sola",
+   "Pancreatectomía total",
+   "Drenaje percutáneo guiado por imagen",
+   "Observación",
+   "CPRE"
+  ],
+  "ans": 2,
+  "why": "Gas dentro de la necrosis pancreática con sepsis indica necrosis infectada. Sabiston: ante infección de una acumulación se debe instaurar drenaje (percutáneo o endoscópico) más antibióticos i.v., y el abordaje escalonado (drenaje percutáneo seguido de desbridamiento mínimamente invasivo) tiene mejor mortalidad que la necrosectomía abierta. ABSITE también pone drenaje percutáneo o endoscópico como primer paso. Antibióticos solos no resuelven la colección, la pancreatectomía total no corresponde, y la CPRE no está indicada salvo colangitis u obstrucción biliar persistente.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1562 del PDF (colecciones infectadas: drenaje percutáneo o endoscópico y antibióticos)",
+   "Sabiston 21.ª ed., p. 1564 del PDF (abordaje escalonado: drenaje percutáneo, luego desbridamiento)",
+   "de Virgilio ABSITE 3.ª ed., p. 75 del PDF (step-up: drenaje percutáneo o endoscópico, VARD a las 72 h si no mejora)"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "Clave original: C, coincide."
+ },
+ "3003fd0c62": {
+  "k": "3003fd0c62",
+  "estado": "confirmada",
+  "stem": "¿Cuál es la causa más probable de hiponatremia en un paciente con pancreatitis aguda y triglicéridos > 1800 mg/dL?",
+  "opts": [
+   "Pérdida excesiva de líquidos",
+   "Respuesta inadecuada de hormona antidiurética",
+   "Excesiva reposición de agua libre",
+   "Pseudohiponatremia",
+   "Insuficiencia suprarrenal"
+  ],
+  "ans": 3,
+  "why": "Los triglicéridos muy elevados desplazan agua del suero y producen un sodio falsamente bajo (pseudohiponatremia). ABSITE (pancreatitis con sodio 125 y triglicéridos 1800) lo explica así y advierte que corregirla con solución salina hipertónica sería un error. Las otras causas (pérdida de líquidos, ADH inadecuada, exceso de agua libre, insuficiencia suprarrenal) no explican este cuadro.",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 86 del PDF (pregunta 6 y su explicación, pseudohiponatremia por hipertrigliceridemia)"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "El texto del banco decía 'pan aguda'; se reparó como 'pancreatitis aguda' según la imagen. Clave original: D, coincide."
+ },
+ "802faef9ee": {
+  "k": "802faef9ee",
+  "estado": "corregida",
+  "stem": "¿Cuántos criterios modificados de Glasgow se necesitan para clasificar pancreatitis como grave en las primeras 48 h?",
+  "opts": [
+   "5",
+   "1",
+   "3",
+   "4",
+   "2"
+  ],
+  "ans": 2,
+  "why": "La puntuación de Glasgow-Imrie (modificada) se calcula con 8 variables en las primeras 48 h y una puntuación >= 3 indica pancreatitis grave probable. Por lo tanto se necesitan 3 criterios, no 4. Sabiston no trae el sistema de Glasgow (solo Ranson >= 3), así que la fuente es una revisión revisada por pares.",
+  "fuentes": [
+   "Europe PMC PMC9727576, World J Gastrointest Surg 2022 (revisión de severidad en pancreatitis aguda): Glasgow-Imrie a 48 h, >= 3 = probable pancreatitis grave",
+   "Europe PMC PMC13277162, BMC Gastroenterol 2026: Glasgow-Imrie en las primeras 48 h, >= 3 = categoría de mayor riesgo"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "Clave original: 4 (resaltado). Ningún libro de la carpeta trae Glasgow; dos artículos coinciden en >= 3. Si el examen usó otro punto de corte, se desconoce. El texto del banco venía cortado ('Gl', 'pancreati'); se reparó con la imagen."
+ },
+ "df82ad8f63": {
+  "k": "df82ad8f63",
+  "estado": "confirmada",
+  "stem": "Los datos al ingreso que tienen valor pronóstico para mortalidad en pacientes con pancreatitis alcohólica incluyen todos los siguientes, EXCEPTO:",
+  "opts": [
+   "Edad",
+   "Recuento de glóbulos blancos",
+   "Amilasa",
+   "Glucosa",
+   "Lactato deshidrogenasa"
+  ],
+  "ans": 2,
+  "why": "Los datos de ingreso con valor pronóstico (Ranson) son: edad, glucosa, leucocitos, LDH y AST. La amilasa no forma parte de los criterios de Ranson, por eso es la excepción. Edad, leucocitos, glucosa y LDH sí están en la lista.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1560 del PDF (cuadro 56.1, criterios de Ranson al ingreso)"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "El texto del banco venía cortado ('pancre alcohólica'); se reparó con la imagen. Clave original: C (Amilasa), coincide."
+ },
+ "6ea5aa8b9a": {
+  "k": "6ea5aa8b9a",
+  "estado": "confirmada",
+  "stem": "Una mujer de 60 años presenta pancreatitis por litiasis biliar. ¿Cuál es el mejor predictor de un cálculo residual persistente en el colédoco?",
+  "opts": [
+   "Elevación persistente de la bilirrubina total",
+   "Dilatación del colédoco al ingreso",
+   "Elevación persistente de la fosfatasa alcalina",
+   "Elevación persistente de la amilasa sérica",
+   "Dolor abdominal persistente"
+  ],
+  "ans": 0,
+  "why": "En la pancreatitis biliar, el mejor predictor de un cálculo residual en el colédoco es la elevación persistente de la bilirrubina total. La fosfatasa alcalina puede elevarse pero es peor predictor; la dilatación del colédoco al ingreso es inespecífica porque la obstrucción transitoria la produce con frecuencia; la amilasa no suele estar elevada en estos pacientes; y el dolor persistente tiene muchas causas.",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 91 del PDF (pregunta 30 y su explicación)"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "Clave original: A, coincide."
+ },
+ "eadb8a9e54": {
+  "k": "eadb8a9e54",
+  "estado": "dudosa",
+  "stem": "Todas las siguientes afirmaciones son verdaderas sobre la pancreatitis hereditaria, EXCEPTO:",
+  "opts": [
+   "Aumenta el riesgo de cáncer de páncreas",
+   "Tiene herencia autosómica dominante",
+   "Los pacientes se presentan típicamente c dolor abdominal en la infancia",
+   "La disfunción pancreática progresiva es co",
+   "Se debe a un defecto en el gen de la esteapsina"
+  ],
+  "ans": null,
+  "why": "Pasada a dudosa por el supervisor: es tipo EXCEPTO y la opción D ('la disfunción progresiva es común') no está dicha en ninguna fuente. (El revisor había propuesto la opción E.) La pancreatitis hereditaria es autosómica dominante con alta penetrancia, empieza en la infancia (5-10 años) y las personas afectadas tienen un riesgo de cáncer de páncreas más de 50 veces mayor. Se debe a mutación del gen del tripsinógeno catiónico (PRSS1) y, con menor frecuencia, de SPINK1, no a un gen de la 'esteapsina'. Por eso la falsa es la E.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1890 del PDF (pancreatitis hereditaria: AD, PRSS1, inicio a los 5-10 años)",
+   "Sabiston 21.ª ed., p. 1576 del PDF (PRSS1 y SPINK1; riesgo de cáncer de páncreas aumentado más de 50 veces)"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "INDIRECTA: la opción D (disfunción pancreática progresiva) no está dicha literalmente; Sabiston solo dice que la evolución natural es similar a la de otras pancreatitis y que causa pancreatitis crónica (p. 1576, tabla 56.6). La opción E es claramente falsa. El texto del banco venía cortado ('c dolor', 'es co'); se reparó con la imagen. Clave original: E, coincide."
+ },
+ "d95f014e6e": {
+  "k": "d95f014e6e",
+  "estado": "confirmada",
+  "stem": "El tratamiento definitivo preferido para pancreatitis aguda recurrente debido a páncreas divisum es:",
+  "opts": [
+   "Pancreatoyeyunostomía lateral (procedimi de Puestow)",
+   "Pancreatoduodenectomía (procedimiento Whipple)",
+   "Esfinterotomía de la papila menor",
+   "Esfinterotomía de la papila mayor con septotomía del conducto pancreático",
+   "Pancreatectomía distal"
+  ],
+  "ans": 2,
+  "why": "En el páncreas divisum la mayor parte del páncreas drena por el conducto de Santorini y la papila menor. Por eso, en la pancreatitis aguda recurrente, el tratamiento preferido es la esfinterotomía de la papila menor. La esfinterotomía de la papila mayor no ayuda porque drena la minoría de la glándula, y las operaciones descompresivas (Puestow, Whipple) o la pancreatectomía distal no tienen éxito porque el conducto dorsal rara vez está muy dilatado.",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 86 del PDF (pregunta 9 y su explicación)",
+   "de Virgilio ABSITE 3.ª ed., p. 75 del PDF (páncreas divisum: tratamiento es esfinterotomía endoscópica de la papila menor)"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "El texto del banco venía cortado ('páncre', 'procedimi'); se reparó con la imagen. Clave original: C, coincide."
+ },
+ "af51ba1b21": {
+  "k": "af51ba1b21",
+  "estado": "confirmada",
+  "stem": "Un hombre de 50 años con pancreatitis crónica presenta dolor crónico. La TC no muestra masas inflamatorias pero sí un conducto pancreático marcadamente dilatado con estenosis, calcificaciones y obstrucción distal. La mejor opción de tratamiento es:",
+  "opts": [
+   "Pancreatoduodenectomía (Whipple)",
+   "Pancreatectomía total",
+   "Colocación de stent endoscópico",
+   "Litotricia extracorpórea",
+   "Pancreatoyeyunostomía lateral (Puestow)"
+  ],
+  "ans": 4,
+  "why": "El Puestow (pancreatoyeyunostomía lateral) es el procedimiento descompresivo ideal cuando el conducto pancreático principal está dilatado (>= 6 mm) sin agrandamiento de la cabeza pancreática. La TC no muestra masas inflamatorias, así que no hay indicación de resecar la cabeza (Whipple, Frey, Beger). ABSITE también indica que el drenaje quirúrgico de un conducto dilatado con obstrucción distal es más eficaz que los abordajes endoscópicos, y que el Whipple o la pancreatectomía total son opciones de mayor morbilidad.",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 76 del PDF (Puestow: conducto principal dilatado >= 6 mm sin agrandamiento de la cabeza)",
+   "de Virgilio ABSITE 3.ª ed., p. 86 del PDF (pregunta 10 y su explicación: drenaje quirúrgico superior al endoscópico, Puestow requiere conducto > 6 mm)"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "El texto del banco venía cortado ('mue', 'mejor'); se reparó con la imagen. Clave original: E, coincide."
+ },
+ "e196a620da": {
+  "k": "e196a620da",
+  "estado": "confirmada",
+  "stem": "Todas las siguientes afirmaciones sobre el alcohol y su relación con el páncreas son verdaderas, EXCEPTO:",
+  "opts": [
+   "Relaja el esfínter de Oddi",
+   "Es una toxina metabólica para las células acinares pancreáticas",
+   "Aumenta la permeabilidad del conducto pancreático",
+   "Disminuye transitoriamente el flujo sanguíneo pancreático",
+   "Activa inapropiadamente la tripsina"
+  ],
+  "ans": 0,
+  "why": "ABSITE dice que el alcohol induce espasmo del esfínter de Oddi, no que lo relaje, por eso la A es la falsa. Las demás son efectos descritos: aumenta la permeabilidad del conducto pancreático y disminuye el flujo sanguíneo pancreático (ABSITE), y sus metabolitos (acetaldehído, ésteres etílicos de ácidos grasos) lesionan directamente a las células acinares y activan de forma anómala las enzimas pancreáticas dentro de ellas (Sabiston).",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 87 del PDF (pregunta 13 y su explicación: el alcohol induce espasmo del esfínter de Oddi)",
+   "Sabiston 21.ª ed., p. 1566 del PDF (alcohol: acetaldehído lesiona directamente la célula acinar, activación anómala de enzimas, menor perfusión)"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "MAL HECHA (menor): la opción E dice 'tripsina'; ABSITE dice 'quimotripsina' y Sabiston dice 'enzimas pancreáticas'. No cambia la respuesta porque la A es claramente falsa. Clave original: A, coincide."
+ },
+ "51035ecf7e": {
+  "k": "51035ecf7e",
+  "estado": "confirmada",
+  "stem": "¿Cuál de las siguientes afirmaciones es verdadera con respecto a la diabetes pancreatógena (tipo 3)?",
+  "opts": [
+   "La cetoacidosis es común",
+   "La diabetes es de fácil control",
+   "La sensibilidad periférica a la insulina está disminuida",
+   "Los niveles de glucagón y del polipéptido pancreático (PP) están bajos",
+   "La hiperglucemia suele ser severa"
+  ],
+  "ans": 3,
+  "why": "La diabetes pancreatogénica (tipo 3), que aparece en la pancreatitis crónica o tras resecar el páncreas, se asocia a niveles bajos de glucagón y de polipéptido pancreático (PP) además de insulina. Como tres hormonas reguladoras faltan, es difícil de controlar (B falsa). La sensibilidad periférica a la insulina está aumentada y la hepática disminuida (C falsa). Son raras la cetoacidosis y la hiperglucemia marcada; el paciente tiende a la hipoglucemia (A y E falsas).",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 89 del PDF (respuesta 22)",
+   "Sabiston 21.ª ed., p. 984 del PDF"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "Clave original: D (resaltado); el libro la respalda. Sabiston p. 984 también dice que en la pancreatitis crónica hay pérdida de insulina, glucagón y PP."
+ },
+ "c9680043be": {
+  "k": "c9680043be",
+  "estado": "dudosa",
+  "stem": "Todas las siguientes afirmaciones sobre el polipéptido pancreático (PP) son verdaderas, EXCEPTO:",
+  "opts": [
+   "La pancreatectomía proximal se asocia con mayor deficiencia de PP que la distal",
+   "Los tumores pancreáticos productores de PP se presentan con hipoglucemia severa",
+   "El PP regula la expresión del gen del receptor hepático de insulina",
+   "La deficiencia de PP se correlaciona con la severidad de la pancreatitis crónica",
+   "Es secretado por las células F"
+  ],
+  "ans": null,
+  "why": "Pasada a dudosa por el supervisor: es tipo EXCEPTO y la opción D no está dicha en ningún libro. (El revisor había propuesto la opción B.) Los tumores productores de PP son raros y a menudo asintomáticos (no dan hipoglucemia severa), por lo que B es la falsa. El PP regula la expresión del gen del receptor hepático de insulina (C). Lo secretan las células F de los islotes (E), concentradas en la apófisis unciforme/cabeza, por eso la resección proximal causa más déficit de PP que la distal (A). Sabiston relaciona la ausencia de PP con la diabetes tras pancreatitis crónica atrófica (D).",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 89 del PDF (respuesta 21)",
+   "Sabiston 21.ª ed., p. 968 del PDF (PP, células F)",
+   "Sabiston 21.ª ed., p. 966 del PDF (células F en la apófisis unciforme)"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "INDIRECTA: la opción D (deficiencia de PP y severidad de la pancreatitis crónica) no aparece textual en los libros; Sabiston solo dice que la ausencia de PP puede participar en la diabetes tras pancreatitis crónica atrófica. La clave B se apoya en que ABSITE dice que el tumor secretor de PP es 'a menudo asintomático'. Clave original B (resaltado)."
+ },
+ "3e16380481": {
+  "k": "3e16380481",
+  "estado": "confirmada",
+  "stem": "Un hombre alcohólico de 60 años presenta dolor abdominal crónico. Niega antecedentes de pancreatitis y por lo demás está sano. La TC muestra un quiste multiloculado de 6 cm con septos en la cola del páncreas. El tratamiento consiste en:",
+  "opts": [
+   "Pancreatectomía distal con esplenectomía",
+   "Drenaje del quiste guiado por TC",
+   "Cistogastrostomía endoscópica",
+   "Cisto-yeyunostomía en Y de Roux",
+   "CPRE con colocación de stent"
+  ],
+  "ans": 0,
+  "why": "Un quiste multiloculado y septado de 6 cm en la cola del páncreas, sin antecedente de pancreatitis, hace sospechar una neoplasia quística y no un seudoquiste. El tratamiento es resección: pancreatectomía distal con esplenectomía. El drenaje (TC, endoscópico o cistoyeyunostomía) o el stent por CPRE son para seudoquistes y no resuelven una neoplasia.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 89 del PDF (respuesta 24)"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "Clave original A (resaltado), respaldada por el libro. El libro original añade 'FNA no diagnóstica, amilasa y CEA normales altos' y la opción 'nueva imagen en 6 meses'; en esta versión del banco la opción E es CPRE con stent. No cambia la respuesta."
+ },
+ "0c562afda7": {
+  "k": "0c562afda7",
+  "estado": "dudosa",
+  "stem": "Tras un accidente automovilístico, un hombre de 55 años desarrolla ascitis persistente. La TC es normal excepto por la ascitis. La paracentesis revela líquido claro con amilasa de 5000 U/L y proteínas de 40 g/L. ¿Cuál es la afirmación verdadera respecto a esta condición?",
+  "opts": [
+   "Probablemente requerirá cirugía",
+   "La CPRE no es necesaria",
+   "Probablemente requerirá resección pancreática",
+   "Se debe realizar paracentesis completa para drenar el líquido",
+   "La somatostatina probablemente no será útil"
+  ],
+  "ans": null,
+  "why": "Pasada a dudosa por el supervisor: la pregunta no está en el ABSITE y la clave se deduce del párrafo sobre el manejo de la ascitis pancreática; ninguna fuente dice la afirmación directamente. (El revisor había propuesto la opción D.) En la ascitis pancreática (líquido con amilasa muy elevada y proteínas >25 g/L) el manejo es escalonado: primero reposo intestinal, nutrición parenteral, ayuno y paracentesis para drenar completamente el líquido. Si falla, CPRE con stent pancreático (por eso B es falsa) y, si falla, cirugía según el sitio de la lesión. La Whipple no se necesita (C falsa). La somatostatina se usa y funciona en cerca del 50% (E falsa); cerca de la mitad requiere procedimiento invasivo, no necesariamente cirugía (A no es la mejor).",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 90 del PDF (respuesta 25)",
+   "de Virgilio, ABSITE 3.ª ed., p. 89 del PDF (respuesta 25, inicio)"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "INDIRECTA: el enunciado de este banco (pregunta de 'afirmación verdadera') no está en el ABSITE 3.ª ed.; la clave D se apoya en el párrafo de manejo de la ascitis pancreática, que incluye paracentesis para drenar completamente el líquido. Clave original D (resaltado)."
+ },
+ "41664c9386": {
+  "k": "41664c9386",
+  "estado": "confirmada",
+  "stem": "Un hombre de 48 años se presenta con dolor abdominal vago de 2 semanas de duración. Recientemente fue dado de alta por un episodio de pancreatitis relacionada con el alcohol. El examen de laboratorio revela una amilasa sérica levemente elevada. La tomografía computarizada (TC) muestra una colección de líquido peripancreático de 4 cm bien circunscrita con atenuación homogénea baja. Los bordes de la colección parecen mal definidos. El paciente está afebril y hemodinámicamente estable. ¿Cuál es el siguiente paso más apropiado?",
+  "opts": [
+   "Antibióticos intravenosos (IV) y líquidos",
+   "Admitir y mantener al paciente en ayuno",
+   "Aspiración percutánea para nivel de antígeno carcinoembrionario (CEA)",
+   "Laparotomía exploratoria",
+   "Observar"
+  ],
+  "ans": 4,
+  "why": "Tras pancreatitis aguda, una colección peripancreática de 4 cm, sin fiebre y estable, es un seudoquiste. El manejo inicial es conservador: observar, porque la mayoría se resuelve sola. No hay indicación de antibióticos (no está infectado), ni de ayuno/NPO si tolera dieta oral, ni de laparotomía, y el CEA del aspirado no hace falta con esta sospecha alta de seudoquiste. Fallan el manejo conservador los seudoquistes >6 cm o >6 semanas.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 87 del PDF (respuesta 14)"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "Clave original E (resaltado), respaldada por el libro."
+ },
+ "c46f0e9f8b": {
+  "k": "c46f0e9f8b",
+  "estado": "confirmada",
+  "stem": "¿Cuál de las siguientes es la opción menos favorable para el manejo de un pseudquiste pancreático crónico grande?",
+  "opts": [
+   "Drenaje transpapilar endoscópico usando un stent",
+   "Cistogastrostomía laparoscópica",
+   "Drenaje guiado por TC con catéter tipo “pigtail”",
+   "Cisto-yeyunostomía en Y de Roux abierta",
+   "Cistogastrostomía endoscópica transgástrica"
+  ],
+  "ans": 2,
+  "why": "Para un seudoquiste crónico sintomático se prefiere el drenaje interno (endoscópico transmural o transpapilar, cistogastrostomía laparoscópica o cistoyeyunostomía abierta). El drenaje percutáneo (catéter pigtail guiado por TC) es externo, tiene más complicaciones (infección, fístula pancreaticocutánea) y solo se indica en seudoquiste infectado en paciente inestable para cirugía o endoscopia. Por eso C es la opción menos favorable.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 87 del PDF (respuesta 15)",
+   "de Virgilio, ABSITE 3.ª ed., p. 88 del PDF (continuación)"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "Clave original C (resaltado), respaldada por el libro."
+ },
+ "5f2e0714d0": {
+  "k": "5f2e0714d0",
+  "estado": "dudosa",
+  "stem": "Un hombre de 36 años es admitido para manejo de pancreatitis alcohólica aguda. ¿Cuál de los siguientes por sí solo se considera predictor de mortalidad en esta población?",
+  "opts": [
+   "BUN > 20 mg/dL",
+   "Fiebre",
+   "Recuento leucocitario > 18,000 células/L",
+   "Edad > 55 años",
+   "Presencia de derrame pleural"
+  ],
+  "ans": null,
+  "why": "Los libros no identifican un predictor único de mortalidad en pancreatitis aguda. Sabiston dice que la mortalidad se correlaciona con el número de criterios de Ranson positivos (edad >55 años y leucocitos >16 000 son criterios de Ranson, 18 000 en la biliar) y no con un solo parámetro. La clave marcada (derrame pleural) no se encontró respaldada en ABSITE ni en Sabiston; el BUN, la edad y el derrame pleural aparecen en otras escalas (BISAP) que no se pudieron leer en los libros. Sin fuente que decida, no se confirma.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1560 del PDF (Ranson: la mortalidad se correlaciona con el número de criterios)",
+   "de Virgilio, ABSITE 3.ª ed., p. 75 del PDF (resumen de pancreatitis, sin este dato)"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "Clave original E (derrame pleural, resaltado). No se halló la fuente que la sostenga; la pregunta no está en el ABSITE 3.ª ed. Ranson no usa derrame pleural. Varias opciones (BUN, edad, leucocitos) son criterios de gravedad; falta el sistema de puntuación en el enunciado."
+ },
+ "1cc0c79eeb": {
+  "k": "1cc0c79eeb",
+  "estado": "confirmada",
+  "stem": "Un hombre de 50 años con pancreatitis crónica ha fracasado al tratamiento médico y se considera para tratamiento más invasivo. ¿Cuál de las siguientes afirmaciones es verdadera respecto a las intervenciones potenciales?",
+  "opts": [
+   "La pancreatoduodenectomía (Whipple) es inapropiada para pancreatitis crónica.",
+   "Se ha demostrado que los procedimientos endoscópicos son superiores al tratamiento quirúrgico.",
+   "La pancreatoyeyunostomía lateral (Puestow) es apropiada si el conducto pancreático mide más de 6 mm.",
+   "La indicación más común para intervención invasiva en pancreatitis crónica es la disfunción exocrina y endocrina.",
+   "El control del dolor a largo plazo es similar con Puestow, Beger o Frey."
+  ],
+  "ans": 2,
+  "why": "El Puestow (pancreatoyeyunostomía lateral) abre el conducto pancreático principal en toda su longitud y requiere un conducto dilatado (>6 mm). La Whipple sí es una opción para pancreatitis crónica con enfermedad de la cabeza, aunque con más morbilidad (A falsa). La cirugía de drenaje es más eficaz que los procedimientos endoscópicos (B falsa). La indicación más común de intervención es el dolor crónico (D falsa). El mejor control del dolor a largo plazo lo dan Beger y Frey (resección limitada de la cabeza con drenaje), no es igual en las tres (E falsa).",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 86 del PDF (respuesta 10)",
+   "de Virgilio, ABSITE 3.ª ed., p. 87 del PDF (continuación)"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "MAL HECHA: en la extracción la opción A salía cortada ('La pancreatoduodenectomía (Whipple) es'); en el original dice 'es inapropiada para pancreatitis crónica'. Clave original C (resaltado), respaldada por el libro."
+ },
+ "0356c0098d": {
+  "k": "0356c0098d",
+  "estado": "confirmada",
+  "stem": "¿Cuál de las siguientes afirmaciones es verdadera respecto al alcohol y su relación con el páncreas?",
+  "opts": [
+   "Provoca espasmo del esfínter de Oddi.",
+   "Disminuye la secreción pancreática.",
+   "Disminuye la permeabilidad del conducto",
+   "Aumenta transitoriamente el flujo sanguíneo pancreático.",
+   "Inhibe la quimotripsina."
+  ],
+  "ans": 0,
+  "why": "El etanol provoca espasmo del esfínter de Oddi, con aumento de la presión ductal. Además aumenta la permeabilidad del conducto (C falsa), disminuye el flujo sanguíneo pancreático (D falsa), activa de forma inapropiada la quimotripsina (E falsa) y solo estimula brevemente la secreción pancreática (B falsa).",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 87 del PDF (respuesta 13)"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "Clave original A (resaltado), respaldada por el libro."
+ },
+ "e7546a4059": {
+  "k": "e7546a4059",
+  "estado": "confirmada",
+  "stem": "Un hombre alcohólico de 60 años se presenta con dolor abdominal crónico, vago. Niega antecedentes de pancreatitis y por lo demás está en buen estado de salud. La TC revela un quiste multiloculado, septado, de 6 cm en la cola del páncreas. El manejo consiste en:",
+  "opts": [
+   "Pancreatectomía distal y esplenectomía",
+   "Drenaje guiado por TC del quiste",
+   "Cistogastrostomía endoscópica",
+   "Cisto-yeyunostomía en Y de Roux",
+   "Nueva imagen en 6 meses"
+  ],
+  "ans": 0,
+  "why": "Quiste multiloculado y septado de 6 cm en la cola, en un alcohólico sin pancreatitis previa, es sospechoso de neoplasia quística. El procedimiento de elección es la pancreatectomía distal con esplenectomía, porque tiene síntomas, es buen candidato quirúrgico y la lesión es grande, septada y multiloculada. Drenaje (TC, endoscópico) o cistoyeyunostomía son para seudoquistes; esperar 6 meses no es lo indicado en un quiste sintomático con estas características.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 89 del PDF (respuesta 24)"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "Clave original A (resaltado), respaldada por el libro."
+ },
+ "2ca2fa66dc": {
+  "k": "2ca2fa66dc",
+  "estado": "confirmada",
+  "stem": "Después de un accidente de tráfico, se desarrolla ascitis persistente en un hombre de 55 años. Aparte de la ascitis, los hallazgos en TC son normales. La paracentesis revela líquido claro con amilasa de 5000 U/L y proteína de 40 g/L. El paciente falla el intento de reposo intestinal, nutrición parenteral y paracentesis. El manejo definitivo consistiría en:",
+  "opts": [
+   "Pancreatectomía distal",
+   "Colocación de catéter tipo “pigtail”",
+   "Pancreatoyeyunostomía en Y de Roux",
+   "Pancreatoduodenectomía",
+   "Esfinterotomía pancreática y colocación de stent transduodenal pancreático"
+  ],
+  "ans": 4,
+  "why": "En la ascitis pancreática que falla el manejo conservador (reposo intestinal, nutrición parenteral, paracentesis), el siguiente paso es la CPRE con esfinterotomía y stent pancreático transduodenal. La cirugía (pancreatectomía distal si la rotura es distal, pancreatoyeyunostomía en Y de Roux si es de cuerpo) queda para cuando falla el stent; la Whipple no es necesaria.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 89-90 del PDF (respuesta 25)"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "Clave original E (resaltado), respaldada por el libro, que da E como respuesta de la pregunta 25."
+ },
+ "0d937aefb4": {
+  "k": "0d937aefb4",
+  "estado": "confirmada",
+  "stem": "Un hombre de 60 años se presenta con dolor epigástrico crónico e ictericia. La TC revela edema difuso del páncreas con compresión del conducto colédoco intrapancreático. La biopsia con aguja del páncreas muestra fibrosis difusa e infiltrado plasmocitario y linfocitario. Los niveles séricos de IgG están elevados. El manejo primario consiste en:",
+  "opts": [
+   "Procedimiento de Whipple",
+   "Esteroides",
+   "Quimioterapia",
+   "Hepaticoyeyunostomía",
+   "CPRE con colocación de stent"
+  ],
+  "ans": 1,
+  "why": "Edema difuso del páncreas con infiltrado linfoplasmocitario, fibrosis y IgG elevada es pancreatitis autoinmunitaria. El tratamiento de elección son los esteroides, a los que responde bien. No se necesita quimioterapia ni cirugía/procedimientos endoscópicos invasivos.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 90 del PDF (respuesta 26)",
+   "Sabiston 21.ª ed., p. 1566 del PDF (pancreatitis autoinmunitaria)"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "Clave original B (resaltado), respaldada por el libro."
+ },
+ "75e5496a12": {
+  "k": "75e5496a12",
+  "estado": "dudosa",
+  "stem": "A un hombre de 26 años se le diagnostica pancreatitis tropical. ¿Cuál de las siguientes afirmaciones es verdadera sobre esta condición?",
+  "opts": [
+   "Es poco común en adolescentes.",
+   "Se asocia con cálculos biliares.",
+   "Es probable que tenga familiares con la enfermedad.",
+   "Inicialmente se maneja con descompresión endoscópica.",
+   "No se asocia con diabetes."
+  ],
+  "ans": null,
+  "why": "Sabiston solo dice que la pancreatitis tropical es rara en EE. UU., más frecuente cerca de 30° del ecuador (India), asociada a yuca y a mutaciones de SPINK1 (45-50% de los pacientes). No dice nada sobre antecedente familiar, edad de presentación, diabetes, cálculos biliares ni manejo endoscópico, de modo que ninguna opción queda confirmada ni descartada por las fuentes disponibles. La clave marcada (familiares con la enfermedad) solo se podría inferir de la base genética, lo que no alcanza.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1566 del PDF (pancreatitis tropical)"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "Clave original C (resaltado). MAL HECHA: la opción C salía cortada ('Es probable que tenga familiares con la'); en el original dice 'enfermedad'. La pregunta no está en el ABSITE 3.ª ed."
+ },
+ "dfd56e505f": {
+  "k": "dfd56e505f",
+  "estado": "confirmada",
+  "stem": "¿Cuál de las siguientes afirmaciones es verdadera respecto a la anatomía o el desarrollo embriológico del páncreas?",
+  "opts": [
+   "El vaso más comúnmente lesionado durante la disección detrás del cuello del páncreas es la vena celíaca.",
+   "El páncreas recibe su irrigación arterial solo de la arteria celíaca.",
+   "El páncreas ventral constituye la cabeza y parte del cuerpo del páncreas.",
+   "El drenaje venoso del páncreas es hacia la vena cava inferior.",
+   "El proceso unciforme está dorsal a la vena porta y la arteria mesentérica superior."
+  ],
+  "ans": 4,
+  "why": "El proceso unciforme se ubica dorsal a la vena porta y a la arteria mesentérica superior (aunque ventral a la aorta). El páncreas ventral forma el proceso unciforme y la parte inferior de la cabeza (C falsa). El vaso más lesionado detrás del cuello es la vena mesentérica superior, no la celíaca (A falsa). Recibe sangre del tronco celíaco y de la mesentérica superior (B falsa). El drenaje venoso es al sistema porta, no a la cava inferior (D falsa).",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 90 del PDF (respuesta 28)"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "Clave original E (resaltado), respaldada por el libro."
+ },
+ "a2ee00229e": {
+  "k": "a2ee00229e",
+  "estado": "confirmada",
+  "stem": "Un hombre de 35 años se presenta con dolor abdominal severo y sensibilidad abdominal difusa. La TC con contraste IV muestra áreas de hipoatenuación en el páncreas. Sus signos vitales son estables. Su temperatura es de 38.4°C. ¿Cuál de las siguientes afirmaciones es verdadera respecto a su condición?",
+  "opts": [
+   "Se debe realizar aspiración con aguja fina (FNA) para cultivo.",
+   "Se ha demostrado que los antibióticos IV tempranos mejoran la supervivencia.",
+   "La necrosectomía temprana disminuye la morbilidad y mortalidad comparado con la intervención tardía.",
+   "El paciente debe ser observado con manejo médico y nueva imagen si hay deterioro clínico.",
+   "Se debe realizar drenaje percutáneo."
+  ],
+  "ans": 3,
+  "why": "La TC con zonas de hipoatenuación (no perfundidas) indica pancreatitis necrosante. La necrosis no suele estar infectada al inicio, así que se maneja de forma conservadora y se repite la imagen si hay deterioro clínico. La FNA para cultivo se considera más tarde ante signos de sepsis (A falsa). No se recomiendan antibióticos profilácticos (B falsa). La necrosectomía temprana aumenta la morbimortalidad (C falsa). El drenaje percutáneo se usa si hay necrosis infectada comprobada (E falsa).",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 90 del PDF (respuesta 29)",
+   "de Virgilio, ABSITE 3.ª ed., p. 75 del PDF (abordaje escalonado de la necrosis)"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "MAL HECHA: en la extracción las opciones B y C salían cortadas; en el original dicen 'Se ha demostrado que los antibióticos IV tempranos mejoran la supervivencia' y 'La necrosectomía temprana disminuye la morbilidad y mortalidad comparado con la intervención tardía'. Clave original D (resaltado), respaldada por el libro."
+ },
+ "227618f564": {
+  "k": "227618f564",
+  "estado": "confirmada",
+  "stem": "Un hombre de 50 años tiene un quiste esplénico no parasitario de 8 cm descubierto incidentalmente. ¿Cuál de las siguientes afirmaciones es cierta respecto a esta condición?",
+  "opts": [
+   "Se debe realizar una esplenectomía",
+   "La mayoría son sintomáticos y presentan dolor en el cuadrante superior izquierdo",
+   "Puede secretar CA 19-9",
+   "El paciente debe someterse a aspiración percutánea",
+   "Es un hallazgo incidental común"
+  ],
+  "ans": 2,
+  "why": "El ABSITE responde C: los quistes esplénicos no parasitarios pueden secretar marcadores tumorales como el CA 19-9, aunque no tienen potencial maligno. Los quistes asintomáticos se observan sin importar el tamaño (no A) y la aspiración percutánea tiene alta recurrencia (no D). Casi siempre son asintomáticos (no B) y son raros (no E).",
+  "fuentes": [
+   "ABSITE (de Virgilio 3.ª ed.), cap. 6 Abdomen-Spleen, p. 99 (respuesta 10) y 96 (pregunta) del PDF",
+   "ABSITE (de Virgilio 3.ª ed.), cap. 6 Abdomen-Spleen, p. 93 (Nonparasitic cysts) del PDF"
+  ],
+  "nota": "Clave original C, respaldada por el libro.",
+  "tema": "pancreas-bazo"
+ },
+ "392e5c53ee": {
+  "k": "392e5c53ee",
+  "estado": "confirmada",
+  "stem": "Una niña de 7 años con anemia hemolítica, en quien el tratamiento conservador ha fallado, está programada para una esplenectomía electiva. ¿Cuál de las siguientes afirmaciones es cierta respecto a su condición?",
+  "opts": [
+   "Se debe realizar una ecografía preoperatoria del cuadrante superior derecho",
+   "No es necesaria la búsqueda intraoperatoria de tejido esplénico accesorio",
+   "La complicación intraoperatoria más común es la lesión pancreática",
+   "Se debe realizar una esplenectomía abierta",
+   "La cirugía debe retrasarse hasta los 10 años de edad"
+  ],
+  "ans": 0,
+  "why": "En niños con anemia hemolítica la evaluación preoperatoria incluye ecografía del cuadrante superior derecho para buscar litiasis biliar pigmentaria (y valorar colecistectomía concomitante). Siempre se busca tejido esplénico accesorio (no B), la complicación intraoperatoria más común es la hemorragia del hilio y no la lesión pancreática (no C), el abordaje de elección es el laparoscópico (no D) y no hay que esperar a los 10 años (no E; el mínimo aceptado es unos 5 años).",
+  "fuentes": [
+   "ABSITE (de Virgilio 3.ª ed.), cap. 6 Abdomen-Spleen, p. 99 (respuesta 11) y 96 (pregunta) del PDF"
+  ],
+  "nota": "Clave original A, respaldada por el libro.",
+  "tema": "pancreas-bazo"
+ },
+ "63a03ea28c": {
+  "k": "63a03ea28c",
+  "estado": "confirmada",
+  "stem": "Un hombre alcohólico de 35 años con VIH se somete a esplenectomía tras un accidente automovilístico. ¿Cuál de las siguientes afirmaciones es verdadera?",
+  "opts": [
+   "El mayor riesgo de infección posesplenectomía abrumadora (OPSI) ocurre dentro del primer año",
+   "La sospecha de OPSI debe tratarse inicialmente con una fluoroquinolona",
+   "La mayoría de casos de OPSI se deben a Haemophilus influenzae",
+   "Se recomienda profilaxis antibiótica diaria",
+   "La pérdida de IgG es el principal factor predisponente a OPSI"
+  ],
+  "ans": 3,
+  "why": "El ABSITE responde D: se indica profilaxis antibiótica diaria en menores de 5 años y en inmunocomprometidos (aquí, VIH), que pueden no responder a la vacuna neumocócica. El OPSI persiste años después de la esplenectomía (no A), se trata con cefalosporina de tercera generación (no B), el germen más frecuente es Streptococcus pneumoniae (no C) y la pérdida predisponente es de IgM, no de IgG (no E).",
+  "fuentes": [
+   "ABSITE (de Virgilio 3.ª ed.), cap. 6 Abdomen-Spleen, p. 99 (respuesta 12) y 96 (pregunta) del PDF",
+   "Sabiston 21.ª ed., p. 1603 (OPSI: la mayoría de infecciones más de 2 años después; S. pneumoniae 50-90 %) del PDF"
+  ],
+  "nota": "Clave original D, respaldada por el libro. El enunciado no dice que la profilaxis diaria aplica por el VIH; se asume por inmunodepresión. El ABSITE dice en su tabla de la p. 94 que 'la mayoría de casos ocurren en los primeros 2 años', pero en la explicación de esta pregunta dice que el riesgo persiste muchos años; Sabiston apoya lo segundo, así que A sigue siendo falsa.",
+  "tema": "pancreas-bazo"
+ },
+ "27d2660d9e": {
+  "k": "27d2660d9e",
+  "estado": "confirmada",
+  "stem": "Luego de una esplenectomía por trauma, ¿cuál es el momento óptimo para la administración de la vacuna neumocócica?",
+  "opts": [
+   "Día postoperatorio 1",
+   "Día postoperatorio 4",
+   "Día postoperatorio 7",
+   "Día postoperatorio 10",
+   "Día postoperatorio 14"
+  ],
+  "ans": 4,
+  "why": "En esplenectomía de urgencia (p. ej. por trauma) no hubo tiempo de vacunar antes; las vacunas se aplican 14 días después de la esplenectomía (Sabiston añade 'o al alta, lo que ocurra primero'). El ABSITE indica vacunar idealmente 2 semanas antes de la cirugía y 2 semanas después si es de urgencia. Por eso la opción de día 14 es la que coincide con las fuentes.",
+  "fuentes": [
+   "ABSITE (de Virgilio 3.ª ed.), cap. 6 Abdomen-Spleen, p. 93 (Vaccinations) del PDF",
+   "Sabiston 21.ª ed., p. 1603 (Inmunización) del PDF"
+  ],
+  "nota": "Clave original E (día 14), respaldada por ambos libros. Matiz: Sabiston dice 'a los 14 días o al alta, lo que ocurra primero', por lo que el alta podría ser antes; ninguna otra opción tiene respaldo y el día 14 es el momento citado por ambos libros.",
+  "tema": "pancreas-bazo"
+ },
+ "a70c56fe71": {
+  "k": "a70c56fe71",
+  "estado": "confirmada",
+  "stem": "Mujer de 32 años con artritis reumatoide e infecciones recurrentes. Al examen físico presenta esplenomegalia, y los laboratorios muestran neutropenia marcada. ¿Cuál de las siguientes afirmaciones es verdadera respecto de esta condición?",
+  "opts": [
+   "La esplenectomía es el tratamiento inicial de elección",
+   "Existe tendencia a desarrollar úlceras en las extremidades superiores",
+   "El recuento de neutrófilos no mejora con intervención quirúrgica",
+   "Los pacientes tienen anticuerpos contra los núcleos de neutrófilos",
+   "Los corticosteroides están contraindicados"
+  ],
+  "ans": 3,
+  "why": "Es el síndrome de Felty (artritis reumatoide, esplenomegalia y neutropenia). El ABSITE responde D: los pacientes tienen anticuerpos contra los núcleos de los neutrófilos. El tratamiento inicial son corticoides, que suelen mejorar la cifra de neutrófilos (no A, no E); la tendencia es a úlceras en las piernas, no en los brazos (no B); y tras esplenectomía el recuento de neutrófilos suele mejorar de inmediato (no C).",
+  "fuentes": [
+   "ABSITE (de Virgilio 3.ª ed.), cap. 6 Abdomen-Spleen, p. 100 (respuesta 14) y 96 (pregunta) del PDF"
+  ],
+  "nota": "INDIRECTA: el texto del libro explica que la respuesta es D pero la frase 'anticuerpos contra los núcleos de neutrófilos' solo figura como la opción clave; la explicación habla de complejos inmunes sobre la superficie de los leucocitos. Las demás opciones sí se refutan directamente en el libro.",
+  "tema": "pancreas-bazo"
+ },
+ "8cdacca0f6": {
+  "k": "8cdacca0f6",
+  "estado": "confirmada",
+  "stem": "¿Cuál de las siguientes afirmaciones es cierta respecto al bazo ectópico o “errante”?",
+  "opts": [
+   "Es la presencia de un bazo accesorio en una ubicación inusual",
+   "Es más común en hombres",
+   "No requiere tratamiento quirúrgico incluso si es sintomático",
+   "Puede provocar torsión esplénica",
+   "Se diagnostica mejor con angiografía mesentérica"
+  ],
+  "ans": 3,
+  "why": "Sabiston: el bazo errante carece de fijaciones peritoneales normales, por lo que el pedículo esplénico es largo y 'propenso a la torsión'. No es un bazo accesorio (no A), se ve en niños y mujeres de 20 a 40 años (no B), la torsión sintomática se resuelve con esplenopexia o esplenectomía (no C) y el diagnóstico se confirma con TC con contraste, no con angiografía mesentérica (no E).",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1599 (Bazo errante) del PDF",
+   "ABSITE (de Virgilio 3.ª ed.), cap. 6 Abdomen-Spleen, p. 93 (Lack of normal peritoneal attachments results in a wandering spleen) del PDF"
+  ],
+  "nota": "Clave original D, respaldada por el libro.",
+  "tema": "pancreas-bazo"
+ },
+ "d20c4e365b": {
+  "k": "d20c4e365b",
+  "estado": "confirmada",
+  "stem": "¿Cuál de las siguientes afirmaciones es cierta sobre la esferocitosis hereditaria (HS)?",
+  "opts": [
+   "Se transmite como rasgo autosómico recesivo",
+   "El bazo suele ser más pequeño de lo normal",
+   "La esferocitosis desaparece en el frotis tras esplenectomía",
+   "Se asocia con úlceras en piernas",
+   "Un Coombs directo positivo confirma el diagnóstico"
+  ],
+  "ans": 3,
+  "why": "El ABSITE responde D: la esferocitosis hereditaria se asocia con úlceras en las piernas, que cicatrizan tras la esplenectomía. Es autosómica dominante (no A), el bazo suele estar agrandado (no B), la esferocitosis persiste en el frotis tras esplenectomía (no C) y el Coombs directo es negativo (no E).",
+  "fuentes": [
+   "ABSITE (de Virgilio 3.ª ed.), cap. 6 Abdomen-Spleen, p. 100 (respuesta 15) y 97 (pregunta) del PDF"
+  ],
+  "nota": "Clave original D, respaldada por el libro.",
+  "tema": "pancreas-bazo"
+ },
+ "e7008f1750": {
+  "k": "e7008f1750",
+  "estado": "confirmada",
+  "stem": "Niño de 12 años con equimosis, fiebre de 101.2°F, plaquetas en 30,000/μL, Hb 8.2 mg/dL, frotis con plaquetas grandes. Refiere infección respiratoria reciente. Su orina es rosada. Segunda admisión por estos síntomas. ¿Cuál de las siguientes afirmaciones es cierta respecto a su condición?",
+  "opts": [
+   "Si se requiere esplenectomía, deben administrarse plaquetas justo antes de la incisión",
+   "En niños, el tratamiento inicial es inmunoglobulina intravenosa",
+   "El bazo suele ser palpable",
+   "Todos los niños con plaquetas <50,000/μL deben hospitalizarse",
+   "En adultos, esta condición es más frecuente en mujeres"
+  ],
+  "ans": 4,
+  "why": "Es una PTI en niño. El ABSITE indica que en adultos la PTI es 2 a 3 veces más común en mujeres. El tratamiento inicial es prednisona (la mayoría de niños no necesita tratamiento), no IGIV (no B); el bazo suele no estar agrandado (no C); los niños con plaquetas mayores de 30.000 no se hospitalizan (no D); y las plaquetas se dan antes de la incisión solo si hay sangrado preoperatorio, no de rutina (no A).",
+  "fuentes": [
+   "ABSITE (de Virgilio 3.ª ed.), cap. 6 Abdomen-Spleen, p. 98 (respuesta 3) y 95 (pregunta) del PDF"
+  ],
+  "nota": "MAL HECHA: Clave original E, respaldada por el libro. la opción A es defendible solo en el caso de sangrado preoperatorio (el libro la admite como excepción); sin esa condición es falsa. Además, la opción E difiere de la del libro (la del libro era 'precedida de enfermedad viral'), pero el dato citado también está en el texto del libro.",
+  "tema": "pancreas-bazo"
+ },
+ "5f28af3f33": {
+  "k": "5f28af3f33",
+  "estado": "confirmada",
+  "stem": "¿Cuál de las siguientes condiciones representa la mejor indicación para esplenectomía?",
+  "opts": [
+   "Sarcoidosis",
+   "Enfermedad de Gaucher",
+   "Mielofibrosis",
+   "Leucemia de células pilosas con neutropenia",
+   "Hiperesplenismo secundario en un paciente cirrótico"
+  ],
+  "ans": 3,
+  "why": "El ABSITE responde D: la esplenectomía es útil en la leucemia de células pilosas con citopenias (aumenta los recuentos, mejora el dolor y la saciedad precoz). No está indicada en sarcoidosis, Gaucher ni mielofibrosis salvo que haya hiperesplenismo, ni en pacientes con hipertensión portal.",
+  "fuentes": [
+   "ABSITE (de Virgilio 3.ª ed.), cap. 6 Abdomen-Spleen, p. 98 (respuesta 4) y 95 (pregunta) del PDF"
+  ],
+  "nota": "Clave original D, respaldada por el libro.",
+  "tema": "pancreas-bazo"
+ },
+ "64752f831f": {
+  "k": "64752f831f",
+  "estado": "confirmada",
+  "stem": "Radiografía abdominal de mujer de 30 años muestra calcificación en anillo de sello en el cuadrante superior izquierdo. La TC revela aneurisma de 2 cm en la arteria esplénica, justo distal al eje celíaco. El páncreas es normal. ¿Cuál de las siguientes afirmaciones es cierta respecto a esta condición?",
+  "opts": [
+   "Es un aneurisma visceral poco común",
+   "Es probablemente un pseudoaneurisma",
+   "Se asocia con fenómeno de doble ruptura",
+   "Suele surgir en la porción proximal de la arteria esplénica",
+   "La mayoría de pacientes requiere intervención"
+  ],
+  "ans": 2,
+  "why": "Es un aneurisma de la arteria esplénica verdadero. El ABSITE responde C: se asocia al fenómeno de doble ruptura (sangrado inicial al saco menor y luego a la cavidad peritoneal). Es el aneurisma visceral más común (no A), la mayoría son verdaderos y los pseudoaneurismas se ven tras pancreatitis (no B), surge en la porción media a distal (no D) y la mayoría puede observarse, aunque en una mujer en edad fértil se trata (no E).",
+  "fuentes": [
+   "ABSITE (de Virgilio 3.ª ed.), cap. 6 Abdomen-Spleen, p. 98 (respuesta 5) y 95 (pregunta) del PDF"
+  ],
+  "nota": "Clave original C, respaldada por el libro. Nota: en esta versión la opción E dice 'la mayoría requiere intervención', que es falsa (el libro dice que la mayoría puede observarse).",
+  "tema": "pancreas-bazo"
+ },
+ "53ef08a929": {
+  "k": "53ef08a929",
+  "estado": "confirmada",
+  "stem": "Dos meses después de esplenectomía por PTI, un paciente presenta petequias y disminución de plaquetas. Frotis sin cuerpos de Howell-Jolly. ¿Cuál es el siguiente mejor paso para el diagnóstico?",
+  "opts": [
+   "Tomografía computarizada de abdomen",
+   "Biopsia de médula ósea",
+   "No se necesitan estudios; administrar esteroides",
+   "Exploración con eritrocitos radiomarcados",
+   "No se necesita ningún estudio; administrar inmunoglobulina"
+  ],
+  "ans": 3,
+  "why": "Si baja la cifra de plaquetas tras esplenectomía por PTI y no hay cuerpos de Howell-Jolly, hay que sospechar un bazo accesorio omitido; se estudia con imagen de radionúclidos (eritrocitos marcados). La TC tiene sensibilidad de solo 60 % (no A), la biopsia de médula ósea no tiene papel (no B) y no se debe tratar sin estudio (no C, E).",
+  "fuentes": [
+   "ABSITE (de Virgilio 3.ª ed.), cap. 6 Abdomen-Spleen, p. 98 (respuesta 6) y 96 (pregunta) del PDF"
+  ],
+  "nota": "Clave original D, respaldada por el libro.",
+  "tema": "pancreas-bazo"
+ },
+ "c22c4a7aba": {
+  "k": "c22c4a7aba",
+  "estado": "confirmada",
+  "stem": "¿Cuál de las siguientes afirmaciones es cierta respecto a la púrpura trombocitopénica inmunitaria (PTI)?",
+  "opts": [
+   "En adultos, la esplenectomía debe realizarse al momento del diagnóstico",
+   "Es más probable que se desarrolle una forma crónica en adultos que en niños",
+   "El diagnóstico se establece eficazmente con un frotis de sangre periférica",
+   "La inmunoglobulina no es eficaz para elevar el recuento plaquetario",
+   "En adultos, la esplenectomía debe retrasarse hasta después de la segunda recaída"
+  ],
+  "ans": 1,
+  "why": "El ABSITE responde B: los adultos desarrollan con más probabilidad la forma crónica de PTI que los niños. La esplenectomía en adultos se indica por falla del tratamiento médico, uso prolongado de esteroides y la mayoría de primeras recaídas (no A, no E); el frotis muestra plaquetas grandes pero no establece el diagnóstico, que es de exclusión (no C); la inmunoglobulina sí eleva las plaquetas (no D).",
+  "fuentes": [
+   "ABSITE (de Virgilio 3.ª ed.), cap. 6 Abdomen-Spleen, p. 98 (respuesta 7) y 96 (pregunta) del PDF"
+  ],
+  "nota": "Clave original B, respaldada por el libro.",
+  "tema": "pancreas-bazo"
+ },
+ "8198e81da6": {
+  "k": "8198e81da6",
+  "estado": "confirmada",
+  "stem": "¿Cuál de las siguientes afirmaciones es cierta respecto de la púrpura trombocitopénica trombótica (PTT)?",
+  "opts": [
+   "No provoca hemólisis",
+   "Se asocia a insuficiencia hepática",
+   "La esplenectomía es el tratamiento de primera línea en adultos",
+   "El test de Coombs es positivo",
+   "La causa más común de muerte es la hemorragia intracerebral"
+  ],
+  "ans": 4,
+  "why": "El ABSITE responde E: la causa de muerte más común en la PTT es la hemorragia intracerebral. Sí produce hemólisis (anemia hemolítica microangiopática; no A), se asocia a insuficiencia renal y no hepática (no B), el tratamiento de primera línea es el recambio plasmático (no C) y el Coombs es negativo (no D).",
+  "fuentes": [
+   "ABSITE (de Virgilio 3.ª ed.), cap. 6 Abdomen-Spleen, p. 99 (respuesta 8) y 96 (pregunta) del PDF"
+  ],
+  "nota": "Clave original E, respaldada por el libro.",
+  "tema": "pancreas-bazo"
+ },
+ "ed77f2d8c0": {
+  "k": "ed77f2d8c0",
+  "estado": "confirmada",
+  "stem": "¿Cuál de los siguientes hallazgos es menos probable en un paciente después de esplenectomía?",
+  "opts": [
+   "Eritrocitos con depósitos de hierro",
+   "Hematíes fragmentados e irregulares",
+   "Monocitosis persistente",
+   "Acantocitos",
+   "Eritrocitos con fragmentos nucleares"
+  ],
+  "ans": 1,
+  "why": "Tras esplenectomía se ven cuerpos de Pappenheimer (eritrocitos con depósitos de hierro), acantocitos, cuerpos de Howell-Jolly (fragmentos nucleares) y monocitosis persistente. Los eritrocitos fragmentados e irregulares (esquistocitos) son patológicos e indican CID o anemia hemolítica traumática como la PTT, por lo que son el hallazgo menos probable.",
+  "fuentes": [
+   "ABSITE (de Virgilio 3.ª ed.), cap. 6 Abdomen-Spleen, p. 99 (respuesta 9) y 96 (pregunta) del PDF",
+   "ABSITE (de Virgilio 3.ª ed.), cap. 6 Abdomen-Spleen, p. 94 (hallazgos del frotis) del PDF"
+  ],
+  "nota": "Clave original B, respaldada por el libro.",
+  "tema": "pancreas-bazo"
+ },
+ "6f288de40a": {
+  "k": "6f288de40a",
+  "estado": "confirmada",
+  "stem": "¿Cuál es la fuente más común de absceso esplénico?",
+  "opts": [
+   "Diseminación hematógena",
+   "Infección secundaria de un hematoma",
+   "Infección secundaria de un quiste",
+   "Extensión local de una perforación colónica",
+   "Extensión local de un absceso pancreático"
+  ],
+  "ans": 0,
+  "why": "Sabiston: aproximadamente el 70 % de los abscesos esplénicos se deben a la diseminación hematógena de un organismo desde otra localización (endocarditis, osteomielitis, uso de drogas intravenosas). La extensión por contigüidad desde colon, riñón o páncreas es menos frecuente.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1599 (Absceso esplénico) del PDF",
+   "ABSITE (de Virgilio 3.ª ed.), cap. 6 Abdomen-Spleen, p. 93 (Splenic abscesses: bacteremia como primera etiología) del PDF"
+  ],
+  "nota": "Clave original A, respaldada por Sabiston.",
+  "tema": "pancreas-bazo"
+ },
+ "d8f9b7b10f": {
+  "k": "d8f9b7b10f",
+  "estado": "confirmada",
+  "stem": "Mujer de 40 años, con antecedente de esplenectomía por trastorno mieloproliferativo, presenta anorexia, dolor abdominal y fiebre baja. GB: 14,000/uL, plaquetas: 500,000/uL. TC sin contraste muestra edema intestinal difuso y ascitis leve. ¿Cuál es el diagnóstico más probable?",
+  "opts": [
+   "Infección posesplenectomía abrumadora (OPSI)",
+   "Trombosis de la vena porta",
+   "Peritonitis primaria",
+   "Colitis isquémica",
+   "Úlcera duodenal perforada"
+  ],
+  "ans": 1,
+  "why": "Tras esplenectomía por un trastorno mieloproliferativo, la anorexia, el dolor abdominal, la leucocitosis y la trombocitosis orientan a trombosis de la vena porta: el ABSITE dice que se presenta así y que el mayor riesgo está en la esplenomegalia con trastorno mieloproliferativo, por la hipercoagulabilidad de la trombocitosis. El diagnóstico se hace con TC con contraste y se trata con anticoagulación. OPSI da síntomas gripales que progresan a sepsis fulminante; la peritonitis primaria es monobacteriana en cirróticos con ascitis; la colitis isquémica da dolor izquierdo y diarrea sanguinolenta en ancianos con bajo flujo; la úlcera perforada da dolor epigástrico y peritonitis.",
+  "fuentes": [
+   "ABSITE, p. 97 del PDF (pregunta 16)",
+   "ABSITE, p. 100 del PDF (respuesta 16)",
+   "Sabiston 21.ª ed., p. 1602 del PDF"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "Clave original B (resaltado); el libro coincide. El enunciado es casi literal de la pregunta 16 del ABSITE."
+ },
+ "4c1b386804": {
+  "k": "4c1b386804",
+  "estado": "dudosa",
+  "stem": "¿Cuál de las siguientes afirmaciones es cierta respecto de la leucemia de células pilosas?",
+  "opts": [
+   "La cladribina (leustatina) es hepatotóxica y se debe evitar en pacientes con cirrosis",
+   "La esplenectomía es el tratamiento de primera línea",
+   "Es un trastorno clonal de linfocitos T que afecta sangre y médula",
+   "Se utiliza con frecuencia 5-fluorouracilo",
+   "Se asocia a mayor riesgo de cáncer de tiroides"
+  ],
+  "ans": null,
+  "why": "Ninguna opción queda respaldada por las fuentes. Sabiston dice que las células de la leucemia de células pilosas son linfocitos B (no T, descarta C) y que el tratamiento de primera línea son los análogos de purina (cladribina), no la esplenectomía (descarta B); no menciona 5-fluorouracilo (D) ni hepatotoxicidad de la cladribina en cirróticos (A). Sobre E, Sabiston dice que estos pacientes tienen un riesgo doble o triple de otras neoplasias, sobre todo cáncer de piel, pulmón, próstata y adenocarcinomas digestivos, sin nombrar el tiroides. Un estudio italiano de 513 pacientes tratados con cladribina no halló exceso significativo de segundos cánceres (SIR 0,86 en varones y 1,13 en mujeres).",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1597 del PDF",
+   "ABSITE, p. 98 del PDF (respuesta 4)",
+   "Cancers (Basel) 2024, Second Neoplasms in Italian Patients with Hairy Cell Leukemia after Treatment with Cladribine (PMID 38672557)",
+   "Am J Hematol 2017, Hairy cell leukemia 2018: Update on diagnosis, risk-stratification, and treatment (PMID 29110361)"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "Clave original E (resaltado, aula virtual). Ningún libro menciona cáncer de tiroides asociado a la leucemia de células pilosas, y A-D contradicen o no aparecen en las fuentes; no se puede confirmar E ni elegir otra. Sin fuente no se adivina."
+ },
+ "d66c6196a2": {
+  "k": "d66c6196a2",
+  "estado": "confirmada",
+  "stem": "¿Cuál es la causa más común de ruptura esplénica espontánea a nivel mundial?",
+  "opts": [
+   "Leucemia",
+   "Malaria",
+   "Hemofilia",
+   "Anemia hemolítica",
+   "Linfoma de Hodgkin"
+  ],
+  "ans": 1,
+  "why": "La malaria es la causa número uno de ruptura esplénica espontánea en el mundo según el ABSITE (la mononucleosis infecciosa lo es en EE. UU.). Las causas menos frecuentes son anemia hemolítica, hemofilia, trastornos mielodisplásicos, lupus, diálisis y mieloma. Las neoplasias hematológicas rara vez se complican con ruptura aunque afecten al bazo (leucemia, linfoma).",
+  "fuentes": [
+   "ABSITE, p. 97 del PDF (pregunta 17)",
+   "ABSITE, p. 100 del PDF (respuesta 17)"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "Clave original B (resaltado); el libro coincide."
+ },
+ "42fc8124f9": {
+  "k": "42fc8124f9",
+  "estado": "dudosa",
+  "stem": "Una mujer de 44 años con antecedentes de cáncer de ovario se presenta con hemoglobina de 7.2 g/dL. La tomografía computarizada muestra una masa esplénica solitaria. ¿Cuál es el siguiente paso más adecuado?",
+  "opts": [
+   "Biopsia esplénica con aguja",
+   "Quimioterapia sistémica",
+   "Esplenectomía",
+   "Radioterapia dirigida",
+   "Observación"
+  ],
+  "ans": null,
+  "why": "Pasada a dudosa por el supervisor: ningún libro trata este caso; la clave se deduce de que Sabiston acepta la esplenectomía en metástasis esplénicas con síntomas y de reportes de caso. (El revisor había propuesto la opción C.) Sabiston indica que la esplenectomía es adecuada para el diagnóstico, tratamiento y paliación de tumores esplénicos, y que puede ser paliativa en pacientes bien escogidos con metástasis esplénicas sintomáticas, y que cualquier neoplasia maligna primaria puede metastatizar al bazo, aunque es raro. En una paciente con cáncer de ovario, anemia (Hb 7,2) y masa esplénica solitaria, la esplenectomía da diagnóstico y tratamiento. Las otras opciones (biopsia con aguja, quimioterapia, radioterapia, observación) no aparecen como manejo en las fuentes. Reportes de casos de metástasis esplénica aislada tratadas con esplenectomía apoyan la conducta.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1598 del PDF",
+   "Europe PMC: reportes de caso de metástasis esplénica aislada tratada con esplenectomía (p. ej., PMID 40476095, PMID 42004158)"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "INDIRECTA: ningún libro trae este caso exacto; la conclusión se apoya en la frase de Sabiston sobre esplenectomía en metástasis esplénicas sintomáticas y en reportes de casos. MAL HECHA: el texto de la pregunta venía cortado en el banco (empezaba en '2 g/dL'). Se reparó con el original: mujer de 44 años con antecedente de cáncer de ovario y hemoglobina de 7,2 g/dL. Clave original C (resaltado)."
+ },
+ "dafd360fec": {
+  "k": "dafd360fec",
+  "estado": "dudosa",
+  "stem": "Un hombre de 24 años se presenta tras accidente automovilístico con dolor abdominal y signos de hipovolemia. La ecografía FAST muestra líquido libre en el abdomen. La TC revela laceración esplénica grado III. Está estable tras líquidos intravenosos. ¿Cuál es el manejo más apropiado?",
+  "opts": [
+   "Esplenectomía inmediata",
+   "Embolización arterial esplénica",
+   "Laparotomía exploradora",
+   "Observación hospitalaria con controles",
+   "Lavado peritoneal diagnóstico"
+  ],
+  "ans": null,
+  "why": "Pasada a dudosa por el supervisor: la clave se deduce de los criterios de embolización, y los libros no coinciden en cuándo embolizar (Sabiston describe un protocolo que emboliza los grados III a V). (El revisor había propuesto la opción D.) El paciente está estable tras líquidos, así que se maneja de forma no quirúrgica: Sabiston dice que quienes responden a la reanimación con fisiología normalizada suelen tratarse sin cirugía (éxito global cerca del 90%). El ABSITE reserva la angioembolización para grado mayor que III, 'blush' de contraste, hemoperitoneo moderado, sangrado activo o seudoaneurisma, y la cirugía para inestables o con peritonitis. Aquí no hay inestabilidad ni hallazgos de embolización, por lo que corresponde observación con controles seriados (en monitorización, con umbral bajo para operar si empeora). Esplenectomía, laparotomía y lavado peritoneal no están indicados en un paciente estable.",
+  "fuentes": [
+   "ABSITE, p. 266 del PDF (respuesta 29)",
+   "Sabiston 21.ª ed., p. 439 del PDF",
+   "Sabiston 21.ª ed., p. 440 del PDF"
+  ],
+  "tema": "trauma",
+  "nota": "INDIRECTA: ningún libro trae este caso exacto; se deduce de los criterios del ABSITE (embolización solo si grado mayor que III o blush, etc.). Matiz: Sabiston describe el protocolo de su institución, que emboliza lesiones de alto grado III-V a las 24 h aunque no haya extravasación; por eso B es defendible en algunos centros, pero no es la norma general del ABSITE. Clave original D (resaltado)."
+ },
+ "091a68bd65": {
+  "k": "091a68bd65",
+  "estado": "dudosa",
+  "stem": "Un paciente asplénico por esplenectomía previa acude por fiebre, escalofríos y malestar general. La PA es 90/60 mmHg y presenta petequias. ¿Qué hallazgo en sangre periférica esperas encontrar?",
+  "opts": [
+   "Esferocitos",
+   "Células en anillo de sello",
+   "Cuerpos de Heinz",
+   "Cuerpos de Howell-Jolly",
+   "Inclusiones de Pappenheimer"
+  ],
+  "ans": null,
+  "why": "La clave original (cuerpos de Howell-Jolly) es el hallazgo clásico de la asplenia, pero las fuentes también hacen verdaderas otras opciones. El ABSITE dice que tras esplenectomía se ven cuerpos de Howell-Jolly (fragmentos nucleares), cuerpos de Heinz y cuerpos de Pappenheimer (depósitos de hierro), además de células en diana y acantocitos; Sabiston lista esos mismos cuerpos como lo que el bazo normalmente elimina. Como C (Heinz) y E (Pappenheimer) también son hallazgos del asplénico y el enunciado no distingue cuál, la pregunta tiene varias respuestas defendibles. Los esferocitos y las células en anillo de sello no se citan como hallazgo postesplenectomía.",
+  "fuentes": [
+   "ABSITE, p. 94 del PDF (tabla de frotis periférico)",
+   "ABSITE, p. 99 del PDF (respuesta 9)",
+   "Sabiston 21.ª ed., p. 1594 del PDF (cuadro 57.1)"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "Clave original D (resaltado). MAL HECHA: el texto estaba cortado en el banco ('esplenectomía pre', 'malestar gene'); se reparó con el original. Se marca dudosa porque Heinz y Pappenheimer también son hallazgos postesplenectomía según el ABSITE."
+ },
+ "8df747c42f": {
+  "k": "8df747c42f",
+  "estado": "confirmada",
+  "stem": "Un paciente con talasemia mayor desarrolla esplenomegalia masiva. Se decide esplenectomía. ¿Cuál de las siguientes medidas debe tomarse antes del procedimiento?",
+  "opts": [
+   "Transfusión de glóbulos rojos",
+   "Profilaxis con antivirales",
+   "Evaluación de anticuerpos anti-Rh",
+   "Vacunación contra bacterias encapsuladas",
+   "Colonoscopía previa"
+  ],
+  "ans": 3,
+  "why": "Antes de una esplenectomía hay que vacunar contra bacterias encapsuladas (Streptococcus pneumoniae, Neisseria meningitidis, Haemophilus influenzae), idealmente 2 semanas antes si es electiva (Sabiston: 10 a 12 semanas antes y al menos 14 días antes). El riesgo de sepsis postesplenectomía es mayor en la talasemia mayor. Las otras medidas no son preparación estándar de esplenectomía: antivirales, anticuerpos anti-Rh y colonoscopía no aparecen como requisito, y la transfusión no aparece como medida previa en las fuentes.",
+  "fuentes": [
+   "ABSITE, p. 93 del PDF (III.A Vaccinations)",
+   "ABSITE, p. 99 del PDF (respuesta 13)",
+   "Sabiston 21.ª ed., p. 1603 del PDF"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "MAL HECHA: el texto estaba cortado en el banco ('medi' por 'medidas', 'encapsulada'); se reparó con el original, sin cambiar la respuesta. Clave original D (resaltado)."
+ },
+ "9c863f9bf3": {
+  "k": "9c863f9bf3",
+  "estado": "confirmada",
+  "stem": "Una mujer de 30 años desarrolla dolor abdominal izquierdo e hipotensión después de un accidente de esquí. FAST positivo. La TC muestra lesión esplénica grado V. ¿Cuál es el tratamiento más apropiado?",
+  "opts": [
+   "Embolización selectiva",
+   "Observación con vigilancia estrecha",
+   "Laparoscopía exploradora",
+   "Esplenectomía urgente",
+   "Laparotomía diagnóstica"
+  ],
+  "ans": 3,
+  "why": "Con hipotensión y FAST positivo, la paciente es inestable: Sabiston indica que los que no responden a la reanimación con líquido intraabdominal en la FAST requieren exploración, y que el tratamiento quirúrgico se necesita si hay inestabilidad al ingreso; el ABSITE agrega que en el inestable se recomienda esplenectomía abierta. La lesión grado V es la más grave de la escala AAST. Embolización y observación son para pacientes estables; la laparoscopía y la laparotomía diagnóstica no son el tratamiento definitivo cuando la lesión ya está identificada por TC.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 439 del PDF",
+   "Sabiston 21.ª ed., p. 440 del PDF",
+   "ABSITE, p. 266 del PDF (respuesta 29)"
+  ],
+  "tema": "trauma",
+  "nota": "MAL HECHA: el texto estaba cortado en el banco ('abdom', 'accide', 'lesió'); se reparó con el original. Clave original D (resaltado)."
+ },
+ "8e30550247": {
+  "k": "8e30550247",
+  "estado": "dudosa",
+  "stem": "Una mujer de 35 años es sometida a esplenectomía por esferocitosis hereditaria. ¿Qué cambio hematológico se espera en el postoperatorio?",
+  "opts": [
+   "Aumento de linfocitos B circulantes",
+   "Disminución de reticulocitos",
+   "Desaparición de esferocitos",
+   "Leucocitosis y trombocitosis reactiva",
+   "Anemia ferropénica"
+  ],
+  "ans": null,
+  "why": "Pasada a dudosa por el supervisor: los libros hablan de leucocitosis y trombocitosis tras cualquier esplenectomía, no en la esferocitosis, y ninguno trata la opción B (menos reticulocitos). (El revisor había propuesto la opción D.) Tras la esplenectomía son comunes la leucocitosis (sobre todo neutrófilos maduros, desde el primer día) y el aumento de plaquetas, según el ABSITE; Sabiston menciona la trombocitosis reactiva postesplenectomía. En la esferocitosis hereditaria la esplenectomía corrige la anemia pero no normaliza la morfología: los esferocitos persisten en el frotis (descarta C). No hay fuente para aumento de linfocitos B (A) ni anemia ferropénica (E).",
+  "fuentes": [
+   "ABSITE, p. 99 del PDF (respuesta 9)",
+   "ABSITE, p. 100 del PDF (respuesta 15)",
+   "Sabiston 21.ª ed., p. 1596 del PDF",
+   "Sabiston 21.ª ed., p. 1602 del PDF"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "INDIRECTA: las fuentes dicen leucocitosis y trombocitosis tras esplenectomía en general, no en esferocitosis en particular. La opción B (disminución de reticulocitos) no se trata en los libros consultados; clínicamente cabe que baje al cesar la hemólisis, pero no hay fuente citada. MAL HECHA: el stem del banco traía basura al final ('via ral. s das...'); se limpió con el original. Clave original D (resaltado)."
+ },
+ "aedac64875": {
+  "k": "aedac64875",
+  "estado": "confirmada",
+  "stem": "Una mujer de 28 años sufre un trauma cerrado en el abdomen. La tomografía muestra un bazo normal, pero líquido libre en la pelvis sin otro hallazgo. La paciente está hemodinámicamente estable. ¿Cuál es el siguiente paso más apropiado?",
+  "opts": [
+   "Laparotomía exploradora",
+   "Lavado peritoneal diagnóstico",
+   "Monitoreo y observación",
+   "Laparoscopía diagnóstica",
+   "Angiografía"
+  ],
+  "ans": 2,
+  "why": "Con trauma cerrado, bazo normal, solo líquido libre pélvico y paciente hemodinámicamente estable y evaluable, el manejo inicial es observación con exploraciones abdominales seriadas. El ABSITE dice que en un paciente alerta, no ventilado, el examen seriado es el manejo inicial pese al líquido libre (aunque este sin lesión de órgano sólido debe hacer sospechar víscera hueca). Sabiston indica que el líquido libre inexplicado exige valoración cuidadosa con exploraciones seriadas, y que la laparoscopía es una opción segura; la TC por sí sola no lo define. Laparotomía, lavado y angiografía no son el paso inicial en un estable.",
+  "fuentes": [
+   "ABSITE, p. 263 del PDF (respuesta 18)",
+   "Sabiston 21.ª ed., p. 436 del PDF",
+   "Sabiston 21.ª ed., p. 443 del PDF"
+  ],
+  "tema": "trauma",
+  "nota": "INDIRECTA: la fuente más cercana es la respuesta 18 del ABSITE (otro caso, con fractura de Chance); se aplica el mismo principio. Si hay dolor, peritonitis o examen poco confiable, la conducta cambia (laparoscopía o laparotomía). MAL HECHA: texto cortado en el banco ('cerrad', 'hemodinámicame', 'apropiado' sin signo); se reparó con el original. Clave original C (resaltado)."
+ },
+ "b413b06391": {
+  "k": "b413b06391",
+  "estado": "confirmada",
+  "stem": "Una mujer de 70 años se presenta con anemia leve, dolor abdominal inespecífico y una masa sólida esplénica en estudios de imagen. ¿Cuál es el diagnóstico más probable?",
+  "opts": [
+   "Linfoma",
+   "Hemangioma",
+   "Metástasis de ovario",
+   "Quiste esplénico",
+   "Sarcoma"
+  ],
+  "ans": 0,
+  "why": "El linfoma es el tumor más frecuente con afectación del bazo (Sabiston) y el tumor primario esplénico más común es el linfoma no Hodgkin (ABSITE). El hemangioma es el tumor benigno más común y suele ser un hallazgo en bazos extirpados por otra causa, pero la pregunta pide el diagnóstico más probable de una masa sólida con anemia en una mujer de 70 años. Las neoplasias secundarias (metástasis) del bazo son raras, y los sarcomas (angiosarcoma) y los quistes son menos frecuentes; los quistes además son de aspecto quístico, no sólido.",
+  "fuentes": [
+   "ABSITE, p. 93 del PDF (II. Splenic masses)",
+   "Sabiston 21.ª ed., p. 1598 del PDF"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "MAL HECHA: texto cortado en el banco ('anem', 'mas'); se reparó con el original. Clave original A (resaltado)."
+ },
+ "94c949af30": {
+  "k": "94c949af30",
+  "estado": "dudosa",
+  "stem": "Una mujer de 32 años con antecedentes de lupus eritematoso sistémico presenta dolor abdominal, fiebre y náuseas. La tomografía muestra múltiples áreas hipodensas en el bazo. ¿Cuál es el diagnóstico más probable?",
+  "opts": [
+   "Infartos esplénicos",
+   "Abscesos esplénicos",
+   "Linfoma",
+   "Hematomas esplénicos",
+   "Metástasis esplénicas"
+  ],
+  "ans": null,
+  "why": "Ninguna fuente de los libros decide. El lupus se menciona en el ABSITE solo como causa rara de ruptura esplénica espontánea y en Sabiston como causa de trombocitopenia; ningún libro relaciona el lupus con infartos esplénicos. Sabiston describe que los abscesos esplénicos causan dolor abdominal, fiebre y TC con lesiones, y tienen mortalidad de hasta 80% si son múltiples en inmunodeprimidos; por eso abscesos (B) y infartos (A) son defendibles con fiebre y múltiples áreas hipodensas. No hay dato en el enunciado (cuña periférica, émbolos, cultivos) que decida.",
+  "fuentes": [
+   "ABSITE, p. 100 del PDF (respuesta 17)",
+   "Sabiston 21.ª ed., p. 1599 del PDF (absceso esplénico)"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "Clave original A (resaltado). MAL HECHA: texto cortado en el banco ('l eritematoso', 'abdomi', 'múlt'); se reparó con el original. Se marca dudosa porque los libros no respaldan infartos sobre abscesos."
+ },
+ "114313b0be": {
+  "k": "114313b0be",
+  "estado": "dudosa",
+  "stem": "Una mujer de 60 años con antecedentes de esplenectomía por trauma se presenta con sepsis por neumococo. ¿Cuál es la mejor estrategia para reducir el riesgo de recurrencia en el futuro?",
+  "opts": [
+   "Vacunación anual con neumococo",
+   "Profilaxis antibiótica diaria prolongada",
+   "Esplenectomía profiláctica",
+   "Terapia con inmunoglobulina",
+   "Transfusión regular de plaqueta"
+  ],
+  "ans": null,
+  "why": "Las fuentes no respaldan la clave original (B, profilaxis antibiótica diaria prolongada) ni la opción A tal como está escrita. Sabiston dice que el estándar es inmunizar con PCV13 y luego PPSV23 y repetir cada 5 años (el CDC pide revacunar y reeducar a los 2 a 6 años), y que existe una controversia significativa sobre la profilaxis antibiótica postesplenectomía. El ABSITE indica profilaxis diaria solo para menores de 5 años e inmunodeprimidos. Una mujer de 60 años con esplenectomía por trauma no cumple esos criterios, y la vacunación neumocócica no es 'anual' sino con revacunación cada 5 años; la esplenectomía profiláctica, la inmunoglobulina y las plaquetas no tienen respaldo.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1603 del PDF",
+   "Sabiston 21.ª ed., p. 1604 del PDF (tabla 57.1)",
+   "ABSITE, p. 99 del PDF (respuesta 12)"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "Clave original B (resaltado). MAL HECHA: texto cortado en el banco con basura al final; se reparó con el original. Se marca dudosa porque el libro apoya vacunación/revacunación (A es la más cercana pero dice 'anual') y no la profilaxis antibiótica diaria en este caso."
+ },
+ "8854034674": {
+  "k": "8854034674",
+  "estado": "dudosa",
+  "stem": "Un hombre de 35 años llega al servicio de urgencias tras una caída mientras montaba a caballo. Se queja de dolor en el cuadrante superior izquierdo. No tiene antecedentes médicos significativos. Está alerta y orientado. Sus signos vitales son: presión arterial 98/63 mmHg, pulso 116/min, temperatura 37 °C. En el examen presenta sensibilidad a la palpación en el cuadrante superior izquierdo y dolor con descompresión. Una tomografía computarizada con contraste muestra una laceración de 3 cm en el parénquima esplénico sin extravasación activa de contraste y un pequeño hemoperitoneo. El laboratorio muestra: hemoglobina 12.4 g/dL, leucocitos 9 × 10³ /μL, hematocrito 37.5 %, plaquetas 180 × 10³ /μL. ¿Cuál es el siguiente paso más apropiado?",
+  "opts": [
+   "Angiografía con embolización",
+   "Observación en la UCI",
+   "Laparotomía exploradora",
+   "Laparoscopía diagnóstica",
+   "Transfusión de glóbulos rojos"
+  ],
+  "ans": null,
+  "why": "Las fuentes no deciden entre observación en UCI y angioembolización. El ABSITE reserva la embolización para grado mayor que III, 'blush', hemoperitoneo moderado, sangrado activo o seudoaneurisma, y exige para el manejo no quirúrgico que no haya peritonitis ni choque; Sabiston emboliza en su institución lesiones de grado III-V a las 24 h aunque no haya extravasación, y pide monitorización en cuidados intensivos para las de grado alto. En el enunciado hay taquicardia (116/min), PA 98/63 y dolor con descompresión (signo que el ABSITE cita contra el manejo no quirúrgico), y una laceración de 3 cm que está en el límite entre grado II y III de la escala AAST (1-3 cm frente a >3 cm); no se da el grado.",
+  "fuentes": [
+   "ABSITE, p. 266 del PDF (respuesta 29)",
+   "Sabiston 21.ª ed., p. 439 del PDF",
+   "Sabiston 21.ª ed., p. 440 del PDF"
+  ],
+  "tema": "trauma",
+  "nota": "Clave original B (resaltado). Falta el grado AAST y no queda claro si el paciente es estable; dos fuentes difieren en el umbral para embolizar."
+ },
+ "c9e209f7e7": {
+  "k": "c9e209f7e7",
+  "estado": "dudosa",
+  "stem": "Un hombre de 32 años es atropellado por un coche y presenta traumatismo cerrado en el abdomen. Está consciente y alerta, con dolor en el hipocondrio izquierdo. En urgencias: presión arterial 90/50 mmHg, pulso 122/min, frecuencia respiratoria 24/min, temperatura 36.8 °C. El examen FAST es positivo. Se inicia reanimación con líquidos. ¿Cuál es el siguiente paso más apropiado?",
+  "opts": [
+   "Tomografía computarizada abdominal",
+   "Laparoscopía",
+   "Lavado peritoneal diagnóstico",
+   "Laparotomía exploradora",
+   "Angiografía abdominal"
+  ],
+  "ans": null,
+  "why": "Falta el dato que decide: la respuesta a los líquidos. Sabiston indica que los pacientes con líquido intraabdominal en la FAST que no responden a la reanimación requieren exploración, mientras que los que responden con fisiología normalizada pueden tratarse sin cirugía y se hace TC. El paciente llega con PA 90/50 y pulso 122 y solo dice que 'se inicia reanimación'. Si no respondiera, la laparotomía (D, la clave original) sería correcta; si respondiera, correspondería TC (A). El ABSITE trae un caso similar (PA 80, FAST positivo, sin respuesta a 1 L de cristaloide y 2 unidades de sangre) donde la respuesta es laparotomía.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 435 del PDF",
+   "Sabiston 21.ª ed., p. 439 del PDF",
+   "ABSITE, p. 256 del PDF (pregunta 27)",
+   "ABSITE, p. 265 del PDF (respuesta 27)"
+  ],
+  "tema": "trauma",
+  "nota": "Clave original D (resaltado). Con hipotensión persistente D sería correcta; el enunciado no dice si hubo respuesta a líquidos."
+ },
+ "9effb4c46f": {
+  "k": "9effb4c46f",
+  "estado": "dudosa",
+  "stem": "Un hombre de 45 años, sin antecedentes médicos, llega a urgencias tras ser golpeado con una barra metálica. Está hemodinámicamente estable. Una tomografía computarizada revela laceración esplénica grado IV. ¿Cuál de los siguientes hallazgos indica intervención quirúrgica?",
+  "opts": [
+   "Laceración del ligamento gastroesplénico",
+   "Leucocitosis",
+   "Líquido libre en el espacio de Morrison",
+   "Extravasación activa de contraste",
+   "Laceración grado IV"
+  ],
+  "ans": null,
+  "why": "Pasada a dudosa por el supervisor: la clave se deduce: el ABSITE dice que la extravasación activa de contraste indica angioembolización (y esplenectomía solo si no se puede embolizar), no que 'indique cirugía'. (El revisor había propuesto la opción D.) La extravasación activa de contraste en la TC indica sangrado en curso: el ABSITE la lista como criterio para angioembolización o, si no está disponible, esplenectomía, y dice que no basta observar con exámenes seriados cuando hay extravasación activa. La laceración grado IV por sí sola se maneja sin cirugía si el paciente está estable. La leucocitosis, el líquido libre en el espacio de Morrison y la laceración del ligamento gastroesplénico no son indicaciones de cirugía.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 266 del PDF (respuesta 29)",
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 264 del PDF",
+   "Sabiston 21.ª ed., p. 439 del PDF"
+  ],
+  "tema": "trauma",
+  "nota": "INDIRECTA: el libro dice que el contraste extravasado es indicación de angioembolización o, si no hay, de esplenectomía en el paciente estable; no dice literalmente 'indica cirugía'. Líquido en Morrison y leucocitosis no tienen cita directa; se descartan porque el libro solo cita las indicaciones listadas. MAL HECHA: texto con letras perdidas ('c una barra'), reparado con el original (con una barra)."
+ },
+ "50177b962c": {
+  "k": "50177b962c",
+  "estado": "confirmada",
+  "stem": "Un niño de 8 años es traído por sus padres luego de ser golpeado en el abdomen con una pelota de béisbol. Está alerta y hemodinámicamente estable. El examen físico revela dolor en el cuadrante superior izquierdo. La ecografía FAST es positiva. ¿Cuál es el siguiente paso más apropiado?",
+  "opts": [
+   "Tomografía abdominal con contraste",
+   "CPRE",
+   "Lavado peritoneal diagnóstico",
+   "Laparotomía exploradora",
+   "Observación en urgencias"
+  ],
+  "ans": 0,
+  "why": "En un niño estable con FAST positiva, la guía WSES indica que se debe hacer una TC urgente (con contraste), porque la FAST sola no define la lesión ni el manejo. La laparotomía se reserva para el que no responde a la reanimación; el lavado peritoneal y la CPRE no son el paso siguiente, y observar sin imagen no caracteriza la lesión. Sabiston también dice que en el niño las lesiones de bazo se manejan de forma conservadora según su clasificación por TC.",
+  "fuentes": [
+   "Coccolini F et al., Splenic trauma: WSES classification and guidelines for adult and pediatric patients. World J Emerg Surg 2017 (Europe PMC PMC5562999)",
+   "Sabiston 21.ª ed., p. 436 del PDF",
+   "Sabiston 21.ª ed., p. 1903 del PDF"
+  ],
+  "tema": "trauma",
+  "nota": "Clave original A (resaltado) respaldada por WSES 2017: 'A positive E-FAST examination in children should be followed by an urgent CT in stable patients (GoR 1B)'. MAL HECHA: letras perdidas en el texto (lue de, béisbol, contras), reparado con el original."
+ },
+ "63ea09c158": {
+  "k": "63ea09c158",
+  "estado": "confirmada",
+  "stem": "Un hombre de 50 años, con antecedentes de esplenectomía tras trauma, acude para evaluación preoperatoria. ¿Cuál de las siguientes vacunas debe recibir?",
+  "opts": [
+   "Vacuna contra el tétanos",
+   "Vacuna contra el neumococo",
+   "Vacuna contra el sarampión",
+   "Vacuna contra el rotavirus",
+   "Vacuna contra la fiebre amarilla"
+  ],
+  "ans": 1,
+  "why": "Tras esplenectomía se pierde la defensa contra bacterias encapsuladas, por eso se vacuna contra neumococo, meningococo y Haemophilus influenzae. El S. pneumoniae causa entre el 50 y el 90% de las sepsis postesplenectomía. El tétanos también figura en el calendario del asplénico, pero la vacuna dirigida por el riesgo de sepsis es la antineumocócica; sarampión, rotavirus y fiebre amarilla no corresponden a la pregunta.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 93 y 94 del PDF",
+   "Sabiston 21.ª ed., p. 1603 del PDF"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "MAL HECHA: texto con letras perdidas ('evalua'), reparado como 'evaluación'. Aviso: Sabiston también recomienda tétanos y sarampión (SPR) en el asplénico, así que la opción A y C no son 'falsas' en sentido absoluto; la clave es la vacuna clave del asplénico (neumococo)."
+ },
+ "dd9c7302de": {
+  "k": "dd9c7302de",
+  "estado": "confirmada",
+  "stem": "La causa más común de ruptura esplénica espontánea en todo el mundo es:",
+  "opts": [
+   "Leucemia",
+   "Malaria",
+   "Sepsis",
+   "Anemia hemolítica",
+   "Linfoma de Hodgkin"
+  ],
+  "ans": 1,
+  "why": "El ABSITE señala la malaria como la primera causa mundial de ruptura esplénica espontánea (la mononucleosis infecciosa lo es en Estados Unidos). Las infecciones causan la mayoría de los casos y las enfermedades hematológicas como leucemia o linfoma de Hodgkin son raras pese a la frecuente afectación del bazo. La anemia hemolítica aparece solo entre las causas menos frecuentes.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 100 y 101 del PDF (respuesta 17)"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "Clave original B (resaltado) respaldada. La opción 'Sepsis' sustituye a 'Hemofilia' del libro, sin cambiar la respuesta."
+ },
+ "c10ef27f08": {
+  "k": "c10ef27f08",
+  "estado": "confirmada",
+  "stem": "Todas las siguientes afirmaciones son verdaderas con respecto al hipoesplenismo, EXCEPTO:",
+  "opts": [
+   "Está asociado con colitis ulcerosa",
+   "Está asociado con anemia de células falciformes",
+   "Puede ocurrir en presencia de un bazo agrandado",
+   "Se asocia con infecciones por neumococo",
+   "Los cuerpos de Howell-Jolly están típicamente ausentes en el frotis de sangre periférica"
+  ],
+  "ans": 4,
+  "why": "En asplenia o hipoesplenismo los cuerpos de Howell-Jolly están presentes porque el bazo no los elimina, así que decir que están 'ausentes' es lo falso. El hipoesplenismo se asocia a anemia falciforme y a colitis ulcerosa (cuadro de causas), puede darse con bazo agrandado (esplenomegalia en pacientes falciformes) y se acompaña de riesgo de infección neumocócica.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1591 y 1594 del PDF (fig. 57.6: Howell-Jolly sugiere asplenia o hipoesplenismo)",
+   "Sabiston 21.ª ed., p. 1603 del PDF (sepsis por S. pneumoniae en asplénicos e hipoesplénicos)",
+   "Assessment of splenic function. Eur J Clin Microbiol Infect Dis 2010 (Europe PMC PMC2995208): tabla 3 de causas de hipoesplenismo (anemia falciforme, colitis ulcerosa) y esplenomegalia en pacientes falciformes hipoesplénicos"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "Clave original E (resaltado) respaldada. Las opciones A-C no están en el Sabiston/ABSITE de la carpeta; se respaldaron con la revisión de 2010 citada."
+ },
+ "356b62435d": {
+  "k": "356b62435d",
+  "estado": "confirmada",
+  "stem": "El riesgo de sepsis postsplenectomía es más alto en cuál de los siguientes:",
+  "opts": [
+   "Trauma",
+   "Púrpura trombocitopénica idiopática (PTI)",
+   "Esferocitosis hereditaria",
+   "Talasemia mayor",
+   "Eliptocitosis hereditaria"
+  ],
+  "ans": 3,
+  "why": "La incidencia y mortalidad de la sepsis postesplenectomía son más altas en los trastornos hematológicos de base, en especial talasemia mayor y anemia falciforme; en niños el riesgo es mayor que en adultos. El trauma es la indicación de menor riesgo. En Sabiston el riesgo en talasemia mayor es 8,2%, frente a 2,1% en la trombocitopenia inmunitaria.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 94 y 100 del PDF (respuesta 13)",
+   "Sabiston 21.ª ed., p. 1603 del PDF (cuadro 57.3)"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "Clave original D (resaltado) respaldada. El libro aclara que todas las opciones pueden causar sepsis, pero la talasemia mayor es la de mayor riesgo."
+ },
+ "55c9e0fde1": {
+  "k": "55c9e0fde1",
+  "estado": "nueva",
+  "stem": "Después de esplenectomía por trauma, el momento óptimo para administrar la vacuna antineumocócica es en el día postoperatorio:",
+  "opts": [
+   "1",
+   "4",
+   "7",
+   "10",
+   "14"
+  ],
+  "ans": 4,
+  "why": "Si la esplenectomía es de urgencia (trauma) y no hubo vacunación previa, Sabiston indica dar la vacuna 14 días después de la cirugía o al alta, lo que ocurra primero; el ABSITE dice 2 semanas después si es emergente. Por eso el día óptimo entre las opciones es el 14. Los días 1, 4, 7 y 10 son anteriores al plazo recomendado.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1603 del PDF",
+   "Sabiston 21.ª ed., p. 1600 del PDF",
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 93 del PDF"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "Sin clave original en el banco; en la imagen del aula virtual la opción 14 lleva una marca de verificación y la 7 está tachada, lo que coincide con las fuentes. Detalle: Sabiston dice 'a los 14 días o al alta, lo que ocurra primero', por lo que dar la dosis al alta antes del día 14 también es aceptable en la práctica."
+ },
+ "8c90940312": {
+  "k": "8c90940312",
+  "estado": "confirmada",
+  "stem": "Todas las siguientes son verdaderas respecto al síndrome de Felty, EXCEPTO:",
+  "opts": [
+   "La esplenectomía está indicada para úlceras en las piernas intratables",
+   "Los pacientes son propensos a infecciones recurrentes",
+   "El recuento de neutrófilos mejora notablemente 24 horas después de la esplenectomía",
+   "Los pacientes tienen anticuerpos contra núcleos de neutrófilos",
+   "Los corticosteroides están contraindicados"
+  ],
+  "ans": 4,
+  "why": "El tratamiento inicial del síndrome de Felty (artritis reumatoide, esplenomegalia y neutropenia) con corticoides suele mejorar el recuento de neutrófilos, aunque no siempre de forma permanente; por tanto decir que están contraindicados es falso. Hay mayor riesgo de infecciones por neutropenia, los pacientes tienden a las úlceras en las piernas y la esplenectomía produce una mejoría inmediata del recuento de neutrófilos. En el ABSITE, la respuesta correcta de esta pregunta es que los pacientes tienen anticuerpos contra núcleos de neutrófilos.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 96 y 100 del PDF (pregunta/respuesta 14)",
+   "Europe PMC PMID 3594967 (Felty con úlceras en piernas refractarias que sanaron tras esplenectomía, reporte de caso)",
+   "Europe PMC PMID 300117 (esplenectomía en Felty por fiebre, úlcera de pierna y granulocitopenia, reporte de caso)"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "INDIRECTA: ABSITE respalda directamente B, C, D y que los corticoides mejoran los neutrófilos (E es falsa), pero la frase de la opción A (esplenectomía para úlceras intratables) solo tiene respaldo en reportes de caso; el ABSITE menciona úlceras sin listarlas como indicación. Esa duda no cambia la respuesta porque E contradice el libro. MAL HECHA: la opción C estaba cortada ('después de la'), completada con el original: 'esplenectomía'."
+ },
+ "72e14647b7": {
+  "k": "72e14647b7",
+  "estado": "confirmada",
+  "stem": "El bazo ectópico o “errante”:",
+  "opts": [
+   "Es la presencia de bazos accesorios en ubicaciones inusuales",
+   "Es más común en varones",
+   "No requiere manejo quirúrgico incluso cuando es sintomático",
+   "Puede causar torsión esplénica",
+   "Se diagnostica mejor con angiografía mesentérica"
+  ],
+  "ans": 3,
+  "why": "El bazo errante carece de las fijaciones peritoneales normales (fallo de formación o laxitud adquirida), por lo que su pedículo es largo y propenso a torsión, que causa dolor abdominal intermitente o persistente. Se da en niños y en mujeres de 20 a 40 años, no más en varones. No es la presencia de bazos accesorios. Se diagnostica con TC con contraste (bazo fuera de su sitio, pedículo en remolino), no con angiografía mesentérica, y se trata con esplenopexia o esplenectomía, por lo que sí puede requerir cirugía.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1599 del PDF",
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 93 y 131 del PDF"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "Clave original D (resaltado) respaldada."
+ },
+ "9405667cc9": {
+  "k": "9405667cc9",
+  "estado": "confirmada",
+  "stem": "¿Cuál de las siguientes es verdadera con respecto a la esferocitosis hereditaria (HS)?",
+  "opts": [
+   "Se transmite como un rasgo autosómico recesivo",
+   "El bazo es típicamente más pequeño de lo normal",
+   "Es rara la formación de cálculos biliares asociados",
+   "Se asocia con úlceras en las piernas",
+   "Un test de Coombs directo positivo confirma el diagnóstico"
+  ],
+  "ans": 3,
+  "why": "La esferocitosis hereditaria se asocia con úlceras en las piernas, que son una indicación de esplenectomía temprana y sanan tras ella. Se hereda de forma autosómica dominante (no recesiva), el bazo suele estar agrandado, los cálculos biliares son frecuentes por la hemólisis, y el Coombs directo es negativo (no confirma el diagnóstico).",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 97 y 100 del PDF (pregunta/respuesta 15)"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "Clave original D (resaltado) respaldada."
+ },
+ "09e5ec9c49": {
+  "k": "09e5ec9c49",
+  "estado": "confirmada",
+  "stem": "Todas las siguientes son verdaderas respecto a la púrpura trombocitopénica idiopática (PTI), EXCEPTO:",
+  "opts": [
+   "Durante la esplenectomía, las plaquetas deben administrarse justo antes de hacer la incisión",
+   "En niños, rara vez se requiere esplenectomía",
+   "El bazo típicamente no es palpable en el examen abdominal",
+   "Los niños con recuentos de plaquetas >30,000/μL no requieren hospitalización ni tratamiento",
+   "Una biopsia de médula ósea mostrará megacariocitos normales o aumentados"
+  ],
+  "ans": 0,
+  "why": "En la PTI las plaquetas no se transfunden antes de la incisión (se consumirían): se dan si el paciente sigue sangrando tras ligar el pedículo esplénico; la única excepción es el sangrado preoperatorio. Las demás son verdaderas: en niños la mayoría de los casos son leves y autolimitados, el bazo no suele estar agrandado, niños con plaquetas >30,000/µL no se hospitalizan ni se tratan si son asintomáticos, y la médula muestra megacariocitos normales o aumentados.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 98 del PDF (respuesta 3)",
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 95 y 97 del PDF (pregunta/respuesta 1)"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "Clave original A (resaltado) respaldada."
+ },
+ "9fcb84ec40": {
+  "k": "9fcb84ec40",
+  "estado": "confirmada",
+  "stem": "¿Cuál de los siguientes es la mejor indicación para esplenectomía?",
+  "opts": [
+   "Sarcoidosis sin hiperesplenismo",
+   "Enfermedad de Gaucher sin hiperesplenismo",
+   "Mielofibrosis sin hiperesplenismo",
+   "Leucemia peluda con neutropenia",
+   "Hiperesplenismo secundario en paciente cirrótico"
+  ],
+  "ans": 3,
+  "why": "El ABSITE dice que la esplenectomía no está indicada en sarcoidosis, enfermedad de Gaucher o mielofibrosis sin hiperesplenismo, ni en la hipertensión portal. En la leucemia de células peludas con neutropenia la esplenectomía mejora los recuentos, el dolor y la saciedad temprana.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 95 y 98 del PDF (pregunta/respuesta 4)"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "Clave original D (resaltado) respaldada. Esta opción E ('hiperesplenismo secundario en paciente cirrótico') es una variante del libro, donde dice 'secondary hypersplenism in a cirrhotic patient' y el libro explica que no está indicada en hipertensión portal."
+ },
+ "85dca44ed2": {
+  "k": "85dca44ed2",
+  "estado": "confirmada",
+  "stem": "A una mujer de 30 años se le encuentra una calcificación en anillo en el cuadrante superior izquierdo en una radiografía abdominal simple. Una tomografía computarizada (TC) confirma un aneurisma de 2 cm en la arteria esplénica justo a nivel de la salida del tronco celíaco. Todas las siguientes afirmaciones sobre esta condición son correctas, EXCEPTO:",
+  "opts": [
+   "Es más común en mujeres",
+   "Lo más probable es que sea un verdadero aneurisma",
+   "Está asociado con el fenómeno de ruptura doble",
+   "Se asocia con hipertensión portal",
+   "Puede ser observado de forma segura"
+  ],
+  "ans": 4,
+  "why": "En esta paciente el ABSITE dice que, aunque la mayoría de los aneurismas de la arteria esplénica pueden observarse, al ser una mujer en edad fértil el tratamiento está indicado, por lo que 'puede ser observado de forma segura' es lo falso. Es más frecuente en mujeres (4 veces), casi siempre es un aneurisma verdadero (los seudoaneurismas se ven tras pancreatitis), y se asocia a doble ruptura (sangrado inicial al saco menor y luego al peritoneo). El riesgo de ruptura aumenta con hipertensión portal.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 95 y 98 del PDF (pregunta/respuesta 5)",
+   "Kanbar K et al., Endovascular management of splenic artery aneurysms in women of childbearing age. Front Surg 2025 (Europe PMC PMC12583047): mayor riesgo de ruptura en multíparas y con hipertensión portal"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "Clave original E (resaltado) respaldada. La opción D (hipertensión portal) no está en el ABSITE; se respaldó con la revisión de 2025 citada. En la pregunta original del libro el aneurisma está 'just beyond the take-off of the celiac axis' y no se discute aquí."
+ },
+ "ad2fba8944": {
+  "k": "ad2fba8944",
+  "estado": "confirmada",
+  "stem": "Dos meses después de una esplenectomía por PTI, el paciente es evaluado por petequias y disminución del recuento plaquetario. El frotis de sangre periférica no muestra cuerpos de Howell-Jolly. ¿Cuál de las siguientes es la mejor recomendación para evaluación?",
+  "opts": [
+   "Tomografía del abdomen",
+   "Biopsia de médula ósea",
+   "No se requiere evaluación; administrar esteroides",
+   "Escaneo de glóbulos rojos marcados",
+   "No se requiere evaluación; administrar inmunoglobulina"
+  ],
+  "ans": 3,
+  "why": "La recidiva de trombocitopenia tras esplenectomía por PTI hace pensar en un bazo accesorio no extirpado, y la ausencia de cuerpos de Howell-Jolly en el frotis lo sugiere. La evaluación comienza con imagen de medicina nuclear (radionúclidos) para buscar tejido esplénico accesorio. La TC tiene solo 60% de sensibilidad y la biopsia de médula no tiene papel; dar esteroides o inmunoglobulina sin evaluación no es lo indicado.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 96 y 98 del PDF (pregunta/respuesta 6)"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "Clave original D (resaltado) respaldada. El libro dice 'radionuclide imaging'; el escaneo de glóbulos rojos marcados es la técnica de medicina nuclear, y se confirma por ser la única opción de radionúclidos."
+ },
+ "f70ca1b6aa": {
+  "k": "f70ca1b6aa",
+  "estado": "confirmada",
+  "stem": "¿Cuál de las siguientes es verdadera sobre la PTI?",
+  "opts": [
+   "Es más común en varones",
+   "La forma crónica es más común en adultos que en niños",
+   "El diagnóstico se establece eficazmente con un frotis de sangre periférica",
+   "La inmunoglobulina es ineficaz para aumentar el recuento de plaquetas",
+   "En adultos, la esplenectomía debe retrasarse hasta después de la segunda recaída"
+  ],
+  "ans": 1,
+  "why": "En la PTI el ABSITE dice que los adultos desarrollan con más frecuencia una forma crónica e insidiosa que los niños. No es más común en varones (en adultos 2-3 veces más en mujeres; en niños igual en ambos), el frotis no establece el diagnóstico (es de exclusión), la inmunoglobulina sí eleva las plaquetas, y en adultos la esplenectomía se indica ante falla de la terapia médica o la mayoría de las primeras recaídas, no después de la segunda.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 96 y 98 del PDF (pregunta/respuesta 7)"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "Clave original B (resaltado) respaldada."
  }
 }

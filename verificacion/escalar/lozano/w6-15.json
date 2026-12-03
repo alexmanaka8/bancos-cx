@@ -1,0 +1,272 @@
+[
+ {
+  "k": "abb812e794",
+  "sec": "Pancreas",
+  "stem": "Un hombre de 65 años con alcoholismo presenta náuseas, vómitos y dolor epigástrico punzante. Se le diagnostica pancreatitis aguda. ¿Cuál de los siguientes hallazgos de laboratorio forma parte de los criterios de Ranson al ingreso?",
+  "opts": [
+   "Edad > 45 años",
+   "Caída del hematocrito > 10%",
+   "Leucocitos > 16,000/mm³",
+   "Secuestro de líquidos > 6 L",
+   "Calcio sérico < 8.0 mg/dL"
+  ],
+  "clave_original": 2,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 103,
+  "motivo": "semana 6",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "27f7e61a6b",
+  "sec": "Pancreas",
+  "stem": "5 mg/dL Ca sérico: 7.9 mg/dL ¿Cuál es la mortalidad estimada según criterios de Ranson?",
+  "opts": [
+   "2%",
+   "5%",
+   "15%",
+   "40%",
+   "100%"
+  ],
+  "clave_original": 2,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 103,
+  "motivo": "semana 6",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "8f984340d7",
+  "sec": "Pancreas",
+  "stem": "Un hombre de 33 años con antecedentes de pancreatitis alcohólica se presenta con distensión abdominal y dolor persistente 4 semanas después de la última crisis. La tomografía computarizada revela una lesión redonda, bien delimitada, con contenido líquido, adyacente al cuerpo pancreático. ¿Cuál es el siguiente paso más adecuado en el manejo?",
+  "opts": [
+   "Resección quirúrgica",
+   "Biopsia con aguja fina",
+   "Drenaje quirúrgico abierto",
+   "Observación",
+   "Drenaje percutáneo con catéter"
+  ],
+  "clave_original": 3,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 103,
+  "motivo": "semana 6",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "8b3d8d964e",
+  "sec": "Pancreas",
+  "stem": "Una mujer de 40 años con antecedentes de pancreatitis alcohólica presenta fiebre, leucocitosis y dolor epigástrico. La tomografía muestra una colección líquida pancreática con gas en su interior. ¿Cuál es el diagnóstico más probable?",
+  "opts": [
+   "Pseudoquiste pancreático",
+   "Necrosis pancreática estéril",
+   "Absceso pancreático",
+   "Pancreatitis crónica",
+   "Cáncer de páncreas"
+  ],
+  "clave_original": 2,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 103,
+  "motivo": "semana 6",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "6df6abd841",
+  "sec": "Pancreas",
+  "stem": "Un hombre de 60 años con historia de pancreatitis crónica desarrolla una lesión quística pancreática de 5 cm en la cabeza del páncreas. Se le realiza aspiración por EUS (ultrasonido endoscópico), y el análisis revela niveles elevados de CEA. ¿Cuál es el diagnóstico más probable?",
+  "opts": [
+   "Pseudoquiste pancreático",
+   "Neoplasia mucinosa papilar intraductal (IPMN)",
+   "Cistoadenoma seroso",
+   "Quiste simple congénito",
+   "Absceso pancreático"
+  ],
+  "clave_original": 1,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 103,
+  "motivo": "semana 6",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "8880782d5d",
+  "sec": "Pancreas",
+  "stem": "¿Cuál es el diagnóstico más probable?",
+  "opts": [
+   "Edema pulmonar cardiogénico",
+   "TEP",
+   "Neumonía por aspiración",
+   "SDRA (síndrome de distrés respiratorio agudo)",
+   "Neumonitis química"
+  ],
+  "clave_original": 3,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 104,
+  "motivo": "semana 6",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "69e7763266",
+  "sec": "Pancreas",
+  "stem": "Un paciente con pancreatitis severa desarrolla signos de sepsis y falla multiorgánica. La TAC revela necrosis pancreática con burbujas de gas. ¿Cuál es el siguiente paso más adecuado?",
+  "opts": [
+   "Antibioticoterapia sola",
+   "Pancreatectomía total",
+   "Drenaje percutáneo guiado por imagen",
+   "Observación",
+   "CPRE"
+  ],
+  "clave_original": 2,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 104,
+  "motivo": "semana 6",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "3003fd0c62",
+  "sec": "Pancreas",
+  "stem": "¿Cuál es la causa más probable de hiponatremia en un paciente con pan aguda y triglicéridos >1800 mg/dL?",
+  "opts": [
+   "Pérdida excesiva de líquidos",
+   "Respuesta inadecuada de hormona antidiurética",
+   "Excesiva reposición de agua libre",
+   "Pseudohiponatremia",
+   "Insuficiencia suprarrenal"
+  ],
+  "clave_original": 3,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 104,
+  "motivo": "semana 6",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "802faef9ee",
+  "sec": "Pancreas",
+  "stem": "¿Cuántos criterios modificados de Gl necesitan para clasificar pancreati grave en las primeras 48 h?",
+  "opts": [
+   "5",
+   "1",
+   "3",
+   "4",
+   "2"
+  ],
+  "clave_original": 3,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 104,
+  "motivo": "semana 6",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "df82ad8f63",
+  "sec": "Pancreas",
+  "stem": "Los datos al ingreso que tienen valor para mortalidad en pacientes con pancre alcohólica incluyen todos los siguientes, EXCEPTO:",
+  "opts": [
+   "Edad",
+   "Recuento de glóbulos blancos",
+   "Amilasa",
+   "Glucosa",
+   "Lactato deshidrogenasa"
+  ],
+  "clave_original": 2,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 104,
+  "motivo": "semana 6",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "6ea5aa8b9a",
+  "sec": "Pancreas",
+  "stem": "Una mujer de 60 años presenta pancreatitis por litiasis biliar. ¿Cuál es el mejor predictor de un cálculo residual persistente en el colédoco?",
+  "opts": [
+   "Elevación persistente de la bilirrubina total",
+   "Dilatación del colédoco al ingreso",
+   "Elevación persistente de la fosfatasa alcalina",
+   "Elevación persistente de la amilasa sérica",
+   "Dolor abdominal persistente"
+  ],
+  "clave_original": 0,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 104,
+  "motivo": "semana 6",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "eadb8a9e54",
+  "sec": "Pancreas",
+  "stem": "Todas las siguientes afirmaciones son verdaderas sobre la pancreatitis hereditaria, EXCEPTO:",
+  "opts": [
+   "Aumenta el riesgo de cáncer de páncreas",
+   "Tiene herencia autosómica dominante",
+   "Los pacientes se presentan típicamente c dolor abdominal en la infancia",
+   "La disfunción pancreática progresiva es co",
+   "Se debe a un defecto en el gen de la esteapsina"
+  ],
+  "clave_original": 4,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 105,
+  "motivo": "semana 6",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "d95f014e6e",
+  "sec": "Pancreas",
+  "stem": "El tratamiento definitivo preferido para pancreatitis aguda recurrente debido a páncre divisum es:",
+  "opts": [
+   "Pancreatoyeyunostomía lateral (procedimi de Puestow)",
+   "Pancreatoduodenectomía (procedimiento Whipple)",
+   "Esfinterotomía de la papila menor",
+   "Esfinterotomía de la papila mayor con septotomía del conducto pancreático",
+   "Pancreatectomía distal"
+  ],
+  "clave_original": 2,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 105,
+  "motivo": "semana 6",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "af51ba1b21",
+  "sec": "Pancreas",
+  "stem": "Un hombre de 50 años con pancreatitis crónica presenta dolor crónico. La TC no mue masas inflamatorias pero sí un conducto pancreático marcadamente dilatado con estenosis, calcificaciones y obstrucción distal. mejor opción de tratamiento es:",
+  "opts": [
+   "Pancreatoduodenectomía (Whipple)",
+   "Pancreatectomía total",
+   "Colocación de stent endoscópico",
+   "Litotricia extracorpórea",
+   "Pancreatoyeyunostomía lateral (Puestow)"
+  ],
+  "clave_original": 4,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 105,
+  "motivo": "semana 6",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "e196a620da",
+  "sec": "Pancreas",
+  "stem": "Todas las siguientes afirmaciones sobre el alcohol y su relación con el páncreas son verdaderas, EXCEPTO:",
+  "opts": [
+   "Relaja el esfínter de Oddi",
+   "Es una toxina metabólica para las células acinares pancreáticas",
+   "Aumenta la permeabilidad del conducto pancreático",
+   "Disminuye transitoriamente el flujo sanguíneo pancreático",
+   "Activa inapropiadamente la tripsina"
+  ],
+  "clave_original": 0,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 105,
+  "motivo": "semana 6",
+  "tema": "pancreas-bazo"
+ }
+]

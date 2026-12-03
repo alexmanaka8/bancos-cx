@@ -1,0 +1,316 @@
+[
+ {
+  "k": "d8f9b7b10f",
+  "estado": "confirmada",
+  "stem": "Mujer de 40 años, con antecedente de esplenectomía por trastorno mieloproliferativo, presenta anorexia, dolor abdominal y fiebre baja. GB: 14,000/uL, plaquetas: 500,000/uL. TC sin contraste muestra edema intestinal difuso y ascitis leve. ¿Cuál es el diagnóstico más probable?",
+  "opts": [
+   "Infección posesplenectomía abrumadora (OPSI)",
+   "Trombosis de la vena porta",
+   "Peritonitis primaria",
+   "Colitis isquémica",
+   "Úlcera duodenal perforada"
+  ],
+  "ans": 1,
+  "why": "Tras esplenectomía por un trastorno mieloproliferativo, la anorexia, el dolor abdominal, la leucocitosis y la trombocitosis orientan a trombosis de la vena porta: el ABSITE dice que se presenta así y que el mayor riesgo está en la esplenomegalia con trastorno mieloproliferativo, por la hipercoagulabilidad de la trombocitosis. El diagnóstico se hace con TC con contraste y se trata con anticoagulación. OPSI da síntomas gripales que progresan a sepsis fulminante; la peritonitis primaria es monobacteriana en cirróticos con ascitis; la colitis isquémica da dolor izquierdo y diarrea sanguinolenta en ancianos con bajo flujo; la úlcera perforada da dolor epigástrico y peritonitis.",
+  "fuentes": [
+   "ABSITE, p. 97 del PDF (pregunta 16)",
+   "ABSITE, p. 100 del PDF (respuesta 16)",
+   "Sabiston 21.ª ed., p. 1602 del PDF"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "Clave original B (resaltado); el libro coincide. El enunciado es casi literal de la pregunta 16 del ABSITE."
+ },
+ {
+  "k": "4c1b386804",
+  "estado": "dudosa",
+  "stem": "¿Cuál de las siguientes afirmaciones es cierta respecto de la leucemia de células pilosas?",
+  "opts": [
+   "La cladribina (leustatina) es hepatotóxica y se debe evitar en pacientes con cirrosis",
+   "La esplenectomía es el tratamiento de primera línea",
+   "Es un trastorno clonal de linfocitos T que afecta sangre y médula",
+   "Se utiliza con frecuencia 5-fluorouracilo",
+   "Se asocia a mayor riesgo de cáncer de tiroides"
+  ],
+  "ans": null,
+  "why": "Ninguna opción queda respaldada por las fuentes. Sabiston dice que las células de la leucemia de células pilosas son linfocitos B (no T, descarta C) y que el tratamiento de primera línea son los análogos de purina (cladribina), no la esplenectomía (descarta B); no menciona 5-fluorouracilo (D) ni hepatotoxicidad de la cladribina en cirróticos (A). Sobre E, Sabiston dice que estos pacientes tienen un riesgo doble o triple de otras neoplasias, sobre todo cáncer de piel, pulmón, próstata y adenocarcinomas digestivos, sin nombrar el tiroides. Un estudio italiano de 513 pacientes tratados con cladribina no halló exceso significativo de segundos cánceres (SIR 0,86 en varones y 1,13 en mujeres).",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1597 del PDF",
+   "ABSITE, p. 98 del PDF (respuesta 4)",
+   "Cancers (Basel) 2024, Second Neoplasms in Italian Patients with Hairy Cell Leukemia after Treatment with Cladribine (PMID 38672557)",
+   "Am J Hematol 2017, Hairy cell leukemia 2018: Update on diagnosis, risk-stratification, and treatment (PMID 29110361)"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "Clave original E (resaltado, aula virtual). Ningún libro menciona cáncer de tiroides asociado a la leucemia de células pilosas, y A-D contradicen o no aparecen en las fuentes; no se puede confirmar E ni elegir otra. Sin fuente no se adivina."
+ },
+ {
+  "k": "d66c6196a2",
+  "estado": "confirmada",
+  "stem": "¿Cuál es la causa más común de ruptura esplénica espontánea a nivel mundial?",
+  "opts": [
+   "Leucemia",
+   "Malaria",
+   "Hemofilia",
+   "Anemia hemolítica",
+   "Linfoma de Hodgkin"
+  ],
+  "ans": 1,
+  "why": "La malaria es la causa número uno de ruptura esplénica espontánea en el mundo según el ABSITE (la mononucleosis infecciosa lo es en EE. UU.). Las causas menos frecuentes son anemia hemolítica, hemofilia, trastornos mielodisplásicos, lupus, diálisis y mieloma. Las neoplasias hematológicas rara vez se complican con ruptura aunque afecten al bazo (leucemia, linfoma).",
+  "fuentes": [
+   "ABSITE, p. 97 del PDF (pregunta 17)",
+   "ABSITE, p. 100 del PDF (respuesta 17)"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "Clave original B (resaltado); el libro coincide."
+ },
+ {
+  "k": "42fc8124f9",
+  "estado": "dudosa",
+  "stem": "Una mujer de 44 años con antecedentes de cáncer de ovario se presenta con hemoglobina de 7.2 g/dL. La tomografía computarizada muestra una masa esplénica solitaria. ¿Cuál es el siguiente paso más adecuado?",
+  "opts": [
+   "Biopsia esplénica con aguja",
+   "Quimioterapia sistémica",
+   "Esplenectomía",
+   "Radioterapia dirigida",
+   "Observación"
+  ],
+  "ans": null,
+  "why": "Pasada a dudosa por el supervisor: ningún libro trata este caso; la clave se deduce de que Sabiston acepta la esplenectomía en metástasis esplénicas con síntomas y de reportes de caso. (El revisor había propuesto la opción C.) Sabiston indica que la esplenectomía es adecuada para el diagnóstico, tratamiento y paliación de tumores esplénicos, y que puede ser paliativa en pacientes bien escogidos con metástasis esplénicas sintomáticas, y que cualquier neoplasia maligna primaria puede metastatizar al bazo, aunque es raro. En una paciente con cáncer de ovario, anemia (Hb 7,2) y masa esplénica solitaria, la esplenectomía da diagnóstico y tratamiento. Las otras opciones (biopsia con aguja, quimioterapia, radioterapia, observación) no aparecen como manejo en las fuentes. Reportes de casos de metástasis esplénica aislada tratadas con esplenectomía apoyan la conducta.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1598 del PDF",
+   "Europe PMC: reportes de caso de metástasis esplénica aislada tratada con esplenectomía (p. ej., PMID 40476095, PMID 42004158)"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "INDIRECTA: ningún libro trae este caso exacto; la conclusión se apoya en la frase de Sabiston sobre esplenectomía en metástasis esplénicas sintomáticas y en reportes de casos. MAL HECHA: el texto de la pregunta venía cortado en el banco (empezaba en '2 g/dL'). Se reparó con el original: mujer de 44 años con antecedente de cáncer de ovario y hemoglobina de 7,2 g/dL. Clave original C (resaltado)."
+ },
+ {
+  "k": "dafd360fec",
+  "estado": "dudosa",
+  "stem": "Un hombre de 24 años se presenta tras accidente automovilístico con dolor abdominal y signos de hipovolemia. La ecografía FAST muestra líquido libre en el abdomen. La TC revela laceración esplénica grado III. Está estable tras líquidos intravenosos. ¿Cuál es el manejo más apropiado?",
+  "opts": [
+   "Esplenectomía inmediata",
+   "Embolización arterial esplénica",
+   "Laparotomía exploradora",
+   "Observación hospitalaria con controles",
+   "Lavado peritoneal diagnóstico"
+  ],
+  "ans": null,
+  "why": "Pasada a dudosa por el supervisor: la clave se deduce de los criterios de embolización, y los libros no coinciden en cuándo embolizar (Sabiston describe un protocolo que emboliza los grados III a V). (El revisor había propuesto la opción D.) El paciente está estable tras líquidos, así que se maneja de forma no quirúrgica: Sabiston dice que quienes responden a la reanimación con fisiología normalizada suelen tratarse sin cirugía (éxito global cerca del 90%). El ABSITE reserva la angioembolización para grado mayor que III, 'blush' de contraste, hemoperitoneo moderado, sangrado activo o seudoaneurisma, y la cirugía para inestables o con peritonitis. Aquí no hay inestabilidad ni hallazgos de embolización, por lo que corresponde observación con controles seriados (en monitorización, con umbral bajo para operar si empeora). Esplenectomía, laparotomía y lavado peritoneal no están indicados en un paciente estable.",
+  "fuentes": [
+   "ABSITE, p. 266 del PDF (respuesta 29)",
+   "Sabiston 21.ª ed., p. 439 del PDF",
+   "Sabiston 21.ª ed., p. 440 del PDF"
+  ],
+  "tema": "trauma",
+  "nota": "INDIRECTA: ningún libro trae este caso exacto; se deduce de los criterios del ABSITE (embolización solo si grado mayor que III o blush, etc.). Matiz: Sabiston describe el protocolo de su institución, que emboliza lesiones de alto grado III-V a las 24 h aunque no haya extravasación; por eso B es defendible en algunos centros, pero no es la norma general del ABSITE. Clave original D (resaltado)."
+ },
+ {
+  "k": "091a68bd65",
+  "estado": "dudosa",
+  "stem": "Un paciente asplénico por esplenectomía previa acude por fiebre, escalofríos y malestar general. La PA es 90/60 mmHg y presenta petequias. ¿Qué hallazgo en sangre periférica esperas encontrar?",
+  "opts": [
+   "Esferocitos",
+   "Células en anillo de sello",
+   "Cuerpos de Heinz",
+   "Cuerpos de Howell-Jolly",
+   "Inclusiones de Pappenheimer"
+  ],
+  "ans": null,
+  "why": "La clave original (cuerpos de Howell-Jolly) es el hallazgo clásico de la asplenia, pero las fuentes también hacen verdaderas otras opciones. El ABSITE dice que tras esplenectomía se ven cuerpos de Howell-Jolly (fragmentos nucleares), cuerpos de Heinz y cuerpos de Pappenheimer (depósitos de hierro), además de células en diana y acantocitos; Sabiston lista esos mismos cuerpos como lo que el bazo normalmente elimina. Como C (Heinz) y E (Pappenheimer) también son hallazgos del asplénico y el enunciado no distingue cuál, la pregunta tiene varias respuestas defendibles. Los esferocitos y las células en anillo de sello no se citan como hallazgo postesplenectomía.",
+  "fuentes": [
+   "ABSITE, p. 94 del PDF (tabla de frotis periférico)",
+   "ABSITE, p. 99 del PDF (respuesta 9)",
+   "Sabiston 21.ª ed., p. 1594 del PDF (cuadro 57.1)"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "Clave original D (resaltado). MAL HECHA: el texto estaba cortado en el banco ('esplenectomía pre', 'malestar gene'); se reparó con el original. Se marca dudosa porque Heinz y Pappenheimer también son hallazgos postesplenectomía según el ABSITE."
+ },
+ {
+  "k": "8df747c42f",
+  "estado": "confirmada",
+  "stem": "Un paciente con talasemia mayor desarrolla esplenomegalia masiva. Se decide esplenectomía. ¿Cuál de las siguientes medidas debe tomarse antes del procedimiento?",
+  "opts": [
+   "Transfusión de glóbulos rojos",
+   "Profilaxis con antivirales",
+   "Evaluación de anticuerpos anti-Rh",
+   "Vacunación contra bacterias encapsuladas",
+   "Colonoscopía previa"
+  ],
+  "ans": 3,
+  "why": "Antes de una esplenectomía hay que vacunar contra bacterias encapsuladas (Streptococcus pneumoniae, Neisseria meningitidis, Haemophilus influenzae), idealmente 2 semanas antes si es electiva (Sabiston: 10 a 12 semanas antes y al menos 14 días antes). El riesgo de sepsis postesplenectomía es mayor en la talasemia mayor. Las otras medidas no son preparación estándar de esplenectomía: antivirales, anticuerpos anti-Rh y colonoscopía no aparecen como requisito, y la transfusión no aparece como medida previa en las fuentes.",
+  "fuentes": [
+   "ABSITE, p. 93 del PDF (III.A Vaccinations)",
+   "ABSITE, p. 99 del PDF (respuesta 13)",
+   "Sabiston 21.ª ed., p. 1603 del PDF"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "MAL HECHA: el texto estaba cortado en el banco ('medi' por 'medidas', 'encapsulada'); se reparó con el original, sin cambiar la respuesta. Clave original D (resaltado)."
+ },
+ {
+  "k": "9c863f9bf3",
+  "estado": "confirmada",
+  "stem": "Una mujer de 30 años desarrolla dolor abdominal izquierdo e hipotensión después de un accidente de esquí. FAST positivo. La TC muestra lesión esplénica grado V. ¿Cuál es el tratamiento más apropiado?",
+  "opts": [
+   "Embolización selectiva",
+   "Observación con vigilancia estrecha",
+   "Laparoscopía exploradora",
+   "Esplenectomía urgente",
+   "Laparotomía diagnóstica"
+  ],
+  "ans": 3,
+  "why": "Con hipotensión y FAST positivo, la paciente es inestable: Sabiston indica que los que no responden a la reanimación con líquido intraabdominal en la FAST requieren exploración, y que el tratamiento quirúrgico se necesita si hay inestabilidad al ingreso; el ABSITE agrega que en el inestable se recomienda esplenectomía abierta. La lesión grado V es la más grave de la escala AAST. Embolización y observación son para pacientes estables; la laparoscopía y la laparotomía diagnóstica no son el tratamiento definitivo cuando la lesión ya está identificada por TC.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 439 del PDF",
+   "Sabiston 21.ª ed., p. 440 del PDF",
+   "ABSITE, p. 266 del PDF (respuesta 29)"
+  ],
+  "tema": "trauma",
+  "nota": "MAL HECHA: el texto estaba cortado en el banco ('abdom', 'accide', 'lesió'); se reparó con el original. Clave original D (resaltado)."
+ },
+ {
+  "k": "8e30550247",
+  "estado": "dudosa",
+  "stem": "Una mujer de 35 años es sometida a esplenectomía por esferocitosis hereditaria. ¿Qué cambio hematológico se espera en el postoperatorio?",
+  "opts": [
+   "Aumento de linfocitos B circulantes",
+   "Disminución de reticulocitos",
+   "Desaparición de esferocitos",
+   "Leucocitosis y trombocitosis reactiva",
+   "Anemia ferropénica"
+  ],
+  "ans": null,
+  "why": "Pasada a dudosa por el supervisor: los libros hablan de leucocitosis y trombocitosis tras cualquier esplenectomía, no en la esferocitosis, y ninguno trata la opción B (menos reticulocitos). (El revisor había propuesto la opción D.) Tras la esplenectomía son comunes la leucocitosis (sobre todo neutrófilos maduros, desde el primer día) y el aumento de plaquetas, según el ABSITE; Sabiston menciona la trombocitosis reactiva postesplenectomía. En la esferocitosis hereditaria la esplenectomía corrige la anemia pero no normaliza la morfología: los esferocitos persisten en el frotis (descarta C). No hay fuente para aumento de linfocitos B (A) ni anemia ferropénica (E).",
+  "fuentes": [
+   "ABSITE, p. 99 del PDF (respuesta 9)",
+   "ABSITE, p. 100 del PDF (respuesta 15)",
+   "Sabiston 21.ª ed., p. 1596 del PDF",
+   "Sabiston 21.ª ed., p. 1602 del PDF"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "INDIRECTA: las fuentes dicen leucocitosis y trombocitosis tras esplenectomía en general, no en esferocitosis en particular. La opción B (disminución de reticulocitos) no se trata en los libros consultados; clínicamente cabe que baje al cesar la hemólisis, pero no hay fuente citada. MAL HECHA: el stem del banco traía basura al final ('via ral. s das...'); se limpió con el original. Clave original D (resaltado)."
+ },
+ {
+  "k": "aedac64875",
+  "estado": "confirmada",
+  "stem": "Una mujer de 28 años sufre un trauma cerrado en el abdomen. La tomografía muestra un bazo normal, pero líquido libre en la pelvis sin otro hallazgo. La paciente está hemodinámicamente estable. ¿Cuál es el siguiente paso más apropiado?",
+  "opts": [
+   "Laparotomía exploradora",
+   "Lavado peritoneal diagnóstico",
+   "Monitoreo y observación",
+   "Laparoscopía diagnóstica",
+   "Angiografía"
+  ],
+  "ans": 2,
+  "why": "Con trauma cerrado, bazo normal, solo líquido libre pélvico y paciente hemodinámicamente estable y evaluable, el manejo inicial es observación con exploraciones abdominales seriadas. El ABSITE dice que en un paciente alerta, no ventilado, el examen seriado es el manejo inicial pese al líquido libre (aunque este sin lesión de órgano sólido debe hacer sospechar víscera hueca). Sabiston indica que el líquido libre inexplicado exige valoración cuidadosa con exploraciones seriadas, y que la laparoscopía es una opción segura; la TC por sí sola no lo define. Laparotomía, lavado y angiografía no son el paso inicial en un estable.",
+  "fuentes": [
+   "ABSITE, p. 263 del PDF (respuesta 18)",
+   "Sabiston 21.ª ed., p. 436 del PDF",
+   "Sabiston 21.ª ed., p. 443 del PDF"
+  ],
+  "tema": "trauma",
+  "nota": "INDIRECTA: la fuente más cercana es la respuesta 18 del ABSITE (otro caso, con fractura de Chance); se aplica el mismo principio. Si hay dolor, peritonitis o examen poco confiable, la conducta cambia (laparoscopía o laparotomía). MAL HECHA: texto cortado en el banco ('cerrad', 'hemodinámicame', 'apropiado' sin signo); se reparó con el original. Clave original C (resaltado)."
+ },
+ {
+  "k": "b413b06391",
+  "estado": "confirmada",
+  "stem": "Una mujer de 70 años se presenta con anemia leve, dolor abdominal inespecífico y una masa sólida esplénica en estudios de imagen. ¿Cuál es el diagnóstico más probable?",
+  "opts": [
+   "Linfoma",
+   "Hemangioma",
+   "Metástasis de ovario",
+   "Quiste esplénico",
+   "Sarcoma"
+  ],
+  "ans": 0,
+  "why": "El linfoma es el tumor más frecuente con afectación del bazo (Sabiston) y el tumor primario esplénico más común es el linfoma no Hodgkin (ABSITE). El hemangioma es el tumor benigno más común y suele ser un hallazgo en bazos extirpados por otra causa, pero la pregunta pide el diagnóstico más probable de una masa sólida con anemia en una mujer de 70 años. Las neoplasias secundarias (metástasis) del bazo son raras, y los sarcomas (angiosarcoma) y los quistes son menos frecuentes; los quistes además son de aspecto quístico, no sólido.",
+  "fuentes": [
+   "ABSITE, p. 93 del PDF (II. Splenic masses)",
+   "Sabiston 21.ª ed., p. 1598 del PDF"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "MAL HECHA: texto cortado en el banco ('anem', 'mas'); se reparó con el original. Clave original A (resaltado)."
+ },
+ {
+  "k": "94c949af30",
+  "estado": "dudosa",
+  "stem": "Una mujer de 32 años con antecedentes de lupus eritematoso sistémico presenta dolor abdominal, fiebre y náuseas. La tomografía muestra múltiples áreas hipodensas en el bazo. ¿Cuál es el diagnóstico más probable?",
+  "opts": [
+   "Infartos esplénicos",
+   "Abscesos esplénicos",
+   "Linfoma",
+   "Hematomas esplénicos",
+   "Metástasis esplénicas"
+  ],
+  "ans": null,
+  "why": "Ninguna fuente de los libros decide. El lupus se menciona en el ABSITE solo como causa rara de ruptura esplénica espontánea y en Sabiston como causa de trombocitopenia; ningún libro relaciona el lupus con infartos esplénicos. Sabiston describe que los abscesos esplénicos causan dolor abdominal, fiebre y TC con lesiones, y tienen mortalidad de hasta 80% si son múltiples en inmunodeprimidos; por eso abscesos (B) y infartos (A) son defendibles con fiebre y múltiples áreas hipodensas. No hay dato en el enunciado (cuña periférica, émbolos, cultivos) que decida.",
+  "fuentes": [
+   "ABSITE, p. 100 del PDF (respuesta 17)",
+   "Sabiston 21.ª ed., p. 1599 del PDF (absceso esplénico)"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "Clave original A (resaltado). MAL HECHA: texto cortado en el banco ('l eritematoso', 'abdomi', 'múlt'); se reparó con el original. Se marca dudosa porque los libros no respaldan infartos sobre abscesos."
+ },
+ {
+  "k": "114313b0be",
+  "estado": "dudosa",
+  "stem": "Una mujer de 60 años con antecedentes de esplenectomía por trauma se presenta con sepsis por neumococo. ¿Cuál es la mejor estrategia para reducir el riesgo de recurrencia en el futuro?",
+  "opts": [
+   "Vacunación anual con neumococo",
+   "Profilaxis antibiótica diaria prolongada",
+   "Esplenectomía profiláctica",
+   "Terapia con inmunoglobulina",
+   "Transfusión regular de plaqueta"
+  ],
+  "ans": null,
+  "why": "Las fuentes no respaldan la clave original (B, profilaxis antibiótica diaria prolongada) ni la opción A tal como está escrita. Sabiston dice que el estándar es inmunizar con PCV13 y luego PPSV23 y repetir cada 5 años (el CDC pide revacunar y reeducar a los 2 a 6 años), y que existe una controversia significativa sobre la profilaxis antibiótica postesplenectomía. El ABSITE indica profilaxis diaria solo para menores de 5 años e inmunodeprimidos. Una mujer de 60 años con esplenectomía por trauma no cumple esos criterios, y la vacunación neumocócica no es 'anual' sino con revacunación cada 5 años; la esplenectomía profiláctica, la inmunoglobulina y las plaquetas no tienen respaldo.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1603 del PDF",
+   "Sabiston 21.ª ed., p. 1604 del PDF (tabla 57.1)",
+   "ABSITE, p. 99 del PDF (respuesta 12)"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "Clave original B (resaltado). MAL HECHA: texto cortado en el banco con basura al final; se reparó con el original. Se marca dudosa porque el libro apoya vacunación/revacunación (A es la más cercana pero dice 'anual') y no la profilaxis antibiótica diaria en este caso."
+ },
+ {
+  "k": "8854034674",
+  "estado": "dudosa",
+  "stem": "Un hombre de 35 años llega al servicio de urgencias tras una caída mientras montaba a caballo. Se queja de dolor en el cuadrante superior izquierdo. No tiene antecedentes médicos significativos. Está alerta y orientado. Sus signos vitales son: presión arterial 98/63 mmHg, pulso 116/min, temperatura 37 °C. En el examen presenta sensibilidad a la palpación en el cuadrante superior izquierdo y dolor con descompresión. Una tomografía computarizada con contraste muestra una laceración de 3 cm en el parénquima esplénico sin extravasación activa de contraste y un pequeño hemoperitoneo. El laboratorio muestra: hemoglobina 12.4 g/dL, leucocitos 9 × 10³ /μL, hematocrito 37.5 %, plaquetas 180 × 10³ /μL. ¿Cuál es el siguiente paso más apropiado?",
+  "opts": [
+   "Angiografía con embolización",
+   "Observación en la UCI",
+   "Laparotomía exploradora",
+   "Laparoscopía diagnóstica",
+   "Transfusión de glóbulos rojos"
+  ],
+  "ans": null,
+  "why": "Las fuentes no deciden entre observación en UCI y angioembolización. El ABSITE reserva la embolización para grado mayor que III, 'blush', hemoperitoneo moderado, sangrado activo o seudoaneurisma, y exige para el manejo no quirúrgico que no haya peritonitis ni choque; Sabiston emboliza en su institución lesiones de grado III-V a las 24 h aunque no haya extravasación, y pide monitorización en cuidados intensivos para las de grado alto. En el enunciado hay taquicardia (116/min), PA 98/63 y dolor con descompresión (signo que el ABSITE cita contra el manejo no quirúrgico), y una laceración de 3 cm que está en el límite entre grado II y III de la escala AAST (1-3 cm frente a >3 cm); no se da el grado.",
+  "fuentes": [
+   "ABSITE, p. 266 del PDF (respuesta 29)",
+   "Sabiston 21.ª ed., p. 439 del PDF",
+   "Sabiston 21.ª ed., p. 440 del PDF"
+  ],
+  "tema": "trauma",
+  "nota": "Clave original B (resaltado). Falta el grado AAST y no queda claro si el paciente es estable; dos fuentes difieren en el umbral para embolizar."
+ },
+ {
+  "k": "c9e209f7e7",
+  "estado": "dudosa",
+  "stem": "Un hombre de 32 años es atropellado por un coche y presenta traumatismo cerrado en el abdomen. Está consciente y alerta, con dolor en el hipocondrio izquierdo. En urgencias: presión arterial 90/50 mmHg, pulso 122/min, frecuencia respiratoria 24/min, temperatura 36.8 °C. El examen FAST es positivo. Se inicia reanimación con líquidos. ¿Cuál es el siguiente paso más apropiado?",
+  "opts": [
+   "Tomografía computarizada abdominal",
+   "Laparoscopía",
+   "Lavado peritoneal diagnóstico",
+   "Laparotomía exploradora",
+   "Angiografía abdominal"
+  ],
+  "ans": null,
+  "why": "Falta el dato que decide: la respuesta a los líquidos. Sabiston indica que los pacientes con líquido intraabdominal en la FAST que no responden a la reanimación requieren exploración, mientras que los que responden con fisiología normalizada pueden tratarse sin cirugía y se hace TC. El paciente llega con PA 90/50 y pulso 122 y solo dice que 'se inicia reanimación'. Si no respondiera, la laparotomía (D, la clave original) sería correcta; si respondiera, correspondería TC (A). El ABSITE trae un caso similar (PA 80, FAST positivo, sin respuesta a 1 L de cristaloide y 2 unidades de sangre) donde la respuesta es laparotomía.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 435 del PDF",
+   "Sabiston 21.ª ed., p. 439 del PDF",
+   "ABSITE, p. 256 del PDF (pregunta 27)",
+   "ABSITE, p. 265 del PDF (respuesta 27)"
+  ],
+  "tema": "trauma",
+  "nota": "Clave original D (resaltado). Con hipotensión persistente D sería correcta; el enunciado no dice si hubo respuesta a líquidos."
+ }
+]

@@ -1,0 +1,301 @@
+[
+ {
+  "k": "abb812e794",
+  "estado": "confirmada",
+  "stem": "Un hombre de 65 años con alcoholismo presenta náuseas, vómitos y dolor epigástrico punzante. Se le diagnostica pancreatitis aguda. ¿Cuál de los siguientes hallazgos de laboratorio forma parte de los criterios de Ranson al ingreso?",
+  "opts": [
+   "Edad > 45 años",
+   "Caída del hematocrito > 10%",
+   "Leucocitos > 16,000/mm³",
+   "Secuestro de líquidos > 6 L",
+   "Calcio sérico < 8.0 mg/dL"
+  ],
+  "ans": 2,
+  "why": "Los criterios de Ranson al ingreso (pancreatitis no biliar) son: edad > 55 años, glucemia > 200 mg/dl, leucocitos > 16.000/mm3, LDH > 350 UI/l y AST > 250 UI/l. Por eso la correcta es leucocitos > 16,000. La edad límite es 55 (no 45). Hematocrito (caída > 10%), calcio < 8 mg/dl y líquidos > 6 l se miden a las 48 h, no al ingreso.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1560 del PDF (cuadro 56.1, criterios de Ranson)"
+  ],
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "27f7e61a6b",
+  "estado": "dudosa",
+  "stem": "Un hombre de 50 años presenta dolor epigástrico agudo tras una picadura de escorpión. Se sospecha pancreatitis. Se hospitaliza y se obtienen los siguientes laboratorios: glucosa 250 mg/dL, leucocitos 17,500/mm³, calcio sérico 8.5 mg/dL, calcio sérico 7.9 mg/dL. ¿Cuál es la mortalidad estimada según criterios de Ranson?",
+  "opts": [
+   "2%",
+   "5%",
+   "15%",
+   "40%",
+   "100%"
+  ],
+  "ans": null,
+  "why": "Pasada a dudosa por el supervisor: el enunciado trae dos valores de calcio (8.5 y 7.9) sin decir cuál es el de las 48 h, y eso cambia el puntaje de Ranson; además, la tabla de mortalidad no está en los libros. (El revisor había propuesto la opción C.) Con glucosa 250 (> 200) y leucocitos 17.500 (> 16.000) ya hay 2 criterios al ingreso; el calcio 7,9 mg/dl (< 8 a las 48 h) suma el tercero. Ranson = 3 puntos. Con 3-4 puntos la mortalidad estimada es de 15% (0-2: baja, 5-6: 40%, >= 7: casi 100%). Sabiston da los criterios de Ranson y define grave >= 3, pero no trae la tabla de mortalidad; esa tabla viene de una revisión revisada por pares.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1560 del PDF (cuadro 56.1, criterios de Ranson)",
+   "Europe PMC PMC10225832, 'Utility of Ranson score, CT severity index and CRP criteria...' (2023): puntajes 0-2, 3-4, 5-6, 7-11 = mortalidad 0-3%, 15%, 40%, casi 100%",
+   "Europe PMC PMC9727576, World J Gastrointest Surg 2022 (revisión de severidad en pancreatitis aguda): Ranson 3-4 = 15%"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "MAL HECHA: el texto del banco venía cortado ('5 mg/dL Ca sérico: 7.9 mg/dL'); se reparó con la imagen original (picadura de escorpión, glucosa 250, leucocitos 17,500, dos valores de calcio 8.5 y 7.9). El enunciado no dice cuál calcio es el de las 48 h; se asume que el 7.9 es el de 48 h (el calcio < 8 es criterio de 48 h). Clave original: C (15%), coincide."
+ },
+ {
+  "k": "8f984340d7",
+  "estado": "confirmada",
+  "stem": "Un hombre de 33 años con antecedentes de pancreatitis alcohólica se presenta con distensión abdominal y dolor persistente 4 semanas después de la última crisis. La tomografía computarizada revela una lesión redonda, bien delimitada, con contenido líquido, adyacente al cuerpo pancreático. ¿Cuál es el siguiente paso más adecuado en el manejo?",
+  "opts": [
+   "Resección quirúrgica",
+   "Biopsia con aguja fina",
+   "Drenaje quirúrgico abierto",
+   "Observación",
+   "Drenaje percutáneo con catéter"
+  ],
+  "ans": 3,
+  "why": "A las 4 semanas del episodio la lesión líquida redonda y bien delimitada corresponde a un seudoquiste, pero su pared fibrótica tarda al menos 4 a 8 semanas en formarse. El resumen de ABSITE indica manejo conservador al menos 6 semanas (se necesita pared madura para intervenir) y cirugía solo si han pasado >= 6 semanas y hay síntomas o tamaño > 6 cm. Por eso aún corresponde observar. Resección, biopsia y drenaje quirúrgico abierto no son el manejo inicial, y el drenaje percutáneo se reserva para el seudoquiste infectado en paciente séptico.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1564 del PDF (seudoquistes: pared tarda 4-8 semanas; drenaje percutáneo solo si infección)",
+   "de Virgilio ABSITE 3.ª ed., p. 76 del PDF (resumen de quistes pancreáticos: conservador >= 6 semanas, cirugía si >= 6 semanas y sintomático o > 6 cm)",
+   "de Virgilio ABSITE 3.ª ed., p. 87 del PDF (pregunta 14 y su explicación: manejo inicial del seudoquiste es la observación)"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "INDIRECTA: ninguna fuente trata exactamente este caso (sintomático a las 4 semanas, sin tamaño); la clave se apoya en la regla de esperar a la maduración de la pared (>= 6 semanas). Sabiston dice que los tratamientos cruentos se indican en los sintomáticos, pero no habla del tiempo mínimo; por eso se usa la regla de ABSITE. Clave original: D (Observación)."
+ },
+ {
+  "k": "8b3d8d964e",
+  "estado": "confirmada",
+  "stem": "Una mujer de 40 años con antecedentes de pancreatitis alcohólica presenta fiebre, leucocitosis y dolor epigástrico. La tomografía muestra una colección líquida pancreática con gas en su interior. ¿Cuál es el diagnóstico más probable?",
+  "opts": [
+   "Pseudoquiste pancreático",
+   "Necrosis pancreática estéril",
+   "Absceso pancreático",
+   "Pancreatitis crónica",
+   "Cáncer de páncreas"
+  ],
+  "ans": 2,
+  "why": "Una colección líquida pancreática con gas en su interior en una paciente con fiebre y leucocitosis es una colección infectada. Sabiston: la presencia de gas dentro de una acumulación de líquido en las pruebas de imagen es muy indicativa de infección. Entre las opciones, el absceso pancreático es la colección infectada; la necrosis estéril y el seudoquiste no explican el gas con fiebre, y la pancreatitis crónica o el cáncer no se presentan así.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1562 del PDF (acumulaciones de líquido infectadas: gas = muy indicativo de infección)",
+   "de Virgilio ABSITE 3.ª ed., p. 75 del PDF (gas extraluminal en la colección = pancreatitis necrosante infectada)",
+   "Sabiston 21.ª ed., p. 1561 del PDF (cuadro 56.4, Atlanta: 'Absceso' como complicación local)"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "INDIRECTA: los libros dicen 'colección infectada' o 'necrosis infectada' por gas, no usan la frase 'absceso pancreático' para este caso. MAL HECHA: en la nomenclatura actual (Atlanta 2012) se hablaría de necrosis infectada o necrosis encapsulada, y el enunciado no da el tiempo de evolución; la opción 'absceso' es la única que representa una colección infectada. Clave original: C."
+ },
+ {
+  "k": "6df6abd841",
+  "estado": "confirmada",
+  "stem": "Un hombre de 60 años con historia de pancreatitis crónica desarrolla una lesión quística pancreática de 5 cm en la cabeza del páncreas. Se le realiza aspiración por EUS (ultrasonido endoscópico), y el análisis revela niveles elevados de CEA. ¿Cuál es el diagnóstico más probable?",
+  "opts": [
+   "Pseudoquiste pancreático",
+   "Neoplasia mucinosa papilar intraductal (IPMN)",
+   "Cistoadenoma seroso",
+   "Quiste simple congénito",
+   "Absceso pancreático"
+  ],
+  "ans": 1,
+  "why": "Un quiste pancreático con CEA elevado es mucinoso. Según ABSITE, el IPMN tiene líquido mucinoso con CEA alto (y amilasa alta); el seudoquiste tiene amilasa alta y CEA bajo, y el cistoadenoma seroso CEA bajo. Sabiston también dice que el seudoquiste se caracteriza por amilasa alta y CEA bajo. Entre las opciones, solo el IPMN encaja; el antecedente de pancreatitis crónica no cambia la interpretación del CEA.",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 76 del PDF (tabla de lesiones quísticas pancreáticas: IPMN alta amilasa y alto CEA; seudoquiste y seroso bajo CEA)",
+   "Sabiston 21.ª ed., p. 1564 del PDF (seudoquiste: amilasa alta, CEA bajo)"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "La neoplasia quística mucinosa también tiene CEA alto, pero no está entre las opciones. Clave original: B, coincide."
+ },
+ {
+  "k": "8880782d5d",
+  "estado": "confirmada",
+  "stem": "Un hombre de 64 años con pancreatitis aguda desarrolla insuficiencia respiratoria. Presenta infiltrados bilaterales en la radiografía y PaO₂/FiO₂ de 180. ¿Cuál es el diagnóstico más probable?",
+  "opts": [
+   "Edema pulmonar cardiogénico",
+   "TEP",
+   "Neumonía por aspiración",
+   "SDRA (síndrome de distrés respiratorio agudo)",
+   "Neumonitis química"
+  ],
+  "ans": 3,
+  "why": "Infiltrados bilaterales en la radiografía y PaO2/FiO2 de 180 en un paciente con pancreatitis aguda corresponden a SDRA (criterios de Berlín: infiltrados bilaterales, PaO2/FiO2 < 300 con factor desencadenante en los 7 días previos, no explicado por causa cardiaca). Un valor de 180 es SDRA moderado (100-200). El edema cardiogénico, el TEP, la aspiración y la neumonitis química no cumplen esta definición.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 555 del PDF (definición de Berlín del SDRA)",
+   "de Virgilio ABSITE 3.ª ed., p. 243 del PDF (Berlín: leve 200-300, moderado 100-200, grave < 100)"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "El texto del banco venía sin enunciado; se reparó con la imagen original (hombre de 64 años con pancreatitis aguda, insuficiencia respiratoria, infiltrados bilaterales y PaO2/FiO2 de 180). Clave original: D, coincide."
+ },
+ {
+  "k": "69e7763266",
+  "estado": "confirmada",
+  "stem": "Un paciente con pancreatitis severa desarrolla signos de sepsis y falla multiorgánica. La TAC revela necrosis pancreática con burbujas de gas. ¿Cuál es el siguiente paso más adecuado?",
+  "opts": [
+   "Antibioticoterapia sola",
+   "Pancreatectomía total",
+   "Drenaje percutáneo guiado por imagen",
+   "Observación",
+   "CPRE"
+  ],
+  "ans": 2,
+  "why": "Gas dentro de la necrosis pancreática con sepsis indica necrosis infectada. Sabiston: ante infección de una acumulación se debe instaurar drenaje (percutáneo o endoscópico) más antibióticos i.v., y el abordaje escalonado (drenaje percutáneo seguido de desbridamiento mínimamente invasivo) tiene mejor mortalidad que la necrosectomía abierta. ABSITE también pone drenaje percutáneo o endoscópico como primer paso. Antibióticos solos no resuelven la colección, la pancreatectomía total no corresponde, y la CPRE no está indicada salvo colangitis u obstrucción biliar persistente.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1562 del PDF (colecciones infectadas: drenaje percutáneo o endoscópico y antibióticos)",
+   "Sabiston 21.ª ed., p. 1564 del PDF (abordaje escalonado: drenaje percutáneo, luego desbridamiento)",
+   "de Virgilio ABSITE 3.ª ed., p. 75 del PDF (step-up: drenaje percutáneo o endoscópico, VARD a las 72 h si no mejora)"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "Clave original: C, coincide."
+ },
+ {
+  "k": "3003fd0c62",
+  "estado": "confirmada",
+  "stem": "¿Cuál es la causa más probable de hiponatremia en un paciente con pancreatitis aguda y triglicéridos > 1800 mg/dL?",
+  "opts": [
+   "Pérdida excesiva de líquidos",
+   "Respuesta inadecuada de hormona antidiurética",
+   "Excesiva reposición de agua libre",
+   "Pseudohiponatremia",
+   "Insuficiencia suprarrenal"
+  ],
+  "ans": 3,
+  "why": "Los triglicéridos muy elevados desplazan agua del suero y producen un sodio falsamente bajo (pseudohiponatremia). ABSITE (pancreatitis con sodio 125 y triglicéridos 1800) lo explica así y advierte que corregirla con solución salina hipertónica sería un error. Las otras causas (pérdida de líquidos, ADH inadecuada, exceso de agua libre, insuficiencia suprarrenal) no explican este cuadro.",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 86 del PDF (pregunta 6 y su explicación, pseudohiponatremia por hipertrigliceridemia)"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "El texto del banco decía 'pan aguda'; se reparó como 'pancreatitis aguda' según la imagen. Clave original: D, coincide."
+ },
+ {
+  "k": "802faef9ee",
+  "estado": "corregida",
+  "stem": "¿Cuántos criterios modificados de Glasgow se necesitan para clasificar pancreatitis como grave en las primeras 48 h?",
+  "opts": [
+   "5",
+   "1",
+   "3",
+   "4",
+   "2"
+  ],
+  "ans": 2,
+  "why": "La puntuación de Glasgow-Imrie (modificada) se calcula con 8 variables en las primeras 48 h y una puntuación >= 3 indica pancreatitis grave probable. Por lo tanto se necesitan 3 criterios, no 4. Sabiston no trae el sistema de Glasgow (solo Ranson >= 3), así que la fuente es una revisión revisada por pares.",
+  "fuentes": [
+   "Europe PMC PMC9727576, World J Gastrointest Surg 2022 (revisión de severidad en pancreatitis aguda): Glasgow-Imrie a 48 h, >= 3 = probable pancreatitis grave",
+   "Europe PMC PMC13277162, BMC Gastroenterol 2026: Glasgow-Imrie en las primeras 48 h, >= 3 = categoría de mayor riesgo"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "Clave original: 4 (resaltado). Ningún libro de la carpeta trae Glasgow; dos artículos coinciden en >= 3. Si el examen usó otro punto de corte, se desconoce. El texto del banco venía cortado ('Gl', 'pancreati'); se reparó con la imagen."
+ },
+ {
+  "k": "df82ad8f63",
+  "estado": "confirmada",
+  "stem": "Los datos al ingreso que tienen valor pronóstico para mortalidad en pacientes con pancreatitis alcohólica incluyen todos los siguientes, EXCEPTO:",
+  "opts": [
+   "Edad",
+   "Recuento de glóbulos blancos",
+   "Amilasa",
+   "Glucosa",
+   "Lactato deshidrogenasa"
+  ],
+  "ans": 2,
+  "why": "Los datos de ingreso con valor pronóstico (Ranson) son: edad, glucosa, leucocitos, LDH y AST. La amilasa no forma parte de los criterios de Ranson, por eso es la excepción. Edad, leucocitos, glucosa y LDH sí están en la lista.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1560 del PDF (cuadro 56.1, criterios de Ranson al ingreso)"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "El texto del banco venía cortado ('pancre alcohólica'); se reparó con la imagen. Clave original: C (Amilasa), coincide."
+ },
+ {
+  "k": "6ea5aa8b9a",
+  "estado": "confirmada",
+  "stem": "Una mujer de 60 años presenta pancreatitis por litiasis biliar. ¿Cuál es el mejor predictor de un cálculo residual persistente en el colédoco?",
+  "opts": [
+   "Elevación persistente de la bilirrubina total",
+   "Dilatación del colédoco al ingreso",
+   "Elevación persistente de la fosfatasa alcalina",
+   "Elevación persistente de la amilasa sérica",
+   "Dolor abdominal persistente"
+  ],
+  "ans": 0,
+  "why": "En la pancreatitis biliar, el mejor predictor de un cálculo residual en el colédoco es la elevación persistente de la bilirrubina total. La fosfatasa alcalina puede elevarse pero es peor predictor; la dilatación del colédoco al ingreso es inespecífica porque la obstrucción transitoria la produce con frecuencia; la amilasa no suele estar elevada en estos pacientes; y el dolor persistente tiene muchas causas.",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 91 del PDF (pregunta 30 y su explicación)"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "Clave original: A, coincide."
+ },
+ {
+  "k": "eadb8a9e54",
+  "estado": "dudosa",
+  "stem": "Todas las siguientes afirmaciones son verdaderas sobre la pancreatitis hereditaria, EXCEPTO:",
+  "opts": [
+   "Aumenta el riesgo de cáncer de páncreas",
+   "Tiene herencia autosómica dominante",
+   "Los pacientes se presentan típicamente c dolor abdominal en la infancia",
+   "La disfunción pancreática progresiva es co",
+   "Se debe a un defecto en el gen de la esteapsina"
+  ],
+  "ans": null,
+  "why": "Pasada a dudosa por el supervisor: es tipo EXCEPTO y la opción D ('la disfunción progresiva es común') no está dicha en ninguna fuente. (El revisor había propuesto la opción E.) La pancreatitis hereditaria es autosómica dominante con alta penetrancia, empieza en la infancia (5-10 años) y las personas afectadas tienen un riesgo de cáncer de páncreas más de 50 veces mayor. Se debe a mutación del gen del tripsinógeno catiónico (PRSS1) y, con menor frecuencia, de SPINK1, no a un gen de la 'esteapsina'. Por eso la falsa es la E.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1890 del PDF (pancreatitis hereditaria: AD, PRSS1, inicio a los 5-10 años)",
+   "Sabiston 21.ª ed., p. 1576 del PDF (PRSS1 y SPINK1; riesgo de cáncer de páncreas aumentado más de 50 veces)"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "INDIRECTA: la opción D (disfunción pancreática progresiva) no está dicha literalmente; Sabiston solo dice que la evolución natural es similar a la de otras pancreatitis y que causa pancreatitis crónica (p. 1576, tabla 56.6). La opción E es claramente falsa. El texto del banco venía cortado ('c dolor', 'es co'); se reparó con la imagen. Clave original: E, coincide."
+ },
+ {
+  "k": "d95f014e6e",
+  "estado": "confirmada",
+  "stem": "El tratamiento definitivo preferido para pancreatitis aguda recurrente debido a páncreas divisum es:",
+  "opts": [
+   "Pancreatoyeyunostomía lateral (procedimi de Puestow)",
+   "Pancreatoduodenectomía (procedimiento Whipple)",
+   "Esfinterotomía de la papila menor",
+   "Esfinterotomía de la papila mayor con septotomía del conducto pancreático",
+   "Pancreatectomía distal"
+  ],
+  "ans": 2,
+  "why": "En el páncreas divisum la mayor parte del páncreas drena por el conducto de Santorini y la papila menor. Por eso, en la pancreatitis aguda recurrente, el tratamiento preferido es la esfinterotomía de la papila menor. La esfinterotomía de la papila mayor no ayuda porque drena la minoría de la glándula, y las operaciones descompresivas (Puestow, Whipple) o la pancreatectomía distal no tienen éxito porque el conducto dorsal rara vez está muy dilatado.",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 86 del PDF (pregunta 9 y su explicación)",
+   "de Virgilio ABSITE 3.ª ed., p. 75 del PDF (páncreas divisum: tratamiento es esfinterotomía endoscópica de la papila menor)"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "El texto del banco venía cortado ('páncre', 'procedimi'); se reparó con la imagen. Clave original: C, coincide."
+ },
+ {
+  "k": "af51ba1b21",
+  "estado": "confirmada",
+  "stem": "Un hombre de 50 años con pancreatitis crónica presenta dolor crónico. La TC no muestra masas inflamatorias pero sí un conducto pancreático marcadamente dilatado con estenosis, calcificaciones y obstrucción distal. La mejor opción de tratamiento es:",
+  "opts": [
+   "Pancreatoduodenectomía (Whipple)",
+   "Pancreatectomía total",
+   "Colocación de stent endoscópico",
+   "Litotricia extracorpórea",
+   "Pancreatoyeyunostomía lateral (Puestow)"
+  ],
+  "ans": 4,
+  "why": "El Puestow (pancreatoyeyunostomía lateral) es el procedimiento descompresivo ideal cuando el conducto pancreático principal está dilatado (>= 6 mm) sin agrandamiento de la cabeza pancreática. La TC no muestra masas inflamatorias, así que no hay indicación de resecar la cabeza (Whipple, Frey, Beger). ABSITE también indica que el drenaje quirúrgico de un conducto dilatado con obstrucción distal es más eficaz que los abordajes endoscópicos, y que el Whipple o la pancreatectomía total son opciones de mayor morbilidad.",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 76 del PDF (Puestow: conducto principal dilatado >= 6 mm sin agrandamiento de la cabeza)",
+   "de Virgilio ABSITE 3.ª ed., p. 86 del PDF (pregunta 10 y su explicación: drenaje quirúrgico superior al endoscópico, Puestow requiere conducto > 6 mm)"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "El texto del banco venía cortado ('mue', 'mejor'); se reparó con la imagen. Clave original: E, coincide."
+ },
+ {
+  "k": "e196a620da",
+  "estado": "confirmada",
+  "stem": "Todas las siguientes afirmaciones sobre el alcohol y su relación con el páncreas son verdaderas, EXCEPTO:",
+  "opts": [
+   "Relaja el esfínter de Oddi",
+   "Es una toxina metabólica para las células acinares pancreáticas",
+   "Aumenta la permeabilidad del conducto pancreático",
+   "Disminuye transitoriamente el flujo sanguíneo pancreático",
+   "Activa inapropiadamente la tripsina"
+  ],
+  "ans": 0,
+  "why": "ABSITE dice que el alcohol induce espasmo del esfínter de Oddi, no que lo relaje, por eso la A es la falsa. Las demás son efectos descritos: aumenta la permeabilidad del conducto pancreático y disminuye el flujo sanguíneo pancreático (ABSITE), y sus metabolitos (acetaldehído, ésteres etílicos de ácidos grasos) lesionan directamente a las células acinares y activan de forma anómala las enzimas pancreáticas dentro de ellas (Sabiston).",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 87 del PDF (pregunta 13 y su explicación: el alcohol induce espasmo del esfínter de Oddi)",
+   "Sabiston 21.ª ed., p. 1566 del PDF (alcohol: acetaldehído lesiona directamente la célula acinar, activación anómala de enzimas, menor perfusión)"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "MAL HECHA (menor): la opción E dice 'tripsina'; ABSITE dice 'quimotripsina' y Sabiston dice 'enzimas pancreáticas'. No cambia la respuesta porque la A es claramente falsa. Clave original: A, coincide."
+ }
+]

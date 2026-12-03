@@ -1,0 +1,298 @@
+[
+ {
+  "k": "7f07b294b7",
+  "estado": "confirmada",
+  "stem": "La ictericia con ausencia de urobilinógeno en orina es más consistente con:",
+  "opts": [
+   "Hepatitis",
+   "Cirrosis",
+   "Hemólisis",
+   "Obstrucción biliar",
+   "Sepsis"
+  ],
+  "ans": 3,
+  "why": "En la obstrucción biliar llega menos bilirrubina al intestino, por lo que se produce menos urobilinógeno y casi no aparece en la orina (y las heces salen pálidas por menos estercobilina). La hemólisis, al contrario, aumenta la bilirrubina y el urobilinógeno intestinal y urinario. Hepatitis, cirrosis y sepsis no tienen un papel significativo en este mecanismo según el libro.",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 55 del PDF (respuesta 8) y p. 51 (enunciado)"
+  ],
+  "nota": "Clave original D (resaltado) coincide con el ABSITE. El texto de la extracción tenía una errata ('urobilinó orina'); se corrigió según el original.",
+  "tema": "vesicula"
+ },
+ {
+  "k": "52b916d518",
+  "estado": "confirmada",
+  "stem": "Un hombre chino de 35 años se presenta con fiebre de 39.7 °C, dolor en el cuadrante superior derecho e ictericia. Laboratorio: leucocitosis de 15,000 células/L, fosfatasa alcalina 400 U/L, bilirrubina sérica 3.8 mg/dL. La colangiorresonancia magnética (MRCP) muestra un colédoco marcadamente dilatado, dilatación de los conductos intrahepáticos con múltiples estenosis y múltiples cálculos en todo el sistema biliar. ¿Cuál de las siguientes afirmaciones es verdadera respecto a esta condición?",
+  "opts": [
+   "Se asocia con contacto estrecho con perros y ovejas.",
+   "Se asocia más frecuentemente con cálculos pigmentarios negros que marrones.",
+   "Afecta más comúnmente a varones.",
+   "El metronidazol resuelve la mayoría de los casos.",
+   "El tratamiento inicial es con colangiopancreatografía retrógrada endoscópica y colangiografía transhepática."
+  ],
+  "ans": 4,
+  "why": "Es colangiohepatitis (colangitis piógena recurrente), endémica en Asia; el tratamiento inicial es CPRE y colangiografía transhepática, y suelen necesitarse varias intervenciones para limpiar la vía biliar (la derivación biliodigestiva no es el procedimiento inicial). Las demás son falsas: el contacto con perros y ovejas corresponde a la hidatidosis, los cálculos son marrones (no negros), afecta a ambos sexos por igual y el metronidazol es para el absceso amebiano.",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 58 del PDF (respuesta 21) y p. 52 (enunciado)",
+   "Sabiston 21.ª ed., p. 1485 del PDF (colangitis piógena recidivante: sin diferencias entre sexos)"
+  ],
+  "nota": "Clave original E (resaltado) coincide. La opción E venía cortada en la extracción; se completó con la imagen original.",
+  "tema": "via-biliar"
+ },
+ {
+  "k": "e697c8c79e",
+  "estado": "confirmada",
+  "stem": "El hidrocole (hydrops) de la vesícula biliar:",
+  "opts": [
+   "Representa un riesgo significativamente aumentado de malignidad",
+   "Se debe a un cálculo impactado en el conducto cístico",
+   "Típicamente se inicia con una infección bacteriana entérica",
+   "Se asocia con dolor marcado en el cuadrante superior derecho",
+   "Resulta en una vesícula llena de líquido teñido de bilis"
+  ],
+  "ans": 1,
+  "why": "El hidrops se debe a un cálculo impactado en el conducto cístico sin infección aguda: la bilis se reabsorbe y el epitelio sigue secretando mucus, de modo que la vesícula se distiende con material mucinoso. No aumenta significativamente el riesgo de malignidad, no suele iniciarse por infección entérica, no produce signo de Murphy ni dolor marcado, y no se llena de líquido teñido de bilis.",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 56 del PDF (respuesta 13) y p. 51 (enunciado)"
+  ],
+  "nota": "Clave original B (resaltado) coincide. Opciones cortadas en la extracción; se completaron con la imagen original.",
+  "tema": "vesicula"
+ },
+ {
+  "k": "dd0079b279",
+  "estado": "dudosa",
+  "stem": "¿Cuál de los siguientes pacientes tiene la mejor indicación para una colecistectomía laparoscópica?",
+  "opts": [
+   "Hombre de 45 años asintomático con diabetes mellitus tipo 2 y colelitiasis incidental",
+   "Hombre de 25 años con trauma, ahora cuadripléjico, con colelitiasis incidental",
+   "Mujer de 22 años con 11 semanas de embarazo y colelitiasis sintomática",
+   "Niño de 4 años asintomático con colelitiasis incidental",
+   "Mujer de 38 años asintomática con pólipo vesicular de 3 mm"
+  ],
+  "ans": null,
+  "why": "Pasada a dudosa por el supervisor: el revisor cambió la clave (D → C) solo por deducción: ningún libro compara las cinco opciones, y no hay fuente para la opción del paciente cuadripléjico. No se cambia una clave sin fuente directa. (El revisor había propuesto la opción C.) La colelitiasis sintomática es la indicación habitual de colecistectomía, y en el embarazo Sabiston respalda la colecistectomía laparoscópica por cólico biliar sintomático en el primer o segundo trimestre, sin esperar al tercero ni al puerperio (las complicaciones del manejo conservador aumentan la mortalidad materno-fetal). Los pacientes asintomáticos (diabético, niño, pólipo de 3 mm) no tienen indicación: el ABSITE dice que la diabetes no es indicación sin síntomas, que en hemólisis la cirugía asintomática solo se hace si se opera por otra causa, y que el pólipo requiere cirugía si es sintomático, mayor de 6-10 mm o con otros criterios.",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 54 del PDF (respuesta 4) y p. 56 (respuesta 11, indicaciones en pólipos)",
+   "Sabiston 21.ª ed., p. 1521-1522 del PDF (cálculos asintomáticos) y p. 2061-2062 (colelitiasis en el embarazo)"
+  ],
+  "nota": "INDIRECTA: ninguna fuente compara estas cinco opciones; se deduce que la única con síntomas es la mejor indicación. Clave original D (niño de 4 años asintomático), resaltada: no tiene respaldo, el libro no recomienda operar cálculos asintomáticos en niños salvo que se opere por otra causa. Sobre el cuadripléjico con litiasis incidental no encontré apoyo en los libros. Con 11 semanas la paciente está en el primer trimestre; Sabiston prefiere el segundo trimestre pero respalda operar también en el primero.",
+  "tema": "vesicula"
+ },
+ {
+  "k": "8afc47b14b",
+  "estado": "confirmada",
+  "stem": "¿Cuál de las siguientes afirmaciones es verdadera respecto a la bilis y la enfermedad vesicular?",
+  "opts": [
+   "Los ácidos biliares primarios se forman por descojugación.",
+   "Los ácidos biliares se absorben pasivamente en el íleon terminal.",
+   "Los ácidos biliares son responsables del color amarillo de la bilis.",
+   "Los cálculos en el conducto biliar que ocurren un año después de la colecistectomía se consideran cálculos primarios del colédoco.",
+   "Entre comidas, el vaciamiento vesicular es estimulado por la motilina."
+  ],
+  "ans": 4,
+  "why": "Durante el ayuno (entre comidas) el vaciamiento de la vesícula lo estimula la motilina. Los ácidos biliares secundarios (no los primarios) se forman por desconjugación bacteriana; en el íleon terminal se absorben de forma activa; el color amarillo lo da la biliverdina (los ácidos biliares son incoloros); y los cálculos del colédoco tras la colecistectomía se consideran primarios cuando aparecen después de 2 años.",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 55-56 del PDF (respuesta 9) y p. 51 (enunciado)"
+  ],
+  "nota": "Clave original E (resaltado) coincide. El libro redacta la opción D con '1 año' y su explicación habla de 2 años; no cambia la respuesta.",
+  "tema": "vesicula"
+ },
+ {
+  "k": "5392e8233a",
+  "estado": "confirmada",
+  "stem": "Una mujer de 42 años se sometió a una colecistectomía laparoscópica sin complicaciones. Dos semanas después se presenta en urgencias con dolor abdominal vago. Sus signos vitales son normales y estables. Bilirrubina total: 1.1 mg/dL. La TC muestra un gran biloma. ¿Cuál de las siguientes es la mejor opción para la intervención definitiva?",
+  "opts": [
+   "Drenaje guiado por TC",
+   "CPRE con colocación de stent biliar",
+   "Drenaje quirúrgico",
+   "Hepaticoyeyunostomía",
+   "Coledocoyeyunostomía"
+  ],
+  "ans": 1,
+  "why": "Un biloma tras colecistectomía suele venir de una fuga (por ejemplo, conducto de Luschka o muñón cístico). Se drena (percutáneo) para controlar la infección y luego la CPRE con esfinterotomía y endoprótesis favorece el flujo de bilis al duodeno y cierra la fuga sin cirugía. La hepaticoyeyunostomía y la coledocoyeyunostomía se reservan para lesiones mayores del colédoco; no se debe intentar reparar la fuga quirúrgicamente.",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 54 del PDF (respuesta 2: biloma se drena percutáneamente y CPRE con esfinterotomía y stent)",
+   "Sabiston 21.ª ed., p. 1538 del PDF"
+  ],
+  "nota": "INDIRECTA: las fuentes describen drenaje seguido de CPRE con endoprótesis, pero no usan la palabra 'definitivo'; se interpreta que el cierre de la fuga lo logra la endoprótesis, mientras que el drenaje solo controla la colección. Clave original B coincide.",
+  "tema": "via-biliar"
+ },
+ {
+  "k": "60d23ce82a",
+  "estado": "confirmada",
+  "stem": "Un chico de 15 años se presenta con dolor en FID, fiebre de 40°C, BT 3 mg/dL, FA 250 IU/L. TAC: múltiples densidades en hígado derecho, absceso en FID, gas en vena mesentérica superior. ¿Cuál es el diagnóstico más probable?",
+  "opts": [
+   "Pileflebitis",
+   "Adenocarcinoma metastásico",
+   "Síndrome carcinoide",
+   "EII",
+   "Absceso hepático amebiano"
+  ],
+  "ans": 0,
+  "why": "La pileflebitis es la inflamación infecciosa del sistema venoso portal, que suele empezar en las venas pequeñas de un foco infeccioso abdominal, con apendicitis y diverticulitis como causas más frecuentes. El cuadro (foco en fosa ilíaca derecha, lesiones en el hígado derecho y gas alrededor de la vena mesentérica superior) la define; el libro lo plantea como diagnóstico frente a absceso amebiano, metástasis, carcinoide y EII.",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 161 del PDF (enunciado 41) y p. 170 (respuesta 41)",
+   "Sabiston 21.ª ed., p. 1477 del PDF (pileflebitis y absceso hepático)"
+  ],
+  "nota": "Clave original A (resaltado) coincide. Sabiston escribe 'pieloflebitis'.",
+  "tema": "higado"
+ },
+ {
+  "k": "d8657ea96c",
+  "estado": "dudosa",
+  "stem": "Sobre pseudoquiste pancreático, todas son verdaderas excepto:",
+  "opts": [
+   "Mejor imagen: ingesta de bario",
+   "Puede ser indoloro",
+   "Cirugía si >6 semanas",
+   "Masa palpable",
+   "Pulsaciones transmitidas"
+  ],
+  "ans": null,
+  "why": "Sabiston dice que el diagnóstico se corrobora con TC o RM (no menciona el bario como mejor imagen), que hasta el 50% son sintomáticos (por tanto puede haber indoloros) y que la fibrosis de la cápsula tarda 4 a 8 semanas; el ABSITE habla de tratamiento definitivo si pasaron 6 semanas Y el pseudoquiste es sintomático o mayor de 6 cm. Ninguno de los libros menciona 'masa palpable' ni 'pulsaciones transmitidas', así que no se puede confirmar que esas opciones sean verdaderas; la opción A es la más probablemente falsa, pero la pregunta EXCEPTO no se puede cerrar con las fuentes.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1564 del PDF (seudoquistes pancreáticos)",
+   "de Virgilio ABSITE 3.ª ed., p. 85 del PDF (pseudoquiste >6 semanas y >6 cm)"
+  ],
+  "nota": "Clave original A (resaltado). Es tipo EXCEPTO y las opciones D y E no tienen respaldo en los libros; además la opción C se contradice parcialmente con el criterio actual (cirugía solo si sintomático o complicado). No se confirma por descarte.",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "26f13a43b8",
+  "estado": "dudosa",
+  "stem": "Sobre la enfermedad hidatídica hepática, todas son ciertas excepto:",
+  "opts": [
+   "Múltiples quistes deben estar presentes",
+   "Riesgo de anafilaxia durante cirugía",
+   "La cirugía debe extraer la capa germinal",
+   "Un quiste puede comunicarse con vía biliar",
+   "El hombre es huésped intermediario"
+  ],
+  "ans": null,
+  "why": "Sabiston confirma que aproximadamente tres cuartas partes de los quistes son solitarios (la opción A es falsa), que la rotura puede causar anafilaxia, que el quiste puede abrirse a la vía biliar y que el ser humano es huésped intermedio accidental. Sin embargo, ninguna fuente dice explícitamente que 'la cirugía debe extraer la capa germinal'; Sabiston solo describe la extirpación del quiste o la pericistectomía, por lo que esa opción no tiene respaldo directo.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1484-1485 del PDF (quiste hidatídico)",
+   "de Virgilio ABSITE 3.ª ed., p. 72 del PDF (anafilaxia, huésped intermedio)"
+  ],
+  "nota": "Clave original A (resaltado), probablemente correcta (A contradice a Sabiston), pero al ser tipo EXCEPTO y quedar la opción C sin respaldo textual, se deja como dudosa según las reglas.",
+  "tema": "higado"
+ },
+ {
+  "k": "7911c1936b",
+  "estado": "corregida",
+  "stem": "Vía más común de infección en abscesos hepáticos piógenos:",
+  "opts": [
+   "Arteria hepática",
+   "Conductos biliares",
+   "Linfática",
+   "Extensión directa",
+   "Vena porta"
+  ],
+  "ans": 1,
+  "why": "Según el ABSITE, la etiología más frecuente del absceso hepático piógeno es el árbol biliar. Sabiston también dice que, junto con las infecciones criptógenas, las de origen biliar son hoy las causas más comunes (colangitis supurativa ascendente por obstrucción biliar). La vena porta (pileflebitis) fue más importante en la era preantibiótica y hoy es menos frecuente; la arteria hepática, la extensión directa y la linfática son menos frecuentes.",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 72 del PDF (respuesta 18)",
+   "Sabiston 21.ª ed., p. 1477 del PDF (patogenia)"
+  ],
+  "nota": "Clave original E (vena porta, resaltado): no la respalda la evidencia actual; sería la respuesta histórica (apendicitis no tratada). Si el aula virtual dio E, es posible que usara el criterio antiguo.",
+  "tema": "higado"
+ },
+ {
+  "k": "473e2f0715",
+  "estado": "dudosa",
+  "stem": "El mejor tratamiento para un quiste hidatídico tipo II (con material ecogénico flotante) en el lóbulo derecho medio del hígado es:",
+  "opts": [
+   "Albendazol oral a largo plazo",
+   "Mebendazol oral a largo plazo",
+   "Resección laparoscópica del quiste con omentoplastia",
+   "Lobectomía hepática abierta",
+   "Está contraindicada la aspiración percutánea con inyección de agentes escolicidas"
+  ],
+  "ans": null,
+  "why": "El ABSITE da como mejor tratamiento (menor recurrencia, morbilidad y mortalidad) la pericistectomía total quirúrgica con albendazol pre y postoperatorio, y esa opción no está entre las cinco. La resección laparoscópica con omentoplastia figura solo como una opción de tratamiento, no la mejor. La opción E (clave marcada) es falsa según Sabiston: la aspiración se consideró contraindicada en otras épocas, pero hoy se acepta la técnica PAIR en pacientes seleccionados (el ABSITE también la lista como opción).",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 71-72 del PDF (respuesta 16)",
+   "Sabiston 21.ª ed., p. 1485 del PDF"
+  ],
+  "nota": "Clave original E (resaltado); no la respalda la evidencia. La respuesta del libro (pericistectomía total) no está entre las opciones, por eso queda dudosa. Es tipo de pregunta adaptada de la 16 del ABSITE con las opciones cambiadas.",
+  "tema": "higado"
+ },
+ {
+  "k": "00686eda88",
+  "estado": "confirmada",
+  "stem": "La fuente más comúnmente identificable de absceso hepático piógeno es:",
+  "opts": [
+   "Siembra desde la vena porta",
+   "El árbol biliar",
+   "Hematógena por endocarditis",
+   "Extensión directa de un foco cercano",
+   "Trauma"
+  ],
+  "ans": 1,
+  "why": "La etiología más frecuente del absceso hepático piógeno es el tracto biliar (obstrucción con colangitis ascendente). La siembra por la vena porta (diverticulitis, apendicitis, EII) y la vía hematógena por endocarditis son causas menos frecuentes, igual que la extensión directa y el trauma.",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 66 del PDF (enunciado 18) y p. 72 (respuesta 18)",
+   "Sabiston 21.ª ed., p. 1477 del PDF"
+  ],
+  "nota": "Clave original B (resaltado) coincide.",
+  "tema": "higado"
+ },
+ {
+  "k": "7f208cedb2",
+  "estado": "corregida",
+  "stem": "Un hombre hispano de 30 años con antecedentes de alcoholismo se presenta con fiebre alta, dolor en hipocondrio derecho y leucocitosis. La ecografía muestra colección líquida de 5 cm en el lóbulo derecho hepático. TC: realce periférico del líquido. ¿Cuál estudio determinará con mayor probabilidad la causa?",
+  "opts": [
+   "Hemocultivos",
+   "Coprocultivos",
+   "Aspiración percutánea hepática",
+   "Pruebas serológicas",
+   "Pruebas de función hepática"
+  ],
+  "ans": 3,
+  "why": "El cuadro (hombre hispano joven, alcohol, colección única en lóbulo derecho con realce periférico) sugiere absceso hepático amebiano, cuyo mejor estudio diagnóstico es la serología (inmunoensayo enzimático). El cultivo del absceso o de heces habitualmente no da ameba, la aspiración solo se indica si no hay mejoría en 48-72 horas, las pruebas hepáticas son inespecíficas y los hemocultivos no están indicados.",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 69 del PDF (respuesta 5) y p. 64 (enunciado)",
+   "Sabiston 21.ª ed., p. 1479 del PDF (diferencial amebiano: serología)"
+  ],
+  "nota": "Clave original C (aspiración percutánea, resaltado): el ABSITE respalda D (pruebas serológicas).",
+  "tema": "higado"
+ },
+ {
+  "k": "7fdb23f9e4",
+  "estado": "corregida",
+  "stem": "El tratamiento definitivo del paciente anterior consiste en:",
+  "opts": [
+   "Metronidazol oral",
+   "Antibióticos de amplio espectro y drenaje quirúrgico abierto",
+   "Antibióticos de amplio espectro y aspiración percutánea precoz del absceso",
+   "Antibióticos de amplio espectro y colocación percutánea de catéter guiado por TC",
+   "Antibióticos de amplio espectro y drenaje laparoscópico"
+  ],
+  "ans": 0,
+  "why": "El paciente anterior tiene un absceso hepático amebiano, que responde muy bien al metronidazol oral (7 a 10 días), por lo que el drenaje o la aspiración no son necesarios en la mayoría. La aspiración solo se indica si el diagnóstico es incierto o no hay respuesta en 48-72 horas. Las opciones B, C, D y E (antibióticos de amplio espectro más algún drenaje) corresponden al absceso piógeno.",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 69 del PDF (respuesta 6) y p. 64 (enunciado 6)"
+  ],
+  "nota": "MAL HECHA: el enunciado depende de la pregunta anterior (7f208cedb2, el hombre hispano de 30 años); las opciones B y E salían iguales en la extracción y se repararon con la imagen original (drenaje quirúrgico abierto / laparoscópico). Clave original D (resaltado): el ABSITE respalda A.",
+  "tema": "higado"
+ },
+ {
+  "k": "2f94eec80c",
+  "estado": "confirmada",
+  "stem": "El tumor benigno más común del hígado es:",
+  "opts": [
+   "Hiperplasia nodular focal (HNF)",
+   "Adenoma hepático",
+   "Hemangioma",
+   "Hamartoma mesenquimatoso",
+   "Pseudotumor inflamatorio"
+  ],
+  "ans": 2,
+  "why": "Los hemangiomas son los tumores benignos más frecuentes del hígado; suelen ser hallazgos incidentales asintomáticos. La HNF, el adenoma (mujeres jóvenes con anticonceptivos), el hamartoma mesenquimatoso (neonatos y varones jóvenes) y el pseudotumor inflamatorio son menos frecuentes.",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 69 del PDF (respuesta 7)",
+   "Sabiston 21.ª ed., p. 2061 del PDF (los hemangiomas cavernosos son los tumores benignos más frecuentes del hígado)"
+  ],
+  "nota": "Clave original C (resaltado) coincide.",
+  "tema": "higado"
+ }
+]

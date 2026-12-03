@@ -1,0 +1,272 @@
+[
+ {
+  "k": "08288de091",
+  "sec": "Vías biliares",
+  "stem": "Mujer de 49 años con dolor en hipocondrio derecho tras comidas abundantes. Ecografía: múltiples cálculos. ¿Qué comorbilidad aumenta la probabilidad de que sean cálculos pigmentarios negros?",
+  "opts": [
+   "Disfunción motora biliar",
+   "Anemia hemolítica",
+   "Infecciones parasitarias crónicas",
+   "Hipocalcemia",
+   "Anemia de enfermedad crónica"
+  ],
+  "clave_original": 1,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 91,
+  "motivo": "semana 6",
+  "tema": "vesicula"
+ },
+ {
+  "k": "7743f8395c",
+  "sec": "Vías biliares",
+  "stem": "Mujer de 48 años con náuseas y dolor abdominal postprandial. Episodios previos similares, usualmente tras cenas dominicales. Afebril, sin leucocitosis. Ecografía: colelitiasis. ¿Cuál es el siguiente mejor paso?",
+  "opts": [
+   "Colecistostomía percutánea",
+   "CPRE",
+   "Prescribir Motrin y Phenergan",
+   "Colecistectomía laparoscópica",
+   "Colecistectomía abierta"
+  ],
+  "clave_original": 2,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 91,
+  "motivo": "semana 6",
+  "tema": "vesicula"
+ },
+ {
+  "k": "7295f66949",
+  "sec": "Vías biliares",
+  "stem": "Hombre de 53 años con dolor abdominal agudo desde hace 4 horas, fiebre y leucocitosis. Firmó alta voluntaria. Regresa tras 3 días con dolor persistente. ¿Cuál es el siguiente mejor paso?",
+  "opts": [
+   "Colecistectomía urgente",
+   "Manejo médico conservador solo",
+   "Colecistostomía urgente",
+   "CPRE",
+   "Manejo médico conservador seguido de"
+  ],
+  "clave_original": 4,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 91,
+  "motivo": "semana 6",
+  "tema": "vesicula"
+ },
+ {
+  "k": "0a5d5bf51f",
+  "sec": "Vías biliares",
+  "stem": "Hombre de 58 años con episodios postprandiales de dolor en HCD. Se programa colecistectomía electiva. ¿Cuál es la ventaja de la colecistectomía laparoscópica sobre la abierta?",
+  "opts": [
+   "Menor estancia hospitalaria y menor",
+   "Menor estancia hospitalaria y menor",
+   "Menor morbilidad y menor mortalidad",
+   "Solo menor estancia hospitalaria",
+   "Solo menor mortalidad"
+  ],
+  "clave_original": 1,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 91,
+  "motivo": "semana 6",
+  "tema": "vesicula"
+ },
+ {
+  "k": "aa4c4d0ddc",
+  "sec": "Vías biliares",
+  "stem": "Mujer de 61 años con dolor abdominal, fiebre y escalofríos. TA: 105/60 mmHg, FC: 113, T°: 38.9 °C. Mucosas secas, abdomen distendido, con defensa. Labs: leucocitosis, ácido láctico: 2.4 mmol/L. TC: aire en vesícula, pared engrosada, líquido pericolecístico. ¿Cuál es el siguiente mejor paso?",
+  "opts": [
+   "Colecistectomía laparoscópica",
+   "Colecistostomía percutánea",
+   "Bolo de líquidos IV",
+   "Antibióticos de amplio espectro",
+   "CPRE"
+  ],
+  "clave_original": 2,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 91,
+  "motivo": "semana 6",
+  "tema": "via-biliar"
+ },
+ {
+  "k": "610b5b3e3e",
+  "sec": "Vías biliares",
+  "stem": "Hombre de 47 años traído por somnolencia y fiebre. T°: 38.7 °C, TA: 103/53 mmHg. Examen: ictericia, abdomen con defensa en HCD. Leucocitosis, bilirrubina: 8.2 mg/dL, FA: 350 U/L. ¿Cuál es el mejor tratamiento?",
+  "opts": [
+   "Líquidos IV y antibióticos",
+   "Líquidos IV, antibióticos y colecistectomía",
+   "Líquidos IV, antibióticos y colecistectomía",
+   "Líquidos IV, antibióticos y CPRE",
+   "Líquidos IV y CPRE"
+  ],
+  "clave_original": 3,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 92,
+  "motivo": "semana 6",
+  "tema": "via-biliar"
+ },
+ {
+  "k": "e58a993520",
+  "sec": "Vías biliares",
+  "stem": "Hombre de 41 años con pérdida de peso y prurito. Tiene antecedentes de EII. Examen: escleróticas ictéricas. Labs: FA elevada, bilirrubina: 4.7 mg/dL. Se solicita CPRM. ¿Qué hallazgo es característico en CPRM?",
+  "opts": [
+   "Conducto biliar con áreas alternantes de",
+   "Dilatación del conducto biliar proximal y",
+   "Dilatación del colédoco y conducto",
+   "Dilatación del colédoco con defectos de",
+   "Ectasia de ramas del conducto pancreático"
+  ],
+  "clave_original": 0,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 92,
+  "motivo": "semana 6",
+  "tema": "via-biliar"
+ },
+ {
+  "k": "4fceb89924",
+  "sec": "Vías biliares",
+  "stem": "Mujer de 57 años con ictericia progresiva. T°: 38.9 °C, dolor en HCD. Examen: blanda, defensa en HCD. Labs: bilirrubina: 6.2 mg/dL, FA: 290 U/L. ¿Cuál es el estudio diagnóstico inicial de elección?",
+  "opts": [
+   "Ecografía de HCD",
+   "Tomografía abdominal",
+   "CPRE",
+   "Colangiorresonancia magnética (MRCP)",
+   "Gammagrafía HIDA"
+  ],
+  "clave_original": 1,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 92,
+  "motivo": "semana 6",
+  "tema": "via-biliar"
+ },
+ {
+  "k": "d88dbffcd6",
+  "sec": "Vías biliares",
+  "stem": "Durante una colecistectomía laparoscópica por colelitiasis sintomática, el residente quirúrgico secciona inadvertidamente el CC. La mejor opción para reparación operatoria es:",
+  "opts": [
+   "Anastomosis término-terminal del conducto",
+   "Coledocoduodenostomía",
+   "Coledocoyeyunostomía",
+   "Hepaticoduodenostomía",
+   "Hepaticoyeyunostomía"
+  ],
+  "clave_original": 4,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 92,
+  "motivo": "semana 6",
+  "tema": "via-biliar"
+ },
+ {
+  "k": "bcb5266660",
+  "sec": "Vías biliares",
+  "stem": "Un paciente de 80 años se presenta con náuseas, fiebre y dolor en el cuadrante superior derecho. La ecografía revela cálculos biliares y aire en la pared de la vesícula. Tiene 39.7°C y presión arterial de 70/40 mmHg. Se inicia terapia médica y requiere vasopresores. ¿Cuál es la afirmación correcta sobre esta condición?",
+  "opts": [
+   "El metronidazol es un antibiótico importante.",
+   "Se indica colecistectomía de emergencia.",
+   "El drenaje percutáneo urgente se prefiere a la colecistectomía.",
+   "El organismo más común es un bacilo",
+   "La perforación de la vesícula es rara."
+  ],
+  "clave_original": 2,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 93,
+  "motivo": "semana 6",
+  "tema": "vesicula"
+ },
+ {
+  "k": "141227eb7a",
+  "sec": "Vías biliares",
+  "stem": "Una mujer de 75 años se presenta al servicio de urgencias con 2 días de historia de náuseas, vómitos fecaloides y obstipación. Su presión arterial al ingreso es de 80/60 mmHg y su frecuencia cardíaca es de 120 latidos por minuto. Las radiografías simples muestran asas dilatadas de intestino delgado con niveles hidroaéreos, así como aire en el árbol biliar. Después de la reanimación, ¿cuál de las siguientes es la mejor opción de manejo?",
+  "opts": [
+   "Enterotomía de intestino delgado con",
+   "Enterotomía de intestino delgado con",
+   "Colecistectomía con exploración del colédoco",
+   "Prolongada descompresión con sonda",
+   "Lisis de adherencias más resección del"
+  ],
+  "clave_original": 1,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 93,
+  "motivo": "semana 6",
+  "tema": "vesicula"
+ },
+ {
+  "k": "265b31d05d",
+  "sec": "Vías biliares",
+  "stem": "¿Cuál de los siguientes es el emparejamiento correcto entre estructura anatómica y dirección de tracción durante una colecistectomía laparoscópica?",
+  "opts": [
+   "Fondo de la vesícula hacia lateral",
+   "Infundíbulo de la vesícula hacia lateral",
+   "Cuerpo de la vesícula hacia lateral",
+   "Infundíbulo de la vesícula hacia cefálico",
+   "Fondo de la vesícula hacia medial"
+  ],
+  "clave_original": 1,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 93,
+  "motivo": "semana 6",
+  "tema": "vesicula"
+ },
+ {
+  "k": "b2646ff3ab",
+  "sec": "Vías biliares",
+  "stem": "La causa más común de una e benigna del conducto biliar es:",
+  "opts": [
+   "Isquemia por lesión operatoria",
+   "Pancreatitis crónica",
+   "Cálculos en el conducto común",
+   "Colangitis aguda",
+   "Colangitis esclerosante"
+  ],
+  "clave_original": 0,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 94,
+  "motivo": "semana 6",
+  "tema": "via-biliar"
+ },
+ {
+  "k": "0f1b3d6f65",
+  "sec": "Vías biliares",
+  "stem": "En la TC, un quiste coledociano tipo adherido a la pared posterior de la vena manejo consiste en:",
+  "opts": [
+   "Resección parcial del quiste, dejando posterior, y colecistectomía hepaticoyeyunostomía en Y de Roux",
+   "Resección completa del",
+   "Resección parcial del quiste, fulgurac mucosa posterior del quiste y colecistect hepaticoyeyunostomía en Y de Roux",
+   "Observación",
+   "Quistoyeyunostomía en Y de Roux"
+  ],
+  "clave_original": 2,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 94,
+  "motivo": "semana 6",
+  "tema": "via-biliar"
+ },
+ {
+  "k": "9b46ef359e",
+  "sec": "Vías biliares",
+  "stem": "El término \"vesícula en fresa\" descripción macroscópica atribuida a:",
+  "opts": [
+   "Colesterolosis",
+   "Adenomiomatosis",
+   "Vesícula en porcelana",
+   "Colecistitis alitiásica",
+   "Colecistitis gangrenosa"
+  ],
+  "clave_original": 0,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 94,
+  "motivo": "semana 6",
+  "tema": "vesicula"
+ }
+]

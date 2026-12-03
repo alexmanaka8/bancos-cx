@@ -1,0 +1,272 @@
+[
+ {
+  "k": "d8f9b7b10f",
+  "sec": "Pancreas",
+  "stem": "Mujer de 40 años, con antecedente de esplenectomía por trastorno mieloproliferativo, presenta anorexia, dolor abdominal y fiebre baja. GB: 14,000/uL, plaquetas: 500,000/uL. TC sin contraste muestra edema intestinal difuso y ascitis leve. ¿Cuál es el diagnóstico más probable?",
+  "opts": [
+   "Infección posesplenectomía abrumadora (OPSI)",
+   "Trombosis de la vena porta",
+   "Peritonitis primaria",
+   "Colitis isquémica",
+   "Úlcera duodenal perforada"
+  ],
+  "clave_original": 1,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 111,
+  "motivo": "semana 6",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "4c1b386804",
+  "sec": "Pancreas",
+  "stem": "¿Cuál de las siguientes afirmaciones es cierta respecto de la leucemia de células pilosas?",
+  "opts": [
+   "La cladribina (leustatina) es hepatotóxica y se debe evitar en pacientes con cirrosis",
+   "La esplenectomía es el tratamiento de primera línea",
+   "Es un trastorno clonal de linfocitos T que afecta sangre y médula",
+   "Se utiliza con frecuencia 5-fluorouracilo",
+   "Se asocia a mayor riesgo de cáncer de tiroides"
+  ],
+  "clave_original": 4,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 111,
+  "motivo": "semana 6",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "d66c6196a2",
+  "sec": "Pancreas",
+  "stem": "¿Cuál es la causa más común de ruptura esplénica espontánea a nivel mundial?",
+  "opts": [
+   "Leucemia",
+   "Malaria",
+   "Hemofilia",
+   "Anemia hemolítica",
+   "Linfoma de Hodgkin"
+  ],
+  "clave_original": 1,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 111,
+  "motivo": "semana 6",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "42fc8124f9",
+  "sec": "Pancreas",
+  "stem": "2 g/dL. La tomografía computarizada muestra una masa esplénica solitaria. ¿Cuál es el siguiente paso más adecuado?",
+  "opts": [
+   "Biopsia esplénica con aguja",
+   "Quimioterapia sistémica",
+   "Esplenectomía",
+   "Radioterapia dirigida",
+   "Observación"
+  ],
+  "clave_original": 2,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 111,
+  "motivo": "semana 6",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "dafd360fec",
+  "sec": "Pancreas",
+  "stem": "Un hombre de 24 años se presenta tras accidente automovilístico con dolor abdominal y signos de hipovolemia. La ecografía FAST muestra líquido libre en el abdomen. La TC revela laceración esplénica grado III. Está estable tras líquidos intravenosos. ¿Cuál es el manejo más apropiado?",
+  "opts": [
+   "Esplenectomía inmediata",
+   "Embolización arterial esplénica",
+   "Laparotomía exploradora",
+   "Observación hospitalaria con controles",
+   "Lavado peritoneal diagnóstico"
+  ],
+  "clave_original": 3,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 111,
+  "motivo": "semana 6",
+  "tema": "trauma"
+ },
+ {
+  "k": "091a68bd65",
+  "sec": "Pancreas",
+  "stem": "Un paciente asplénico por esplenectomía pre acude por fiebre, escalofríos y malestar gene La PA es 90/60 mmHg y presenta petequias. ¿Qué hallazgo en sangre periférica espera encontrar?",
+  "opts": [
+   "Esferocitos",
+   "Células en anillo de sello",
+   "Cuerpos de Heinz",
+   "Cuerpos de Howell-Jolly",
+   "Inclusiones de Pappenheimer"
+  ],
+  "clave_original": 3,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 112,
+  "motivo": "semana 6",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "8df747c42f",
+  "sec": "Pancreas",
+  "stem": "Un paciente con talasemia mayor desarrolla esplenomegalia masiva. Se decide esplenectomía. ¿Cuál de las siguientes medi debe tomarse antes del procedimiento?",
+  "opts": [
+   "Transfusión de glóbulos rojos",
+   "Profilaxis con antivirales",
+   "Evaluación de anticuerpos anti-Rh",
+   "Vacunación contra bacterias encapsulada",
+   "Colonoscopía previa"
+  ],
+  "clave_original": 3,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 112,
+  "motivo": "semana 6",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "9c863f9bf3",
+  "sec": "Pancreas",
+  "stem": "Una mujer de 30 años desarrolla dolor abdom izquierdo e hipotensión después de un accide de esquí. FAST positivo. La TC muestra lesió esplénica grado V. ¿Cuál es el tratamiento más apropiado?",
+  "opts": [
+   "Embolización selectiva",
+   "Observación con vigilancia estrecha",
+   "Laparoscopía exploradora",
+   "Esplenectomía urgente",
+   "Laparotomía diagnóstica"
+  ],
+  "clave_original": 3,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 112,
+  "motivo": "semana 6",
+  "tema": "trauma"
+ },
+ {
+  "k": "8e30550247",
+  "sec": "Pancreas",
+  "stem": "Una mujer de 35 años es sometida a esplenectomía por esferocitosis hereditaria. ¿Qué cambio hematológico se espera en postoperatorio? via ral. s das s inal nte n el",
+  "opts": [
+   "Aumento de linfocitos B circulantes",
+   "Disminución de reticulocitos",
+   "Desaparición de esferocitos",
+   "Leucocitosis y trombocitosis reactiva",
+   "Anemia ferropénica"
+  ],
+  "clave_original": 3,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 112,
+  "motivo": "semana 6",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "aedac64875",
+  "sec": "Pancreas",
+  "stem": "Una mujer de 28 años sufre un trauma cerrad el abdomen. La tomografía muestra un bazo normal, pero líquido libre en la pelvis sin otro hallazgo. La paciente está hemodinámicame estable. ¿Cuál es el siguiente paso más apropiado",
+  "opts": [
+   "Laparotomía exploradora",
+   "Lavado peritoneal diagnóstico",
+   "Monitoreo y observación",
+   "Laparoscopía diagnóstica",
+   "Angiografía"
+  ],
+  "clave_original": 2,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 112,
+  "motivo": "semana 6",
+  "tema": "trauma"
+ },
+ {
+  "k": "b413b06391",
+  "sec": "Pancreas",
+  "stem": "Una mujer de 70 años se presenta con anem leve, dolor abdominal inespecífico y una mas sólida esplénica en estudios de imagen. ¿Cuál es el diagnóstico más probable?",
+  "opts": [
+   "Linfoma",
+   "Hemangioma",
+   "Metástasis de ovario",
+   "Quiste esplénico",
+   "Sarcoma"
+  ],
+  "clave_original": 0,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 112,
+  "motivo": "semana 6",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "94c949af30",
+  "sec": "Pancreas",
+  "stem": "Una mujer de 32 años con antecedentes de l eritematoso sistémico presenta dolor abdomi fiebre y náuseas. La tomografía muestra múlt áreas hipodensas en el bazo. ¿Cuál es el diagnóstico más probable?",
+  "opts": [
+   "Infartos esplénicos",
+   "Abscesos esplénicos",
+   "Linfoma",
+   "Hematomas esplénicos",
+   "Metástasis esplénicas"
+  ],
+  "clave_original": 0,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 112,
+  "motivo": "semana 6",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "114313b0be",
+  "sec": "Pancreas",
+  "stem": "Una mujer de 60 años con antecedentes de esplenectomía por trauma se presenta con s por neumococo. ¿Cuál es la mejor estrategia para reducir riesgo de recurrencia en el futuro? o en nte ? ia a upus nal, iples epsis el",
+  "opts": [
+   "Vacunación anual con neumococo",
+   "Profilaxis antibiótica diaria prolongada",
+   "Esplenectomía profiláctica",
+   "Terapia con inmunoglobulina",
+   "Transfusión regular de plaqueta"
+  ],
+  "clave_original": 1,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 112,
+  "motivo": "semana 6",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "8854034674",
+  "sec": "Pancreas",
+  "stem": "Un hombre de 35 años llega al servicio de urgencias tras una caída mientras montaba a caballo. Se queja de dolor en el cuadrante superior izquierdo. No tiene antecedentes médicos significativos. Está alerta y orientado. Sus signos vitales son: presión arterial 98/63 mmHg, pulso 116/min, temperatura 37 °C. En el examen presenta sensibilidad a la palpación en el cuadrante superior izquierdo y dolor con descompresión. Una tomografía computarizada con contraste muestra una laceración de 3 cm en el parénquima esplénico sin extravasación activa de contraste y un pequeño hemoperitoneo. El laboratorio muestra: hemoglobina 12.4 g/dL, leucocitos 9 × 10³ /μL, hematocrito 37.5 %, plaquetas 180 × 10³ /μL. ¿Cuál es el siguiente paso más apropiado?",
+  "opts": [
+   "Angiografía con embolización",
+   "Observación en la UCI",
+   "Laparotomía exploradora",
+   "Laparoscopía diagnóstica",
+   "Transfusión de glóbulos rojos"
+  ],
+  "clave_original": 1,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 112,
+  "motivo": "semana 6",
+  "tema": "trauma"
+ },
+ {
+  "k": "c9e209f7e7",
+  "sec": "Pancreas",
+  "stem": "Un hombre de 32 años es atropellado por un coche y presenta traumatismo cerrado en el abdomen. Está consciente y alerta, con dolor en el hipocondrio izquierdo. En urgencias: presión arterial 90/50 mmHg, pulso 122/min, frecuencia respiratoria 24/min, temperatura 36.8 °C. El examen FAST es positivo. Se inicia reanimación con líquidos. ¿Cuál es el siguiente paso más apropiado?",
+  "opts": [
+   "Tomografía computarizada abdominal",
+   "Laparoscopía",
+   "Lavado peritoneal diagnóstico",
+   "Laparotomía exploradora",
+   "Angiografía abdominal"
+  ],
+  "clave_original": 3,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 112,
+  "motivo": "semana 6",
+  "tema": "trauma"
+ }
+]

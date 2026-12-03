@@ -1,0 +1,272 @@
+[
+ {
+  "k": "51035ecf7e",
+  "sec": "Pancreas",
+  "stem": "¿Cuál de las siguientes afirmaciones es verdadera con respecto a la diabetes pancreatógena (tipo 3)?",
+  "opts": [
+   "La cetoacidosis es común",
+   "La diabetes es de fácil control",
+   "La sensibilidad periférica a la insulina está disminuida",
+   "Los niveles de glucagón y del polipéptido pancreático (PP) están bajos",
+   "La hiperglucemia suele ser severa"
+  ],
+  "clave_original": 3,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 105,
+  "motivo": "semana 6",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "c9680043be",
+  "sec": "Pancreas",
+  "stem": "Todas las siguientes afirmaciones sobre el polipéptido pancreático (PP) son verdaderas, EXCEPTO:",
+  "opts": [
+   "La pancreatectomía proximal se asocia con mayor deficiencia de PP que la distal",
+   "Los tumores pancreáticos productores de PP se presentan con hipoglucemia severa",
+   "El PP regula la expresión del gen del receptor hepático de insulina",
+   "La deficiencia de PP se correlaciona con la severidad de la pancreatitis crónica",
+   "Es secretado por las células F"
+  ],
+  "clave_original": 1,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 105,
+  "motivo": "semana 6",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "3e16380481",
+  "sec": "Pancreas",
+  "stem": "Un hombre alcohólico de 60 años presenta dolor abdominal crónico. Niega antecedentes de pancreatitis y por lo demás está sano. La TC muestra un quiste multiloculado de 6 cm con septos en la cola del páncreas. El tratamiento consiste en:",
+  "opts": [
+   "Pancreatectomía distal con esplenectomía",
+   "Drenaje del quiste guiado por TC",
+   "Cistogastrostomía endoscópica",
+   "Cisto-yeyunostomía en Y de Roux",
+   "CPRE con colocación de stent"
+  ],
+  "clave_original": 0,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 105,
+  "motivo": "semana 6",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "0c562afda7",
+  "sec": "Pancreas",
+  "stem": "Tras un accidente automovilístico, un hombre de 55 años desarrolla ascitis persistente. La TC es normal excepto por la ascitis. La paracentesis revela líquido claro con amilasa de 5000 U/L y proteínas de 40 g/L. ¿Cuál es la afirmación verdadera respecto a esta condición?",
+  "opts": [
+   "Probablemente requerirá cirugía",
+   "La CPRE no es necesaria",
+   "Probablemente requerirá resección pancreática",
+   "Se debe realizar paracentesis completa para drenar el líquido",
+   "La somatostatina probablemente no será útil"
+  ],
+  "clave_original": 3,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 105,
+  "motivo": "semana 6",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "41664c9386",
+  "sec": "Pancreas",
+  "stem": "Un hombre de 48 años se presenta con dolor abdominal vago de 2 semanas de duración. Recientemente fue dado de alta por un episodio de pancreatitis relacionada con el alcohol. El examen de laboratorio revela una amilasa sérica levemente elevada. La tomografía computarizada (TC) muestra una colección de líquido peripancreático de 4 cm bien circunscrita con atenuación homogénea baja. Los bordes de la colección parecen mal definidos. El paciente está afebril y hemodinámicamente estable. ¿Cuál es el siguiente paso más apropiado?",
+  "opts": [
+   "Antibióticos intravenosos (IV) y líquidos",
+   "Admitir y mantener al paciente en ayuno",
+   "Aspiración percutánea para nivel de antígeno carcinoembrionario (CEA)",
+   "Laparotomía exploratoria",
+   "Observar"
+  ],
+  "clave_original": 4,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 106,
+  "motivo": "semana 6",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "c46f0e9f8b",
+  "sec": "Pancreas",
+  "stem": "¿Cuál de las siguientes es la opción menos favorable para el manejo de un pseudquiste pancreático crónico grande?",
+  "opts": [
+   "Drenaje transpapilar endoscópico usando un stent",
+   "Cistogastrostomía laparoscópica",
+   "Drenaje guiado por TC con catéter tipo “pigtail”",
+   "Cisto-yeyunostomía en Y de Roux abierta",
+   "Cistogastrostomía endoscópica transgástrica"
+  ],
+  "clave_original": 2,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 106,
+  "motivo": "semana 6",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "5f2e0714d0",
+  "sec": "Pancreas",
+  "stem": "Un hombre de 36 años es admitido para manejo de pancreatitis alcohólica aguda. ¿Cuál de los siguientes por sí solo se considera predictor de mortalidad en esta población?",
+  "opts": [
+   "BUN > 20 mg/dL",
+   "Fiebre",
+   "Recuento leucocitario > 18,000 células/L",
+   "Edad > 55 años",
+   "Presencia de derrame pleural"
+  ],
+  "clave_original": 4,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 107,
+  "motivo": "semana 6",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "1cc0c79eeb",
+  "sec": "Pancreas",
+  "stem": "Un hombre de 50 años con pancreatitis crónica ha fracasado al tratamiento médico y se considera para tratamiento más invasivo. ¿Cuál de las siguientes afirmaciones es verdadera respecto a las intervenciones potenciales?",
+  "opts": [
+   "La pancreatoduodenectomía (Whipple) es",
+   "Se ha demostrado que los procedimientos endoscópicos son superiores al tratamiento quirúrgico.",
+   "La pancreatoyeyunostomía lateral (Puestow) es apropiada si el conducto pancreático mide más de 6 mm.",
+   "La indicación más común para intervención invasiva en pancreatitis crónica es la disfunción exocrina y endocrina.",
+   "El control del dolor a largo plazo es similar con Puestow, Beger o Frey."
+  ],
+  "clave_original": 2,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 107,
+  "motivo": "semana 6",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "0356c0098d",
+  "sec": "Pancreas",
+  "stem": "¿Cuál de las siguientes afirmaciones es verdadera respecto al alcohol y su relación con el páncreas?",
+  "opts": [
+   "Provoca espasmo del esfínter de Oddi.",
+   "Disminuye la secreción pancreática.",
+   "Disminuye la permeabilidad del conducto",
+   "Aumenta transitoriamente el flujo sanguíneo pancreático.",
+   "Inhibe la quimotripsina."
+  ],
+  "clave_original": 0,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 108,
+  "motivo": "semana 6",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "e7546a4059",
+  "sec": "Pancreas",
+  "stem": "Un hombre alcohólico de 60 años se presenta con dolor abdominal crónico, vago. Niega antecedentes de pancreatitis y por lo demás está en buen estado de salud. La TC revela un quiste multiloculado, septado, de 6 cm en la cola del páncreas. El manejo consiste en:",
+  "opts": [
+   "Pancreatectomía distal y esplenectomía",
+   "Drenaje guiado por TC del quiste",
+   "Cistogastrostomía endoscópica",
+   "Cisto-yeyunostomía en Y de Roux",
+   "Nueva imagen en 6 meses"
+  ],
+  "clave_original": 0,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 108,
+  "motivo": "semana 6",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "2ca2fa66dc",
+  "sec": "Pancreas",
+  "stem": "Después de un accidente de tráfico, se desarrolla ascitis persistente en un hombre de 55 años. Aparte de la ascitis, los hallazgos en TC son normales. La paracentesis revela líquido claro con amilasa de 5000 U/L y proteína de 40 g/L. El paciente falla el intento de reposo intestinal, nutrición parenteral y paracentesis. El manejo definitivo consistiría en:",
+  "opts": [
+   "Pancreatectomía distal",
+   "Colocación de catéter tipo “pigtail”",
+   "Pancreatoyeyunostomía en Y de Roux",
+   "Pancreatoduodenectomía",
+   "Esfinterotomía pancreática y colocación de stent transduodenal pancreático"
+  ],
+  "clave_original": 4,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 108,
+  "motivo": "semana 6",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "0d937aefb4",
+  "sec": "Pancreas",
+  "stem": "Un hombre de 60 años se presenta con dolor epigástrico crónico e ictericia. La TC revela edema difuso del páncreas con compresión del conducto colédoco intrapancreático. La biopsia con aguja del páncreas muestra fibrosis difusa e infiltrado plasmocitario y linfocitario. Los niveles séricos de IgG están elevados. El manejo primario consiste en:",
+  "opts": [
+   "Procedimiento de Whipple",
+   "Esteroides",
+   "Quimioterapia",
+   "Hepaticoyeyunostomía",
+   "CPRE con colocación de stent"
+  ],
+  "clave_original": 1,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 108,
+  "motivo": "semana 6",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "75e5496a12",
+  "sec": "Pancreas",
+  "stem": "A un hombre de 26 años se le diagnostica pancreatitis tropical. ¿Cuál de las siguientes afirmaciones es verdadera sobre esta condición?",
+  "opts": [
+   "Es poco común en adolescentes.",
+   "Se asocia con cálculos biliares.",
+   "Es probable que tenga familiares con la",
+   "Inicialmente se maneja con descompresión endoscópica.",
+   "No se asocia con diabetes."
+  ],
+  "clave_original": 2,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 109,
+  "motivo": "semana 6",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "dfd56e505f",
+  "sec": "Pancreas",
+  "stem": "¿Cuál de las siguientes afirmaciones es verdadera respecto a la anatomía o el desarrollo embriológico del páncreas?",
+  "opts": [
+   "El vaso más comúnmente lesionado durante la disección detrás del cuello del páncreas es la vena celíaca.",
+   "El páncreas recibe su irrigación arterial solo de la arteria celíaca.",
+   "El páncreas ventral constituye la cabeza y parte del cuerpo del páncreas.",
+   "El drenaje venoso del páncreas es hacia la vena cava inferior.",
+   "El proceso unciforme está dorsal a la vena porta y la arteria mesentérica superior."
+  ],
+  "clave_original": 4,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 109,
+  "motivo": "semana 6",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "a2ee00229e",
+  "sec": "Pancreas",
+  "stem": "Un hombre de 35 años se presenta con dolor abdominal severo y sensibilidad abdominal difusa. La TC con contraste IV muestra áreas de hipoatenuación en el páncreas. Sus signos vitales son estables. Su temperatura es de 38.4°C. ¿Cuál de las siguientes afirmaciones es verdadera respecto a su condición?",
+  "opts": [
+   "Se debe realizar aspiración con aguja fina (FNA) para cultivo.",
+   "Se ha demostrado que los antibióticos IV",
+   "La necrosectomía temprana disminuye la",
+   "El paciente debe ser observado con manejo médico y nueva imagen si hay deterioro clínico.",
+   "Se debe realizar drenaje percutáneo."
+  ],
+  "clave_original": 3,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 109,
+  "motivo": "semana 6",
+  "tema": "pancreas-bazo"
+ }
+]

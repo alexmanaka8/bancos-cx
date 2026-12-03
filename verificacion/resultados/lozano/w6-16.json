@@ -1,0 +1,296 @@
+[
+ {
+  "k": "51035ecf7e",
+  "estado": "confirmada",
+  "stem": "¿Cuál de las siguientes afirmaciones es verdadera con respecto a la diabetes pancreatógena (tipo 3)?",
+  "opts": [
+   "La cetoacidosis es común",
+   "La diabetes es de fácil control",
+   "La sensibilidad periférica a la insulina está disminuida",
+   "Los niveles de glucagón y del polipéptido pancreático (PP) están bajos",
+   "La hiperglucemia suele ser severa"
+  ],
+  "ans": 3,
+  "why": "La diabetes pancreatogénica (tipo 3), que aparece en la pancreatitis crónica o tras resecar el páncreas, se asocia a niveles bajos de glucagón y de polipéptido pancreático (PP) además de insulina. Como tres hormonas reguladoras faltan, es difícil de controlar (B falsa). La sensibilidad periférica a la insulina está aumentada y la hepática disminuida (C falsa). Son raras la cetoacidosis y la hiperglucemia marcada; el paciente tiende a la hipoglucemia (A y E falsas).",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 89 del PDF (respuesta 22)",
+   "Sabiston 21.ª ed., p. 984 del PDF"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "Clave original: D (resaltado); el libro la respalda. Sabiston p. 984 también dice que en la pancreatitis crónica hay pérdida de insulina, glucagón y PP."
+ },
+ {
+  "k": "c9680043be",
+  "estado": "dudosa",
+  "stem": "Todas las siguientes afirmaciones sobre el polipéptido pancreático (PP) son verdaderas, EXCEPTO:",
+  "opts": [
+   "La pancreatectomía proximal se asocia con mayor deficiencia de PP que la distal",
+   "Los tumores pancreáticos productores de PP se presentan con hipoglucemia severa",
+   "El PP regula la expresión del gen del receptor hepático de insulina",
+   "La deficiencia de PP se correlaciona con la severidad de la pancreatitis crónica",
+   "Es secretado por las células F"
+  ],
+  "ans": null,
+  "why": "Pasada a dudosa por el supervisor: es tipo EXCEPTO y la opción D no está dicha en ningún libro. (El revisor había propuesto la opción B.) Los tumores productores de PP son raros y a menudo asintomáticos (no dan hipoglucemia severa), por lo que B es la falsa. El PP regula la expresión del gen del receptor hepático de insulina (C). Lo secretan las células F de los islotes (E), concentradas en la apófisis unciforme/cabeza, por eso la resección proximal causa más déficit de PP que la distal (A). Sabiston relaciona la ausencia de PP con la diabetes tras pancreatitis crónica atrófica (D).",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 89 del PDF (respuesta 21)",
+   "Sabiston 21.ª ed., p. 968 del PDF (PP, células F)",
+   "Sabiston 21.ª ed., p. 966 del PDF (células F en la apófisis unciforme)"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "INDIRECTA: la opción D (deficiencia de PP y severidad de la pancreatitis crónica) no aparece textual en los libros; Sabiston solo dice que la ausencia de PP puede participar en la diabetes tras pancreatitis crónica atrófica. La clave B se apoya en que ABSITE dice que el tumor secretor de PP es 'a menudo asintomático'. Clave original B (resaltado)."
+ },
+ {
+  "k": "3e16380481",
+  "estado": "confirmada",
+  "stem": "Un hombre alcohólico de 60 años presenta dolor abdominal crónico. Niega antecedentes de pancreatitis y por lo demás está sano. La TC muestra un quiste multiloculado de 6 cm con septos en la cola del páncreas. El tratamiento consiste en:",
+  "opts": [
+   "Pancreatectomía distal con esplenectomía",
+   "Drenaje del quiste guiado por TC",
+   "Cistogastrostomía endoscópica",
+   "Cisto-yeyunostomía en Y de Roux",
+   "CPRE con colocación de stent"
+  ],
+  "ans": 0,
+  "why": "Un quiste multiloculado y septado de 6 cm en la cola del páncreas, sin antecedente de pancreatitis, hace sospechar una neoplasia quística y no un seudoquiste. El tratamiento es resección: pancreatectomía distal con esplenectomía. El drenaje (TC, endoscópico o cistoyeyunostomía) o el stent por CPRE son para seudoquistes y no resuelven una neoplasia.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 89 del PDF (respuesta 24)"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "Clave original A (resaltado), respaldada por el libro. El libro original añade 'FNA no diagnóstica, amilasa y CEA normales altos' y la opción 'nueva imagen en 6 meses'; en esta versión del banco la opción E es CPRE con stent. No cambia la respuesta."
+ },
+ {
+  "k": "0c562afda7",
+  "estado": "dudosa",
+  "stem": "Tras un accidente automovilístico, un hombre de 55 años desarrolla ascitis persistente. La TC es normal excepto por la ascitis. La paracentesis revela líquido claro con amilasa de 5000 U/L y proteínas de 40 g/L. ¿Cuál es la afirmación verdadera respecto a esta condición?",
+  "opts": [
+   "Probablemente requerirá cirugía",
+   "La CPRE no es necesaria",
+   "Probablemente requerirá resección pancreática",
+   "Se debe realizar paracentesis completa para drenar el líquido",
+   "La somatostatina probablemente no será útil"
+  ],
+  "ans": null,
+  "why": "Pasada a dudosa por el supervisor: la pregunta no está en el ABSITE y la clave se deduce del párrafo sobre el manejo de la ascitis pancreática; ninguna fuente dice la afirmación directamente. (El revisor había propuesto la opción D.) En la ascitis pancreática (líquido con amilasa muy elevada y proteínas >25 g/L) el manejo es escalonado: primero reposo intestinal, nutrición parenteral, ayuno y paracentesis para drenar completamente el líquido. Si falla, CPRE con stent pancreático (por eso B es falsa) y, si falla, cirugía según el sitio de la lesión. La Whipple no se necesita (C falsa). La somatostatina se usa y funciona en cerca del 50% (E falsa); cerca de la mitad requiere procedimiento invasivo, no necesariamente cirugía (A no es la mejor).",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 90 del PDF (respuesta 25)",
+   "de Virgilio, ABSITE 3.ª ed., p. 89 del PDF (respuesta 25, inicio)"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "INDIRECTA: el enunciado de este banco (pregunta de 'afirmación verdadera') no está en el ABSITE 3.ª ed.; la clave D se apoya en el párrafo de manejo de la ascitis pancreática, que incluye paracentesis para drenar completamente el líquido. Clave original D (resaltado)."
+ },
+ {
+  "k": "41664c9386",
+  "estado": "confirmada",
+  "stem": "Un hombre de 48 años se presenta con dolor abdominal vago de 2 semanas de duración. Recientemente fue dado de alta por un episodio de pancreatitis relacionada con el alcohol. El examen de laboratorio revela una amilasa sérica levemente elevada. La tomografía computarizada (TC) muestra una colección de líquido peripancreático de 4 cm bien circunscrita con atenuación homogénea baja. Los bordes de la colección parecen mal definidos. El paciente está afebril y hemodinámicamente estable. ¿Cuál es el siguiente paso más apropiado?",
+  "opts": [
+   "Antibióticos intravenosos (IV) y líquidos",
+   "Admitir y mantener al paciente en ayuno",
+   "Aspiración percutánea para nivel de antígeno carcinoembrionario (CEA)",
+   "Laparotomía exploratoria",
+   "Observar"
+  ],
+  "ans": 4,
+  "why": "Tras pancreatitis aguda, una colección peripancreática de 4 cm, sin fiebre y estable, es un seudoquiste. El manejo inicial es conservador: observar, porque la mayoría se resuelve sola. No hay indicación de antibióticos (no está infectado), ni de ayuno/NPO si tolera dieta oral, ni de laparotomía, y el CEA del aspirado no hace falta con esta sospecha alta de seudoquiste. Fallan el manejo conservador los seudoquistes >6 cm o >6 semanas.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 87 del PDF (respuesta 14)"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "Clave original E (resaltado), respaldada por el libro."
+ },
+ {
+  "k": "c46f0e9f8b",
+  "estado": "confirmada",
+  "stem": "¿Cuál de las siguientes es la opción menos favorable para el manejo de un pseudquiste pancreático crónico grande?",
+  "opts": [
+   "Drenaje transpapilar endoscópico usando un stent",
+   "Cistogastrostomía laparoscópica",
+   "Drenaje guiado por TC con catéter tipo “pigtail”",
+   "Cisto-yeyunostomía en Y de Roux abierta",
+   "Cistogastrostomía endoscópica transgástrica"
+  ],
+  "ans": 2,
+  "why": "Para un seudoquiste crónico sintomático se prefiere el drenaje interno (endoscópico transmural o transpapilar, cistogastrostomía laparoscópica o cistoyeyunostomía abierta). El drenaje percutáneo (catéter pigtail guiado por TC) es externo, tiene más complicaciones (infección, fístula pancreaticocutánea) y solo se indica en seudoquiste infectado en paciente inestable para cirugía o endoscopia. Por eso C es la opción menos favorable.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 87 del PDF (respuesta 15)",
+   "de Virgilio, ABSITE 3.ª ed., p. 88 del PDF (continuación)"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "Clave original C (resaltado), respaldada por el libro."
+ },
+ {
+  "k": "5f2e0714d0",
+  "estado": "dudosa",
+  "stem": "Un hombre de 36 años es admitido para manejo de pancreatitis alcohólica aguda. ¿Cuál de los siguientes por sí solo se considera predictor de mortalidad en esta población?",
+  "opts": [
+   "BUN > 20 mg/dL",
+   "Fiebre",
+   "Recuento leucocitario > 18,000 células/L",
+   "Edad > 55 años",
+   "Presencia de derrame pleural"
+  ],
+  "ans": null,
+  "why": "Los libros no identifican un predictor único de mortalidad en pancreatitis aguda. Sabiston dice que la mortalidad se correlaciona con el número de criterios de Ranson positivos (edad >55 años y leucocitos >16 000 son criterios de Ranson, 18 000 en la biliar) y no con un solo parámetro. La clave marcada (derrame pleural) no se encontró respaldada en ABSITE ni en Sabiston; el BUN, la edad y el derrame pleural aparecen en otras escalas (BISAP) que no se pudieron leer en los libros. Sin fuente que decida, no se confirma.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1560 del PDF (Ranson: la mortalidad se correlaciona con el número de criterios)",
+   "de Virgilio, ABSITE 3.ª ed., p. 75 del PDF (resumen de pancreatitis, sin este dato)"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "Clave original E (derrame pleural, resaltado). No se halló la fuente que la sostenga; la pregunta no está en el ABSITE 3.ª ed. Ranson no usa derrame pleural. Varias opciones (BUN, edad, leucocitos) son criterios de gravedad; falta el sistema de puntuación en el enunciado."
+ },
+ {
+  "k": "1cc0c79eeb",
+  "estado": "confirmada",
+  "stem": "Un hombre de 50 años con pancreatitis crónica ha fracasado al tratamiento médico y se considera para tratamiento más invasivo. ¿Cuál de las siguientes afirmaciones es verdadera respecto a las intervenciones potenciales?",
+  "opts": [
+   "La pancreatoduodenectomía (Whipple) es inapropiada para pancreatitis crónica.",
+   "Se ha demostrado que los procedimientos endoscópicos son superiores al tratamiento quirúrgico.",
+   "La pancreatoyeyunostomía lateral (Puestow) es apropiada si el conducto pancreático mide más de 6 mm.",
+   "La indicación más común para intervención invasiva en pancreatitis crónica es la disfunción exocrina y endocrina.",
+   "El control del dolor a largo plazo es similar con Puestow, Beger o Frey."
+  ],
+  "ans": 2,
+  "why": "El Puestow (pancreatoyeyunostomía lateral) abre el conducto pancreático principal en toda su longitud y requiere un conducto dilatado (>6 mm). La Whipple sí es una opción para pancreatitis crónica con enfermedad de la cabeza, aunque con más morbilidad (A falsa). La cirugía de drenaje es más eficaz que los procedimientos endoscópicos (B falsa). La indicación más común de intervención es el dolor crónico (D falsa). El mejor control del dolor a largo plazo lo dan Beger y Frey (resección limitada de la cabeza con drenaje), no es igual en las tres (E falsa).",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 86 del PDF (respuesta 10)",
+   "de Virgilio, ABSITE 3.ª ed., p. 87 del PDF (continuación)"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "MAL HECHA: en la extracción la opción A salía cortada ('La pancreatoduodenectomía (Whipple) es'); en el original dice 'es inapropiada para pancreatitis crónica'. Clave original C (resaltado), respaldada por el libro."
+ },
+ {
+  "k": "0356c0098d",
+  "estado": "confirmada",
+  "stem": "¿Cuál de las siguientes afirmaciones es verdadera respecto al alcohol y su relación con el páncreas?",
+  "opts": [
+   "Provoca espasmo del esfínter de Oddi.",
+   "Disminuye la secreción pancreática.",
+   "Disminuye la permeabilidad del conducto",
+   "Aumenta transitoriamente el flujo sanguíneo pancreático.",
+   "Inhibe la quimotripsina."
+  ],
+  "ans": 0,
+  "why": "El etanol provoca espasmo del esfínter de Oddi, con aumento de la presión ductal. Además aumenta la permeabilidad del conducto (C falsa), disminuye el flujo sanguíneo pancreático (D falsa), activa de forma inapropiada la quimotripsina (E falsa) y solo estimula brevemente la secreción pancreática (B falsa).",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 87 del PDF (respuesta 13)"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "Clave original A (resaltado), respaldada por el libro."
+ },
+ {
+  "k": "e7546a4059",
+  "estado": "confirmada",
+  "stem": "Un hombre alcohólico de 60 años se presenta con dolor abdominal crónico, vago. Niega antecedentes de pancreatitis y por lo demás está en buen estado de salud. La TC revela un quiste multiloculado, septado, de 6 cm en la cola del páncreas. El manejo consiste en:",
+  "opts": [
+   "Pancreatectomía distal y esplenectomía",
+   "Drenaje guiado por TC del quiste",
+   "Cistogastrostomía endoscópica",
+   "Cisto-yeyunostomía en Y de Roux",
+   "Nueva imagen en 6 meses"
+  ],
+  "ans": 0,
+  "why": "Quiste multiloculado y septado de 6 cm en la cola, en un alcohólico sin pancreatitis previa, es sospechoso de neoplasia quística. El procedimiento de elección es la pancreatectomía distal con esplenectomía, porque tiene síntomas, es buen candidato quirúrgico y la lesión es grande, septada y multiloculada. Drenaje (TC, endoscópico) o cistoyeyunostomía son para seudoquistes; esperar 6 meses no es lo indicado en un quiste sintomático con estas características.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 89 del PDF (respuesta 24)"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "Clave original A (resaltado), respaldada por el libro."
+ },
+ {
+  "k": "2ca2fa66dc",
+  "estado": "confirmada",
+  "stem": "Después de un accidente de tráfico, se desarrolla ascitis persistente en un hombre de 55 años. Aparte de la ascitis, los hallazgos en TC son normales. La paracentesis revela líquido claro con amilasa de 5000 U/L y proteína de 40 g/L. El paciente falla el intento de reposo intestinal, nutrición parenteral y paracentesis. El manejo definitivo consistiría en:",
+  "opts": [
+   "Pancreatectomía distal",
+   "Colocación de catéter tipo “pigtail”",
+   "Pancreatoyeyunostomía en Y de Roux",
+   "Pancreatoduodenectomía",
+   "Esfinterotomía pancreática y colocación de stent transduodenal pancreático"
+  ],
+  "ans": 4,
+  "why": "En la ascitis pancreática que falla el manejo conservador (reposo intestinal, nutrición parenteral, paracentesis), el siguiente paso es la CPRE con esfinterotomía y stent pancreático transduodenal. La cirugía (pancreatectomía distal si la rotura es distal, pancreatoyeyunostomía en Y de Roux si es de cuerpo) queda para cuando falla el stent; la Whipple no es necesaria.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 89-90 del PDF (respuesta 25)"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "Clave original E (resaltado), respaldada por el libro, que da E como respuesta de la pregunta 25."
+ },
+ {
+  "k": "0d937aefb4",
+  "estado": "confirmada",
+  "stem": "Un hombre de 60 años se presenta con dolor epigástrico crónico e ictericia. La TC revela edema difuso del páncreas con compresión del conducto colédoco intrapancreático. La biopsia con aguja del páncreas muestra fibrosis difusa e infiltrado plasmocitario y linfocitario. Los niveles séricos de IgG están elevados. El manejo primario consiste en:",
+  "opts": [
+   "Procedimiento de Whipple",
+   "Esteroides",
+   "Quimioterapia",
+   "Hepaticoyeyunostomía",
+   "CPRE con colocación de stent"
+  ],
+  "ans": 1,
+  "why": "Edema difuso del páncreas con infiltrado linfoplasmocitario, fibrosis y IgG elevada es pancreatitis autoinmunitaria. El tratamiento de elección son los esteroides, a los que responde bien. No se necesita quimioterapia ni cirugía/procedimientos endoscópicos invasivos.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 90 del PDF (respuesta 26)",
+   "Sabiston 21.ª ed., p. 1566 del PDF (pancreatitis autoinmunitaria)"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "Clave original B (resaltado), respaldada por el libro."
+ },
+ {
+  "k": "75e5496a12",
+  "estado": "dudosa",
+  "stem": "A un hombre de 26 años se le diagnostica pancreatitis tropical. ¿Cuál de las siguientes afirmaciones es verdadera sobre esta condición?",
+  "opts": [
+   "Es poco común en adolescentes.",
+   "Se asocia con cálculos biliares.",
+   "Es probable que tenga familiares con la enfermedad.",
+   "Inicialmente se maneja con descompresión endoscópica.",
+   "No se asocia con diabetes."
+  ],
+  "ans": null,
+  "why": "Sabiston solo dice que la pancreatitis tropical es rara en EE. UU., más frecuente cerca de 30° del ecuador (India), asociada a yuca y a mutaciones de SPINK1 (45-50% de los pacientes). No dice nada sobre antecedente familiar, edad de presentación, diabetes, cálculos biliares ni manejo endoscópico, de modo que ninguna opción queda confirmada ni descartada por las fuentes disponibles. La clave marcada (familiares con la enfermedad) solo se podría inferir de la base genética, lo que no alcanza.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1566 del PDF (pancreatitis tropical)"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "Clave original C (resaltado). MAL HECHA: la opción C salía cortada ('Es probable que tenga familiares con la'); en el original dice 'enfermedad'. La pregunta no está en el ABSITE 3.ª ed."
+ },
+ {
+  "k": "dfd56e505f",
+  "estado": "confirmada",
+  "stem": "¿Cuál de las siguientes afirmaciones es verdadera respecto a la anatomía o el desarrollo embriológico del páncreas?",
+  "opts": [
+   "El vaso más comúnmente lesionado durante la disección detrás del cuello del páncreas es la vena celíaca.",
+   "El páncreas recibe su irrigación arterial solo de la arteria celíaca.",
+   "El páncreas ventral constituye la cabeza y parte del cuerpo del páncreas.",
+   "El drenaje venoso del páncreas es hacia la vena cava inferior.",
+   "El proceso unciforme está dorsal a la vena porta y la arteria mesentérica superior."
+  ],
+  "ans": 4,
+  "why": "El proceso unciforme se ubica dorsal a la vena porta y a la arteria mesentérica superior (aunque ventral a la aorta). El páncreas ventral forma el proceso unciforme y la parte inferior de la cabeza (C falsa). El vaso más lesionado detrás del cuello es la vena mesentérica superior, no la celíaca (A falsa). Recibe sangre del tronco celíaco y de la mesentérica superior (B falsa). El drenaje venoso es al sistema porta, no a la cava inferior (D falsa).",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 90 del PDF (respuesta 28)"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "Clave original E (resaltado), respaldada por el libro."
+ },
+ {
+  "k": "a2ee00229e",
+  "estado": "confirmada",
+  "stem": "Un hombre de 35 años se presenta con dolor abdominal severo y sensibilidad abdominal difusa. La TC con contraste IV muestra áreas de hipoatenuación en el páncreas. Sus signos vitales son estables. Su temperatura es de 38.4°C. ¿Cuál de las siguientes afirmaciones es verdadera respecto a su condición?",
+  "opts": [
+   "Se debe realizar aspiración con aguja fina (FNA) para cultivo.",
+   "Se ha demostrado que los antibióticos IV tempranos mejoran la supervivencia.",
+   "La necrosectomía temprana disminuye la morbilidad y mortalidad comparado con la intervención tardía.",
+   "El paciente debe ser observado con manejo médico y nueva imagen si hay deterioro clínico.",
+   "Se debe realizar drenaje percutáneo."
+  ],
+  "ans": 3,
+  "why": "La TC con zonas de hipoatenuación (no perfundidas) indica pancreatitis necrosante. La necrosis no suele estar infectada al inicio, así que se maneja de forma conservadora y se repite la imagen si hay deterioro clínico. La FNA para cultivo se considera más tarde ante signos de sepsis (A falsa). No se recomiendan antibióticos profilácticos (B falsa). La necrosectomía temprana aumenta la morbimortalidad (C falsa). El drenaje percutáneo se usa si hay necrosis infectada comprobada (E falsa).",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 90 del PDF (respuesta 29)",
+   "de Virgilio, ABSITE 3.ª ed., p. 75 del PDF (abordaje escalonado de la necrosis)"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "MAL HECHA: en la extracción las opciones B y C salían cortadas; en el original dicen 'Se ha demostrado que los antibióticos IV tempranos mejoran la supervivencia' y 'La necrosectomía temprana disminuye la morbilidad y mortalidad comparado con la intervención tardía'. Clave original D (resaltado), respaldada por el libro."
+ }
+]

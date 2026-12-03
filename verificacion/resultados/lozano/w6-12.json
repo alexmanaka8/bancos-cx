@@ -1,0 +1,299 @@
+[
+ {
+  "k": "08288de091",
+  "estado": "confirmada",
+  "stem": "Mujer de 49 años con dolor en hipocondrio derecho tras comidas abundantes. Ecografía: múltiples cálculos. ¿Qué comorbilidad aumenta la probabilidad de que sean cálculos pigmentarios negros?",
+  "opts": [
+   "Disfunción motora biliar",
+   "Anemia hemolítica",
+   "Infecciones parasitarias crónicas",
+   "Hipocalcemia",
+   "Anemia de enfermedad crónica"
+  ],
+  "ans": 1,
+  "why": "Los cálculos pigmentarios negros se asocian con trastornos hemolíticos (la hemólisis crónica aumenta la bilirrubina no conjugada que precipita como bilirrubinato de calcio) y se encuentran sobre todo dentro de la vesícula. Los pardos se relacionan con estasis biliar e infección (colangitis, parásitos). La disfunción motora, la hipocalcemia y la anemia de enfermedad crónica no se asocian con cálculos negros.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 55 del PDF (respuesta 5)",
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 54 del PDF (respuestas 1 y 4: hemólisis crónica y cálculos pigmentados)"
+  ],
+  "tema": "vesicula",
+  "nota": "Clave original B (resaltado), coincide con el libro."
+ },
+ {
+  "k": "7743f8395c",
+  "estado": "corregida",
+  "stem": "Mujer de 48 años con náuseas y dolor abdominal postprandial. Episodios previos similares, usualmente tras cenas dominicales. Afebril, sin leucocitosis. Ecografía: colelitiasis. ¿Cuál es el siguiente mejor paso?",
+  "opts": [
+   "Colecistostomía percutánea",
+   "CPRE",
+   "Prescribir Motrin y Phenergan",
+   "Colecistectomía laparoscópica",
+   "Colecistectomía abierta"
+  ],
+  "ans": 3,
+  "why": "Mujer con dolor postprandial recurrente y colelitiasis en la ecografía, sin fiebre ni leucocitosis: es colelitiasis sintomática (cólico biliar). Sabiston indica colecistectomía laparoscópica programada en pacientes con síntomas recurrentes o intensos (complicaciones de ~7 %/año). Colecistostomía percutánea y CPRE no están indicadas (no hay colecistitis ni sospecha de coledocolitiasis), la colecistectomía abierta no es la vía de elección y solo analgésico/antiemético no resuelve la enfermedad.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1523 del PDF (Tratamiento de la colecistitis crónica/cólico biliar)",
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 55 del PDF (el dolor postprandial por colelitiasis se llama colelitiasis sintomática)"
+  ],
+  "tema": "vesicula",
+  "nota": "Clave original C (Motrin y Phenergan), resaltada en el PDF del alumno. Las fuentes respaldan D (colecistectomía laparoscópica). Es probable que el resaltado sea un error del alumno; si en el aula virtual salió otra clave, prevalece la evidencia."
+ },
+ {
+  "k": "7295f66949",
+  "estado": "dudosa",
+  "stem": "Hombre de 53 años con dolor abdominal agudo desde hace 4 horas, fiebre y leucocitosis. Firmó alta voluntaria. Regresa tras 3 días con dolor persistente. ¿Cuál es el siguiente mejor paso?",
+  "opts": [
+   "Colecistectomía urgente",
+   "Manejo médico conservador solo",
+   "Colecistostomía urgente",
+   "CPRE",
+   "Manejo médico conservador seguido de colecistectomía electiva"
+  ],
+  "ans": null,
+  "why": "El enunciado no da el diagnóstico ni el estado del paciente (no hay ecografía ni estabilidad hemodinámica). Si se asume colecistitis aguda, Sabiston dice que operar en la primera semana por laparoscopia tiene morbimortalidad y estancia equivalentes o mejores, pero también que el manejo conservador inicial sigue siendo viable en quien consulta tarde y que debe decidirse de forma individual. Por tanto la colecistectomía urgente (A) y el manejo conservador seguido de colecistectomía (E) son ambos defendibles y falta el dato que decide.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1524 del PDF (momento de la cirugía en colecistitis aguda)",
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 47 del PDF (colecistitis aguda: NPO, antibióticos, reanimación, colecistectomía laparoscópica)"
+  ],
+  "tema": "vesicula",
+  "nota": "Clave original E (resaltado). Faltan datos en el enunciado (diagnóstico, gravedad), por eso queda dudosa. Opción E reparada con el original."
+ },
+ {
+  "k": "0a5d5bf51f",
+  "estado": "dudosa",
+  "stem": "Hombre de 58 años con episodios postprandiales de dolor en HCD. Se programa colecistectomía electiva. ¿Cuál es la ventaja de la colecistectomía laparoscópica sobre la abierta?",
+  "opts": [
+   "Menor estancia hospitalaria y menor mortalidad",
+   "Menor estancia hospitalaria y menor morbilidad",
+   "Menor morbilidad y menor mortalidad",
+   "Solo menor estancia hospitalaria",
+   "Solo menor mortalidad"
+  ],
+  "ans": null,
+  "why": "Sabiston describe la ventaja de la vía laparoscópica como incisiones más pequeñas, menos dolor y hospitalización más corta; da la morbilidad (2-3 %) y mortalidad (0,1-0,5 %) de la laparoscópica pero no afirma que sean menores que en la abierta. Eso hace compatible la opción D (solo menor estancia) y deja sin respaldo directo la B (menos morbilidad). En colecistitis aguda temprana el mismo libro habla de morbimortalidad 'equivalente o mejor'. La evidencia disponible no decide entre B y D.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1530 del PDF (colecistectomía laparoscópica: ventajas)",
+   "Sabiston 21.ª ed., p. 1524 del PDF (morbimortalidad equivalente o mejor en la primera semana)"
+  ],
+  "tema": "vesicula",
+  "nota": "Clave original B (resaltado). Opciones A y B estaban cortadas en la extracción; reparadas con el original."
+ },
+ {
+  "k": "aa4c4d0ddc",
+  "estado": "dudosa",
+  "stem": "Mujer de 61 años con dolor abdominal, fiebre y escalofríos. TA: 105/60 mmHg, FC: 113, T°: 38.9 °C. Mucosas secas, abdomen distendido, con defensa. Labs: leucocitosis, ácido láctico: 2.4 mmol/L. TC: aire en vesícula, pared engrosada, líquido pericolecístico. ¿Cuál es el siguiente mejor paso?",
+  "opts": [
+   "Colecistectomía laparoscópica",
+   "Colecistostomía percutánea",
+   "Bolo de líquidos IV",
+   "Antibióticos de amplio espectro",
+   "CPRE"
+  ],
+  "ans": null,
+  "why": "Cuadro de colecistitis enfisematosa con sepsis (fiebre, taquicardia, lactato 2,4, aire en la pared). Los libros indican NPO, líquidos IV y antibióticos de amplio espectro de inicio, y después colecistectomía si el paciente es estable o colecistostomía percutánea si está inestable. Ninguna fuente fija cuál de líquidos o antibióticos va primero, por lo que C (bolo de líquidos) y D (antibióticos) son ambas defendibles como 'siguiente paso'.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1524 del PDF (tratamiento inicial: dieta absoluta, líquidos IV, antibióticos)",
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 58 del PDF (respuesta 19: colecistitis enfisematosa, colecistostomía si inestable, colecistectomía si estable)"
+  ],
+  "tema": "via-biliar",
+  "nota": "Clave original C (bolo de líquidos IV, resaltado). No hay fuente que ordene líquidos antes que antibióticos; el paciente tiene PA 105/60 (no hay shock establecido)."
+ },
+ {
+  "k": "610b5b3e3e",
+  "estado": "confirmada",
+  "stem": "Hombre de 47 años traído por somnolencia y fiebre. T°: 38.7 °C, TA: 103/53 mmHg. Examen: ictericia, abdomen con defensa en HCD. Leucocitosis, bilirrubina: 8.2 mg/dL, FA: 350 U/L. ¿Cuál es el mejor tratamiento?",
+  "opts": [
+   "Líquidos IV y antibióticos",
+   "Líquidos IV, antibióticos y colecistectomía laparoscópica",
+   "Líquidos IV, antibióticos y colecistectomía abierta",
+   "Líquidos IV, antibióticos y CPRE",
+   "Líquidos IV y CPRE"
+  ],
+  "ans": 3,
+  "why": "Fiebre, ictericia, dolor en HCD y alteración del estado mental con hipotensión es la péntada de Reynolds (colangitis aguda grave). El tratamiento es reanimación con líquidos, antibióticos IV y descompresión urgente de la vía biliar, de preferencia endoscópica (CPRE). La colecistectomía no resuelve la obstrucción de la vía biliar y se difiere hasta estabilizar al paciente; solo líquidos y antibióticos no drenan, y omitir antibióticos (E) es incorrecto.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1539 del PDF (colangitis aguda: hidratación, antibióticos y descompresión urgente; drenaje endoscópico o percutáneo)",
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 47 del PDF (colangitis: antibióticos, líquidos, luego CPRE o PTC)"
+  ],
+  "tema": "via-biliar",
+  "nota": "Clave original D (resaltado), coincide. Opciones B y C estaban iguales en la extracción; reparadas con el original (laparoscópica / abierta)."
+ },
+ {
+  "k": "e58a993520",
+  "estado": "confirmada",
+  "stem": "Hombre de 41 años con pérdida de peso y prurito. Tiene antecedentes de EII. Examen: escleróticas ictéricas. Labs: FA elevada, bilirrubina: 4.7 mg/dL. Se solicita CPRM. ¿Qué hallazgo es característico en CPRM?",
+  "opts": [
+   "Conducto biliar con áreas alternantes de dilatación y estenosis en \"rosario\"",
+   "Dilatación del conducto biliar proximal y estrechamiento distal",
+   "Dilatación del colédoco y conducto pancreático (\"signo del doble conducto\")",
+   "Dilatación del colédoco con defectos de llenado",
+   "Ectasia de ramas del conducto pancreático"
+  ],
+  "ans": 0,
+  "why": "Prurito, colestasis (FA alta) y enfermedad inflamatoria intestinal sugieren colangitis esclerosante primaria. La colangiografía muestra dilatación y estenosis multifocales difusas de los conductos intra y/o extrahepáticos (patrón 'arrosariado' o 'cadena de lagos'), característico de la CEP, y la CPRM es útil para su diagnóstico. El signo del doble conducto es de neoplasia de cabeza de páncreas/colédoco distal y los defectos de llenado son de coledocolitiasis.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1527 del PDF (colangitis esclerosante primaria, patrón arrosariado)"
+  ],
+  "tema": "via-biliar",
+  "nota": "Clave original A (resaltado), coincide. Opciones cortadas en la extracción; reparadas con el original. Las razones por las que B-E no corresponden (neoplasia, coledocolitiasis) están en Sabiston solo de forma parcial (p. 1525-1527)."
+ },
+ {
+  "k": "4fceb89924",
+  "estado": "corregida",
+  "stem": "Mujer de 57 años con ictericia progresiva. T°: 38.9 °C, dolor en HCD. Examen: blanda, defensa en HCD. Labs: bilirrubina: 6.2 mg/dL, FA: 290 U/L. ¿Cuál es el estudio diagnóstico inicial de elección?",
+  "opts": [
+   "Ecografía de HCD",
+   "Tomografía abdominal",
+   "CPRE",
+   "Colangiorresonancia magnética (MRCP)",
+   "Gammagrafía HIDA"
+  ],
+  "ans": 0,
+  "why": "Ictericia, fiebre y dolor en HCD sugieren colangitis/obstrucción biliar. Sabiston indica que la ecografía debe ser la primera prueba de cribado (suele mostrar dilatación del árbol biliar), y de Virgilio señala que en la ictericia obstructiva el primer estudio es la ecografía abdominal. La TC sirve para localizar el sitio de obstrucción, y la CPRE o la CTP son las más valiosas pero porque además son terapéuticas; la CPRM y la HIDA no son el estudio inicial.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1539 del PDF (colangitis aguda: la ecografía debería ser la primera prueba)",
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 87 del PDF (ictericia obstructiva: el primer estudio es la ecografía abdominal)"
+  ],
+  "tema": "via-biliar",
+  "nota": "Clave original B (tomografía, resaltado). Las fuentes respaldan A (ecografía de HCD). Si el aula virtual dio la TC, el Sabiston respalda la ecografía como estudio inicial."
+ },
+ {
+  "k": "d88dbffcd6",
+  "estado": "confirmada",
+  "stem": "Durante una colecistectomía laparoscópica por colelitiasis sintomática, el residente quirúrgico secciona inadvertidamente el CC. La mejor opción para reparación operatoria es:",
+  "opts": [
+   "Anastomosis término-terminal del conducto colédoco",
+   "Coledocoduodenostomía",
+   "Coledocoyeyunostomía",
+   "Hepaticoduodenostomía",
+   "Hepaticoyeyunostomía"
+  ],
+  "ans": 4,
+  "why": "Si el colédoco se secciona y hay un cirujano hepatobiliar experimentado, lo mejor es reparar de inmediato con una derivación bilioentérica: la hepaticoyeyunostomía en Y de Roux. La anastomosis término-terminal lleva a estenosis por la isquemia del conducto, y la hepaticoduodenostomía se abandonó por el reflujo entérico.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 56 del PDF (respuesta 14) y p. 51 (pregunta 14)"
+  ],
+  "tema": "via-biliar",
+  "nota": "Clave original E (resaltado), coincide. El enunciado dice 'el CC' (colédoco) y no menciona que haya un cirujano hepatobiliar experimentado, que el libro supone para la reparación inmediata. En el original también se lee 'CC' en vez de 'colédoco'."
+ },
+ {
+  "k": "bcb5266660",
+  "estado": "confirmada",
+  "stem": "Un paciente de 80 años se presenta con náuseas, fiebre y dolor en el cuadrante superior derecho. La ecografía revela cálculos biliares y aire en la pared de la vesícula. Tiene 39.7°C y presión arterial de 70/40 mmHg. Se inicia terapia médica y requiere vasopresores. ¿Cuál es la afirmación correcta sobre esta condición?",
+  "opts": [
+   "El metronidazol es un antibiótico importante.",
+   "Se indica colecistectomía de emergencia.",
+   "El drenaje percutáneo urgente se prefiere a la colecistectomía.",
+   "El organismo más común es un bacilo gramnegativo anaerobio.",
+   "La perforación de la vesícula es rara."
+  ],
+  "ans": 2,
+  "why": "Es colecistitis enfisematosa en un paciente inestable que necesita vasopresores: no es candidato a anestesia general y se debe hacer primero drenaje percutáneo (colecistostomía); la colecistectomía se prefiere si está más estable. El germen más común es Clostridium perfringens, un bacilo grampositivo anaerobio (no gramnegativo), por lo que se inicia penicilina en dosis altas y no metronidazol como antibiótico clave. La perforación ocurre en más del 20 % de los casos.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 58 del PDF (respuesta 19)",
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 52 del PDF (pregunta 19)"
+  ],
+  "tema": "vesicula",
+  "nota": "Clave original C (resaltado), coincide. Opción D reparada con el original."
+ },
+ {
+  "k": "141227eb7a",
+  "estado": "confirmada",
+  "stem": "Una mujer de 75 años se presenta al servicio de urgencias con 2 días de historia de náuseas, vómitos fecaloides y obstipación. Su presión arterial al ingreso es de 80/60 mmHg y su frecuencia cardíaca es de 120 latidos por minuto. Las radiografías simples muestran asas dilatadas de intestino delgado con niveles hidroaéreos, así como aire en el árbol biliar. Después de la reanimación, ¿cuál de las siguientes es la mejor opción de manejo?",
+  "opts": [
+   "Enterotomía de intestino delgado con extracción del cálculo biliar más colecistectomía y cierre de la fístula",
+   "Enterotomía de intestino delgado con extracción del cálculo biliar solamente",
+   "Colecistectomía con exploración del colédoco",
+   "Prolongada descompresión con sonda nasogástrica y antibióticos intravenosos",
+   "Lisis de adherencias más resección del intestino delgado"
+  ],
+  "ans": 1,
+  "why": "Anciana con obstrucción de intestino delgado y aire en la vía biliar: íleo biliar. El manejo inicial es aliviar la obstrucción con enterotomía proximal al cálculo y extracción, revisando el resto del intestino por un segundo cálculo; no se repara la fístula en la urgencia en un paciente mayor y con comorbilidades. La colecistectomía con cierre de fístula en el mismo acto se reserva para pacientes sanos, y la resección intestinal normalmente no es necesaria.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1526 del PDF (íleo biliar, tratamiento)",
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 55 del PDF (respuesta 7)"
+  ],
+  "tema": "vesicula",
+  "nota": "Clave original B (resaltado), coincide. Opciones A y B cortadas en la extracción; reparadas con el original."
+ },
+ {
+  "k": "265b31d05d",
+  "estado": "confirmada",
+  "stem": "¿Cuál de los siguientes es el emparejamiento correcto entre estructura anatómica y dirección de tracción durante una colecistectomía laparoscópica?",
+  "opts": [
+   "Fondo de la vesícula hacia lateral",
+   "Infundíbulo de la vesícula hacia lateral",
+   "Cuerpo de la vesícula hacia lateral",
+   "Infundíbulo de la vesícula hacia cefálico",
+   "Fondo de la vesícula hacia medial"
+  ],
+  "ans": 1,
+  "why": "En la colecistectomía laparoscópica se retrae el fondo hacia arriba (cefálico) y el infundíbulo lateralmente, lo que deja el conducto cístico perpendicular al colédoco y permite la vista crítica. La retracción excesiva del infundíbulo hacia cefálico alinea el cístico con el colédoco y es la causa más común de lesión del colédoco; el cuerpo no se usa para retraer.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 56 del PDF (respuesta 12)"
+  ],
+  "tema": "vesicula",
+  "nota": "Clave original B (resaltado), coincide."
+ },
+ {
+  "k": "b2646ff3ab",
+  "estado": "confirmada",
+  "stem": "La causa más común de una estenosis benigna del conducto biliar es:",
+  "opts": [
+   "Isquemia por lesión operatoria",
+   "Pancreatitis crónica",
+   "Cálculos en el conducto común",
+   "Colangitis aguda",
+   "Colangitis esclerosante"
+  ],
+  "ans": 0,
+  "why": "La mayoría de las estenosis benignas de la vía biliar son iatrogénicas por error técnico en la colecistectomía (cauterio, clip mal colocado, disección agresiva), con fibrosis y estenosis como respuesta final. Las otras causas son menos frecuentes.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 57 del PDF (respuesta 15)"
+  ],
+  "tema": "via-biliar",
+  "nota": "Clave original A (resaltado), coincide. El texto del enunciado estaba cortado en la extracción ('una e benigna'); reparado con el original ('estenosis')."
+ },
+ {
+  "k": "0f1b3d6f65",
+  "estado": "confirmada",
+  "stem": "En la TC, un quiste coledociano tipo I parece adherido a la pared posterior de la vena porta. El manejo consiste en:",
+  "opts": [
+   "Resección parcial del quiste, dejando la pared posterior, y colecistectomía con hepaticoyeyunostomía en Y de Roux",
+   "Resección completa del quiste, colecistectomía y hepaticoyeyunostomía",
+   "Resección parcial del quiste, fulguración de la mucosa posterior del quiste y colecistectomía con hepaticoyeyunostomía en Y de Roux",
+   "Observación",
+   "Quistoyeyunostomía en Y de Roux"
+  ],
+  "ans": 2,
+  "why": "El quiste tipo I se trata con resección completa y derivación bilioentérica, pero si la pared posterior está adherida a la vena porta se deja esa pared in situ y se fulgura o cureta la mucosa (procedimiento de Lilly) para eliminar el riesgo de malignidad; luego colecistectomía y hepaticoyeyunostomía en Y de Roux. Dejar la pared sin tratar la mucosa (A) no elimina el riesgo, la resección completa (B) es riesgosa por la adhesión, y la observación o la quistoyeyunostomía sola (D, E) no son suficientes.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 60 del PDF (respuesta 26)",
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 53 del PDF (pregunta 26)"
+  ],
+  "tema": "via-biliar",
+  "nota": "Clave original C (resaltado), coincide. Enunciado y opciones cortados en la extracción; reparados con el original. Se asume que en la opción B del original dice solo colecistectomía y hepaticoyeyunostomía, como en el libro."
+ },
+ {
+  "k": "9b46ef359e",
+  "estado": "confirmada",
+  "stem": "El término \"vesícula en fresa\" es una descripción macroscópica atribuida a:",
+  "opts": [
+   "Colesterolosis",
+   "Adenomiomatosis",
+   "Vesícula en porcelana",
+   "Colecistitis alitiásica",
+   "Colecistitis gangrenosa"
+  ],
+  "ans": 0,
+  "why": "La colesterolosis (acumulación de colesterol en macrófagos de la mucosa) es la 'vesícula en fresa'. Es una de las dos colecistosis hiperplásicas, junto con la adenomiomatosis, que se reconoce por invaginaciones epiteliales (senos de Rokitansky-Aschoff). Los depósitos moteados de colesterol en la pared son propios de la colesterolosis y no aumentan el riesgo de cáncer.",
+  "fuentes": [
+   "StatPearls, Adenomyomatosis (PMID 29489201; Europe PMC): 'cholesterolosis, also known as strawberry gallbladder'",
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 59 del PDF (respuesta 24: depósitos moteados de colesterol = colesterolosis)",
+   "Sabiston 21.ª ed., p. 1523 del PDF (colesterolosis: colesterol en macrófagos de la mucosa)"
+  ],
+  "tema": "vesicula",
+  "nota": "Clave original A (resaltado), coincide. Enunciado cortado en la extracción; reparado con el original."
+ }
+]

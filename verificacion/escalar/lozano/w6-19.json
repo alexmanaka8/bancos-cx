@@ -1,0 +1,272 @@
+[
+ {
+  "k": "9effb4c46f",
+  "sec": "Pancreas",
+  "stem": "Un hombre de 45 años, sin antecedentes médicos, llega a urgencias tras ser golpeado c una barra metálica. Está hemodinámicamente estable. Una tomografía computarizada revela laceración esplénica grado IV. ¿Cuál de los siguientes hallazgos indica intervención quirúrgica?",
+  "opts": [
+   "Laceración del ligamento gastroesplénico",
+   "Leucocitosis",
+   "Líquido libre en el espacio de Morrison",
+   "Extravasación activa de contraste",
+   "Laceración grado IV"
+  ],
+  "clave_original": 3,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 113,
+  "motivo": "semana 6",
+  "tema": "trauma"
+ },
+ {
+  "k": "50177b962c",
+  "sec": "Pancreas",
+  "stem": "Un niño de 8 años es traído por sus padres lue de ser golpeado en el abdomen con una pelota béisbol. Está alerta y hemodinámicamente estable. El examen físico revela dolor en el cuadrante superior izquierdo. La ecografía FAS es positiva. ¿Cuál es el siguiente paso más apropiado?",
+  "opts": [
+   "Tomografía abdominal con contras",
+   "CPRE",
+   "Lavado peritoneal diagnóstico",
+   "Laparotomía exploradora",
+   "Observación en urgencias"
+  ],
+  "clave_original": 0,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 113,
+  "motivo": "semana 6",
+  "tema": "trauma"
+ },
+ {
+  "k": "63ea09c158",
+  "sec": "Pancreas",
+  "stem": "Un hombre de 50 años, con antecedentes de esplenectomía tras trauma, acude para evalua preoperatoria. ¿Cuál de las siguientes vacunas debe recibir?",
+  "opts": [
+   "Vacuna contra el tétanos",
+   "Vacuna contra el neumococo",
+   "Vacuna contra el sarampión",
+   "Vacuna contra el rotavirus",
+   "Vacuna contra la fiebre amarilla"
+  ],
+  "clave_original": 1,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 113,
+  "motivo": "semana 6",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "dd9c7302de",
+  "sec": "Pancreas",
+  "stem": "La causa más común de ruptura esplénica espontánea en todo el mundo es:",
+  "opts": [
+   "Leucemia",
+   "Malaria",
+   "Sepsis",
+   "Anemia hemolítica",
+   "Linfoma de Hodgkin"
+  ],
+  "clave_original": 1,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 113,
+  "motivo": "semana 6",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "c10ef27f08",
+  "sec": "Pancreas",
+  "stem": "Todas las siguientes afirmaciones son verdaderas con respecto al hipoesplenismo, EXCEPTO:",
+  "opts": [
+   "Está asociado con colitis ulcerosa",
+   "Está asociado con anemia de células falciformes",
+   "Puede ocurrir en presencia de un bazo agrandado",
+   "Se asocia con infecciones por neumococo",
+   "Los cuerpos de Howell-Jolly están típicamente ausentes en el frotis de sangre periférica"
+  ],
+  "clave_original": 4,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 113,
+  "motivo": "semana 6",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "356b62435d",
+  "sec": "Pancreas",
+  "stem": "El riesgo de sepsis postsplenectomía es más alto en cuál de los siguientes:",
+  "opts": [
+   "Trauma",
+   "Púrpura trombocitopénica idiopática (PTI)",
+   "Esferocitosis hereditaria",
+   "Talasemia mayor",
+   "Eliptocitosis hereditaria"
+  ],
+  "clave_original": 3,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 113,
+  "motivo": "semana 6",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "55c9e0fde1",
+  "sec": "Pancreas",
+  "stem": "Después de esplenectomía por trauma, el momento óptimo para administrar la vacuna antineumocócica es en el día postoperatorio:",
+  "opts": [
+   "1",
+   "4",
+   "7",
+   "10",
+   "14"
+  ],
+  "clave_original": null,
+  "origen_clave": null,
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 113,
+  "motivo": "sin clave original",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "8c90940312",
+  "sec": "Pancreas",
+  "stem": "Todas las siguientes son verdaderas respecto al síndrome de Felty, EXCEPTO:",
+  "opts": [
+   "La esplenectomía está indicada para úlceras en las piernas intratables",
+   "Los pacientes son propensos a infecciones recurrentes",
+   "El recuento de neutrófilos mejora notablemente 24 horas después de la",
+   "Los pacientes tienen anticuerpos contra núcleos de neutrófilos",
+   "Los corticosteroides están contraindicados"
+  ],
+  "clave_original": 4,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 113,
+  "motivo": "semana 6",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "72e14647b7",
+  "sec": "Pancreas",
+  "stem": "El bazo ectópico o “errante”:",
+  "opts": [
+   "Es la presencia de bazos accesorios en ubicaciones inusuales",
+   "Es más común en varones",
+   "No requiere manejo quirúrgico incluso cuando es sintomático",
+   "Puede causar torsión esplénica",
+   "Se diagnostica mejor con angiografía mesentérica"
+  ],
+  "clave_original": 3,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 113,
+  "motivo": "semana 6",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "9405667cc9",
+  "sec": "Pancreas",
+  "stem": "¿Cuál de las siguientes es verdadera con respecto a la esferocitosis hereditaria (HS)?",
+  "opts": [
+   "Se transmite como un rasgo autosómico recesivo",
+   "El bazo es típicamente más pequeño de lo normal",
+   "Es rara la formación de cálculos biliares asociados",
+   "Se asocia con úlceras en las piernas",
+   "Un test de Coombs directo positivo confirma el diagnóstico"
+  ],
+  "clave_original": 3,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 113,
+  "motivo": "semana 6",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "09e5ec9c49",
+  "sec": "Pancreas",
+  "stem": "Todas las siguientes son verdaderas respecto a la púrpura trombocitopénica idiopática (PTI), EXCEPTO:",
+  "opts": [
+   "Durante la esplenectomía, las plaquetas deben administrarse justo antes de hacer la incisión",
+   "En niños, rara vez se requiere esplenectomía",
+   "El bazo típicamente no es palpable en el examen abdominal",
+   "Los niños con recuentos de plaquetas >30,000/μL no requieren hospitalización ni tratamiento",
+   "Una biopsia de médula ósea mostrará megacariocitos normales o aumentados"
+  ],
+  "clave_original": 0,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 113,
+  "motivo": "semana 6",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "9fcb84ec40",
+  "sec": "Pancreas",
+  "stem": "¿Cuál de los siguientes es la mejor indicación para esplenectomía?",
+  "opts": [
+   "Sarcoidosis sin hiperesplenismo",
+   "Enfermedad de Gaucher sin hiperesplenismo",
+   "Mielofibrosis sin hiperesplenismo",
+   "Leucemia peluda con neutropenia",
+   "Hiperesplenismo secundario en paciente cirrótico"
+  ],
+  "clave_original": 3,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 113,
+  "motivo": "semana 6",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "85dca44ed2",
+  "sec": "Pancreas",
+  "stem": "A una mujer de 30 años se le encuentra una calcificación en anillo en el cuadrante superior izquierdo en una radiografía abdominal simple. Una tomografía computarizada (TC) confirma un aneurisma de 2 cm en la arteria esplénica justo a nivel de la salida del tronco celíaco. Todas las siguientes afirmaciones sobre esta condición son correctas, EXCEPTO:",
+  "opts": [
+   "Es más común en mujeres",
+   "Lo más probable es que sea un verdadero aneurisma",
+   "Está asociado con el fenómeno de ruptura doble",
+   "Se asocia con hipertensión portal",
+   "Puede ser observado de forma segura"
+  ],
+  "clave_original": 4,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 113,
+  "motivo": "semana 6",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "ad2fba8944",
+  "sec": "Pancreas",
+  "stem": "Dos meses después de una esplenectomía por PTI, el paciente es evaluado por petequias y disminución del recuento plaquetario. El frotis de sangre periférica no muestra cuerpos de Howell-Jolly. ¿Cuál de las siguientes es la mejor recomendación para evaluación?",
+  "opts": [
+   "Tomografía del abdomen",
+   "Biopsia de médula ósea",
+   "No se requiere evaluación; administrar esteroides",
+   "Escaneo de glóbulos rojos marcados",
+   "No se requiere evaluación; administrar inmunoglobulina"
+  ],
+  "clave_original": 3,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 114,
+  "motivo": "semana 6",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "f70ca1b6aa",
+  "sec": "Pancreas",
+  "stem": "¿Cuál de las siguientes es verdadera sobre la PTI?",
+  "opts": [
+   "Es más común en varones",
+   "La forma crónica es más común en adultos que en niños",
+   "El diagnóstico se establece eficazmente con un frotis de sangre periférica",
+   "La inmunoglobulina es ineficaz para aumentar el recuento de plaquetas",
+   "En adultos, la esplenectomía debe retrasarse hasta después de la segunda recaída"
+  ],
+  "clave_original": 1,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 114,
+  "motivo": "semana 6",
+  "tema": "pancreas-bazo"
+ }
+]

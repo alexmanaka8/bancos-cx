@@ -42,7 +42,7 @@
    "conClave": 161,
    "secciones": 0,
    "verificadas": 161,
-   "altoValor": 58
+   "altoValor": 59
   },
   {
    "id": "banco-traducido",
@@ -53,18 +53,18 @@
    "conClave": 219,
    "secciones": 8,
    "verificadas": 219,
-   "altoValor": 85
+   "altoValor": 94
   },
   {
    "id": "lozano",
    "nombre": "Banco Lozano",
    "tipo": "preguntas",
    "url": "banco.html?id=lozano",
-   "n": 552,
-   "conClave": 552,
+   "n": 630,
+   "conClave": 630,
    "secciones": 20,
-   "verificadas": 552,
-   "altoValor": 119
+   "verificadas": 630,
+   "altoValor": 125
   },
   {
    "id": "simulacros",
@@ -75,7 +75,7 @@
    "conClave": 37,
    "secciones": 6,
    "verificadas": 37,
-   "altoValor": 2
+   "altoValor": 3
   },
   {
    "id": "cicatrizacion",
@@ -339,32 +339,32 @@
    "nombre": "Quistes y abscesos del hígado",
    "clase": "27",
    "semana": 6,
-   "n": 37,
-   "alto": 8
+   "n": 47,
+   "alto": 12
   },
   {
    "id": "vesicula",
    "nombre": "Colelitiasis, colecistitis y coledocolitiasis",
    "clase": "28",
    "semana": 6,
-   "n": 74,
-   "alto": 12
+   "n": 80,
+   "alto": 15
   },
   {
    "id": "via-biliar",
    "nombre": "Colangitis, Mirizzi, quiste de colédoco y lesión de vía biliar",
    "clase": "29",
    "semana": 6,
-   "n": 38,
-   "alto": 10
+   "n": 46,
+   "alto": 11
   },
   {
    "id": "pancreas-bazo",
    "nombre": "Pancreatitis aguda y patología del bazo",
    "clase": "30",
    "semana": 6,
-   "n": 74,
-   "alto": 21
+   "n": 125,
+   "alto": 30
   },
   {
    "id": "trauma",
@@ -374,7 +374,7 @@
     6,
     7
    ],
-   "n": 103,
+   "n": 106,
    "alto": 12
   },
   {

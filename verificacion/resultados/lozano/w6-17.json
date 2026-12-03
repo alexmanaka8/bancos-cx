@@ -1,0 +1,293 @@
+[
+ {
+  "k": "227618f564",
+  "estado": "confirmada",
+  "stem": "Un hombre de 50 años tiene un quiste esplénico no parasitario de 8 cm descubierto incidentalmente. ¿Cuál de las siguientes afirmaciones es cierta respecto a esta condición?",
+  "opts": [
+   "Se debe realizar una esplenectomía",
+   "La mayoría son sintomáticos y presentan dolor en el cuadrante superior izquierdo",
+   "Puede secretar CA 19-9",
+   "El paciente debe someterse a aspiración percutánea",
+   "Es un hallazgo incidental común"
+  ],
+  "ans": 2,
+  "why": "El ABSITE responde C: los quistes esplénicos no parasitarios pueden secretar marcadores tumorales como el CA 19-9, aunque no tienen potencial maligno. Los quistes asintomáticos se observan sin importar el tamaño (no A) y la aspiración percutánea tiene alta recurrencia (no D). Casi siempre son asintomáticos (no B) y son raros (no E).",
+  "fuentes": [
+   "ABSITE (de Virgilio 3.ª ed.), cap. 6 Abdomen-Spleen, p. 99 (respuesta 10) y 96 (pregunta) del PDF",
+   "ABSITE (de Virgilio 3.ª ed.), cap. 6 Abdomen-Spleen, p. 93 (Nonparasitic cysts) del PDF"
+  ],
+  "nota": "Clave original C, respaldada por el libro.",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "392e5c53ee",
+  "estado": "confirmada",
+  "stem": "Una niña de 7 años con anemia hemolítica, en quien el tratamiento conservador ha fallado, está programada para una esplenectomía electiva. ¿Cuál de las siguientes afirmaciones es cierta respecto a su condición?",
+  "opts": [
+   "Se debe realizar una ecografía preoperatoria del cuadrante superior derecho",
+   "No es necesaria la búsqueda intraoperatoria de tejido esplénico accesorio",
+   "La complicación intraoperatoria más común es la lesión pancreática",
+   "Se debe realizar una esplenectomía abierta",
+   "La cirugía debe retrasarse hasta los 10 años de edad"
+  ],
+  "ans": 0,
+  "why": "En niños con anemia hemolítica la evaluación preoperatoria incluye ecografía del cuadrante superior derecho para buscar litiasis biliar pigmentaria (y valorar colecistectomía concomitante). Siempre se busca tejido esplénico accesorio (no B), la complicación intraoperatoria más común es la hemorragia del hilio y no la lesión pancreática (no C), el abordaje de elección es el laparoscópico (no D) y no hay que esperar a los 10 años (no E; el mínimo aceptado es unos 5 años).",
+  "fuentes": [
+   "ABSITE (de Virgilio 3.ª ed.), cap. 6 Abdomen-Spleen, p. 99 (respuesta 11) y 96 (pregunta) del PDF"
+  ],
+  "nota": "Clave original A, respaldada por el libro.",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "63a03ea28c",
+  "estado": "confirmada",
+  "stem": "Un hombre alcohólico de 35 años con VIH se somete a esplenectomía tras un accidente automovilístico. ¿Cuál de las siguientes afirmaciones es verdadera?",
+  "opts": [
+   "El mayor riesgo de infección posesplenectomía abrumadora (OPSI) ocurre dentro del primer año",
+   "La sospecha de OPSI debe tratarse inicialmente con una fluoroquinolona",
+   "La mayoría de casos de OPSI se deben a Haemophilus influenzae",
+   "Se recomienda profilaxis antibiótica diaria",
+   "La pérdida de IgG es el principal factor predisponente a OPSI"
+  ],
+  "ans": 3,
+  "why": "El ABSITE responde D: se indica profilaxis antibiótica diaria en menores de 5 años y en inmunocomprometidos (aquí, VIH), que pueden no responder a la vacuna neumocócica. El OPSI persiste años después de la esplenectomía (no A), se trata con cefalosporina de tercera generación (no B), el germen más frecuente es Streptococcus pneumoniae (no C) y la pérdida predisponente es de IgM, no de IgG (no E).",
+  "fuentes": [
+   "ABSITE (de Virgilio 3.ª ed.), cap. 6 Abdomen-Spleen, p. 99 (respuesta 12) y 96 (pregunta) del PDF",
+   "Sabiston 21.ª ed., p. 1603 (OPSI: la mayoría de infecciones más de 2 años después; S. pneumoniae 50-90 %) del PDF"
+  ],
+  "nota": "Clave original D, respaldada por el libro. El enunciado no dice que la profilaxis diaria aplica por el VIH; se asume por inmunodepresión. El ABSITE dice en su tabla de la p. 94 que 'la mayoría de casos ocurren en los primeros 2 años', pero en la explicación de esta pregunta dice que el riesgo persiste muchos años; Sabiston apoya lo segundo, así que A sigue siendo falsa.",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "27d2660d9e",
+  "estado": "confirmada",
+  "stem": "Luego de una esplenectomía por trauma, ¿cuál es el momento óptimo para la administración de la vacuna neumocócica?",
+  "opts": [
+   "Día postoperatorio 1",
+   "Día postoperatorio 4",
+   "Día postoperatorio 7",
+   "Día postoperatorio 10",
+   "Día postoperatorio 14"
+  ],
+  "ans": 4,
+  "why": "En esplenectomía de urgencia (p. ej. por trauma) no hubo tiempo de vacunar antes; las vacunas se aplican 14 días después de la esplenectomía (Sabiston añade 'o al alta, lo que ocurra primero'). El ABSITE indica vacunar idealmente 2 semanas antes de la cirugía y 2 semanas después si es de urgencia. Por eso la opción de día 14 es la que coincide con las fuentes.",
+  "fuentes": [
+   "ABSITE (de Virgilio 3.ª ed.), cap. 6 Abdomen-Spleen, p. 93 (Vaccinations) del PDF",
+   "Sabiston 21.ª ed., p. 1603 (Inmunización) del PDF"
+  ],
+  "nota": "Clave original E (día 14), respaldada por ambos libros. Matiz: Sabiston dice 'a los 14 días o al alta, lo que ocurra primero', por lo que el alta podría ser antes; ninguna otra opción tiene respaldo y el día 14 es el momento citado por ambos libros.",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "a70c56fe71",
+  "estado": "confirmada",
+  "stem": "Mujer de 32 años con artritis reumatoide e infecciones recurrentes. Al examen físico presenta esplenomegalia, y los laboratorios muestran neutropenia marcada. ¿Cuál de las siguientes afirmaciones es verdadera respecto de esta condición?",
+  "opts": [
+   "La esplenectomía es el tratamiento inicial de elección",
+   "Existe tendencia a desarrollar úlceras en las extremidades superiores",
+   "El recuento de neutrófilos no mejora con intervención quirúrgica",
+   "Los pacientes tienen anticuerpos contra los núcleos de neutrófilos",
+   "Los corticosteroides están contraindicados"
+  ],
+  "ans": 3,
+  "why": "Es el síndrome de Felty (artritis reumatoide, esplenomegalia y neutropenia). El ABSITE responde D: los pacientes tienen anticuerpos contra los núcleos de los neutrófilos. El tratamiento inicial son corticoides, que suelen mejorar la cifra de neutrófilos (no A, no E); la tendencia es a úlceras en las piernas, no en los brazos (no B); y tras esplenectomía el recuento de neutrófilos suele mejorar de inmediato (no C).",
+  "fuentes": [
+   "ABSITE (de Virgilio 3.ª ed.), cap. 6 Abdomen-Spleen, p. 100 (respuesta 14) y 96 (pregunta) del PDF"
+  ],
+  "nota": "INDIRECTA: el texto del libro explica que la respuesta es D pero la frase 'anticuerpos contra los núcleos de neutrófilos' solo figura como la opción clave; la explicación habla de complejos inmunes sobre la superficie de los leucocitos. Las demás opciones sí se refutan directamente en el libro.",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "8cdacca0f6",
+  "estado": "confirmada",
+  "stem": "¿Cuál de las siguientes afirmaciones es cierta respecto al bazo ectópico o “errante”?",
+  "opts": [
+   "Es la presencia de un bazo accesorio en una ubicación inusual",
+   "Es más común en hombres",
+   "No requiere tratamiento quirúrgico incluso si es sintomático",
+   "Puede provocar torsión esplénica",
+   "Se diagnostica mejor con angiografía mesentérica"
+  ],
+  "ans": 3,
+  "why": "Sabiston: el bazo errante carece de fijaciones peritoneales normales, por lo que el pedículo esplénico es largo y 'propenso a la torsión'. No es un bazo accesorio (no A), se ve en niños y mujeres de 20 a 40 años (no B), la torsión sintomática se resuelve con esplenopexia o esplenectomía (no C) y el diagnóstico se confirma con TC con contraste, no con angiografía mesentérica (no E).",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1599 (Bazo errante) del PDF",
+   "ABSITE (de Virgilio 3.ª ed.), cap. 6 Abdomen-Spleen, p. 93 (Lack of normal peritoneal attachments results in a wandering spleen) del PDF"
+  ],
+  "nota": "Clave original D, respaldada por el libro.",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "d20c4e365b",
+  "estado": "confirmada",
+  "stem": "¿Cuál de las siguientes afirmaciones es cierta sobre la esferocitosis hereditaria (HS)?",
+  "opts": [
+   "Se transmite como rasgo autosómico recesivo",
+   "El bazo suele ser más pequeño de lo normal",
+   "La esferocitosis desaparece en el frotis tras esplenectomía",
+   "Se asocia con úlceras en piernas",
+   "Un Coombs directo positivo confirma el diagnóstico"
+  ],
+  "ans": 3,
+  "why": "El ABSITE responde D: la esferocitosis hereditaria se asocia con úlceras en las piernas, que cicatrizan tras la esplenectomía. Es autosómica dominante (no A), el bazo suele estar agrandado (no B), la esferocitosis persiste en el frotis tras esplenectomía (no C) y el Coombs directo es negativo (no E).",
+  "fuentes": [
+   "ABSITE (de Virgilio 3.ª ed.), cap. 6 Abdomen-Spleen, p. 100 (respuesta 15) y 97 (pregunta) del PDF"
+  ],
+  "nota": "Clave original D, respaldada por el libro.",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "e7008f1750",
+  "estado": "confirmada",
+  "stem": "Niño de 12 años con equimosis, fiebre de 101.2°F, plaquetas en 30,000/μL, Hb 8.2 mg/dL, frotis con plaquetas grandes. Refiere infección respiratoria reciente. Su orina es rosada. Segunda admisión por estos síntomas. ¿Cuál de las siguientes afirmaciones es cierta respecto a su condición?",
+  "opts": [
+   "Si se requiere esplenectomía, deben administrarse plaquetas justo antes de la incisión",
+   "En niños, el tratamiento inicial es inmunoglobulina intravenosa",
+   "El bazo suele ser palpable",
+   "Todos los niños con plaquetas <50,000/μL deben hospitalizarse",
+   "En adultos, esta condición es más frecuente en mujeres"
+  ],
+  "ans": 4,
+  "why": "Es una PTI en niño. El ABSITE indica que en adultos la PTI es 2 a 3 veces más común en mujeres. El tratamiento inicial es prednisona (la mayoría de niños no necesita tratamiento), no IGIV (no B); el bazo suele no estar agrandado (no C); los niños con plaquetas mayores de 30.000 no se hospitalizan (no D); y las plaquetas se dan antes de la incisión solo si hay sangrado preoperatorio, no de rutina (no A).",
+  "fuentes": [
+   "ABSITE (de Virgilio 3.ª ed.), cap. 6 Abdomen-Spleen, p. 98 (respuesta 3) y 95 (pregunta) del PDF"
+  ],
+  "nota": "MAL HECHA: Clave original E, respaldada por el libro. la opción A es defendible solo en el caso de sangrado preoperatorio (el libro la admite como excepción); sin esa condición es falsa. Además, la opción E difiere de la del libro (la del libro era 'precedida de enfermedad viral'), pero el dato citado también está en el texto del libro.",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "5f28af3f33",
+  "estado": "confirmada",
+  "stem": "¿Cuál de las siguientes condiciones representa la mejor indicación para esplenectomía?",
+  "opts": [
+   "Sarcoidosis",
+   "Enfermedad de Gaucher",
+   "Mielofibrosis",
+   "Leucemia de células pilosas con neutropenia",
+   "Hiperesplenismo secundario en un paciente cirrótico"
+  ],
+  "ans": 3,
+  "why": "El ABSITE responde D: la esplenectomía es útil en la leucemia de células pilosas con citopenias (aumenta los recuentos, mejora el dolor y la saciedad precoz). No está indicada en sarcoidosis, Gaucher ni mielofibrosis salvo que haya hiperesplenismo, ni en pacientes con hipertensión portal.",
+  "fuentes": [
+   "ABSITE (de Virgilio 3.ª ed.), cap. 6 Abdomen-Spleen, p. 98 (respuesta 4) y 95 (pregunta) del PDF"
+  ],
+  "nota": "Clave original D, respaldada por el libro.",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "64752f831f",
+  "estado": "confirmada",
+  "stem": "Radiografía abdominal de mujer de 30 años muestra calcificación en anillo de sello en el cuadrante superior izquierdo. La TC revela aneurisma de 2 cm en la arteria esplénica, justo distal al eje celíaco. El páncreas es normal. ¿Cuál de las siguientes afirmaciones es cierta respecto a esta condición?",
+  "opts": [
+   "Es un aneurisma visceral poco común",
+   "Es probablemente un pseudoaneurisma",
+   "Se asocia con fenómeno de doble ruptura",
+   "Suele surgir en la porción proximal de la arteria esplénica",
+   "La mayoría de pacientes requiere intervención"
+  ],
+  "ans": 2,
+  "why": "Es un aneurisma de la arteria esplénica verdadero. El ABSITE responde C: se asocia al fenómeno de doble ruptura (sangrado inicial al saco menor y luego a la cavidad peritoneal). Es el aneurisma visceral más común (no A), la mayoría son verdaderos y los pseudoaneurismas se ven tras pancreatitis (no B), surge en la porción media a distal (no D) y la mayoría puede observarse, aunque en una mujer en edad fértil se trata (no E).",
+  "fuentes": [
+   "ABSITE (de Virgilio 3.ª ed.), cap. 6 Abdomen-Spleen, p. 98 (respuesta 5) y 95 (pregunta) del PDF"
+  ],
+  "nota": "Clave original C, respaldada por el libro. Nota: en esta versión la opción E dice 'la mayoría requiere intervención', que es falsa (el libro dice que la mayoría puede observarse).",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "53ef08a929",
+  "estado": "confirmada",
+  "stem": "Dos meses después de esplenectomía por PTI, un paciente presenta petequias y disminución de plaquetas. Frotis sin cuerpos de Howell-Jolly. ¿Cuál es el siguiente mejor paso para el diagnóstico?",
+  "opts": [
+   "Tomografía computarizada de abdomen",
+   "Biopsia de médula ósea",
+   "No se necesitan estudios; administrar esteroides",
+   "Exploración con eritrocitos radiomarcados",
+   "No se necesita ningún estudio; administrar inmunoglobulina"
+  ],
+  "ans": 3,
+  "why": "Si baja la cifra de plaquetas tras esplenectomía por PTI y no hay cuerpos de Howell-Jolly, hay que sospechar un bazo accesorio omitido; se estudia con imagen de radionúclidos (eritrocitos marcados). La TC tiene sensibilidad de solo 60 % (no A), la biopsia de médula ósea no tiene papel (no B) y no se debe tratar sin estudio (no C, E).",
+  "fuentes": [
+   "ABSITE (de Virgilio 3.ª ed.), cap. 6 Abdomen-Spleen, p. 98 (respuesta 6) y 96 (pregunta) del PDF"
+  ],
+  "nota": "Clave original D, respaldada por el libro.",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "c22c4a7aba",
+  "estado": "confirmada",
+  "stem": "¿Cuál de las siguientes afirmaciones es cierta respecto a la púrpura trombocitopénica inmunitaria (PTI)?",
+  "opts": [
+   "En adultos, la esplenectomía debe realizarse al momento del diagnóstico",
+   "Es más probable que se desarrolle una forma crónica en adultos que en niños",
+   "El diagnóstico se establece eficazmente con un frotis de sangre periférica",
+   "La inmunoglobulina no es eficaz para elevar el recuento plaquetario",
+   "En adultos, la esplenectomía debe retrasarse hasta después de la segunda recaída"
+  ],
+  "ans": 1,
+  "why": "El ABSITE responde B: los adultos desarrollan con más probabilidad la forma crónica de PTI que los niños. La esplenectomía en adultos se indica por falla del tratamiento médico, uso prolongado de esteroides y la mayoría de primeras recaídas (no A, no E); el frotis muestra plaquetas grandes pero no establece el diagnóstico, que es de exclusión (no C); la inmunoglobulina sí eleva las plaquetas (no D).",
+  "fuentes": [
+   "ABSITE (de Virgilio 3.ª ed.), cap. 6 Abdomen-Spleen, p. 98 (respuesta 7) y 96 (pregunta) del PDF"
+  ],
+  "nota": "Clave original B, respaldada por el libro.",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "8198e81da6",
+  "estado": "confirmada",
+  "stem": "¿Cuál de las siguientes afirmaciones es cierta respecto de la púrpura trombocitopénica trombótica (PTT)?",
+  "opts": [
+   "No provoca hemólisis",
+   "Se asocia a insuficiencia hepática",
+   "La esplenectomía es el tratamiento de primera línea en adultos",
+   "El test de Coombs es positivo",
+   "La causa más común de muerte es la hemorragia intracerebral"
+  ],
+  "ans": 4,
+  "why": "El ABSITE responde E: la causa de muerte más común en la PTT es la hemorragia intracerebral. Sí produce hemólisis (anemia hemolítica microangiopática; no A), se asocia a insuficiencia renal y no hepática (no B), el tratamiento de primera línea es el recambio plasmático (no C) y el Coombs es negativo (no D).",
+  "fuentes": [
+   "ABSITE (de Virgilio 3.ª ed.), cap. 6 Abdomen-Spleen, p. 99 (respuesta 8) y 96 (pregunta) del PDF"
+  ],
+  "nota": "Clave original E, respaldada por el libro.",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "ed77f2d8c0",
+  "estado": "confirmada",
+  "stem": "¿Cuál de los siguientes hallazgos es menos probable en un paciente después de esplenectomía?",
+  "opts": [
+   "Eritrocitos con depósitos de hierro",
+   "Hematíes fragmentados e irregulares",
+   "Monocitosis persistente",
+   "Acantocitos",
+   "Eritrocitos con fragmentos nucleares"
+  ],
+  "ans": 1,
+  "why": "Tras esplenectomía se ven cuerpos de Pappenheimer (eritrocitos con depósitos de hierro), acantocitos, cuerpos de Howell-Jolly (fragmentos nucleares) y monocitosis persistente. Los eritrocitos fragmentados e irregulares (esquistocitos) son patológicos e indican CID o anemia hemolítica traumática como la PTT, por lo que son el hallazgo menos probable.",
+  "fuentes": [
+   "ABSITE (de Virgilio 3.ª ed.), cap. 6 Abdomen-Spleen, p. 99 (respuesta 9) y 96 (pregunta) del PDF",
+   "ABSITE (de Virgilio 3.ª ed.), cap. 6 Abdomen-Spleen, p. 94 (hallazgos del frotis) del PDF"
+  ],
+  "nota": "Clave original B, respaldada por el libro.",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "6f288de40a",
+  "estado": "confirmada",
+  "stem": "¿Cuál es la fuente más común de absceso esplénico?",
+  "opts": [
+   "Diseminación hematógena",
+   "Infección secundaria de un hematoma",
+   "Infección secundaria de un quiste",
+   "Extensión local de una perforación colónica",
+   "Extensión local de un absceso pancreático"
+  ],
+  "ans": 0,
+  "why": "Sabiston: aproximadamente el 70 % de los abscesos esplénicos se deben a la diseminación hematógena de un organismo desde otra localización (endocarditis, osteomielitis, uso de drogas intravenosas). La extensión por contigüidad desde colon, riñón o páncreas es menos frecuente.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1599 (Absceso esplénico) del PDF",
+   "ABSITE (de Virgilio 3.ª ed.), cap. 6 Abdomen-Spleen, p. 93 (Splenic abscesses: bacteremia como primera etiología) del PDF"
+  ],
+  "nota": "Clave original A, respaldada por Sabiston.",
+  "tema": "pancreas-bazo"
+ }
+]

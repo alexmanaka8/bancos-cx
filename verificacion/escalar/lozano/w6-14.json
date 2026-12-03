@@ -1,0 +1,272 @@
+[
+ {
+  "k": "742300cbb4",
+  "sec": "Vías biliares",
+  "stem": "Todos los siguientes son tratamientos aceptables para quistes hepáticos sintomáticos asociados a enfermedad poliquística hepática, EXCEPTO:",
+  "opts": [
+   "Aspiración percutánea con instilación de",
+   "Fenestración laparoscópica",
+   "Resección hepática abierta",
+   "Terapia con estrógenos orales",
+   "Trasplante hepático"
+  ],
+  "clave_original": 3,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 97,
+  "motivo": "semana 6",
+  "tema": "higado"
+ },
+ {
+  "k": "e8c817e095",
+  "sec": "Vías biliares",
+  "stem": "¿Cuál de las siguientes afirmaciones es verdadera respecto a la irrigación sanguínea del hígado?",
+  "opts": [
+   "La vena hepática media se une a la vena hepática derecha al entrar en la cava inferior",
+   "Las venas del lóbulo caudado drenan",
+   "El ligamento venoso marca la ubicación de la vena porta intrahepática",
+   "Una arteria hepática derecha reemplazada surge de la arteria mesentérica superior y pasa por detrás de la vena porta",
+   "La arteria hepática propia origina la arteria gastroduodenal en la mayoría de casos"
+  ],
+  "clave_original": 3,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 98,
+  "motivo": "semana 6",
+  "tema": "higado"
+ },
+ {
+  "k": "58e9ed4f6f",
+  "sec": "Vías biliares",
+  "stem": "¿Cuál de los siguientes tratamientos para un quiste hidatídico localizado en el lóbulo derecho medio del hígado se asocia con la menor tasa de recurrencia, morbilidad y mortalidad?",
+  "opts": [
+   "Albendazol oral a largo plazo",
+   "Mebendazol oral a largo plazo",
+   "Resección laparoscópica del quiste con",
+   "Periquistectomía total quirúrgica con",
+   "Aspiración percutánea e inyección de agentes escolicidas"
+  ],
+  "clave_original": 3,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 99,
+  "motivo": "semana 6",
+  "tema": "higado"
+ },
+ {
+  "k": "01f4e22065",
+  "sec": "Vías biliares",
+  "stem": "La fuente más común identificable de un absceso hepático piógeno es:",
+  "opts": [
+   "Siembra desde la vena porta",
+   "El árbol biliar",
+   "Hematógena por endocarditis",
+   "Extensión directa de un foco cercano",
+   "Enfermedad inflamatoria intestinal"
+  ],
+  "clave_original": 1,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 99,
+  "motivo": "semana 6",
+  "tema": "higado"
+ },
+ {
+  "k": "0d9592f8af",
+  "sec": "Vías biliares",
+  "stem": "¿Cuál de las siguientes afirmaciones es verdadera sobre el adenoma hepatocelular?",
+  "opts": [
+   "La ruptura es más común en pacientes con tumores múltiples pequeños.",
+   "El riesgo de transformación maligna es bajo si la lesión es inferior a 2 cm.",
+   "Tienen un alto contenido en células de Kupffer, lo que se refleja en la captación con tecnecio-coloide.",
+   "Se asocian con colangitis esclerosante",
+   "La biopsia percutánea está indicada para"
+  ],
+  "clave_original": 0,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 99,
+  "motivo": "semana 6",
+  "tema": "higado"
+ },
+ {
+  "k": "1277f0a790",
+  "sec": "Vías biliares",
+  "stem": "¿Cuál de los siguientes factores se asocia con un mayor riesgo de ruptura espontánea de un adenoma hepático?",
+  "opts": [
+   "Tamaño inferior a 3 cm",
+   "Localización central",
+   "Subtipo inflamatorio",
+   "Asociación con anticonceptivos orales",
+   "Hiperplasia nodular focal coexistente"
+  ],
+  "clave_original": 3,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 100,
+  "motivo": "semana 6",
+  "tema": "higado"
+ },
+ {
+  "k": "01dc2f7e22",
+  "sec": "Vías biliares",
+  "stem": "¿Cuál es el tratamiento más adecuado para un hemangioma hepático de 15 cm en una mujer asintomática?",
+  "opts": [
+   "Embolización selectiva",
+   "Resección quirúrgica",
+   "Observación con seguimiento por imágenes",
+   "Radioterapia externa",
+   "Biopsia guiada por TC"
+  ],
+  "clave_original": 3,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 100,
+  "motivo": "semana 6",
+  "tema": "higado"
+ },
+ {
+  "k": "871a03e651",
+  "sec": "Vías biliares",
+  "stem": "¿Qué factor se asocia más fuertemente con la transformación maligna de un adenoma hepático?",
+  "opts": [
+   "Asociación con obesidad",
+   "Subtipo beta-catenina positivo",
+   "Tamaño inferior a 5 cm",
+   "Uso previo de anticonceptivos orales",
+   "Localización en el segmento caudado"
+  ],
+  "clave_original": 2,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 100,
+  "motivo": "semana 6",
+  "tema": "higado"
+ },
+ {
+  "k": "c1b06df1d2",
+  "sec": "Vías biliares",
+  "stem": "Una mujer de 30 años presenta una masa hepática de 4 cm descubierta incidentalmente. Es asintomática y no usa anticonceptivos orales. La TC trifásica muestra una lesión hipervascular homogénea con cicatriz central y sin evidencia de cápsula. ¿Cuál es el diagnóstico más probable?",
+  "opts": [
+   "Adenoma hepático",
+   "Hiperplasia nodular focal",
+   "Hemangioma",
+   "Hepatocarcinoma",
+   "Colangiocarcinoma"
+  ],
+  "clave_original": 0,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 101,
+  "motivo": "semana 6",
+  "tema": "higado"
+ },
+ {
+  "k": "61a2588c60",
+  "sec": "Vías biliares",
+  "stem": "¿Cuál es el hallazgo más típico de la colangiopatía del VIH?",
+  "opts": [
+   "Cálculos pigmentarios",
+   "Estenosis difusas del colédoco",
+   "Colecistitis enfisematosa",
+   "Várices gástricas",
+   "Colangitis esclerosante primaria"
+  ],
+  "clave_original": 0,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 101,
+  "motivo": "semana 6",
+  "tema": "via-biliar"
+ },
+ {
+  "k": "35036c990b",
+  "sec": "Vías biliares",
+  "stem": "¿Cuál es el tratamiento de elección para una rotura espontánea de hemangioma hepático con hemoperitoneo?",
+  "opts": [
+   "Resección hepática urgente",
+   "Embolización arterial selectiva",
+   "Drenaje percutáneo",
+   "Observación con líquidos y hemoderivados",
+   "Biopsia hepática"
+  ],
+  "clave_original": 1,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 101,
+  "motivo": "semana 6",
+  "tema": "higado"
+ },
+ {
+  "k": "d5722e10dd",
+  "sec": "Vías biliares",
+  "stem": "Una mujer de 45 años con enfermedad hepática autoinmune y prurito severo es diagnosticada con colangitis biliar primaria. ¿Cuál es el tratamiento médico estándar inicial?",
+  "opts": [
+   "Prednisona",
+   "Colestiramina",
+   "Ácido ursodesoxicólico",
+   "Azatioprina",
+   "Tacrolimus"
+  ],
+  "clave_original": 2,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 102,
+  "motivo": "semana 6",
+  "tema": "via-biliar"
+ },
+ {
+  "k": "f0c731e33e",
+  "sec": "Pancreas",
+  "stem": "Un hombre de 45 años con antecedentes de alcoholismo se presenta con dolor abdominal persistente. Describe que el dolor empeora después de comer, lo localiza en la región epigástrica con irradiación hacia la espalda. Además, ha notado heces de color arcilla. Su temperatura hoy es de 37.1 °C, presión arterial 135/80 mmHg, pulso 80 lpm, y respiración 16 rpm. Su peso ha disminuido 15 kg respecto a la medición de hace 6 meses. El gastroenterólogo realiza una colangiopancreatografía por resonancia magnética (MRCP)¿Cuál de los siguientes resultados es más probable encontrar en la evaluación de este paciente?",
+  "opts": [
+   "Grasa fecal disminuida",
+   "Calcificaciones granulares en la tomografía",
+   "Aumento muy elevado de CA 19-9 sérico",
+   "Múltiples lesiones neoplásicas mal definidas en la tomografía",
+   "Aumento significativo de amilasa y lipasa sérica"
+  ],
+  "clave_original": 1,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 103,
+  "motivo": "semana 6",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "3a44f47273",
+  "sec": "Pancreas",
+  "stem": "Un hombre de 69 años presenta dolor abdominal recurrente diagnosticado como pancreatitis aguda en el pasado. Una historia clínica detallada no revela factores de riesgo. Al examen, hay ictericia leve. Los estudios de laboratorio muestran: Amilasa sérica: 310 U/L Lipasa sérica: 290 U/L Bilirrubina total: 3.3 mg/dL Bilirrubina directa: 1.5 mg/dL Una MRCP muestra dos conductos pancreáticos separados, uno dorsal y uno ventral. ¿Cuál es el diagnóstico más probable?",
+  "opts": [
+   "Páncreas anular",
+   "Unión pancreatobiliar anómala",
+   "Quiste de colédoco",
+   "Pancreatitis hereditaria",
+   "Divisum pancreático"
+  ],
+  "clave_original": 4,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 103,
+  "motivo": "semana 6",
+  "tema": "pancreas-bazo"
+ },
+ {
+  "k": "c41abd4b3f",
+  "sec": "Pancreas",
+  "stem": "Un hombre de 30 años presenta náuseas, vómitos y dolor abdominal intenso que ha empeorado en el último día. El dolor es peor al estar en decúbito y lo describe como punzante, irradiado a la espalda. No tiene antecedentes médicos relevantes ni consume alcohol, drogas o tabaco. Su temperatura es 38.3 °C, PA 140/87 mmHg, pulso 110 lpm. A la palpación, hay dolor y defensa epigástrica. ¿Cuál es el siguiente mejor paso en el manejo?",
+  "opts": [
+   "TAC abdominal",
+   "CPRE",
+   "Ayuno, hidratación IV, analgésicos y antibióticos",
+   "Ayuno, hidratación IV y analgésicos",
+   "Cirugía"
+  ],
+  "clave_original": 3,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 103,
+  "motivo": "semana 6",
+  "tema": "pancreas-bazo"
+ }
+]

@@ -1,0 +1,302 @@
+[
+ {
+  "k": "9effb4c46f",
+  "estado": "dudosa",
+  "stem": "Un hombre de 45 años, sin antecedentes médicos, llega a urgencias tras ser golpeado con una barra metálica. Está hemodinámicamente estable. Una tomografía computarizada revela laceración esplénica grado IV. ¿Cuál de los siguientes hallazgos indica intervención quirúrgica?",
+  "opts": [
+   "Laceración del ligamento gastroesplénico",
+   "Leucocitosis",
+   "Líquido libre en el espacio de Morrison",
+   "Extravasación activa de contraste",
+   "Laceración grado IV"
+  ],
+  "ans": null,
+  "why": "Pasada a dudosa por el supervisor: la clave se deduce: el ABSITE dice que la extravasación activa de contraste indica angioembolización (y esplenectomía solo si no se puede embolizar), no que 'indique cirugía'. (El revisor había propuesto la opción D.) La extravasación activa de contraste en la TC indica sangrado en curso: el ABSITE la lista como criterio para angioembolización o, si no está disponible, esplenectomía, y dice que no basta observar con exámenes seriados cuando hay extravasación activa. La laceración grado IV por sí sola se maneja sin cirugía si el paciente está estable. La leucocitosis, el líquido libre en el espacio de Morrison y la laceración del ligamento gastroesplénico no son indicaciones de cirugía.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 266 del PDF (respuesta 29)",
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 264 del PDF",
+   "Sabiston 21.ª ed., p. 439 del PDF"
+  ],
+  "tema": "trauma",
+  "nota": "INDIRECTA: el libro dice que el contraste extravasado es indicación de angioembolización o, si no hay, de esplenectomía en el paciente estable; no dice literalmente 'indica cirugía'. Líquido en Morrison y leucocitosis no tienen cita directa; se descartan porque el libro solo cita las indicaciones listadas. MAL HECHA: texto con letras perdidas ('c una barra'), reparado con el original (con una barra)."
+ },
+ {
+  "k": "50177b962c",
+  "estado": "confirmada",
+  "stem": "Un niño de 8 años es traído por sus padres luego de ser golpeado en el abdomen con una pelota de béisbol. Está alerta y hemodinámicamente estable. El examen físico revela dolor en el cuadrante superior izquierdo. La ecografía FAST es positiva. ¿Cuál es el siguiente paso más apropiado?",
+  "opts": [
+   "Tomografía abdominal con contraste",
+   "CPRE",
+   "Lavado peritoneal diagnóstico",
+   "Laparotomía exploradora",
+   "Observación en urgencias"
+  ],
+  "ans": 0,
+  "why": "En un niño estable con FAST positiva, la guía WSES indica que se debe hacer una TC urgente (con contraste), porque la FAST sola no define la lesión ni el manejo. La laparotomía se reserva para el que no responde a la reanimación; el lavado peritoneal y la CPRE no son el paso siguiente, y observar sin imagen no caracteriza la lesión. Sabiston también dice que en el niño las lesiones de bazo se manejan de forma conservadora según su clasificación por TC.",
+  "fuentes": [
+   "Coccolini F et al., Splenic trauma: WSES classification and guidelines for adult and pediatric patients. World J Emerg Surg 2017 (Europe PMC PMC5562999)",
+   "Sabiston 21.ª ed., p. 436 del PDF",
+   "Sabiston 21.ª ed., p. 1903 del PDF"
+  ],
+  "tema": "trauma",
+  "nota": "Clave original A (resaltado) respaldada por WSES 2017: 'A positive E-FAST examination in children should be followed by an urgent CT in stable patients (GoR 1B)'. MAL HECHA: letras perdidas en el texto (lue de, béisbol, contras), reparado con el original."
+ },
+ {
+  "k": "63ea09c158",
+  "estado": "confirmada",
+  "stem": "Un hombre de 50 años, con antecedentes de esplenectomía tras trauma, acude para evaluación preoperatoria. ¿Cuál de las siguientes vacunas debe recibir?",
+  "opts": [
+   "Vacuna contra el tétanos",
+   "Vacuna contra el neumococo",
+   "Vacuna contra el sarampión",
+   "Vacuna contra el rotavirus",
+   "Vacuna contra la fiebre amarilla"
+  ],
+  "ans": 1,
+  "why": "Tras esplenectomía se pierde la defensa contra bacterias encapsuladas, por eso se vacuna contra neumococo, meningococo y Haemophilus influenzae. El S. pneumoniae causa entre el 50 y el 90% de las sepsis postesplenectomía. El tétanos también figura en el calendario del asplénico, pero la vacuna dirigida por el riesgo de sepsis es la antineumocócica; sarampión, rotavirus y fiebre amarilla no corresponden a la pregunta.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 93 y 94 del PDF",
+   "Sabiston 21.ª ed., p. 1603 del PDF"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "MAL HECHA: texto con letras perdidas ('evalua'), reparado como 'evaluación'. Aviso: Sabiston también recomienda tétanos y sarampión (SPR) en el asplénico, así que la opción A y C no son 'falsas' en sentido absoluto; la clave es la vacuna clave del asplénico (neumococo)."
+ },
+ {
+  "k": "dd9c7302de",
+  "estado": "confirmada",
+  "stem": "La causa más común de ruptura esplénica espontánea en todo el mundo es:",
+  "opts": [
+   "Leucemia",
+   "Malaria",
+   "Sepsis",
+   "Anemia hemolítica",
+   "Linfoma de Hodgkin"
+  ],
+  "ans": 1,
+  "why": "El ABSITE señala la malaria como la primera causa mundial de ruptura esplénica espontánea (la mononucleosis infecciosa lo es en Estados Unidos). Las infecciones causan la mayoría de los casos y las enfermedades hematológicas como leucemia o linfoma de Hodgkin son raras pese a la frecuente afectación del bazo. La anemia hemolítica aparece solo entre las causas menos frecuentes.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 100 y 101 del PDF (respuesta 17)"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "Clave original B (resaltado) respaldada. La opción 'Sepsis' sustituye a 'Hemofilia' del libro, sin cambiar la respuesta."
+ },
+ {
+  "k": "c10ef27f08",
+  "estado": "confirmada",
+  "stem": "Todas las siguientes afirmaciones son verdaderas con respecto al hipoesplenismo, EXCEPTO:",
+  "opts": [
+   "Está asociado con colitis ulcerosa",
+   "Está asociado con anemia de células falciformes",
+   "Puede ocurrir en presencia de un bazo agrandado",
+   "Se asocia con infecciones por neumococo",
+   "Los cuerpos de Howell-Jolly están típicamente ausentes en el frotis de sangre periférica"
+  ],
+  "ans": 4,
+  "why": "En asplenia o hipoesplenismo los cuerpos de Howell-Jolly están presentes porque el bazo no los elimina, así que decir que están 'ausentes' es lo falso. El hipoesplenismo se asocia a anemia falciforme y a colitis ulcerosa (cuadro de causas), puede darse con bazo agrandado (esplenomegalia en pacientes falciformes) y se acompaña de riesgo de infección neumocócica.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1591 y 1594 del PDF (fig. 57.6: Howell-Jolly sugiere asplenia o hipoesplenismo)",
+   "Sabiston 21.ª ed., p. 1603 del PDF (sepsis por S. pneumoniae en asplénicos e hipoesplénicos)",
+   "Assessment of splenic function. Eur J Clin Microbiol Infect Dis 2010 (Europe PMC PMC2995208): tabla 3 de causas de hipoesplenismo (anemia falciforme, colitis ulcerosa) y esplenomegalia en pacientes falciformes hipoesplénicos"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "Clave original E (resaltado) respaldada. Las opciones A-C no están en el Sabiston/ABSITE de la carpeta; se respaldaron con la revisión de 2010 citada."
+ },
+ {
+  "k": "356b62435d",
+  "estado": "confirmada",
+  "stem": "El riesgo de sepsis postsplenectomía es más alto en cuál de los siguientes:",
+  "opts": [
+   "Trauma",
+   "Púrpura trombocitopénica idiopática (PTI)",
+   "Esferocitosis hereditaria",
+   "Talasemia mayor",
+   "Eliptocitosis hereditaria"
+  ],
+  "ans": 3,
+  "why": "La incidencia y mortalidad de la sepsis postesplenectomía son más altas en los trastornos hematológicos de base, en especial talasemia mayor y anemia falciforme; en niños el riesgo es mayor que en adultos. El trauma es la indicación de menor riesgo. En Sabiston el riesgo en talasemia mayor es 8,2%, frente a 2,1% en la trombocitopenia inmunitaria.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 94 y 100 del PDF (respuesta 13)",
+   "Sabiston 21.ª ed., p. 1603 del PDF (cuadro 57.3)"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "Clave original D (resaltado) respaldada. El libro aclara que todas las opciones pueden causar sepsis, pero la talasemia mayor es la de mayor riesgo."
+ },
+ {
+  "k": "55c9e0fde1",
+  "estado": "nueva",
+  "stem": "Después de esplenectomía por trauma, el momento óptimo para administrar la vacuna antineumocócica es en el día postoperatorio:",
+  "opts": [
+   "1",
+   "4",
+   "7",
+   "10",
+   "14"
+  ],
+  "ans": 4,
+  "why": "Si la esplenectomía es de urgencia (trauma) y no hubo vacunación previa, Sabiston indica dar la vacuna 14 días después de la cirugía o al alta, lo que ocurra primero; el ABSITE dice 2 semanas después si es emergente. Por eso el día óptimo entre las opciones es el 14. Los días 1, 4, 7 y 10 son anteriores al plazo recomendado.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1603 del PDF",
+   "Sabiston 21.ª ed., p. 1600 del PDF",
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 93 del PDF"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "Sin clave original en el banco; en la imagen del aula virtual la opción 14 lleva una marca de verificación y la 7 está tachada, lo que coincide con las fuentes. Detalle: Sabiston dice 'a los 14 días o al alta, lo que ocurra primero', por lo que dar la dosis al alta antes del día 14 también es aceptable en la práctica."
+ },
+ {
+  "k": "8c90940312",
+  "estado": "confirmada",
+  "stem": "Todas las siguientes son verdaderas respecto al síndrome de Felty, EXCEPTO:",
+  "opts": [
+   "La esplenectomía está indicada para úlceras en las piernas intratables",
+   "Los pacientes son propensos a infecciones recurrentes",
+   "El recuento de neutrófilos mejora notablemente 24 horas después de la esplenectomía",
+   "Los pacientes tienen anticuerpos contra núcleos de neutrófilos",
+   "Los corticosteroides están contraindicados"
+  ],
+  "ans": 4,
+  "why": "El tratamiento inicial del síndrome de Felty (artritis reumatoide, esplenomegalia y neutropenia) con corticoides suele mejorar el recuento de neutrófilos, aunque no siempre de forma permanente; por tanto decir que están contraindicados es falso. Hay mayor riesgo de infecciones por neutropenia, los pacientes tienden a las úlceras en las piernas y la esplenectomía produce una mejoría inmediata del recuento de neutrófilos. En el ABSITE, la respuesta correcta de esta pregunta es que los pacientes tienen anticuerpos contra núcleos de neutrófilos.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 96 y 100 del PDF (pregunta/respuesta 14)",
+   "Europe PMC PMID 3594967 (Felty con úlceras en piernas refractarias que sanaron tras esplenectomía, reporte de caso)",
+   "Europe PMC PMID 300117 (esplenectomía en Felty por fiebre, úlcera de pierna y granulocitopenia, reporte de caso)"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "INDIRECTA: ABSITE respalda directamente B, C, D y que los corticoides mejoran los neutrófilos (E es falsa), pero la frase de la opción A (esplenectomía para úlceras intratables) solo tiene respaldo en reportes de caso; el ABSITE menciona úlceras sin listarlas como indicación. Esa duda no cambia la respuesta porque E contradice el libro. MAL HECHA: la opción C estaba cortada ('después de la'), completada con el original: 'esplenectomía'."
+ },
+ {
+  "k": "72e14647b7",
+  "estado": "confirmada",
+  "stem": "El bazo ectópico o “errante”:",
+  "opts": [
+   "Es la presencia de bazos accesorios en ubicaciones inusuales",
+   "Es más común en varones",
+   "No requiere manejo quirúrgico incluso cuando es sintomático",
+   "Puede causar torsión esplénica",
+   "Se diagnostica mejor con angiografía mesentérica"
+  ],
+  "ans": 3,
+  "why": "El bazo errante carece de las fijaciones peritoneales normales (fallo de formación o laxitud adquirida), por lo que su pedículo es largo y propenso a torsión, que causa dolor abdominal intermitente o persistente. Se da en niños y en mujeres de 20 a 40 años, no más en varones. No es la presencia de bazos accesorios. Se diagnostica con TC con contraste (bazo fuera de su sitio, pedículo en remolino), no con angiografía mesentérica, y se trata con esplenopexia o esplenectomía, por lo que sí puede requerir cirugía.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1599 del PDF",
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 93 y 131 del PDF"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "Clave original D (resaltado) respaldada."
+ },
+ {
+  "k": "9405667cc9",
+  "estado": "confirmada",
+  "stem": "¿Cuál de las siguientes es verdadera con respecto a la esferocitosis hereditaria (HS)?",
+  "opts": [
+   "Se transmite como un rasgo autosómico recesivo",
+   "El bazo es típicamente más pequeño de lo normal",
+   "Es rara la formación de cálculos biliares asociados",
+   "Se asocia con úlceras en las piernas",
+   "Un test de Coombs directo positivo confirma el diagnóstico"
+  ],
+  "ans": 3,
+  "why": "La esferocitosis hereditaria se asocia con úlceras en las piernas, que son una indicación de esplenectomía temprana y sanan tras ella. Se hereda de forma autosómica dominante (no recesiva), el bazo suele estar agrandado, los cálculos biliares son frecuentes por la hemólisis, y el Coombs directo es negativo (no confirma el diagnóstico).",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 97 y 100 del PDF (pregunta/respuesta 15)"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "Clave original D (resaltado) respaldada."
+ },
+ {
+  "k": "09e5ec9c49",
+  "estado": "confirmada",
+  "stem": "Todas las siguientes son verdaderas respecto a la púrpura trombocitopénica idiopática (PTI), EXCEPTO:",
+  "opts": [
+   "Durante la esplenectomía, las plaquetas deben administrarse justo antes de hacer la incisión",
+   "En niños, rara vez se requiere esplenectomía",
+   "El bazo típicamente no es palpable en el examen abdominal",
+   "Los niños con recuentos de plaquetas >30,000/μL no requieren hospitalización ni tratamiento",
+   "Una biopsia de médula ósea mostrará megacariocitos normales o aumentados"
+  ],
+  "ans": 0,
+  "why": "En la PTI las plaquetas no se transfunden antes de la incisión (se consumirían): se dan si el paciente sigue sangrando tras ligar el pedículo esplénico; la única excepción es el sangrado preoperatorio. Las demás son verdaderas: en niños la mayoría de los casos son leves y autolimitados, el bazo no suele estar agrandado, niños con plaquetas >30,000/µL no se hospitalizan ni se tratan si son asintomáticos, y la médula muestra megacariocitos normales o aumentados.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 98 del PDF (respuesta 3)",
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 95 y 97 del PDF (pregunta/respuesta 1)"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "Clave original A (resaltado) respaldada."
+ },
+ {
+  "k": "9fcb84ec40",
+  "estado": "confirmada",
+  "stem": "¿Cuál de los siguientes es la mejor indicación para esplenectomía?",
+  "opts": [
+   "Sarcoidosis sin hiperesplenismo",
+   "Enfermedad de Gaucher sin hiperesplenismo",
+   "Mielofibrosis sin hiperesplenismo",
+   "Leucemia peluda con neutropenia",
+   "Hiperesplenismo secundario en paciente cirrótico"
+  ],
+  "ans": 3,
+  "why": "El ABSITE dice que la esplenectomía no está indicada en sarcoidosis, enfermedad de Gaucher o mielofibrosis sin hiperesplenismo, ni en la hipertensión portal. En la leucemia de células peludas con neutropenia la esplenectomía mejora los recuentos, el dolor y la saciedad temprana.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 95 y 98 del PDF (pregunta/respuesta 4)"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "Clave original D (resaltado) respaldada. Esta opción E ('hiperesplenismo secundario en paciente cirrótico') es una variante del libro, donde dice 'secondary hypersplenism in a cirrhotic patient' y el libro explica que no está indicada en hipertensión portal."
+ },
+ {
+  "k": "85dca44ed2",
+  "estado": "confirmada",
+  "stem": "A una mujer de 30 años se le encuentra una calcificación en anillo en el cuadrante superior izquierdo en una radiografía abdominal simple. Una tomografía computarizada (TC) confirma un aneurisma de 2 cm en la arteria esplénica justo a nivel de la salida del tronco celíaco. Todas las siguientes afirmaciones sobre esta condición son correctas, EXCEPTO:",
+  "opts": [
+   "Es más común en mujeres",
+   "Lo más probable es que sea un verdadero aneurisma",
+   "Está asociado con el fenómeno de ruptura doble",
+   "Se asocia con hipertensión portal",
+   "Puede ser observado de forma segura"
+  ],
+  "ans": 4,
+  "why": "En esta paciente el ABSITE dice que, aunque la mayoría de los aneurismas de la arteria esplénica pueden observarse, al ser una mujer en edad fértil el tratamiento está indicado, por lo que 'puede ser observado de forma segura' es lo falso. Es más frecuente en mujeres (4 veces), casi siempre es un aneurisma verdadero (los seudoaneurismas se ven tras pancreatitis), y se asocia a doble ruptura (sangrado inicial al saco menor y luego al peritoneo). El riesgo de ruptura aumenta con hipertensión portal.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 95 y 98 del PDF (pregunta/respuesta 5)",
+   "Kanbar K et al., Endovascular management of splenic artery aneurysms in women of childbearing age. Front Surg 2025 (Europe PMC PMC12583047): mayor riesgo de ruptura en multíparas y con hipertensión portal"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "Clave original E (resaltado) respaldada. La opción D (hipertensión portal) no está en el ABSITE; se respaldó con la revisión de 2025 citada. En la pregunta original del libro el aneurisma está 'just beyond the take-off of the celiac axis' y no se discute aquí."
+ },
+ {
+  "k": "ad2fba8944",
+  "estado": "confirmada",
+  "stem": "Dos meses después de una esplenectomía por PTI, el paciente es evaluado por petequias y disminución del recuento plaquetario. El frotis de sangre periférica no muestra cuerpos de Howell-Jolly. ¿Cuál de las siguientes es la mejor recomendación para evaluación?",
+  "opts": [
+   "Tomografía del abdomen",
+   "Biopsia de médula ósea",
+   "No se requiere evaluación; administrar esteroides",
+   "Escaneo de glóbulos rojos marcados",
+   "No se requiere evaluación; administrar inmunoglobulina"
+  ],
+  "ans": 3,
+  "why": "La recidiva de trombocitopenia tras esplenectomía por PTI hace pensar en un bazo accesorio no extirpado, y la ausencia de cuerpos de Howell-Jolly en el frotis lo sugiere. La evaluación comienza con imagen de medicina nuclear (radionúclidos) para buscar tejido esplénico accesorio. La TC tiene solo 60% de sensibilidad y la biopsia de médula no tiene papel; dar esteroides o inmunoglobulina sin evaluación no es lo indicado.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 96 y 98 del PDF (pregunta/respuesta 6)"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "Clave original D (resaltado) respaldada. El libro dice 'radionuclide imaging'; el escaneo de glóbulos rojos marcados es la técnica de medicina nuclear, y se confirma por ser la única opción de radionúclidos."
+ },
+ {
+  "k": "f70ca1b6aa",
+  "estado": "confirmada",
+  "stem": "¿Cuál de las siguientes es verdadera sobre la PTI?",
+  "opts": [
+   "Es más común en varones",
+   "La forma crónica es más común en adultos que en niños",
+   "El diagnóstico se establece eficazmente con un frotis de sangre periférica",
+   "La inmunoglobulina es ineficaz para aumentar el recuento de plaquetas",
+   "En adultos, la esplenectomía debe retrasarse hasta después de la segunda recaída"
+  ],
+  "ans": 1,
+  "why": "En la PTI el ABSITE dice que los adultos desarrollan con más frecuencia una forma crónica e insidiosa que los niños. No es más común en varones (en adultos 2-3 veces más en mujeres; en niños igual en ambos), el frotis no establece el diagnóstico (es de exclusión), la inmunoglobulina sí eleva las plaquetas, y en adultos la esplenectomía se indica ante falla de la terapia médica o la mayoría de las primeras recaídas, no después de la segunda.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE 3.ª ed., p. 96 y 98 del PDF (pregunta/respuesta 7)"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "Clave original B (resaltado) respaldada."
+ }
+]
