@@ -1,0 +1,272 @@
+[
+ {
+  "k": "9b6572bc80",
+  "sec": "Coagulación",
+  "stem": "Una mujer obesa de 40 año extremidad inferior izquierda ecografía confirma una tro profunda (TVP). La paciente co heparina terapéutica pero, aumentar progresivamente farmacia tiene dificultades tiempo de tromboplastina es s presenta hinchada mbosis ve mienza a t a pesar la dosis para logra parcial terapéutico después de 24 horas. ¿Cuál de las siguientes es la mejor opción?",
+  "opts": [
+   "Convertir de heparina no fraccionada a heparina de bajo peso molecular.",
+   "Administrar plasma fresco congelado.",
+   "Comenzar con un inhibidor directo de la trombina.",
+   "Colocar un filtro en la vena cava inferior.",
+   "Continuar aumentando la dosis de heparina según sea necesario."
+  ],
+  "clave_original": 1,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 27,
+  "motivo": "semana 2",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "55ffcbf416",
+  "sec": "Coagulación",
+  "stem": "Un hombre de 75 años con antecedentes de fibrilación auricular acude al servicio de urgencias con un inicio agudo de dolor en la extremidad inferior izquierda. Se inicia tratamiento con heparina. Se descubre que tiene una trombosis de la arteria poplítea. El coágulo se elimina con éxito con terapia trombolítica. Sigue con un goteo de heparina con planes de convertirlo a warfarina. Sin embargo, el quinto día de hospitalización, su recuento de plaquetas desciende a 160,000 u/L (desde un nivel de admisión de 370,000 u/L). ¿Cuál de las siguientes afirmaciones es verdadera con respecto a la disminución del recuento de plaquetas y la preocupación de trombocitopenia inducida por heparina (TIH)?",
+  "opts": [
+   "Debido a que el recuento de plaquetas es superior a 100,000 u/L, se puede continuar con la heparina.",
+   "El riesgo de trombosis recurrente en este punto es bajo.",
+   "Debido a que el recuento de plaquetas descendió el día 5, la preocupación por la TIH es baja.",
+   "La TIH es menos común en los hombres.",
+   "Se debe iniciar el tratamiento con warfarina."
+  ],
+  "clave_original": 3,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 28,
+  "motivo": "semana 2",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "f660931804",
+  "sec": "Coagulación",
+  "stem": "Un hombre de 76 años se someterá a una colectomía laparoscópica por cáncer de colon sigmoide. ¿Cuál de las siguientes es la mejor profilaxis para los eventos tromboembólicos venosos (TEV)?",
+  "opts": [
+   "Dispositivo de compresión de piernas",
+   "Heparina no fraccionada (HNF) hasta que pueda caminar por completo",
+   "Dispositivo de compresión de piernas durante la operación, HNF hasta que pueda caminar por completo",
+   "Dispositivo de compresión de piernas durante la operación, HBPM hasta que pueda caminar por completo",
+   "Dispositivo de compresión de piernas durante la operación, HBPM durante 4 semanas después de la cirugía"
+  ],
+  "clave_original": 4,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 30,
+  "motivo": "semana 2",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "7d920f3b72",
+  "sec": "Antibioticoterapia",
+  "stem": "¿Antibiótico de elección en pacientes con infección por Clostridium perfringens alérgicos a penicilina?",
+  "opts": [
+   "Clindamicina",
+   "Clindamicina + Eritromicina",
+   "Eritromicina",
+   "Metronidazol",
+   "Clindamicina + Eritromicina + Metronidazol"
+  ],
+  "clave_original": 0,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 37,
+  "motivo": "semana 2",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "f82eea0bf0",
+  "sec": "Antibioticoterapia",
+  "stem": "Manejo adecuado de absceso pulmonar en paciente con antecedentes de infección por S. aureus resistente a vancomicina:",
+  "opts": [
+   "Daptomicina IV",
+   "Toracotomía y decorticación",
+   "Lobectomía pulmonar",
+   "Drenaje percutáneo",
+   "Broncoscopia diagnóstica"
+  ],
+  "clave_original": 4,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 37,
+  "motivo": "semana 2",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "bd57d2e9a6",
+  "sec": "Antibioticoterapia",
+  "stem": "En relación a los siguientes enunciados sobre antibióticos, indique cual es cierta:",
+  "opts": [
+   "los antibióticos derivados de la penicilina se unen a la …y aumentasupermeabilidad",
+   "la piperacilina tazobactam actúan uniéndose a la B lactamasas .",
+   "El metronidazol tiene un efecto limitado contra las bacterias aeróbicas.",
+   "el linezolid inhibe competitivamente el ribosoma 30S.",
+   "la clindamicina al igual que los macrólidos se unen irreversiblemente al ribosoma 50S."
+  ],
+  "clave_original": 1,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 37,
+  "motivo": "semana 2",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "a4041e6e5c",
+  "sec": "Antibioticoterapia",
+  "stem": "¿Cuál de las siguientes es verdadera respecto a los mecanismos de los antibióticos?",
+  "opts": [
+   "Los antibióticos derivados de la penicilina se unen a la membrana celular bacteriana y aumentan su permeabilidad.",
+   "La piperacilina-tazobactam (Zosyn) actúa parcialmente al unirse a las β-lactamasas.",
+   "El metronidazol, aunque limitado, tiene algún efecto contra las bacterias aeróbicas.",
+   "El linezolid inhibe competitivamente el ribosoma 30S.",
+   "La clindamicina, al igual que los macrólidos, se une de manera reversible al ribosoma 50S."
+  ],
+  "clave_original": 1,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 37,
+  "motivo": "semana 2",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "08937c87ff",
+  "sec": "Antibioticoterapia",
+  "stem": "¿Cuál de las siguientes opciones debe utilizarse como parte de una herramienta de cribado diseñada para identificar pacientes fuera de la UCI que tienen mayor riesgo de insuficiencia orgánica debido a una infección?",
+  "opts": [
+   "Temperatura superior a 38°C",
+   "Frecuencia cardíaca superior a 90/min",
+   "Alteración del estado mental",
+   "Recuento de glóbulos blancos (WBC) superior a 12,000/mm³",
+   "PaCO₂ menor de 32 mm Hg"
+  ],
+  "clave_original": 2,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 37,
+  "motivo": "semana 2",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "9dba90a761",
+  "sec": "Antibioticoterapia",
+  "stem": "Un hombre de 62 años está en el sexto día postoperatorio de una colectomía sigmoidea laparoscópica electiva por diverticulitis recurrente. Recuperó la función intestinal hace 2 días y estaba listo para ser dado de alta a casa. A lo largo de su curso hospitalario, ha tenido fiebre de bajo grado. Ahora se queja de tenesmo y retención urinaria. ¿Cuál de los siguientes es el paso más apropiado en el manejo?",
+  "opts": [
+   "Transición a medicamentos para el dolor no narcóticos.",
+   "Escaneo vesical y cateterización intermitente según sea necesario.",
+   "Radiografía abdominal.",
+   "Tomografía computarizada (TC).",
+   "Laparoscopia diagnóstica."
+  ],
+  "clave_original": 3,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 38,
+  "motivo": "semana 2",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "b904d23f9e",
+  "sec": "Antibioticoterapia",
+  "stem": "¿Cuál de los siguientes es la mejor opción para la profilaxis postexposición para el ántrax?",
+  "opts": [
+   "Ciprofloxacino.",
+   "Cefalosporina de segunda generación.",
+   "Rifampicina.",
+   "Trimetoprim-sulfametoxazol.",
+   "Clindamicina, rifampicina y ciprofloxacino."
+  ],
+  "clave_original": 0,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 38,
+  "motivo": "semana 2",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "53de7a3a17",
+  "sec": "Antibioticoterapia",
+  "stem": "Un hombre de 32 años se está recuperando en la UCI 1 día después de un desbridamiento extenso de la pierna izquierda por una infección necrotizante de los tejidos blandos (NSTI). Está intubado y requiere un 80% de FiO₂. Tiene leucocitosis que ha estado aumentando y un lactato sérico elevado. Está bajo antibióticos de amplio espectro. ¿Cuál de los siguientes es el mejor siguiente paso en el manejo?",
+  "opts": [
+   "Amputación de la pierna izquierda.",
+   "Operación de segunda revisión.",
+   "Añadir cobertura antifúngica.",
+   "Tomografía computarizada (TC) de la pierna.",
+   "Iniciar vasopresores."
+  ],
+  "clave_original": 1,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 38,
+  "motivo": "semana 2",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "6fff205f5b",
+  "sec": "Antibioticoterapia",
+  "stem": "Un hombre de 60 años se presenta gangrena gaseosa en su pierna izquierda que requiere amputación por debajo de rodilla. Los cultivos de la herida die positivo para Clostridium septicum. El trab de diagnóstico adicional debe incluir:",
+  "opts": [
+   "Tomografía computarizada (TC) de cabeza.",
+   "Broncoscopia.",
+   "Colonoscopia.",
+   "Serología para VIH.",
+   "Tomografía computarizada (TC) de tórax."
+  ],
+  "clave_original": 2,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 39,
+  "motivo": "semana 2",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "c43236c5e6",
+  "sec": "Antibioticoterapia",
+  "stem": "¿Cuál de las siguientes es cierta respecto gentamicina?",
+  "opts": [
+   "Tiene una fuerte actividad contra estreptococos.",
+   "Tiene un alto índice terapéutico.",
+   "Tiene poca actividad contra Serratia.",
+   "Tiene algo de sinergia con la penicilina co Enterococcus.",
+   "Tiene una fuerte actividad contra anaerobios."
+  ],
+  "clave_original": 3,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 39,
+  "motivo": "semana 2",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "bd7298ac40",
+  "sec": "Antibioticoterapia",
+  "stem": "La neuropatía periférica con el uso prolonga está más comúnmente asociada con:",
+  "opts": [
+   "Clindamicina.",
+   "Metronidazol.",
+   "Ciprofloxacino.",
+   "Gentamicina.",
+   "Vancomicina."
+  ],
+  "clave_original": 1,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 39,
+  "motivo": "semana 2",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "ddb157170a",
+  "sec": "Antibioticoterapia",
+  "stem": "¿Cuál de las siguientes es cierta respecto al tétanos? con , lo la ron ajo a la los ntra los do",
+  "opts": [
+   "Es altamente contagioso.",
+   "El trismus generalmente es el primer signo.",
+   "Es causado por una bacteria anaeróbica gram negativa.",
+   "No se requiere inmunización si se ha sobrevivido previamente al tétanos.",
+   "El diagnóstico se establece demostrando los organismos en una herida."
+  ],
+  "clave_original": 1,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 39,
+  "motivo": "semana 2",
+  "tema": "complicaciones"
+ }
+]

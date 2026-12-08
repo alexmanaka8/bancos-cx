@@ -1,0 +1,300 @@
+[
+ {
+  "k": "9b6572bc80",
+  "estado": "confirmada",
+  "stem": "Una mujer obesa de 40 años presenta una extremidad inferior izquierda hinchada y la ecografía confirma una trombosis venosa profunda (TVP). La paciente comienza a tomar heparina terapéutica pero, a pesar de aumentar progresivamente la dosis, la farmacia tiene dificultades para lograr un tiempo de tromboplastina parcial (TTP) terapéutico después de 24 horas. ¿Cuál de las siguientes es la mejor opción?",
+  "opts": [
+   "Convertir de heparina no fraccionada a heparina de bajo peso molecular.",
+   "Administrar plasma fresco congelado.",
+   "Comenzar con un inhibidor directo de la trombina.",
+   "Colocar un filtro en la vena cava inferior.",
+   "Continuar aumentando la dosis de heparina según sea necesario."
+  ],
+  "ans": 1,
+  "why": "Es una resistencia a la heparina, que se debe sobre todo a déficit de antitrombina III (la heparina actúa uniéndose a la ATIII). El ABSITE indica que se trata con plasma fresco congelado (PFC), que tiene la mayor concentración de ATIII, o con concentrado de ATIII, y luego se vuelve a dar heparina. Un inhibidor directo de la trombina (argatrobán) es una alternativa posible, pero no tiene forma de revertirse si hay sobredosis o sangrado, por lo que no es la mejor opción inicial. El libro marca como correcta la B y no respalda las otras opciones (cambiar a HBPM, filtro de vena cava o seguir aumentando la dosis).",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE and Boards 3.ª ed., p. 484 del PDF (pregunta 19)",
+   "de Virgilio, Review of Surgery for ABSITE and Boards 3.ª ed., p. 489 del PDF (respuesta 19)"
+  ],
+  "nota": "Clave original: B (resaltada en el original). El texto de la extracción venía mezclado; se repuso desde la imagen del original.",
+  "tema": "hemostasia"
+ },
+ {
+  "k": "55ffcbf416",
+  "estado": "confirmada",
+  "stem": "Un hombre de 75 años con antecedentes de fibrilación auricular acude al servicio de urgencias con un inicio agudo de dolor en la extremidad inferior izquierda. Se inicia tratamiento con heparina. Se descubre que tiene una trombosis de la arteria poplítea. El coágulo se elimina con éxito con terapia trombolítica. Sigue con un goteo de heparina con planes de convertirlo a warfarina. Sin embargo, el quinto día de hospitalización, su recuento de plaquetas desciende a 160,000 u/L (desde un nivel de admisión de 370,000 u/L). ¿Cuál de las siguientes afirmaciones es verdadera con respecto a la disminución del recuento de plaquetas y la preocupación de trombocitopenia inducida por heparina (TIH)?",
+  "opts": [
+   "Debido a que el recuento de plaquetas es superior a 100,000 u/L, se puede continuar con la heparina.",
+   "El riesgo de trombosis recurrente en este punto es bajo.",
+   "Debido a que el recuento de plaquetas descendió el día 5, la preocupación por la TIH es baja.",
+   "La TIH es menos común en los hombres.",
+   "Se debe iniciar el tratamiento con warfarina."
+  ],
+  "ans": 3,
+  "why": "El ABSITE responde D: la TIH ocurre con menor frecuencia en hombres y con más frecuencia en ancianos. Más importante que el valor absoluto es el porcentaje de caída (aquí cerca de 57 %, más del 50 %), por lo que A es falsa. La caída entre los días 5 y 10 aumenta la sospecha de TIH, no la reduce (C falsa). Sin anticoagulación, el riesgo de otro evento tromboembólico es de unos 5 a 10 % por día, no bajo (B falsa). Ante la sospecha se suspende la heparina y se inicia un inhibidor directo de la trombina, no warfarina (E falsa).",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE and Boards 3.ª ed., p. 485 del PDF (pregunta 24)",
+   "de Virgilio, Review of Surgery for ABSITE and Boards 3.ª ed., p. 490-491 del PDF (respuesta 24)"
+  ],
+  "nota": "Clave original: D (resaltada en el original).",
+  "tema": "hemostasia"
+ },
+ {
+  "k": "f660931804",
+  "estado": "confirmada",
+  "stem": "Un hombre de 76 años se someterá a una colectomía laparoscópica por cáncer de colon sigmoide. ¿Cuál de las siguientes es la mejor profilaxis para los eventos tromboembólicos venosos (TEV)?",
+  "opts": [
+   "Dispositivo de compresión de piernas",
+   "Heparina no fraccionada (HNF) hasta que pueda caminar por completo",
+   "Dispositivo de compresión de piernas durante la operación, HNF hasta que pueda caminar por completo",
+   "Dispositivo de compresión de piernas durante la operación, HBPM hasta que pueda caminar por completo",
+   "Dispositivo de compresión de piernas durante la operación, HBPM durante 4 semanas después de la cirugía"
+  ],
+  "ans": 4,
+  "why": "Según el ABSITE, el paciente es de alto riesgo (Caprini ≥ 5: edad ≥ 75 años 3 puntos, cáncer 2, cirugía mayor > 45 min 2). El alto riesgo requiere profilaxis mecánica y farmacológica. En pacientes de alto riesgo, como los oncológicos, los datos recientes muestran mejor profilaxis con HBPM extendida 4 semanas tras la cirugía. Las otras opciones se quedan cortas: solo mecánica es para bajo riesgo y la profilaxis farmacológica solo hasta la deambulación no incluye la extensión.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE and Boards 3.ª ed., p. 487 del PDF (respuesta 9; cita Vedovati, Ann Surg 2014)"
+  ],
+  "nota": "Clave original: E (resaltada en el original).",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "7d920f3b72",
+  "estado": "confirmada",
+  "stem": "¿Antibiótico de elección en pacientes con infección por Clostridium perfringens alérgicos a penicilina?",
+  "opts": [
+   "Clindamicina",
+   "Clindamicina + Eritromicina",
+   "Eritromicina",
+   "Metronidazol",
+   "Clindamicina + Eritromicina + Metronidazol"
+  ],
+  "ans": 0,
+  "why": "La penicilina (junto con clindamicina) es el tratamiento tradicional de la mionecrosis clostrídica. En el capítulo de Mandell (Myositis and Myonecrosis) se indica que los pacientes con alergia intensa a la penicilina pueden tratarse con clindamicina. El mismo texto advierte que la resistencia mediada por plásmidos a tetraciclina y eritromicina es hoy frecuente entre los clostridios, por lo que las opciones con eritromicina no son buenas. No se respalda el metronidazol como alternativa en ese texto.",
+  "fuentes": [
+   "Mandell, Douglas y Bennett, Principles and Practice of Infectious Diseases, 2014, cap. Myositis and Myonecrosis (Europe PMC, PMC7151864)"
+  ],
+  "nota": "Los libros de la carpeta (Sabiston, ABSITE, Giménez) no tratan esta pregunta; se usó la fuente web citada. Clave original: A (resaltada en el original).",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "f82eea0bf0",
+  "estado": "dudosa",
+  "stem": "Manejo adecuado de absceso pulmonar en paciente con antecedentes de infección por S. aureus resistente a vancomicina:",
+  "opts": [
+   "Daptomicina IV",
+   "Toracotomía y decorticación",
+   "Lobectomía pulmonar",
+   "Drenaje percutáneo",
+   "Broncoscopia diagnóstica"
+  ],
+  "ans": null,
+  "why": "En el ABSITE la pregunta original describe a un fumador de 52 años con EPOC, 4 semanas de fiebre y esputo fétido, pérdida de 20 libras en 5 meses y un nivel hidroaéreo de 4 cm. La respuesta del libro es la broncoscopia (E) porque, además de antibióticos IV, un paciente con factores de riesgo de cáncer de pulmón (tabaquismo, pérdida de peso) debe descartar una neoplasia obstructiva. El libro descarta daptomicina (la inhibe el surfactante pulmonar), toracotomía/decorticación (para empiema), lobectomía (falla médica, > 6 cm u obstrucción) y drenaje percutáneo (si el paciente es mal candidato quirúrgico). El enunciado de este banco omite el tabaquismo, la pérdida de peso y el tamaño del absceso, que son los datos que deciden la respuesta, por lo que con lo que dice el banco no se puede decidir.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE and Boards 3.ª ed., p. 428 del PDF (pregunta 11 original)",
+   "de Virgilio, Review of Surgery for ABSITE and Boards 3.ª ed., p. 432-433 del PDF (respuesta 11)"
+  ],
+  "nota": "Dudosa: falta en el enunciado el dato que decide la respuesta. Clave original: E (resaltada). El ABSITE respalda E solo con el enunciado completo (fumador, pérdida de peso).",
+  "tema": "torax-vascular"
+ },
+ {
+  "k": "bd57d2e9a6",
+  "estado": "confirmada",
+  "stem": "En relación a los siguientes enunciados sobre antibióticos, indique cuál es cierta:",
+  "opts": [
+   "Los antibióticos derivados de la penicilina se unen a la membrana celular bacteriana y aumentan su permeabilidad.",
+   "La piperacilina-tazobactam actúa uniéndose a las β-lactamasas.",
+   "El metronidazol tiene un efecto limitado contra las bacterias aeróbicas.",
+   "El linezolid inhibe competitivamente el ribosoma 30S.",
+   "La clindamicina, al igual que los macrólidos, se une irreversiblemente al ribosoma 50S."
+  ],
+  "ans": 1,
+  "why": "El ABSITE explica que el tazobactam, el sulbactam y el ácido clavulánico se unen a las β-lactamasas y se combinan con penicilinas para aumentar su efectividad (piperacilina-tazobactam, amoxicilina-clavulánico). Las penicilinas inhiben el último paso de la síntesis de pared celular uniéndose a las proteínas fijadoras de penicilina, no aumentan la permeabilidad de membrana (A falsa). El metronidazol solo actúa contra anaerobios (C falsa). El linezolid inhibe el ribosoma 50S, no el 30S (D falsa). La E se descarta en el libro.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE and Boards 3.ª ed., p. 428 del PDF (pregunta 13)",
+   "de Virgilio, Review of Surgery for ABSITE and Boards 3.ª ed., p. 433 del PDF (respuesta 13)"
+  ],
+  "nota": "MAL HECHA: en el original la opción A está cortada (\"se unen a la …y aumentasupermeabilidad\"; se completó con el texto de la misma pregunta repetida en la misma página del original), la opción C está reformulada (\"efecto limitado\") y la E dice \"irreversiblemente\" (la versión del libro dice \"reversible\"). La clave no cambia. Es duplicado de a4041e6e5c. Nota: en la copia del OCR del libro falta la letra de la respuesta 13, pero la explicación descarta A, C, D y E y respalda directamente la B. Clave original: B (resaltada).",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "a4041e6e5c",
+  "estado": "confirmada",
+  "stem": "¿Cuál de las siguientes es verdadera respecto a los mecanismos de los antibióticos?",
+  "opts": [
+   "Los antibióticos derivados de la penicilina se unen a la membrana celular bacteriana y aumentan su permeabilidad.",
+   "La piperacilina-tazobactam (Zosyn) actúa parcialmente al unirse a las β-lactamasas.",
+   "El metronidazol, aunque limitado, tiene algún efecto contra las bacterias aeróbicas.",
+   "El linezolid inhibe competitivamente el ribosoma 30S.",
+   "La clindamicina, al igual que los macrólidos, se une de manera reversible al ribosoma 50S."
+  ],
+  "ans": 1,
+  "why": "El ABSITE explica que el tazobactam, el sulbactam y el ácido clavulánico se unen a las β-lactamasas y se combinan con penicilinas (por ejemplo, piperacilina-tazobactam), de modo que la piperacilina-tazobactam actúa en parte uniéndose a las β-lactamasas. Las penicilinas actúan sobre las proteínas fijadoras de penicilina (pared celular), no sobre la permeabilidad de membrana. El metronidazol solo actúa contra anaerobios. El linezolid inhibe el ribosoma 50S, no el 30S.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE and Boards 3.ª ed., p. 428 del PDF (pregunta 13)",
+   "de Virgilio, Review of Surgery for ABSITE and Boards 3.ª ed., p. 433 del PDF (respuesta 13)"
+  ],
+  "nota": "Clave original: B (resaltada). En la copia del OCR del libro falta la letra de la respuesta 13, pero la explicación descarta A, C, D y E y respalda directamente la B.",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "08937c87ff",
+  "estado": "confirmada",
+  "stem": "¿Cuál de las siguientes opciones debe utilizarse como parte de una herramienta de cribado diseñada para identificar pacientes fuera de la UCI que tienen mayor riesgo de insuficiencia orgánica debido a una infección?",
+  "opts": [
+   "Temperatura superior a 38°C",
+   "Frecuencia cardíaca superior a 90/min",
+   "Alteración del estado mental",
+   "Recuento de glóbulos blancos (WBC) superior a 12,000/mm³",
+   "PaCO₂ menor de 32 mm Hg"
+  ],
+  "ans": 2,
+  "why": "El consenso Sepsis-3 (JAMA 2016), según el ABSITE, reemplazó los criterios SIRS por el qSOFA como herramienta de cribado a pie de cama: frecuencia respiratoria > 22/min, alteración del estado mental y presión sistólica < 100 mmHg (positivo con 2 de 3). La temperatura, la frecuencia cardíaca, los leucocitos y la PaCO₂ son criterios SIRS, considerados poco específicos para identificar riesgo de mortalidad por infección.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE and Boards 3.ª ed., p. 428 del PDF (pregunta 14)",
+   "de Virgilio, Review of Surgery for ABSITE and Boards 3.ª ed., p. 433-434 del PDF (respuesta 14; cita Singer, JAMA 2016)"
+  ],
+  "nota": "Clave original: C (resaltada).",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "9dba90a761",
+  "estado": "confirmada",
+  "stem": "Un hombre de 62 años está en el sexto día postoperatorio de una colectomía sigmoidea laparoscópica electiva por diverticulitis recurrente. Recuperó la función intestinal hace 2 días y estaba listo para ser dado de alta a casa. A lo largo de su curso hospitalario, ha tenido fiebre de bajo grado. Ahora se queja de tenesmo y retención urinaria. ¿Cuál de los siguientes es el paso más apropiado en el manejo?",
+  "opts": [
+   "Transición a medicamentos para el dolor no narcóticos.",
+   "Escaneo vesical y cateterización intermitente según sea necesario.",
+   "Radiografía abdominal.",
+   "Tomografía computarizada (TC).",
+   "Laparoscopia diagnóstica."
+  ],
+  "ans": 3,
+  "why": "Fiebre persistente con tenesmo y retención urinaria entre los días 5 y 7 del posoperatorio sugiere un absceso pélvico. El ABSITE indica que estos síntomas deben evaluarse con TC abdominal con contraste, que reemplazó a la radiografía simple por su mayor sensibilidad y especificidad. Los analgésicos narcóticos o la patología prostática pueden causar retención, pero primero hay que descartar una causa más grave (A, B). La laparoscopia no se indica porque casi todos los abscesos intraabdominales se tratan con drenaje percutáneo y antibióticos.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE and Boards 3.ª ed., p. 429 del PDF (pregunta 17)",
+   "de Virgilio, Review of Surgery for ABSITE and Boards 3.ª ed., p. 434 del PDF (respuesta 17)"
+  ],
+  "nota": "Clave original: D (resaltada).",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "b904d23f9e",
+  "estado": "confirmada",
+  "stem": "¿Cuál de los siguientes es la mejor opción para la profilaxis postexposición para el ántrax?",
+  "opts": [
+   "Ciprofloxacino.",
+   "Cefalosporina de segunda generación.",
+   "Rifampicina.",
+   "Trimetoprim-sulfametoxazol.",
+   "Clindamicina, rifampicina y ciprofloxacino."
+  ],
+  "ans": 0,
+  "why": "Las guías de los CDC 2023 para ántrax indican, para la profilaxis postexposición en adultos, un solo antimicrobiano oral. Los de primera línea son doxiciclina, ciprofloxacino o levofloxacino (equivalentes). Las cefalosporinas, la rifampicina y el trimetoprim-sulfametoxazol no figuran en la tabla de regímenes. Una combinación de tres fármacos (E) tampoco es el régimen de profilaxis postexposición, que es de un solo fármaco.",
+  "fuentes": [
+   "CDC Guidelines for the Prevention and Treatment of Anthrax, 2023. MMWR Recomm Rep 2023;72(6), Tabla 6 (Europe PMC, PMC10651316)"
+  ],
+  "nota": "Los libros de la carpeta no tratan el ántrax; se usó la guía oficial de los CDC. Clave original: A (resaltada). Doxiciclina y levofloxacino también son de primera línea, pero no son opciones en esta pregunta.",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "53de7a3a17",
+  "estado": "confirmada",
+  "stem": "Un hombre de 32 años se está recuperando en la UCI 1 día después de un desbridamiento extenso de la pierna izquierda por una infección necrotizante de los tejidos blandos (NSTI). Está intubado y requiere un 80% de FiO₂. Tiene leucocitosis que ha estado aumentando y un lactato sérico elevado. Está bajo antibióticos de amplio espectro. ¿Cuál de los siguientes es el mejor siguiente paso en el manejo?",
+  "opts": [
+   "Amputación de la pierna izquierda.",
+   "Operación de segunda revisión.",
+   "Añadir cobertura antifúngica.",
+   "Tomografía computarizada (TC) de la pierna.",
+   "Iniciar vasopresores."
+  ],
+  "ans": 1,
+  "why": "Según el ABSITE, un aumento de leucocitos y lactato tras el desbridamiento es muy sugestivo de progresión de la NSTI, y suele requerirse una operación de segunda revisión para asegurar que no se hayan afectado más tejidos. La amputación puede ser necesaria, pero solo la segunda revisión lo indicará. La TC posoperatoria es difícil de interpretar por los cambios quirúrgicos. Los vasopresores no son el tratamiento definitivo y no se dan datos hemodinámicos que los indiquen. La cobertura antifúngica no es una intervención definitiva.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE and Boards 3.ª ed., p. 428 del PDF (pregunta 7)",
+   "de Virgilio, Review of Surgery for ABSITE and Boards 3.ª ed., p. 431 del PDF (respuesta 7)"
+  ],
+  "nota": "Clave original: B (resaltada).",
+  "tema": "piel-partes-blandas"
+ },
+ {
+  "k": "6fff205f5b",
+  "estado": "confirmada",
+  "stem": "Un hombre de 60 años se presenta con gangrena gaseosa en su pierna izquierda, lo que requiere amputación por debajo de la rodilla. Los cultivos de la herida dieron positivo para Clostridium septicum. El trabajo de diagnóstico adicional debe incluir:",
+  "opts": [
+   "Tomografía computarizada (TC) de cabeza.",
+   "Broncoscopia.",
+   "Colonoscopia.",
+   "Serología para VIH.",
+   "Tomografía computarizada (TC) de tórax."
+  ],
+  "ans": 2,
+  "why": "C. septicum se asocia con neoplasias colónicas y hematológicas. El ABSITE cita una revisión de 162 casos en la que el 81 % tenía neoplasia asociada (34 % carcinoma de colon) y en el 37 % era oculta, por lo que se debe programar una colonoscopia. El Sabiston coincide: la asociación con cáncer colorrectal es sólida y los pacientes con hemocultivos positivos para C. septicum deben tener colonoscopia aunque no haya características clínicas de cáncer de colon. Las otras pruebas no se relacionan con esta asociación.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE and Boards 3.ª ed., p. 429 del PDF (pregunta 18)",
+   "de Virgilio, Review of Surgery for ABSITE and Boards 3.ª ed., p. 434 del PDF (respuesta 18)",
+   "Sabiston 21.ª ed., p. 256 del PDF"
+  ],
+  "nota": "Clave original: C (resaltada). El texto de la extracción tenía una palabra cortada; se repuso desde la imagen del original.",
+  "tema": "piel-partes-blandas"
+ },
+ {
+  "k": "c43236c5e6",
+  "estado": "confirmada",
+  "stem": "¿Cuál de las siguientes es cierta respecto a la gentamicina?",
+  "opts": [
+   "Tiene una fuerte actividad contra los estreptococos.",
+   "Tiene un alto índice terapéutico.",
+   "Tiene poca actividad contra Serratia.",
+   "Tiene algo de sinergia con la penicilina contra Enterococcus.",
+   "Tiene una fuerte actividad contra los anaerobios."
+  ],
+  "ans": 3,
+  "why": "En Mayo Clin Proc (principios de terapia antimicrobiana), la combinación de penicilina con gentamicina se usa en la endocarditis por Enterococcus: la adición de gentamicina a la penicilina es bactericida, mientras que la penicilina sola es solo bacteriostática y la gentamicina sola no tiene actividad significativa. Los aminoglucósidos requieren monitoreo por su ventana terapéutica estrecha (B falsa). Una revisión de aminoglucósidos indica que son inactivos frente a anaerobios (E falsa) y que la gentamicina es la preferida frente a Serratia marcescens (C falsa).",
+  "fuentes": [
+   "Leekha S, Terrell CL, Edson RS. General principles of antimicrobial therapy. Mayo Clin Proc 2011 (Europe PMC, PMC3031442)",
+   "Aminoglycosides for the Treatment of Severe Infection Due to Resistant Gram-Negative Pathogens. Antibiotics (Basel) 2023 (Europe PMC, PMC10215420)"
+  ],
+  "nota": "Los libros de la carpeta no tratan esta pregunta; se usaron las fuentes web citadas. La opción A (estreptococos) no se evalúa en esas fuentes, pero la D está respaldada directamente. Clave original: D (resaltada).",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "bd7298ac40",
+  "estado": "dudosa",
+  "stem": "La neuropatía periférica con el uso prolongado está más comúnmente asociada con:",
+  "opts": [
+   "Clindamicina.",
+   "Metronidazol.",
+   "Ciprofloxacino.",
+   "Gentamicina.",
+   "Vancomicina."
+  ],
+  "ans": null,
+  "why": "Pasada a dudosa por el supervisor: Las fuentes asocian el metronidazol con neuropatía, pero no lo comparan con el ciprofloxacino, que también causa neuropatía periférica. Nada decide cuál es 'más común'. (El revisor había propuesto la opción B.) Mayo Clin Proc 2011 da como ejemplo de efecto adverso por uso prolongado la neuropatía periférica con metronidazol (y la nefrotoxicidad con aminoglucósidos). Una revisión sistemática (Int J Antimicrob Agents 2018) encontró que la mayoría de los casos recibió más de 42 g totales (más de 4 semanas) y que la incidencia de neuropatía fue mayor con más de 42 g que con 42 g o menos (17,9 % frente a 1,7 %).",
+  "fuentes": [
+   "Leekha S, Terrell CL, Edson RS. General principles of antimicrobial therapy. Mayo Clin Proc 2011 (Europe PMC, PMC3031442)",
+   "Clinical relevance of metronidazole and peripheral neuropathy: a systematic review. Int J Antimicrob Agents 2018 (PMID 28887203)"
+  ],
+  "nota": "INDIRECTA: las fuentes leídas relacionan directamente la neuropatía periférica con el uso prolongado de metronidazol, pero no comparan con el ciprofloxacino ni con las demás opciones. Los libros de la carpeta no tratan la pregunta. Clave original: B (resaltada).",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "ddb157170a",
+  "estado": "confirmada",
+  "stem": "¿Cuál de las siguientes es cierta respecto al tétanos?",
+  "opts": [
+   "Es altamente contagioso.",
+   "El trismus generalmente es el primer signo.",
+   "Es causado por una bacteria anaeróbica gram negativa.",
+   "No se requiere inmunización si se ha sobrevivido previamente al tétanos.",
+   "El diagnóstico se establece demostrando los organismos en una herida."
+  ],
+  "ans": 1,
+  "why": "El ABSITE indica que el tétanos suele comenzar por los músculos de la mandíbula (trismus) y el cuello y luego se generaliza. No es contagioso de persona a persona. Lo causa C. tetani, un bacilo anaerobio grampositivo (C falsa). Padecerlo no da inmunidad, por la potencia de la toxina (D falsa). El diagnóstico es clínico; el cultivo de la herida o la sangre no sirve (E falsa).",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE and Boards 3.ª ed., p. 429 del PDF (pregunta 19)",
+   "de Virgilio, Review of Surgery for ABSITE and Boards 3.ª ed., p. 434-435 del PDF (respuesta 19)"
+  ],
+  "nota": "Clave original: B (resaltada). El texto de la extracción tenía basura al final del enunciado; se repuso desde la imagen del original.",
+  "tema": "complicaciones"
+ }
+]

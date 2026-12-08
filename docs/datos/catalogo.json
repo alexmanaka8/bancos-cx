@@ -9,18 +9,18 @@
    "conClave": 179,
    "secciones": 4,
    "verificadas": 179,
-   "altoValor": 82
+   "altoValor": 84
   },
   {
    "id": "pretest-2024",
    "nombre": "Pretest Cx Generales 2024-2",
    "tipo": "preguntas",
    "url": "banco.html?id=pretest-2024",
-   "n": 102,
-   "conClave": 102,
-   "secciones": 20,
-   "verificadas": 102,
-   "altoValor": 9
+   "n": 129,
+   "conClave": 129,
+   "secciones": 21,
+   "verificadas": 129,
+   "altoValor": 10
   },
   {
    "id": "final-2021",
@@ -49,32 +49,32 @@
    "nombre": "Banco traducido Cx 1",
    "tipo": "preguntas",
    "url": "banco.html?id=banco-traducido",
-   "n": 225,
-   "conClave": 225,
+   "n": 235,
+   "conClave": 235,
    "secciones": 8,
-   "verificadas": 225,
-   "altoValor": 96
+   "verificadas": 235,
+   "altoValor": 98
   },
   {
    "id": "lozano",
    "nombre": "Banco Lozano",
    "tipo": "preguntas",
    "url": "banco.html?id=lozano",
-   "n": 659,
-   "conClave": 659,
+   "n": 760,
+   "conClave": 760,
    "secciones": 21,
-   "verificadas": 659,
-   "altoValor": 128
+   "verificadas": 760,
+   "altoValor": 133
   },
   {
    "id": "simulacros",
    "nombre": "Simulacros TeamMedic",
    "tipo": "preguntas",
    "url": "banco.html?id=simulacros",
-   "n": 37,
-   "conClave": 37,
+   "n": 42,
+   "conClave": 42,
    "secciones": 6,
-   "verificadas": 37,
+   "verificadas": 42,
    "altoValor": 3
   },
   {
@@ -97,7 +97,7 @@
    "conClave": 48,
    "secciones": 4,
    "verificadas": 48,
-   "altoValor": 15
+   "altoValor": 18
   },
   {
    "id": "enam-2026",
@@ -160,7 +160,7 @@
    "nombre": "Historia de la cirugía",
    "clase": "1",
    "semana": 1,
-   "n": 2,
+   "n": 7,
    "alto": 1
   },
   {
@@ -168,15 +168,15 @@
    "nombre": "Reanimación cardiopulmonar (RCP básica y avanzada)",
    "clase": "3",
    "semana": 1,
-   "n": 7,
-   "alto": 1
+   "n": 9,
+   "alto": 2
   },
   {
    "id": "seguridad",
    "nombre": "Seguridad en el entorno quirúrgico",
    "clase": "4",
    "semana": 1,
-   "n": 6,
+   "n": 10,
    "alto": 3
   },
   {
@@ -184,7 +184,7 @@
    "nombre": "Procedimientos básicos",
    "clase": "5",
    "semana": 1,
-   "n": 6,
+   "n": 13,
    "alto": 0
   },
   {
@@ -192,7 +192,7 @@
    "nombre": "Laparotomía y suturas",
    "clase": "7",
    "semana": 2,
-   "n": 4,
+   "n": 6,
    "alto": 2
   },
   {
@@ -200,23 +200,23 @@
    "nombre": "Cicatrización y clasificación de heridas",
    "clase": "8",
    "semana": 2,
-   "n": 33,
-   "alto": 11
+   "n": 43,
+   "alto": 15
   },
   {
    "id": "iso",
    "nombre": "Infección del sitio quirúrgico",
    "clase": "9",
    "semana": 2,
-   "n": 12,
-   "alto": 5
+   "n": 24,
+   "alto": 7
   },
   {
    "id": "laparoscopia",
    "nombre": "Cirugía laparoscópica y robótica",
    "clase": "10",
    "semana": 2,
-   "n": 5,
+   "n": 7,
    "alto": 0
   },
   {
@@ -224,8 +224,8 @@
    "nombre": "Complicaciones quirúrgicas y antibioticoterapia",
    "clase": "11",
    "semana": 2,
-   "n": 37,
-   "alto": 14
+   "n": 122,
+   "alto": 21
   },
   {
    "id": "eras",
@@ -240,7 +240,7 @@
    "nombre": "Balance hidroelectrolítico y ácido-base",
    "clase": "13",
    "semana": 3,
-   "n": 85,
+   "n": 86,
    "alto": 18
   },
   {
@@ -315,7 +315,7 @@
    "nombre": "Colon: megacolon, colitis y enfermedad diverticular",
    "clase": "24",
    "semana": 5,
-   "n": 83,
+   "n": 85,
    "alto": 25
   },
   {
@@ -323,8 +323,8 @@
    "nombre": "Apendicitis aguda",
    "clase": "25",
    "semana": 5,
-   "n": 42,
-   "alto": 19
+   "n": 41,
+   "alto": 18
   },
   {
    "id": "anorrectal",
@@ -363,7 +363,7 @@
    "nombre": "Pancreatitis aguda y patología del bazo",
    "clase": "30",
    "semana": 6,
-   "n": 132,
+   "n": 133,
    "alto": 32
   },
   {
@@ -446,7 +446,7 @@
    "nombre": "Hemostasia, coagulación y transfusión",
    "clase": "fuera del sílabo",
    "semana": null,
-   "n": 14,
+   "n": 18,
    "alto": 5
   },
   {
@@ -454,7 +454,7 @@
    "nombre": "Piel, partes blandas y sarcomas",
    "clase": "fuera del sílabo",
    "semana": null,
-   "n": 8,
+   "n": 14,
    "alto": 3
   },
   {
@@ -470,7 +470,7 @@
    "nombre": "Otros temas",
    "clase": "",
    "semana": null,
-   "n": 9,
+   "n": 10,
    "alto": 7
   }
  ],

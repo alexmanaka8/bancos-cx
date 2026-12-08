@@ -1,0 +1,270 @@
+[
+ {
+  "k": "caa7a28106",
+  "sec": "Intestino delgado",
+  "stem": "El factor más importante para reducir la mortalidad por una fístula del intestino delgado es:",
+  "opts": [
+   "Intervención quirúrgica temprana",
+   "Prevención de lesiones en la piel",
+   "Esperar al menos 6 semanas antes de operar",
+   "Control de la sepsis",
+   "Uso de nutrición parenteral total (NPT)"
+  ],
+  "clave_original": 3,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 131,
+  "motivo": "semana 2",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "387b65804c",
+  "sec": "Intestino delgado",
+  "stem": "¿Cuál de las siguientes ha demostrado ser el medio más eficaz para reducir el íleo postoperatorio en pacientes sometidos a resección intestinal?",
+  "opts": [
+   "Deambulación precoz",
+   "Masticar chicle",
+   "Alvimopan",
+   "Ketorolac combinado con reducción de opioides",
+   "Intubación nasogástrica"
+  ],
+  "clave_original": 2,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 134,
+  "motivo": "semana 2",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "4988ec3cd6",
+  "sec": "Intestino delgado",
+  "stem": "Una mujer de 82 años en PO4 de una resección de colon sigmoides por diverticulitis. ha evolucionado favorablemente en su postoperatorio pero aun no elimina gases. Durantelanoche la diuresis ha disminuido a 20 cc/ hora y la paciente ha tenido varios episodiosdeemesis. Los análisis de lab indican: BUN 40 mg/dl, creatinina sérica 1,5 mg/dl. El sodiourinario es de 10 meq/l. cual es la causa más probable de la oliguria en esta paciente:",
+  "opts": [
+   "ileo postoperatorio",
+   "hemorragia intraabdominal",
+   "hipotensión intraoperatoria",
+   "peritonitis por perforación intestinal",
+   "nefrotoxicidad inducida por fármacos"
+  ],
+  "clave_original": 0,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 138,
+  "motivo": "semana 2",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "1ea720676d",
+  "sec": "Intestino delgado",
+  "stem": "Tras una colectomía derecha por carcinoma de ciego, ocurre una dehiscencia de la anastomosis ileocólica. Se desarrolla una fístula cutánea a través de la incisión media. La principal causa de mortalidad en este paciente es:",
+  "opts": [
+   "Depleción de electrolitos",
+   "Malnutrición",
+   "Hipovolemia",
+   "Sepsis",
+   "Infección de la pared abdominal cerca de la"
+  ],
+  "clave_original": 3,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 141,
+  "motivo": "semana 2",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "c3d49f5139",
+  "sec": "Intestino delgado",
+  "stem": "Un hombre de 55 años se somete a una colonoscopía de rutina. Se reseca un pólipo pediculado de 1 cm, de apariencia benigna, en el colon sigmoide. Cuatro horas después, presenta dolor intenso en el cuadrante inferior izquierdo. La TC revela aire libre intraperitoneal con leve estriación de la grasa en el colon sigmoide. ¿Cuál es la mejor conducta?",
+  "opts": [
+   "Colostomía de derivación proximal",
+   "Resección del colon sigmoide con colostomía terminal y cierre del recto",
+   "Resección del colon sigmoide con",
+   "Cierre primario de la perforación",
+   "Antibióticos de amplio espectro y"
+  ],
+  "clave_original": 3,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 141,
+  "motivo": "semana 2",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "e561cede6d",
+  "sec": "Intestino delgado",
+  "stem": "Un hombre de 50 años se somete a una colonoscopía de detección bajo sedación intravenosa. Cerca del final del procedimiento, se vuelve brevemente no reactivo, requiriendo un estímulo esternal para despertarlo. Los anestésicos intravenosos se suspenden y se completa el procedimiento. En la sala de recuperación, se realiza una radiografía de tórax para descartar una aspiración antes del alta. No hay consolidación en los pulmones, pero se observa aire libre bajo el diafragma. El paciente no tiene quejas, el abdomen está blando, desea comer y sus signos vitales son normales. ¿Cuál de los siguientes es el mejor paso a seguir?",
+  "opts": [
+   "Laparotomía exploradora",
+   "Laparoscopía diagnóstica",
+   "Examen abdominal seriado por 6 horas",
+   "Ingreso hospitalario, antibióticos intravenosos y reposo intestinal",
+   "Alta domiciliaria"
+  ],
+  "clave_original": 3,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 142,
+  "motivo": "semana 2",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "3e68c5a922",
+  "sec": "Intestino delgado",
+  "stem": "Un hombre de 47 años con obesidad mórbida fue sometido a una sigmoidectomía de urgencia con creación de colostomía terminal ayer por una diverticulitis perforada. En la evaluación matutina, la colostomía presenta una mucosa difusamente oscura. Al examinar con un tubo de ensayo y luz, el área afectada parece superficial a la fascia. El manejo consiste en:",
+  "opts": [
+   "Reexploración en quirófano, resección del colon isquémico y reubicación de la colostomía",
+   "Reexploración en quirófano, resección",
+   "Reexploración en quirófano, preparación",
+   "Observación y reevaluación de la colostomía en 12 a 24 horas",
+   "Antibióticos intravenosos"
+  ],
+  "clave_original": 3,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 143,
+  "motivo": "semana 2",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "4e3ecc2eee",
+  "sec": "Intestino delgado",
+  "stem": "¿Cuál de los siguientes factores es menos probable que contribuya a una dehiscencia anastomótica luego de cirugía colorrectal por cáncer?",
+  "opts": [
+   "Tiempo operatorio prolongado",
+   "Tumores rectales bajos",
+   "Uso postoperatorio de ketorolaco",
+   "Sexo femenino",
+   "Múltiples disparos de la grapadora lineal"
+  ],
+  "clave_original": 3,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 143,
+  "motivo": "semana 2",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "1a00a61fda",
+  "sec": "Intestino delgado",
+  "stem": "Un hombre de 55 años se somete a una colonoscopía de detección. Se extrae un pólipo pediculado benigno de 1 cm del colon sigmoide. Cuatro horas más tarde, desarrolla dolor severo en el cuadrante inferior izquierdo. Una tomografía computarizada revela aire libre intraperitoneal, con escasa estriación grasa alrededor del colon sigmoide. La situación se maneja mejor con:",
+  "opts": [
+   "Colostomía proximal derivativa",
+   "Resección del colon sigmoide con colostomía terminal y cierre del recto",
+   "Resección del colon sigmoide con",
+   "Cierre primario de la perforación",
+   "Antibióticos de amplio espectro y"
+  ],
+  "clave_original": 3,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 145,
+  "motivo": "semana 2",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "57a15ed60b",
+  "sec": "Trauma vascular",
+  "stem": "Un hombre de 67 años es sometido a artroplastia de cadera. Al cabo de una semana refiere fiebre leve y dolor en la pierna izquierda, desde el muslo hasta la pantorrilla. Dolor con dorsiflexión. Pierna ligeramente descolorida y dolorosa a la palpación del músculo de la pantorrilla. ¿Cuál es el siguiente mejor paso?",
+  "opts": [
+   "Ultrasonido doppler compresivo",
+   "D-dímero",
+   "TAC helicoidal",
+   "Observación",
+   "Gammagrafía V/Q"
+  ],
+  "clave_original": 0,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 168,
+  "motivo": "semana 2",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "8fc3dba201",
+  "sec": "Trauma vascular",
+  "stem": "Una mujer de 52 años post-colecistectomía refiere dolor en la pierna izquierda. Antecedentes: cáncer pulmonar con metástasis colónica, DM2 y anemia por sangrado GI leve. Se palpa cordón en el lateral de la pantorrilla, pierna caliente e hinchada. ¿Cuál es el siguiente mejor paso?",
+  "opts": [
+   "Heparina",
+   "Heparina seguida de warfarina",
+   "Aspirina",
+   "Heparina de bajo peso molecular",
+   "Filtro de vena cava"
+  ],
+  "clave_original": 4,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 168,
+  "motivo": "semana 2",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "342f629d91",
+  "sec": "Trauma vascular",
+  "stem": "Un hombre de 44 años se presenta al departamento de emergencias (ED) con una temperatura de 39.4 °C (103 °F). Está hipotenso a pesar de una carga de líquidos de 2 litros. Se lo prepara para una colocación de un catéter venoso central de 9 French en la vena yugular interna derecha para iniciar vasopresores mientras se investiga la causa subyacente. Después de colocar el catéter, se observa sangrado pulsátil desde el mismo. ¿Cuál es el mejor paso siguiente?",
+  "opts": [
+   "Cambiar a un catéter más pequeño en la sala de emergencias, trasladar al paciente a la unidad",
+   "Retirar inmediatamente el catéter y aplicar presión durante 10 a 15 minutos.",
+   "Retirar inmediatamente el catéter y luego solicitar un estudio Doppler dúplex del cuello.",
+   "Retirar el catéter bajo exposición quirúrgica directa.",
+   "Trasladar al paciente a la UCI, luego retirar el catéter, aplicar presión y colocar una sutura en la piel."
+  ],
+  "clave_original": 3,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 172,
+  "motivo": "semana 2",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "258276e8b3",
+  "sec": "Trauma vascular",
+  "stem": "¿Cuál es el cambio electrocardiográfico más común tras un embolismo pulmonar (EP)?",
+  "opts": [
+   "Fibrilación auricular",
+   "Bloqueo de rama derecha",
+   "Cambios inespecíficos del ST y de la onda T",
+   "Patrón S1Q3T3",
+   "Taquicardia sinusal"
+  ],
+  "clave_original": 4,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 174,
+  "motivo": "semana 2",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "61d6e84ce4",
+  "sec": "Trauma vascular",
+  "stem": "Los pacientes con trauma que presentan qué tipo de lesión tienen mayor riesgo de tromboembolismo venoso?",
+  "opts": [
+   "Traumatismo craneal",
+   "Fractura de fémur",
+   "Fractura pélvica",
+   "Esplenectomía",
+   "Lesión de médula espinal"
+  ],
+  "clave_original": 4,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 174,
+  "motivo": "semana 2",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "38d5f2f70c",
+  "sec": "Anatomía",
+  "stem": "Después de realizar una abdominoplastia a un hombre de 45 años, ¿cuál de las siguientes capas de la pared abdominal soportará las suturas?",
+  "opts": [
+   "Fascia de Scarpa (capa membranosa).",
+   "Fascia de Camper (capa adiposa).",
+   "Fascia transversa."
+  ],
+  "clave_original": 0,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 177,
+  "motivo": "semana 2",
+  "tema": "suturas"
+ }
+]

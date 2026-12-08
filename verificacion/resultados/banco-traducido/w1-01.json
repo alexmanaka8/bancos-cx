@@ -1,0 +1,19 @@
+[
+ {
+  "k": "90bea2eac3",
+  "estado": "confirmada",
+  "stem": "Un hombre de 56 años se somete a la colocación laparoscópica de un catéter para diálisis peritoneal (DP). Varios meses después acude a Emergencias porque tiene problemas con el catéter. Refiere que puede introducir el líquido de diálisis sin dificultad, pero no puede extraerlo. Presenta distensión abdominal y dolor abdominal leve. Está afebril y no tiene taquicardia. ¿Cuál es el siguiente paso más adecuado?",
+  "opts": [
+   "Retirar inmediatamente el catéter de diálisis peritoneal.",
+   "Realizar una radiografía abdominal.",
+   "Instilar activador tisular del plasminógeno (tPA) a través del catéter.",
+   "Administrar antibióticos intraperitoneales.",
+   "Administrar antibióticos intravenosos."
+  ],
+  "ans": 1,
+  "why": "Instilar dializado sin poder retirarlo causa distensión abdominal y dolor leve, y el primer paso ante un catéter de DP sospechoso de estar mal posicionado (volteado o acodado) es una radiografía simple de abdomen (KUB). Si el catéter está mal posicionado, el siguiente paso razonable es la laparoscopía diagnóstica para reposicionarlo. El tPA (C) se reserva para catéteres obstruidos, no como primer paso aquí. Los antibióticos intraperitoneales (D) son el manejo inicial de la peritonitis (dolor, fiebre, dializado turbio), y los intravenosos (E) se usan si empeora con sepsis; este paciente está afebril y sin taquicardia. El retiro inmediato (A) se requiere, por ejemplo, en infección fúngica.",
+  "fuentes": ["de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 22 del PDF (enunciado, pregunta 1)", "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 26 del PDF (explicación de la pregunta 1)"],
+  "nota": "Clave original: B (resaltado); coincide con la respuesta del ABSITE (pregunta 1 de Abdomen-General), que la explica directamente.",
+  "tema": "procedimientos"
+ }
+]

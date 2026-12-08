@@ -1,0 +1,272 @@
+[
+ {
+  "k": "d27cb613ea",
+  "sec": "Pre - post qx",
+  "stem": "La profilaxis postexposición para ántrax se logra mejor con:",
+  "opts": [
+   "Ciprofloxacino",
+   "Cefalosporina de segunda generación",
+   "Rifampicina",
+   "Trimetoprim-sulfametoxazol",
+   "Clindamicina, rifampicina y ciprofloxacino"
+  ],
+  "clave_original": 0,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 12,
+  "motivo": "semana 2",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "3fb8ff4240",
+  "sec": "Pre - post qx",
+  "stem": "Todas las siguientes afirmaciones sobre infección necrosante de tejidos blandos son verdaderas, EXCEPTO:",
+  "opts": [
+   "Menos de la mitad de los pacientes presentan signos evidentes de infección necrosante",
+   "Los valores de laboratorio son útiles para diferenciar estas infecciones de la celulitis",
+   "La mayoría de estas infecciones son causadas por especies de Clostridium",
+   "Los pacientes deben someterse a una reintervención quirúrgica programada",
+   "Las demoras quirúrgicas aumentan significativamente la mortalidad"
+  ],
+  "clave_original": 2,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 12,
+  "motivo": "semana 2",
+  "tema": "iso"
+ },
+ {
+  "k": "bcef89995f",
+  "sec": "Quirúrgicas",
+  "stem": "¿Cuál es el hallazgo más común en una radiografía de tórax en un paciente con embolia pulmonar (EP)?",
+  "opts": [
+   "Consolidación de un lóbulo",
+   "Infiltrados difusos bilaterales",
+   "Imagen normal",
+   "Joroba de Hampton (una consolidación pleural en forma de cuña)",
+   "Signo de Westermark (zona de oligemia que lleva al colapso del vaso pulmonar)"
+  ],
+  "clave_original": 2,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 13,
+  "motivo": "semana 2",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "181cb74852",
+  "sec": "Quirúrgicas",
+  "stem": "¿Cuál es el hallazgo más común en el ECG de un paciente con embolia pulmonar?",
+  "opts": [
+   "Sobrecarga del ventrículo derecho",
+   "Desviación del eje a la derecha",
+   "S1Q3T3",
+   "Taquicardia sinusal",
+   "Bloqueo de rama derecha"
+  ],
+  "clave_original": 3,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 13,
+  "motivo": "semana 2",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "c488149818",
+  "sec": "Quirúrgicas",
+  "stem": "¿Cuál es la alteración ácido-base inicial más común observada en pacientes con embolia pulmonar?",
+  "opts": [
+   "Alcalosis respiratoria",
+   "Acidosis respiratoria",
+   "Alcalosis metabólica",
+   "Acidosis metabólica",
+   "Alcalosis respiratoria combinada con acidosis metabólica"
+  ],
+  "clave_original": 0,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 13,
+  "motivo": "semana 2",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "a49e7ab50d",
+  "sec": "Quirúrgicas",
+  "stem": "Una mujer obesa de 61 años con antecedentes de diabetes se somete a una colecistectomía laparoscópica por colecistitis aguda. La operación es técnicamente difícil y se convierte en una colecistectomía abierta. Doce horas después, la paciente se queja de dolor severo en la herida. Tiene temperatura de 39.3 °C, frecuencia cardíaca de 120/min y presión arterial de 110/70 mmHg. Luce enferma. De la herida sale un drenaje grisáceo, maloliente, y la piel está eritematosa, edematosa, endurecida y dolorosa al tacto. ¿Cuál es el siguiente paso en el manejo?",
+  "opts": [
+   "Reasegurar a la paciente que las infecciones de herida no ocurren tan pronto después de la cirugía",
+   "Abrir algunos puntos para permitir el drenaje",
+   "Antibióticos de amplio espectro",
+   "Regresar a quirófano para cierre de la fascia",
+   "Antibióticos de amplio espectro y regreso a quirófano para desbridamiento agresivo de la herida"
+  ],
+  "clave_original": 4,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 13,
+  "motivo": "semana 2",
+  "tema": "iso"
+ },
+ {
+  "k": "a8e7cdf54d",
+  "sec": "Quirúrgicas",
+  "stem": "Una mujer de 29 años con 8 meses de embarazo presenta síntomas y signos de colecistitis aguda y se somete a colecistectomía laparoscópica sin complicaciones. Sin embargo, regresa a emergencias en el cuarto día postoperatorio con disnea súbita y dolor torácico pleurítico. Se diagnostica una embolia pulmonar. ¿Cuál es la fuente más probable del tromboembolismo?",
+  "opts": [
+   "Vena ilíaca común derecha",
+   "Vena ilíaca común izquierda",
+   "Vena poplítea derecha",
+   "Vena axilar derecha",
+   "Vena femoral izquierda"
+  ],
+  "clave_original": 1,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 13,
+  "motivo": "semana 2",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "cb8bbc36d5",
+  "sec": "Quirúrgicas",
+  "stem": "Una mujer de 50 años se somete a lobectomía hepática derecha por metástasis de cáncer de colon. La cirugía dura 6 horas y se acompaña de sangrado significativo. Estuvo hipotensa durante la operación y recibió múltiples transfusiones. Es admitida a UCI. Recibió solo una dosis de antibiótico profiláctico. En el día 1 postoperatorio, su diuresis es de 10 cc/h durante 5 horas. Creatinina aumentó de 1.2 a 2.0 mg/dl. PA: 140/80, FC: 100. Pulmones limpios. Sodio urinario: 44 mEq/L. FENa: 3.1 %. ¿Cuál es la etiología más probable?",
+  "opts": [
+   "Hipovolemia",
+   "Nefritis intersticial aguda",
+   "Necrosis tubular aguda",
+   "Shock cardiogénico",
+   "Sonda urinaria obstruida"
+  ],
+  "clave_original": 2,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 13,
+  "motivo": "semana 2",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "d6c2f7dbd4",
+  "sec": "Quirúrgicas",
+  "stem": "Una mujer de 64 años fue dada de alta tras cirugía bariátrica (gastrectomía en manga). Se complicó con TVP en pierna izquierda, tratada con heparina IV y luego warfarina. Ahora presenta piel de color púrpura oscuro en muslo derecho, muy dolorosa. Afebril, PA y FC normales. Lesión de 6×6 cm en muslo anterior derecho, y otra más pequeña en la pantorrilla. Leucocitos y glucosa normales. ¿Cuál es la causa más probable?",
+  "opts": [
+   "Deficiencia de vitamina K",
+   "Deficiencia de proteína C",
+   "Heparina",
+   "Trombocitopenia",
+   "Hemofilia no reconocida"
+  ],
+  "clave_original": 1,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 13,
+  "motivo": "semana 2",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "77a642a6f5",
+  "sec": "Quirúrgicas",
+  "stem": "Hombre de 40 años es hospitalizado tras reemplazo de cadera. En el día 3, un estudiante observa parálisis facial izquierda. Examen cardíaco: ritmo regular, sin soplos. También hay debilidad y entumecimiento en brazo y pierna izquierdos. Tiene pantorrilla derecha hinchada, 3 cm más que la izquierda. Ecografía venosa: vena femoral derecha no compresible. ¿Qué estudio explicaría mejor la causa del déficit neurológico?",
+  "opts": [
+   "ECG",
+   "Tomografía de tórax",
+   "Estudio de factor V Leiden",
+   "Ecocardiograma con burbuja",
+   "Doppler carotídeo"
+  ],
+  "clave_original": 3,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 14,
+  "motivo": "semana 2",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "5b0df40485",
+  "sec": "Quirúrgicas",
+  "stem": "¿Cuál de los siguientes hallazgos en el análisis de orina apoyaría con más fuerza el diagnóstico de necrosis tubular aguda?",
+  "opts": [
+   "Cilindros marrón oscuro (“muddy brown casts”)",
+   "Osmolaridad urinaria > 500",
+   "Sedimento urinario inerte",
+   "Cilindros hemáticos",
+   "Cilindros leucocitarios"
+  ],
+  "clave_original": 0,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 14,
+  "motivo": "semana 2",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "068b862476",
+  "sec": "Quirúrgicas",
+  "stem": "Una mujer de 60 años regresa al hospital por edema en pierna derecha, 1 semana después de hemicolectomía por adenocarcinoma de ciego. Se confirma TVP con ecografía Doppler y se inicia heparina IV. El curso se complica con ITU y neumonía. En el día 7, hemograma muestra plaquetas en 55,000 (previo: 140,000). ¿Cuál es el paso inmediato más adecuado?",
+  "opts": [
+   "Suspender heparina",
+   "Suspender heparina e iniciar inhibidor directo de trombina",
+   "Suspender heparina y cambiar a HBPM",
+   "Transfundir 2 unidades de plaquetas",
+   "Iniciar corticoides"
+  ],
+  "clave_original": 1,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 14,
+  "motivo": "semana 2",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "8d5cca2d6d",
+  "sec": "Quirúrgicas",
+  "stem": "Una mujer de 68 años llega a emergencias una semana después de artroplastia total de cadera. Presenta disnea súbita de 2 horas de evolución. Signos vitales: PA 100/60 mmHg, FC 120 lpm, FR 30 rpm. Pulmones claros. Radiografía de tórax: normal. Gases arteriales: pH 7.53, PaCO₂ 28, PaO₂ 70, HCO₃⁻ 25. Recibe oxígeno por cánula nasal. ¿Cuál es el siguiente mejor paso en el manejo?",
+  "opts": [
+   "Angiotomografía torácica (espiral)",
+   "Heparina IV",
+   "Trombolisis IV",
+   "Ecografía venosa Doppler de ambas piernas",
+   "Ecocardiograma"
+  ],
+  "clave_original": 1,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 14,
+  "motivo": "semana 2",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "09b8f6e51d",
+  "sec": "Quirúrgicas",
+  "stem": "Un hombre de 45 años se somete a reparación de hernia. Es fumador. En el segundo día postoperatorio, la herida parece evolucionar bien y se le da de alta. ¿Qué tipo de herida quirúrgica representa este caso?",
+  "opts": [
+   "Limpia",
+   "Limpia contaminada",
+   "Contaminada",
+   "Sucia infectada",
+   "Electiva"
+  ],
+  "clave_original": 0,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 14,
+  "motivo": "semana 2",
+  "tema": "cicatrizacion"
+ },
+ {
+  "k": "c0d6dbc9f0",
+  "sec": "Quirúrgicas",
+  "stem": "Una mujer de 65 años se encuentra en el tercer día postoperatorio de una colectomía izquierda laparoscópica por diverticulitis, y presenta disnea aguda. En la evaluación clínica sospechas que tiene neumonía, pero con una preocupación baja a moderada por embolismo pulmonar. La siguiente prueba de elección es:",
+  "opts": [
+   "Angiografía por tomografía computarizada",
+   "Gammagrafía de ventilación/perfusión",
+   "D-dímero por ELISA",
+   "Ecografía dúplex bilateral de las venas de las piernas",
+   "Arteriografía pulmonar"
+  ],
+  "clave_original": 2,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 15,
+  "motivo": "semana 2",
+  "tema": "complicaciones"
+ }
+]

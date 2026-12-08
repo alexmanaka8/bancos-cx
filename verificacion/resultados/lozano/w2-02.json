@@ -1,0 +1,304 @@
+[
+ {
+  "k": "7bd343511f",
+  "estado": "dudosa",
+  "stem": "¿Cuál afirmación es correcta sobre la fiebre postoperatoria?",
+  "opts": [
+   "Hacer análisis de orina, urocultivo y Rx tórax en primeras 72 h",
+   "Todo lo anterior",
+   "Infección de herida <48 h sugiere clostridios o estreptococo A",
+   "Se deben tomar cultivos de herida aun si luce bien",
+   "Fiebre >96 h esperable en peritonitis tratada"
+  ],
+  "ans": null,
+  "why": "Ninguna fuente de la carpeta respalda por sí sola una de las cinco afirmaciones ni descarta 'Todo lo anterior'. Sabiston dice que la fiebre en las primeras 48 h suele ser respuesta inflamatoria (SRIS) y que la fiebre desde las 72 h o más se debe más probablemente a infección; el ABSITE ubica la infección de herida típicamente en el día 5-14 y describe, en un caso a las 12 h, una infección clostridial por Streptococcus pyogenes o Clostridium perfringens. Eso apoya en parte la opción C, pero no hay fuente sobre el estudio con orina, urocultivo y Rx de tórax en 72 h (A), sobre cultivar toda herida que luzca bien (D) ni sobre la fiebre >96 h en peritonitis tratada (E). Al existir la opción B 'Todo lo anterior', no se puede decidir sin adivinar.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 270 del PDF (Fiebre en el postoperatorio)",
+   "de Virgilio ABSITE 3.ª ed., p. 425 del PDF (causas y momento de la fiebre postoperatoria)",
+   "de Virgilio ABSITE 3.ª ed., p. 475 del PDF (infección clostridial de herida)"
+  ],
+  "tema": "complicaciones",
+  "nota": "Clave original: C (resaltado). Pregunta de varias afirmaciones con 'Todo lo anterior', sin respaldo directo en los libros para A, D y E; no se confirma por descarte."
+ },
+ {
+  "k": "59e40be230",
+  "estado": "confirmada",
+  "stem": "Un paciente varón de 60 años con diagnóstico de diverticulitis y peritonitis. Él es sometido a una laparotomía exploratoria de emergencia y se encuentra peritonitis aumentada. Un procedimiento de hartmann es realizado y se realiza lavado de cavidad exhaustiva con cloruro de sodio. ¿Cuándo el antibiótico debe ser parado en este paciente?",
+  "opts": [
+   "dentro de las 24 horas luego de la operación",
+   "dia 4 postoperatorio",
+   "día 7 postoperatorio",
+   "día 14 postoperatorio"
+  ],
+  "ans": 1,
+  "why": "En el estudio STOP-IT, tras el control de la fuente en infecciones intraabdominales, se dieron antibióticos por 4 días postoperatorios frente a 2 días tras resolver fiebre, leucocitosis e íleo (mediana 8 días), sin diferencia en infección de sitio quirúrgico, infección intraabdominal recurrente ni mortalidad. Por eso el libro indica suspender a los 4 días en la mayoría de los casos (día 4). Las opciones de 24 h, 7 y 14 días no son lo recomendado.",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 427 del PDF (pregunta 1)",
+   "de Virgilio ABSITE 3.ª ed., p. 430 del PDF (respuesta 1.B, STOP-IT)"
+  ],
+  "tema": "complicaciones",
+  "nota": "MAL HECHA: el enunciado dice 'peritonitis aumentada' (el ABSITE dice peritonitis purulenta) y el original solo trae 4 opciones; no cambia la respuesta. Clave original: B (resaltado), coincide."
+ },
+ {
+  "k": "f79c17358c",
+  "estado": "corregida",
+  "stem": "Una mujer de 65 años ingresa en el hospital con una obstrucción del intestino grueso. Los estudios revelan un cáncer sigmoideo y el cuarto día de hospitalización se somete a una laparoscopia con el plan de realizar una resección con una colostomía proximal. Durante la operación, su dióxido de carbono al final de la espiración baja repentinamente y desarrolla taquicardia a 120 s con contracciones auriculares prematuras ocasionales. Su presión arterial sistólica es 80 mmHg. ¿Cuál de los siguientes sería más útil para establecer el diagnóstico presuntivo?",
+  "opts": [
+   "Electrocardiograma",
+   "Enzimas cardíacas",
+   "Ecocardiograma transesofágico",
+   "Gasometría arterial",
+   "Broncoscopia flexible"
+  ],
+  "ans": 2,
+  "why": "La caída súbita del CO2 al final de la espiración con taquicardia e hipotensión durante la laparoscopia en una paciente con cáncer, taquicardia >100 e inmovilización >3 días sugiere tromboembolia pulmonar. El ABSITE indica que, junto con el cálculo del espacio muerto fisiológico, la ecocardiografía transesofágica es la prueba más sensible y rápida en quirófano (diagnóstico en unos 9,6 min) al mostrar sobrecarga del corazón derecho. El ECG suele ser inespecífico, las enzimas cardíacas son poco específicas, la gasometría puede no mostrar CO2 bajo bajo anestesia general y la broncoscopia flexible no ayuda a diagnosticar TEP.",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 468 del PDF (pregunta 13)",
+   "de Virgilio ABSITE 3.ª ed., p. 473-474 del PDF (respuesta 13.C)"
+  ],
+  "tema": "complicaciones",
+  "nota": "Clave original: E (broncoscopia flexible, resaltado). El ABSITE descarta explícitamente la broncoscopia y respalda C (TEE). Posible error del alumno al marcar. El enunciado dice 'taquicardia a 120 s' (en el ABSITE: 'in the 120s')."
+ },
+ {
+  "k": "dd79f10b02",
+  "estado": "confirmada",
+  "stem": "Cuatro días después de una pancreatoduodenectomía por adenocarcinoma de páncreas, un hombre de 65 años presenta fiebre y taquicardia. El examen revela dolor, edema y eritema en el ángulo de la mandíbula. ¿Cuál de las siguientes afirmaciones es verdadera con respecto a esta afección?",
+  "opts": [
+   "Suele deberse a Streptococcus.",
+   "El masaje de la zona es beneficioso.",
+   "Se puede prevenir con antibióticos.",
+   "Se asocia con una menor formación de saliva.",
+   "Se puede evitar con el uso de anticolinérgicos."
+  ],
+  "ans": 3,
+  "why": "Es parotiditis postoperatoria: aparece sobre todo con mala higiene oral, mala ingesta, sonda nasogástrica prolongada y deshidratación, todo lo cual lleva a menor producción de saliva (obstrucción de conductos con infección secundaria). El germen más frecuente es Staphylococcus, no Streptococcus. El tratamiento es antibiótico con cobertura estafilocócica y compresas tibias; la profilaxis antibiótica no está indicada y los anticolinérgicos disminuyen el flujo salival y aumentan el riesgo.",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 469 del PDF (pregunta 15)",
+   "de Virgilio ABSITE 3.ª ed., p. 474 del PDF (respuesta 15.A)"
+  ],
+  "tema": "complicaciones",
+  "nota": "Clave original: D (resaltado). Las opciones del banco difieren de la edición del ABSITE consultada (allí la correcta es 'Staphylococcus'), pero la D del banco es consistente con el texto del libro (menor producción de saliva)."
+ },
+ {
+  "k": "5e083b1470",
+  "estado": "confirmada",
+  "stem": "Una mujer de 69 años presenta diarrea copiosa, fiebre, deshidratación y dolor abdominal. Fue hospitalizada hace 4 semanas por neumonía. La paciente muestra dolor abdominal difuso en el examen con defensa y rebote. Las radiografías simples de abdomen revelan un colon marcadamente distendido sin aire libre. La temperatura es de 38,5ºC 103 °F y el recuento de glóbulos blancos es de 25 000 células/μL. Después de la hidratación con líquidos, el tratamiento definitivo debe consistir en:",
+  "opts": [
+   "Flagyl (metronidazol) oral",
+   "Vancomicina oral",
+   "Flagyl (metronidazol) intravenoso (IV)",
+   "Descompresión colonoscópica",
+   "Colectomía"
+  ],
+  "ans": 4,
+  "why": "Cuadro de colitis por C. difficile grave y complicada: leucocitos 25 000, colon muy distendido y peritonitis (defensa y rebote). Sabiston indica que el abordaje quirúrgico clásico es la colectomía total abdominal, reservada habitualmente para pacientes con peritonitis, perforación, isquemia, necrosis o megacolon tóxico. Los antibióticos (vancomicina oral, metronidazol IV) son tratamiento de la ICD fulminante pero no el tratamiento definitivo cuando hay peritonitis; la descompresión colonoscópica no figura como manejo.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 255 del PDF (infección por Clostridium difficile, abordaje quirúrgico)",
+   "Sabiston 21.ª ed., p. 256 del PDF (tabla 11.5 IDSA/SHEA)",
+   "de Virgilio ABSITE 3.ª ed., p. 153 del PDF (C. difficile fulminante: considerar colectomía total abdominal)"
+  ],
+  "tema": "complicaciones",
+  "nota": "INDIRECTA: la pregunta no está literal en los libros; se aplica el criterio de Sabiston (colectomía para ICD con peritonitis). Clave original: E (resaltado). Opción C reparada con 'intravenoso (IV)' visible en el original."
+ },
+ {
+  "k": "cbdbce79d5",
+  "estado": "confirmada",
+  "stem": "Un paciente de 69 años con un tumor en la unión rectosigmoidea se somete a una colectomía sigmoidea laparoscópica. El dolor posoperatorio está bien controlado con anestesia epidural torácica controlada por el paciente. El primer día posoperatorio, se inicia la anticoagulación profiláctica con heparina de bajo peso molecular (HBPM). Se está drenando la vejiga con un catéter de Foley permanente. ¿Cuál de las siguientes afirmaciones es verdadera con respecto a la anestesia epidural?",
+  "opts": [
+   "El cateterismo vesical debe continuar mientras esté colocada la epidural torácica.",
+   "Se debe suspender la administración de HBPM durante 24 horas antes de retirar la epidural torácica.",
+   "El riesgo de infección del tracto urinario es el mismo independientemente de si el catéter urinario se retira el primer día del posoperatorio en comparación con el tercer día del posoperatorio.",
+   "El riesgo de retención urinaria no es significativamente mayor con la retirada temprana del catéter de Foley",
+   "No se debe reiniciar la heparina no fraccionada durante al menos 4 horas después de la retirada de un catéter epidural."
+  ],
+  "ans": 3,
+  "why": "El ABSITE indica que retirar la sonda de Foley en el día 1 postoperatorio con epidural torácica disminuye significativamente las infecciones urinarias con cambios mínimos en la retención urinaria (medida por recateterización), por lo que el riesgo de retención no es significativamente mayor con el retiro temprano. No es obligatorio mantener la sonda mientras haya epidural (A); la HBPM no debe darse dentro de las 12 h previas al retiro del catéter epidural (no 'suspenderse 24 h', B); el riesgo de ITU sí es menor con retiro temprano (C); y la heparina no fraccionada puede reiniciarse a la hora (E, que habla de 4 h, corresponde a la HBPM).",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 469 del PDF (pregunta 17)",
+   "de Virgilio ABSITE 3.ª ed., p. 474-475 del PDF (respuesta 17.D)"
+  ],
+  "tema": "complicaciones",
+  "nota": "Clave original: D (resaltado), coincide."
+ },
+ {
+  "k": "2a8c80da70",
+  "estado": "confirmada",
+  "stem": "Una mujer de 25 años desarrolla fiebre de 104 °F 12 horas después de una colecistectomía abierta. En el examen, tiene drenaje purulento y maloliente de su herida. Se somete al tratamiento adecuado y el cultivo de la herida muestra bacilos grampositivos. ¿Cuál de las siguientes afirmaciones es verdadera con respecto a esta paciente y su condición?",
+  "opts": [
+   "El organismo causal es un aerobio.",
+   "Esta afección se puede tratar de forma conservadora pero debe llevarse al quirófano si hay peritonitis difusa.",
+   "Los antibióticos de amplio espectro y la reanimación con líquidos resuelven por sí solos la mayoría de los casos.",
+   "El organismo produce una endotoxina.",
+   "La clindamicina debe incluirse en el tratamiento."
+  ],
+  "ans": 4,
+  "why": "Fiebre alta a las 12 h con drenaje purulento y maloliente y bacilos grampositivos en el cultivo indica infección necrosante clostridial postoperatoria (en el ABSITE: causada típicamente por Streptococcus pyogenes o Clostridium perfringens, bacilo grampositivo anaerobio productor de alfatoxina, una exotoxina). La clindamicina limita la producción de toxina y se incluye en el tratamiento, junto con antibióticos de amplio espectro y desbridamiento quirúrgico urgente. Es falso que el germen sea aerobio (A), que se maneje conservadoramente (B), que antibióticos y líquidos resuelvan la mayoría (C) y que produzca endotoxina (D, produce exotoxina).",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 469 del PDF (pregunta 18)",
+   "de Virgilio ABSITE 3.ª ed., p. 475 del PDF (respuesta 18.E)"
+  ],
+  "tema": "iso",
+  "nota": "MAL HECHA: la opción D estaba cortada ('El organismo produce una'); en el original continúa 'endotoxina.' en la columna siguiente y se repara. Clave original: E (resaltado), coincide."
+ },
+ {
+  "k": "bdb30bdad2",
+  "estado": "confirmada",
+  "stem": "Una mujer de 34 años se somete a una tiroidectomía subtotal por enfermedad de Graves. En la sala de recuperación, presenta ansiedad y dificultad respiratoria progresiva con estridor. Su incisión está abultada y tensa al examen. El paso inicial más importante sería:",
+  "opts": [
+   "Epinefrina racémica nebulizada",
+   "Intubación de secuencia rápida",
+   "Aspiración con aguja de la herida del cuello",
+   "Examen ecográfico del cuello",
+   "Apertura rápida de la incisión junto a la cama"
+  ],
+  "ans": 4,
+  "why": "Hematoma cervical expansivo tras tiroidectomía con estridor: el ABSITE indica que abrir rápidamente la incisión junto a la cama es lo necesario porque la descompresión urgente es la forma más rápida de restablecer la función respiratoria; luego se hace la hemostasia definitiva en quirófano. La intubación puede fallar por compresión y desviación traqueal y edema, la aspiración con aguja es insuficiente, la ecografía retrasa la descompresión y la epinefrina racémica no sirve cuando el estridor se debe a compresión externa.",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 469 del PDF (pregunta 19)",
+   "de Virgilio ABSITE 3.ª ed., p. 475 del PDF (respuesta 19.E)"
+  ],
+  "tema": "complicaciones",
+  "nota": "Clave original: E (resaltado), coincide."
+ },
+ {
+  "k": "2aa6e00708",
+  "estado": "confirmada",
+  "stem": "Un día después de una colectomía izquierda por diverticulitis recurrente, se observa que un paciente tiene una elevación de su creatinina sérica. Otros análisis de laboratorio no muestran nada destacable. Tiene una diuresis de 30 a 50 ml/hora. Una ecografía renal no muestra evidencia de anormalidades con la excepción de ascitis. La tomografía computarizada (TC) muestra discontinuidad del uréter izquierdo con extravasación de contraste a nivel del borde pélvico. ¿Cuál de las siguientes afirmaciones sobre esta lesión es verdadera?",
+  "opts": [
+   "La colocación de stents ureterales habría prevenido esta complicación.",
+   "No se debe realizar una reoperación inmediata.",
+   "Se debe colocar una nefrostomía percutánea.",
+   "Se debe colocar un stent retrógrado.",
+   "Una ureteroneocistostomía probablemente sea una mejor opción que una ureteroureterostomía."
+  ],
+  "ans": 4,
+  "why": "Lesión de uréter izquierdo a nivel del borde pélvico tras colectomía. El ABSITE indica que para lesiones pélvicas se necesita ureteroneocistostomía, mientras que para lesiones del uréter medio se prefiere la ureteroureterostomía. Los stents ureterales previos pueden ayudar a identificar la lesión pero no se correlacionan con menos lesiones (A); si se descubre en la primera semana, en general se recomienda reoperar (B es falsa); la nefrostomía percutánea o el stent retrógrado se indican si la reoperación es peligrosa, más allá de 10 días (C, D).",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 470 del PDF (pregunta 20)",
+   "de Virgilio ABSITE 3.ª ed., p. 475 del PDF (respuesta 20.E)"
+  ],
+  "tema": "complicaciones",
+  "nota": "MAL HECHA: el enunciado estaba cortado ('sobre esta ¿La lesión es verdadera?') y la opción A incompleta; se reparan con el original. Clave original: E (resaltado), coincide."
+ },
+ {
+  "k": "a697a1f30a",
+  "estado": "confirmada",
+  "stem": "Dos días después de sufrir una lesión por aplastamiento importante en las extremidades inferiores bilaterales a causa de una colisión de vehículos de motor, una mujer de 32 años se vuelve oligúrica y solo produce poca orina oscura. La tira reactiva de orina revela 4+ de sangre y el análisis de orina de seguimiento muestra de 5 a 10 glóbulos rojos por campo de gran aumento. ¿Cuál de las siguientes medidas es la mejor para prevenir la lesión renal aguda?",
+  "opts": [
+   "Fasciotomías urgentes de cuatro compartimentos",
+   "Diuréticos de asa",
+   "Hidratación enérgica con líquidos intravenosos",
+   "Alcalinización de la orina con bicarbonato de sodio intravenoso",
+   "Manitol"
+  ],
+  "ans": 2,
+  "why": "Lesión por aplastamiento con orina positiva para sangre en la tira pero casi sin glóbulos rojos: rabdomiólisis. El ABSITE indica que el manejo es la hidratación intravenosa enérgica para mantener diuresis >100 ml/h, con al menos 200 cc/h al inicio. El bicarbonato y el manitol son de uso controvertido y un estudio retrospectivo no mostró diferencia frente a la reanimación con volumen sola; los diuréticos de asa no se usan para prevenir la lesión renal; la fasciotomía trata el compartimental, pero con presiones normales no cambia la estrategia de prevención.",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 470 del PDF (pregunta 21)",
+   "de Virgilio ABSITE 3.ª ed., p. 475-476 del PDF (respuesta 21.C)"
+  ],
+  "tema": "complicaciones",
+  "nota": "Clave original: C (resaltado), coincide."
+ },
+ {
+  "k": "a55a395fbc",
+  "estado": "confirmada",
+  "stem": "Una mujer de 28 años se somete a adhesiólisis por una obstrucción aguda del intestino delgado. Durante el curso de la cirugía, requiere una resección ileal segmentaria con anastomosis primaria. El día 6 del posoperatorio, se observa que tiene un líquido espeso de color bilis que emana de la herida de la línea media. Después de la hidratación intravenosa, el siguiente paso en el tratamiento debe ser:",
+  "opts": [
+   "Tomografía computarizada del abdomen",
+   "Serie gastrointestinal superior hidrosoluble con tratamiento del intestino delgado",
+   "Fistulograma",
+   "Reexploración operatoria",
+   "Octreotida"
+  ],
+  "ans": 0,
+  "why": "Es una fístula enterocutánea tras anastomosis ileal. El ABSITE indica estabilizar primero con hidratación y control de la sepsis; luego el mejor estudio inicial es la TC de abdomen, que identifica abscesos que requieran drenaje y descarta obstrucción distal. No se reopera de inmediato porque la reentrada es peligrosa por adherencias vasculares y los cierres tempranos suelen fallar (el tratamiento conservador se mantiene al menos 6 semanas), y la octreotida no ha mostrado acelerar el cierre ni reducir la mortalidad.",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 467 del PDF (pregunta 4)",
+   "de Virgilio ABSITE 3.ª ed., p. 472 del PDF (respuesta 4.A)"
+  ],
+  "tema": "complicaciones",
+  "nota": "MAL HECHA: el registro es una copia rota de la pregunta 5e65f89108 (mismo enunciado cortado); en el original las opciones D y E de esa copia ('Hernia interna…', 'Ruptura de la anastomosis…') son restos de otra pregunta y las opciones correctas están en la copia completa de la misma página. Se repara el texto con la copia completa. Clave original: A (resaltado), coincide."
+ },
+ {
+  "k": "5e65f89108",
+  "estado": "confirmada",
+  "stem": "Una mujer de 28 años se somete a adhesiólisis por una obstrucción aguda del intestino delgado. Durante el curso de la cirugía, requiere una resección ileal segmentaria con anastomosis primaria. El día 6 del posoperatorio, se observa que tiene un líquido espeso de color bilis que emana de la herida de la línea media. Después de la hidratación intravenosa, el siguiente paso en el tratamiento debe ser:",
+  "opts": [
+   "Tomografía computarizada del abdomen",
+   "Serie gastrointestinal superior hidrosoluble con tratamiento del intestino delgado",
+   "Fistulograma",
+   "Reexploración operatoria",
+   "Octreotida"
+  ],
+  "ans": 0,
+  "why": "Es una fístula enterocutánea tras anastomosis ileal. El ABSITE indica estabilizar primero con hidratación y control de la sepsis; luego el mejor estudio inicial es la TC de abdomen, que identifica abscesos que requieran drenaje y descarta obstrucción distal. No se reopera de inmediato porque la reentrada es peligrosa por adherencias vasculares y los cierres tempranos suelen fallar (el tratamiento conservador se mantiene al menos 6 semanas), y la octreotida no ha mostrado acelerar el cierre ni reducir la mortalidad.",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 467 del PDF (pregunta 4)",
+   "de Virgilio ABSITE 3.ª ed., p. 472 del PDF (respuesta 4.A)"
+  ],
+  "tema": "complicaciones",
+  "nota": "MAL HECHA: el enunciado traía basura de la conversión al final ('adhesiólisis ino delgado. equiere una anastomosis…'), que se elimina; no cambia la respuesta. Clave original: A (resaltado), coincide."
+ },
+ {
+  "k": "f7707d8e98",
+  "estado": "confirmada",
+  "stem": "El predictor más importante de isquemia colónica después de la reparación de un aneurisma aórtico abdominal roto es:",
+  "opts": [
+   "Edad",
+   "Presencia de shock preoperatorio",
+   "Tiempo hasta la operación",
+   "Presencia de enfermedad cardíaca asociada",
+   "Ligadura intraoperatoria de una arteria mesentérica inferior permeable"
+  ],
+  "ans": 1,
+  "why": "El ABSITE indica que el mayor factor de riesgo de isquemia colónica tras reparar un aneurisma aórtico roto es la hipotensión preoperatoria prolongada (shock). En pacientes con presión estable, la edad, el tiempo hasta la operación y la cardiopatía asociada tienen poco efecto, y la permeabilidad de la arteria mesentérica inferior no es buen predictor por la abundante circulación colateral.",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 467 del PDF (pregunta 5)",
+   "de Virgilio ABSITE 3.ª ed., p. 472 del PDF (respuesta 5.B)"
+  ],
+  "tema": "complicaciones",
+  "nota": "Clave original: B (resaltado), coincide. La opción E del banco habla de ligadura intraoperatoria de IMA permeable; el ABSITE (opción E: permeabilidad preoperatoria de la IMA) la descarta como predictor."
+ },
+ {
+  "k": "5e86f9bded",
+  "estado": "confirmada",
+  "stem": "Cinco días después de una resección gástrica Billroth II por una úlcera sangrante, el paciente presenta fiebre alta, hipotensión, taquicardia y peritonitis generalizada. Esto probablemente represente:",
+  "opts": [
+   "Pancreatitis posoperatoria",
+   "Colecistitis acalculosa",
+   "Explosión del muñón duodenal",
+   "Hemorragia intraabdominal",
+   "Dehiscencia de la herida"
+  ],
+  "ans": 2,
+  "why": "La explosión del muñón duodenal ocurre tras Billroth II, cuando la presión retrógrada rompe el cierre del muñón y produce sepsis abdominal y peritonitis. La pancreatitis posoperatoria es poco probable que cause peritonitis; la dehiscencia de herida se manifiesta por drenaje abundante de líquido seroso salmón; la colecistitis acalculosa cursa con dolor en hipocondrio derecho; y la hemorragia intraabdominal rara vez cursa con sepsis.",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 467 del PDF (pregunta 7)",
+   "de Virgilio ABSITE 3.ª ed., p. 472 del PDF (respuesta 7.C)"
+  ],
+  "tema": "complicaciones",
+  "nota": "Clave original: C (resaltado), coincide."
+ },
+ {
+  "k": "dee69cf8ba",
+  "estado": "confirmada",
+  "stem": "¿Cuál de las siguientes modalidades tiene MENOS probabilidad de ayudar a prevenir complicaciones pulmonares posoperatorias en un fumador varón de 65 años?",
+  "opts": [
+   "Uso posoperatorio de un espirómetro de incentivo",
+   "Ejercicios posoperatorios de respiración profunda",
+   "Uso posoperatorio de presión positiva continua en las vías respiratorias",
+   "Dejar de fumar 1 semana antes de la cirugía",
+   "Colocación de una sonda nasogástrica"
+  ],
+  "ans": 4,
+  "why": "Las modalidades de expansión pulmonar posoperatoria (espirómetro de incentivo, respiración profunda, CPAP) reducen las complicaciones pulmonares, y dejar de fumar lo antes posible es lo aconsejado (el metaanálisis descartó que dejarlo pocas semanas antes empeore los resultados). El uso rutinario de sonda nasogástrica puede aumentar el riesgo de aspiración y se asocia con más neumonía y atelectasia; solo su uso selectivo (náuseas, vómitos, distensión) es probablemente protector.",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 468 del PDF (pregunta 8)",
+   "de Virgilio ABSITE 3.ª ed., p. 472 del PDF (respuesta 8.E)",
+   "de Virgilio ABSITE 3.ª ed., p. 473 del PDF (respuesta 12, sonda nasogástrica)"
+  ],
+  "tema": "complicaciones",
+  "nota": "Clave original: E (resaltado), coincide."
+ }
+]

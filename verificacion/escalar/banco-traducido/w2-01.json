@@ -1,0 +1,164 @@
+[
+ {
+  "k": "2b625b512d",
+  "sec": "Abdomen hernia",
+  "stem": "Un paciente de 30 años se sometió a una laparotomía exploratoria por traumatismo. ¿Cuál de las siguientes técnicas de cierre se asocia con el menor riesgo de desarrollar una hernia incisional?",
+  "opts": [
+   "Colocar los puntos separados 1 cm entre sí y a 1 cm del borde fascial.",
+   "Colocar los puntos separados 5 mm entre sí y a 5 mm del borde fascial.",
+   "Colocar los puntos separados 1 cm entre sí y a 5 mm del borde fascial.",
+   "Utilizar sutura continua con una relación entre la longitud de la sutura y la longitud de la herida de 2:1.",
+   "Utilizar sutura continua con una relación entre la longitud de la sutura y la longitud de la herida de 3:1."
+  ],
+  "clave_original": 1,
+  "origen_clave": "resaltado",
+  "archivo": "BANCO TRADUCIDO - Cx 1 (1).pdf",
+  "pagina": 5,
+  "motivo": "semana 2",
+  "tema": "suturas"
+ },
+ {
+  "k": "da4d57023c",
+  "sec": "Páncreas",
+  "stem": "Una mujer de 61 años se somete a una pancreatoduodenectomía (procedimiento de Whipple). En el quinto día posoperatorio presenta hipotensión, taquicardia y dolor abdominal intenso. La sonda nasogástrica muestra contenido bilioso. Tras administrar 2 litros de líquidos, la presión arterial mejora a 110 mmHg. La tomografía revela una cantidad importante de líquido libre con una atenuación de 25 unidades Hounsfield. ¿Cuál es el siguiente paso en el manejo?",
+  "opts": [
+   "Angiografía con embolización.",
+   "Reintervención quirúrgica inmediata.",
+   "Infusión intravenosa de octreótido.",
+   "Transfusión de sangre y traslado a cuidados intensivos.",
+   "Endoscopia digestiva alta."
+  ],
+  "clave_original": null,
+  "origen_clave": null,
+  "archivo": "BANCO TRADUCIDO - Cx 1 (1).pdf",
+  "pagina": 27,
+  "motivo": "sin clave original",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "bc500a99bc",
+  "sec": "Estómago",
+  "stem": "Una mujer de 62 años acude al control dos semanas después de una resección anterior baja con ileostomía en asa de protección por cáncer rectal. Sus incisiones están cicatrizando bien. Refiere que la ostomía produce 1,9 litros diarios y que ha duplicado su ingesta de líquidos debido al aumento de la sed. La creatinina sérica es normal y no presenta alteraciones electrolíticas. ¿Cuál es el mejor tratamiento?",
+  "opts": [
+   "Hospitalización para hidratación intravenosa.",
+   "Loperamida oral y seguimiento ambulatorio estrecho.",
+   "Revisión de la ostomía hacia una ubicación más distal.",
+   "Metilnaltrexona y seguimiento ambulatorio estrecho.",
+   "Observación."
+  ],
+  "clave_original": null,
+  "origen_clave": null,
+  "archivo": "BANCO TRADUCIDO - Cx 1 (1).pdf",
+  "pagina": 45,
+  "motivo": "sin clave original",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "fd6769e18f",
+  "sec": "Estómago",
+  "stem": "Un hombre de 55 años con antecedente de uso intensivo de antiinflamatorios no esteroideos es hospitalizado por una úlcera antral perforada. Se realiza una reconstrucción de Billroth II. En el cuarto día posoperatorio presenta dolor abdominal agudo e inestabilidad hemodinámica. ¿Cuál es la complicación más probable?",
+  "opts": [
+   "Fuga de la anastomosis gastroyeyunal.",
+   "Síndrome del asa eferente.",
+   "Dehiscencia del muñón duodenal.",
+   "Úlcera marginal.",
+   "Hernia interna."
+  ],
+  "clave_original": null,
+  "origen_clave": null,
+  "archivo": "BANCO TRADUCIDO - Cx 1 (1).pdf",
+  "pagina": 45,
+  "motivo": "sin clave original",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "d92803d174",
+  "sec": "Estómago",
+  "stem": "¿Cuál de las siguientes intervenciones ha demostrado ser la más eficaz para reducir el íleo posoperatorio en pacientes sometidos a resección intestinal?",
+  "opts": [
+   "Deambulación temprana.",
+   "Masticar chicle.",
+   "Alvimopán.",
+   "Ketorolaco combinado con reducción del uso de opioides.",
+   "Colocación de una sonda nasogástrica."
+  ],
+  "clave_original": null,
+  "origen_clave": null,
+  "archivo": "BANCO TRADUCIDO - Cx 1 (1).pdf",
+  "pagina": 50,
+  "motivo": "sin clave original",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "aab2bdc248",
+  "sec": "Estómago",
+  "stem": "Un hombre de 50 años se somete a una colonoscopia de cribado bajo sedación intravenosa. Cerca del final del procedimiento queda brevemente inconsciente y necesita estímulo esternal para despertar. Se suspende la anestesia y se completa el procedimiento. En recuperación se realiza una radiografía de tórax para descartar aspiración: no hay consolidación pulmonar, pero se observa aire libre bajo el diafragma. El paciente no tiene molestias, el abdomen está blando, desea comer y sus signos vitales son normales. ¿Cuál es el siguiente paso?",
+  "opts": [
+   "Laparotomía exploratoria.",
+   "Laparoscopia diagnóstica.",
+   "Exámenes abdominales seriados durante seis horas.",
+   "Hospitalización, antibióticos intravenosos y reposo intestinal.",
+   "Alta a domicilio."
+  ],
+  "clave_original": null,
+  "origen_clave": null,
+  "archivo": "BANCO TRADUCIDO - Cx 1 (1).pdf",
+  "pagina": 54,
+  "motivo": "sin clave original",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "5a351af483",
+  "sec": "Estómago",
+  "stem": "Un hombre de 47 años con obesidad mórbida se sometió ayer por la mañana a sigmoidectomía de urgencia con colostomía terminal por diverticulitis perforada. Durante la evaluación posoperatoria, la mucosa del estoma se observa difusamente oscura. Al examinarla con un tubo de ensayo y una luz, el área oscura parece superficial a la fascia. ¿Cuál es la conducta?",
+  "opts": [
+   "Reexploración en quirófano, resección del colon isquémico y reubicación del estoma.",
+   "Reexploración en quirófano, resección segmentaria del colon y colocación del estoma en el mismo sitio.",
+   "Reexploración en quirófano, preparación intestinal intraoperatoria y anastomosis colónica primaria.",
+   "Observación y reevaluación de la colostomía en 12–24 horas.",
+   "Antibióticos intravenosos."
+  ],
+  "clave_original": null,
+  "origen_clave": null,
+  "archivo": "BANCO TRADUCIDO - Cx 1 (1).pdf",
+  "pagina": 54,
+  "motivo": "sin clave original",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "4648e11f9a",
+  "sec": "Estómago",
+  "stem": "Un hombre de 55 años se somete a una colonoscopia de cribado. Se reseca con asa fría un pólipo pediculado de aspecto benigno, de 1 cm, en el colon sigmoide. Cuatro horas después presenta dolor intenso en el cuadrante inferior izquierdo. La tomografía muestra aire intraperitoneal libre y mínima inflamación de la grasa alrededor del sigmoide. ¿Cuál es el mejor tratamiento?",
+  "opts": [
+   "Colostomía proximal derivativa.",
+   "Resección del sigmoide con colostomía terminal y cierre del recto.",
+   "Resección del sigmoide con anastomosis primaria.",
+   "Cierre primario de la perforación.",
+   "Antibióticos de amplio espectro y descompresión nasogástrica."
+  ],
+  "clave_original": null,
+  "origen_clave": null,
+  "archivo": "BANCO TRADUCIDO - Cx 1 (1).pdf",
+  "pagina": 57,
+  "motivo": "sin clave original",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "98cf3f1d28",
+  "sec": "Estómago",
+  "stem": "Cinco días después de una apendicectomía, se observa salida de heces líquidas por la herida del cuadrante inferior derecho. El paciente está hemodinámicamente estable, afebril y tolera la alimentación oral. ¿Cuál de las siguientes afirmaciones sobre esta condición es verdadera?",
+  "opts": [
+   "Debe mantenerse en ayuno y recibir nutrición parenteral.",
+   "Debe iniciarse octreótido.",
+   "Debe someterse inmediatamente a reexploración y cecostomía.",
+   "Debe someterse inmediatamente a reexploración y colectomía derecha.",
+   "Esta condición se resuelve espontáneamente en la mayoría de los casos."
+  ],
+  "clave_original": null,
+  "origen_clave": null,
+  "archivo": "BANCO TRADUCIDO - Cx 1 (1).pdf",
+  "pagina": 57,
+  "motivo": "sin clave original",
+  "tema": "complicaciones"
+ }
+]

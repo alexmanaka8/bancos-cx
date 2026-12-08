@@ -1,0 +1,296 @@
+[
+ {
+  "k": "caa7a28106",
+  "estado": "dudosa",
+  "stem": "El factor más importante para reducir la mortalidad por una fístula del intestino delgado es:",
+  "opts": [
+   "Intervención quirúrgica temprana",
+   "Prevención de lesiones en la piel",
+   "Esperar al menos 6 semanas antes de operar",
+   "Control de la sepsis",
+   "Uso de nutrición parenteral total (NPT)"
+  ],
+  "ans": null,
+  "why": "Pasada a dudosa por el supervisor: Es una deducción (INDIRECTA). El ABSITE p. 472 también respalda la opción C (reoperar antes de 6 semanas aumenta la mortalidad), así que hay dos opciones defendibles. (El revisor había propuesto la opción D.) Sabiston indica que con mejor soporte nutricional y cuidados críticos la septicemia es hoy la causa más frecuente de muerte en pacientes con fístulas de intestino delgado, y que 'el control de la septicemia es crucial' (drenar las infecciones y dar el antibiótico adecuado, tras lo cual se controla el drenaje, la piel y la nutrición). El ABSITE también dice que el manejo empieza por estabilizar con líquidos y controlar la sepsis. La NPT ayuda al estado nutricional pero no es el factor que más reduce la mortalidad; la cirugía temprana no es lo indicado (el ABSITE dice que reoperar antes de 6 semanas aumenta mortalidad y recurrencia) y la protección de la piel es un cuidado de apoyo posterior al control de la sepsis.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1316 del PDF",
+   "de Virgilio, Review of Surgery for ABSITE and Boards 3.ª ed., p. 472 del PDF"
+  ],
+  "nota": "INDIRECTA: ninguna fuente enuncia literalmente 'el factor más importante para reducir la mortalidad', pero Sabiston dice que la sepsis es la causa más frecuente de muerte y que su control es crucial. El ABSITE (p. 472) también afirma que esperar al menos 6 semanas antes de reoperar evita mayor mortalidad (la opción C tiene algo de respaldo, pero no se presenta como el factor principal). Clave original: D (resaltado).",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "387b65804c",
+  "estado": "confirmada",
+  "stem": "¿Cuál de las siguientes ha demostrado ser el medio más eficaz para reducir el íleo postoperatorio en pacientes sometidos a resección intestinal?",
+  "opts": [
+   "Deambulación precoz",
+   "Masticar chicle",
+   "Alvimopan",
+   "Ketorolac combinado con reducción de opioides",
+   "Intubación nasogástrica"
+  ],
+  "ans": 2,
+  "why": "El ABSITE responde que el agente más eficaz para reducir el íleo postoperatorio en pacientes con resección intestinal es el alvimopán, un antagonista de receptores opioides µ que mejora el íleo en ensayos aleatorizados sin afectar la analgesia. La deambulación precoz y la intubación nasogástrica no se asociaron a resolución más temprana; ketorolaco con reducción de opioides acorta el íleo en la mayoría de estudios pero el libro lo ubica por debajo; masticar chicle tiene resultados contradictorios.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE and Boards 3.ª ed., p. 148 del PDF"
+  ],
+  "nota": "Clave original: C (resaltado). Pregunta idéntica al ABSITE (p. 140 del PDF, respuesta p. 148).",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "4988ec3cd6",
+  "estado": "confirmada",
+  "stem": "Una mujer de 82 años en PO4 de una resección de colon sigmoides por diverticulitis ha evolucionado favorablemente en su postoperatorio pero aún no elimina gases. Durante la noche la diuresis ha disminuido a 20 cc/hora y la paciente ha tenido varios episodios de emesis. Los análisis de laboratorio indican: BUN 40 mg/dl, creatinina sérica 1,5 mg/dl. El sodio urinario es de 10 meq/l. ¿Cuál es la causa más probable de la oliguria en esta paciente?",
+  "opts": [
+   "ileo postoperatorio",
+   "hemorragia intraabdominal",
+   "hipotensión intraoperatoria",
+   "peritonitis por perforación intestinal",
+   "nefrotoxicidad inducida por fármacos"
+  ],
+  "ans": 0,
+  "why": "El ABSITE explica que con BUN/creatinina elevados y sodio urinario bajo (<20 mEq/L) la oliguria es prerrenal; con vómitos y sin eliminar gases, el diagnóstico más probable es íleo, que secuestra líquido en el abdomen, reduce el flujo renal y el sodio urinario bajo refleja ADH elevada por hipovolemia. La hemorragia y la hipotensión intraoperatoria se esperarían más temprano; la nefrotoxicidad por fármacos es lesión intrínseca y no cursaría con sodio urinario bajo.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE and Boards 3.ª ed., p. 414 del PDF",
+   "de Virgilio, Review of Surgery for ABSITE and Boards 3.ª ed., p. 410 del PDF"
+  ],
+  "nota": "Clave original: A (resaltado). Texto reparado (palabras pegadas por la conversión: 'Durante la noche', 'episodios de emesis', 'sodio urinario'). El ABSITE trae la misma viñeta (paciente de 76 años, POD 4) con la opción 'ligadura inadvertida del uréter izquierdo' en lugar de 'peritonitis por perforación intestinal'; la respuesta es la misma.",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "1ea720676d",
+  "estado": "confirmada",
+  "stem": "Tras una colectomía derecha por carcinoma de ciego, ocurre una dehiscencia de la anastomosis ileocólica. Se desarrolla una fístula cutánea a través de la incisión media. La principal causa de mortalidad en este paciente es:",
+  "opts": [
+   "Depleción de electrolitos",
+   "Malnutrición",
+   "Hipovolemia",
+   "Sepsis",
+   "Infección de la pared abdominal cerca de la fístula"
+  ],
+  "ans": 3,
+  "why": "Sabiston señala que la septicemia es hoy la causa más frecuente de muerte en pacientes con fístulas del intestino delgado (antes lo eran la malnutrición y las pérdidas de líquido). El ABSITE agrega que sepsis, deshidratación y pérdida de electrolitos/nutrientes son las consecuencias tempranas más graves, y que el manejo inicial incluye controlar la sepsis. Por eso la principal causa de mortalidad es la sepsis, no la depleción de electrolitos, la malnutrición ni la hipovolemia.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1316 del PDF",
+   "de Virgilio, Review of Surgery for ABSITE and Boards 3.ª ed., p. 472 del PDF"
+  ],
+  "nota": "Clave original: D (resaltado). Opción E reparada con el original: 'Infección de la pared abdominal cerca de la fístula' (la conversión la cortó).",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "c3d49f5139",
+  "estado": "confirmada",
+  "stem": "Un hombre de 55 años se somete a una colonoscopía de rutina. Se reseca un pólipo pediculado de 1 cm, de apariencia benigna, en el colon sigmoide. Cuatro horas después, presenta dolor intenso en el cuadrante inferior izquierdo. La TC revela aire libre intraperitoneal con leve estriación de la grasa en el colon sigmoide. ¿Cuál es la mejor conducta?",
+  "opts": [
+   "Colostomía de derivación proximal",
+   "Resección del colon sigmoide con colostomía terminal y cierre del recto",
+   "Resección del colon sigmoide con anastomosis primaria",
+   "Cierre primario de la perforación",
+   "Antibióticos de amplio espectro y descompresión nasogástrica"
+  ],
+  "ans": 3,
+  "why": "El ABSITE explica que, con un pólipo pediculado benigno ya resecado, perforación iatrogénica reciente (4 horas) y escasa estriación grasa, la gran mayoría de lesiones colónicas iatrogénicas se reparan por cierre primario; la resección con colostomía se reserva para perforación de larga data con contaminación fecal difusa, y el manejo conservador es inapropiado en una perforación sintomática.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE and Boards 3.ª ed., p. 168 del PDF",
+   "de Virgilio, Review of Surgery for ABSITE and Boards 3.ª ed., p. 159 del PDF"
+  ],
+  "nota": "Clave original: D (resaltado). Opciones C y E reparadas con el original ('Resección del colon sigmoide con anastomosis primaria'; 'Antibióticos de amplio espectro y descompresión nasogástrica'). El ABSITE advierte que si se usó electrocauterio la lesión térmica puede hacer fallar la reparación primaria.",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "e561cede6d",
+  "estado": "confirmada",
+  "stem": "Un hombre de 50 años se somete a una colonoscopía de detección bajo sedación intravenosa. Cerca del final del procedimiento, se vuelve brevemente no reactivo, requiriendo un estímulo esternal para despertarlo. Los anestésicos intravenosos se suspenden y se completa el procedimiento. En la sala de recuperación, se realiza una radiografía de tórax para descartar una aspiración antes del alta. No hay consolidación en los pulmones, pero se observa aire libre bajo el diafragma. El paciente no tiene quejas, el abdomen está blando, desea comer y sus signos vitales son normales. ¿Cuál de los siguientes es el mejor paso a seguir?",
+  "opts": [
+   "Laparotomía exploradora",
+   "Laparoscopía diagnóstica",
+   "Examen abdominal seriado por 6 horas",
+   "Ingreso hospitalario, antibióticos intravenosos y reposo intestinal",
+   "Alta domiciliaria"
+  ],
+  "ans": 3,
+  "why": "El ABSITE indica que el neumoperitoneo tras colonoscopia puede ser benigno (microperforación o paso transmural de aire), y que en el paciente asintomático, abdomen blando y sin signos sistémicos de sepsis se trata con ingreso, antibióticos intravenosos y reposo intestinal. La laparotomía o laparoscopia son para visceral perforada con sepsis, y el alta no es adecuada si hay sospecha de perforación; el examen seriado debe hacerse además de ingresar, no en su lugar.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE and Boards 3.ª ed., p. 165 del PDF",
+   "de Virgilio, Review of Surgery for ABSITE and Boards 3.ª ed., p. 157 del PDF"
+  ],
+  "nota": "Clave original: D (resaltado). Misma viñeta del ABSITE (pregunta 16). El libro advierte que la recomendación se basa en pocos reportes de casos y un estudio prospectivo.",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "3e68c5a922",
+  "estado": "confirmada",
+  "stem": "Un hombre de 47 años con obesidad mórbida fue sometido a una sigmoidectomía de urgencia con creación de colostomía terminal ayer por una diverticulitis perforada. En la evaluación matutina, la colostomía presenta una mucosa difusamente oscura. Al examinar con un tubo de ensayo y luz, el área afectada parece superficial a la fascia. El manejo consiste en:",
+  "opts": [
+   "Reexploración en quirófano, resección del colon isquémico y reubicación de la colostomía",
+   "Reexploración en quirófano, resección del colon y colocación del estoma en el mismo sitio",
+   "Reexploración en quirófano, preparación intestinal intraoperatoria y anastomosis colónica primaria",
+   "Observación y reevaluación de la colostomía en 12 a 24 horas",
+   "Antibióticos intravenosos"
+  ],
+  "ans": 3,
+  "why": "El ABSITE indica evaluar la extensión de la isquemia del estoma con un tubo de ensayo transparente y una luz hasta el nivel de la fascia: si la isquemia es superficial se observa y el estoma forma la unión mucocutánea por segunda intención (puede retraerse o estenosarse, pero se maneja después); si llega hasta la fascia, se reexplora y revisa. Aquí el área es superficial a la fascia, por lo que corresponde observar y reevaluar en 12 a 24 horas.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE and Boards 3.ª ed., p. 165 del PDF",
+   "de Virgilio, Review of Surgery for ABSITE and Boards 3.ª ed., p. 157 del PDF"
+  ],
+  "nota": "Clave original: D (resaltado). Opciones B, C y E reparadas con el original (B: '...resección del colon y colocación del estoma en el mismo sitio'; C: '...preparación intestinal intraoperatoria y anastomosis colónica primaria'; E: 'Antibióticos intravenosos'). Misma viñeta del ABSITE (pregunta 18).",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "4e3ecc2eee",
+  "estado": "confirmada",
+  "stem": "¿Cuál de los siguientes factores es menos probable que contribuya a una dehiscencia anastomótica luego de cirugía colorrectal por cáncer?",
+  "opts": [
+   "Tiempo operatorio prolongado",
+   "Tumores rectales bajos",
+   "Uso postoperatorio de ketorolaco",
+   "Sexo femenino",
+   "Múltiples disparos de la grapadora lineal"
+  ],
+  "ans": 3,
+  "why": "Sabiston enumera como factores de riesgo de dehiscencia anastomótica el sexo masculino, la obesidad, las anastomosis extraperitoneales bajas, ASA III-V, la cirugía urgente y las complicaciones intraoperatorias; el sexo femenino no figura (es el masculino el factor de riesgo). Una revisión en Diagnostics 2021 confirma 'male gender' como factor no modificable, el uso de AINE como factor modificable (en un estudio, fuga 13,2% con AINE frente a 7,6% sin ellos), que múltiples disparos de la grapadora se asocian a más fuga y que el tiempo operatorio mayor de 3 h se asoció a fugas. Por tanto, el sexo femenino es el menos probable.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1410 del PDF",
+   "Diagnostics (Basel) 2021, 'Updates of Risk Factors for Anastomotic Leakage after Colorectal Surgery' (Europe PMC PMC8700187, https://europepmc.org/article/PMC/PMC8700187)"
+  ],
+  "nota": "INDIRECTA: el sexo femenino no se nombra directamente; se deduce de que las fuentes señalan el sexo masculino como riesgo. Para ketorolaco la fuente habla de AINE en general (con un estudio retrospectivo multicéntrico en contra citado en el mismo artículo). Clave original: D (resaltado).",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "1a00a61fda",
+  "estado": "confirmada",
+  "stem": "Un hombre de 55 años se somete a una colonoscopía de detección. Se extrae un pólipo pediculado benigno de 1 cm del colon sigmoide. Cuatro horas más tarde, desarrolla dolor severo en el cuadrante inferior izquierdo. Una tomografía computarizada revela aire libre intraperitoneal, con escasa estriación grasa alrededor del colon sigmoide. La situación se maneja mejor con:",
+  "opts": [
+   "Colostomía proximal derivativa",
+   "Resección del colon sigmoide con colostomía terminal y cierre del recto",
+   "Resección del colon sigmoide con anastomosis primaria",
+   "Cierre primario de la perforación",
+   "Antibióticos de amplio espectro y descompresión con sonda nasogástrica"
+  ],
+  "ans": 3,
+  "why": "El ABSITE explica que, con un pólipo pediculado benigno resecado y perforación iatrogénica reciente con escasa estriación grasa, la mayoría de lesiones colónicas iatrogénicas se reparan con cierre primario; la resección con colostomía se reserva para perforación de larga data con contaminación fecal difusa y el manejo conservador es inapropiado si hay perforación sintomática.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE and Boards 3.ª ed., p. 168 del PDF",
+   "de Virgilio, Review of Surgery for ABSITE and Boards 3.ª ed., p. 159 del PDF"
+  ],
+  "nota": "Clave original: D (resaltado). Duplicada de c3d49f5139 (misma pregunta con otra redacción). Opciones C y E reparadas con el original ('Resección del colon sigmoide con anastomosis primaria'; 'Antibióticos de amplio espectro y descompresión con sonda nasogástrica').",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "57a15ed60b",
+  "estado": "confirmada",
+  "stem": "Un hombre de 67 años es sometido a artroplastia de cadera. Al cabo de una semana refiere fiebre leve y dolor en la pierna izquierda, desde el muslo hasta la pantorrilla. Dolor con dorsiflexión. Pierna ligeramente descolorida y dolorosa a la palpación del músculo de la pantorrilla. ¿Cuál es el siguiente mejor paso?",
+  "opts": [
+   "Ultrasonido doppler compresivo",
+   "D-dímero",
+   "TAC helicoidal",
+   "Observación",
+   "Gammagrafía V/Q"
+  ],
+  "ans": 0,
+  "why": "Sabiston señala que la ecografía dúplex venosa es la imagen de elección para la TVP, y que el dímero D no debe usarse para detectar TEV en pacientes quirúrgicos o con trauma (lo tienen elevado), en quienes se prefiere el diagnóstico por imagen. Con dolor en la pantorrilla, fiebre leve y signo de dorsiflexión tras una artroplastia de cadera, la sospecha es TVP y el estudio indicado es el dúplex compresivo; el dímero D no sirve en este contexto.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 274 del PDF"
+  ],
+  "nota": "Clave original: A (resaltado). En el pasaje de Sabiston (p. 274) la TAC helicoidal y la gammagrafía V/Q no se presentan como estudio de elección para TVP.",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "8fc3dba201",
+  "estado": "dudosa",
+  "stem": "Una mujer de 52 años post-colecistectomía refiere dolor en la pierna izquierda. Antecedentes: cáncer pulmonar con metástasis colónica, DM2 y anemia por sangrado GI leve. Se palpa cordón en el lateral de la pantorrilla, pierna caliente e hinchada. ¿Cuál es el siguiente mejor paso?",
+  "opts": [
+   "Heparina",
+   "Heparina seguida de warfarina",
+   "Aspirina",
+   "Heparina de bajo peso molecular",
+   "Filtro de vena cava"
+  ],
+  "ans": null,
+  "why": "El ABSITE dice que la indicación más fuerte de filtro de vena cava es un evento tromboembólico (TVP o EP) con contraindicación para anticoagular (por ejemplo, sangrado gastrointestinal activo). Pero el enunciado no confirma el diagnóstico (no hay dúplex): un cordón palpable en la pantorrilla sugiere trombosis venosa superficial, que puede coexistir con TVP en 5-40% y por eso el ABSITE considera esencial un dúplex del sistema venoso; Sabiston lo señala como imagen de elección para TVP. Además el sangrado es 'leve', no activo. Con estos datos el siguiente mejor paso podría ser el dúplex (no listado) o, si se asume TVP con contraindicación, el filtro; la evidencia no permite decidir.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE and Boards 3.ª ed., p. 300 del PDF",
+   "de Virgilio, Review of Surgery for ABSITE and Boards 3.ª ed., p. 301 del PDF",
+   "Sabiston 21.ª ed., p. 274 del PDF"
+  ],
+  "nota": "Clave original: E, filtro de vena cava (resaltado). Faltan en el enunciado datos que deciden: no confirma TVP y el sangrado GI es leve, no una contraindicación absoluta documentada. Ninguna opción es el dúplex.",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "342f629d91",
+  "estado": "confirmada",
+  "stem": "Un hombre de 44 años se presenta al departamento de emergencias (ED) con una temperatura de 39.4 °C (103 °F). Está hipotenso a pesar de una carga de líquidos de 2 litros. Se lo prepara para una colocación de un catéter venoso central de 9 French en la vena yugular interna derecha para iniciar vasopresores mientras se investiga la causa subyacente. Después de colocar el catéter, se observa sangrado pulsátil desde el mismo. ¿Cuál es el mejor paso siguiente?",
+  "opts": [
+   "Cambiar a un catéter más pequeño en la sala de emergencias, trasladar al paciente a la unidad",
+   "Retirar inmediatamente el catéter y aplicar presión durante 10 a 15 minutos.",
+   "Retirar inmediatamente el catéter y luego solicitar un estudio Doppler dúplex del cuello.",
+   "Retirar el catéter bajo exposición quirúrgica directa.",
+   "Trasladar al paciente a la UCI, luego retirar el catéter, aplicar presión y colocar una sutura en la piel."
+  ],
+  "ans": 3,
+  "why": "El ABSITE explica que el pinchazo de la carótida con una aguja se maneja retirando y comprimiendo 10 minutos, pero si la arteria fue canulada con dilatador o catéter (catéter de 9 French) no se debe retirar a ciegas por riesgo de hemorragia que comprometa la vía aérea: es más seguro retirarlo en quirófano con exposición quirúrgica directa y reparar la arteria con sutura.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE and Boards 3.ª ed., p. 301 del PDF"
+  ],
+  "nota": "Clave original: D (resaltado). Opción A truncada en el banco ('Cambiar a un catéter más pequeño en la sala de emergencias, trasladar al paciente a la unidad...'); no cambia la respuesta. El enunciado no dice que sea la carótida, pero el sangrado pulsátil por el catéter la implica (el ABSITE lo plantea así).",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "258276e8b3",
+  "estado": "confirmada",
+  "stem": "¿Cuál es el cambio electrocardiográfico más común tras un embolismo pulmonar (EP)?",
+  "opts": [
+   "Fibrilación auricular",
+   "Bloqueo de rama derecha",
+   "Cambios inespecíficos del ST y de la onda T",
+   "Patrón S1Q3T3",
+   "Taquicardia sinusal"
+  ],
+  "ans": 4,
+  "why": "El ABSITE responde que el cambio electrocardiográfico más frecuente tras una embolia pulmonar es la taquicardia sinusal (casi la mitad de los pacientes); el patrón S1Q3T3 es el clásico pero no suele estar presente, y refleja sobrecarga del ventrículo derecho; el bloqueo de rama derecha ocurre con dilatación del VD. Sabiston concuerda en que el ECG 'suele mostrar taquicardia', y también puede dar cambios inespecíficos de la onda T, desviación del eje derecho, BRD o S1Q3T3.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE and Boards 3.ª ed., p. 300 del PDF",
+   "Sabiston 21.ª ed., p. 274 del PDF"
+  ],
+  "nota": "Clave original: E (resaltado). Sabiston no la nombra como 'la más frecuente' pero la cita primero ('suele mostrar taquicardia').",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "61d6e84ce4",
+  "estado": "confirmada",
+  "stem": "Los pacientes con trauma que presentan qué tipo de lesión tienen mayor riesgo de tromboembolismo venoso?",
+  "opts": [
+   "Traumatismo craneal",
+   "Fractura de fémur",
+   "Fractura pélvica",
+   "Esplenectomía",
+   "Lesión de médula espinal"
+  ],
+  "ans": 4,
+  "why": "El ABSITE, citando a Geerts (NEJM 1994), indica que en trauma las lesiones con mayor riesgo de TEV fueron la lesión de médula espinal (OR 8,33) y la fractura de fémur o tibia (OR 4,82). Por tanto la lesión medular es la de mayor riesgo; las otras opciones no tienen OR mayor.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE and Boards 3.ª ed., p. 300 del PDF"
+  ],
+  "nota": "Clave original: E (resaltado). Geerts WH et al., N Engl J Med 1994;331:1601-1606 (citada por el ABSITE).",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "38d5f2f70c",
+  "estado": "dudosa",
+  "stem": "Después de realizar una abdominoplastia a un hombre de 45 años, ¿cuál de las siguientes capas de la pared abdominal soportará las suturas?",
+  "opts": [
+   "Fascia de Scarpa (capa membranosa).",
+   "Fascia de Camper (capa adiposa).",
+   "Fascia transversa."
+  ],
+  "ans": null,
+  "why": "Pasada a dudosa por el supervisor: Es una deducción (INDIRECTA). Sabiston p. 1104 habla de aproximar la fascia de Scarpa al cerrar incisiones, pero no menciona la abdominoplastia, y el original solo trae 3 opciones. (El revisor había propuesto la opción A.) Sabiston describe que el tejido subcutáneo abdominal se compone de las fascias de Camper y Scarpa: la de Camper es la capa superficial que contiene casi toda la grasa subcutánea, y la de Scarpa es un estrato más denso de tejido conjuntivo fibroso; la aproximación de la fascia de Scarpa ayuda a alinear la piel tras las incisiones. La capa adiposa (Camper) no sostiene suturas y la fascia transversa es profunda.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1104 del PDF"
+  ],
+  "nota": "INDIRECTA: Sabiston habla de aproximar la fascia de Scarpa al cerrar incisiones, no de abdominoplastia específicamente (el capítulo de abdominoplastia, p. 1957-1958, no la menciona); que Camper 'no sostiene suturas' y que la transversalis es profunda es deducción de su descripción. Clave original: A (resaltado). El original solo trae tres opciones (A-C).",
+  "tema": "suturas"
+ }
+]

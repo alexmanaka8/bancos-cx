@@ -1,0 +1,271 @@
+[
+ {
+  "k": "7bd343511f",
+  "sec": "Pre - post qx",
+  "stem": "¿Cuál afirmación es correcta sobre la fiebre postoperatoria?",
+  "opts": [
+   "Hacer análisis de orina, urocultivo y Rx tórax en primeras 72 h",
+   "Todo lo anterior",
+   "Infección de herida <48 h sugiere clostridios o estreptococo A",
+   "Se deben tomar cultivos de herida aun si luce bien",
+   "Fiebre >96 h esperable en peritonitis tratada"
+  ],
+  "clave_original": 2,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 6,
+  "motivo": "semana 2",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "59e40be230",
+  "sec": "Pre - post qx",
+  "stem": "Un paciente varón de 60 años con diagnóstico de diverticulitis y peritonitis. Él es sometido a una laparotomía exploratoria de emergencia y se encuentra peritonitis aumentada. Un procedimiento de hartmann es realizado y se realiza lavado de cavidad exhaustiva con cloruro de sodio. ¿Cuándo el antibiótico debe ser parado en este paciente?",
+  "opts": [
+   "dentro de las 24 horas luego de la operación",
+   "dia 4 postoperatorio",
+   "día 7 postoperatorio",
+   "día 14 postoperatorio"
+  ],
+  "clave_original": 1,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 6,
+  "motivo": "semana 2",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "f79c17358c",
+  "sec": "Pre - post qx",
+  "stem": "Una mujer de 65 años ingresa en el hospital con una obstrucción del intestino grueso. Los estudios revelan un cáncer sigmoideo y el cuarto día de hospitalización se somete a una laparoscopia con el plan de realizar una resección con una colostomía proximal. Durante la operación, su dióxido de carbono al final de la espiración baja repentinamente y desarrolla taquicardia a 120 s con contracciones auriculares prematuras ocasionales. Su presión arterial sistólica es 80 mmHg. ¿Cuál de los siguientes sería más útil para establecer el diagnóstico presuntivo?",
+  "opts": [
+   "Electrocardiograma",
+   "Enzimas cardíacas",
+   "Ecocardiograma transesofágico",
+   "Gasometría arterial",
+   "Broncoscopia flexible"
+  ],
+  "clave_original": 4,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 6,
+  "motivo": "semana 2",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "dd79f10b02",
+  "sec": "Pre - post qx",
+  "stem": "Cuatro días después de una pancreatoduodenectomía por adenocarcinoma de páncreas, un hombre de 65 años presenta fiebre y taquicardia. El examen revela dolor, edema y eritema en el ángulo de la mandíbula. ¿Cuál de las siguientes afirmaciones es verdadera con respecto a esta afección?",
+  "opts": [
+   "Suele deberse a Streptococcus.",
+   "El masaje de la zona es beneficioso.",
+   "Se puede prevenir con antibióticos.",
+   "Se asocia con una menor formación de saliva.",
+   "Se puede evitar con el uso de anticolinérgicos."
+  ],
+  "clave_original": 3,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 6,
+  "motivo": "semana 2",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "5e083b1470",
+  "sec": "Pre - post qx",
+  "stem": "Una mujer de 69 años presenta diarrea copiosa, fiebre, deshidratación y dolor abdominal. Fue hospitalizada hace 4 semanas por neumonía. La paciente muestra dolor abdominal difuso en el examen con defensa y rebote. Las radiografías simples de abdomen revelan un colon marcadamente distendido sin aire libre. La temperatura es de 38,5ºC 103 °F y el recuento de glóbulos blancos es de 25 000 células/μL. Después de la hidratación con líquidos, el tratamiento definitivo debe consistir en:",
+  "opts": [
+   "Flagyl (metronidazol) oral",
+   "Vancomicina oral",
+   "Flagyl (metronidazol)",
+   "Descompresión colonoscópica",
+   "Colectomía"
+  ],
+  "clave_original": 4,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 6,
+  "motivo": "semana 2",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "cbdbce79d5",
+  "sec": "Pre - post qx",
+  "stem": "Un paciente de 69 años con un tumor en la unión rectosigmoidea se somete a una colectomía sigmoidea laparoscópica. El dolor posoperatorio está bien controlado con anestesia epidural torácica controlada por el paciente. El primer día posoperatorio, se inicia la anticoagulación profiláctica con heparina de bajo peso molecular (HBPM). Se está drenando la vejiga con un catéter de Foley permanente. ¿Cuál de las siguientes afirmaciones es verdadera con respecto a la anestesia epidural?",
+  "opts": [
+   "El cateterismo vesical debe continuar mientras esté colocada la epidural torácica.",
+   "Se debe suspender la administración de HBPM durante 24 horas antes de retirar la epidural torácica.",
+   "El riesgo de infección del tracto urinario es el mismo independientemente de si el catéter urinario se retira el primer día del posoperatorio en comparación con el tercer día del posoperatorio.",
+   "El riesgo de retención urinaria no es significativamente mayor con la retirada temprana del catéter de Foley",
+   "No se debe reiniciar la heparina no fraccionada durante al menos 4 horas después de la retirada de un catéter epidural."
+  ],
+  "clave_original": 3,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 6,
+  "motivo": "semana 2",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "2a8c80da70",
+  "sec": "Pre - post qx",
+  "stem": "Una mujer de 25 años desarrolla fiebre de 104 °F 12 horas después de una colecistectomía abierta. En el examen, tiene drenaje purulento y maloliente de su herida. Se somete al tratamiento adecuado y el cultivo de la herida muestra bacilos grampositivos. ¿Cuál de las siguientes afirmaciones es verdadera con respecto a esta paciente y su condición?",
+  "opts": [
+   "El organismo causal es un aeróbio.",
+   "Esta afección se puede tratar de forma conservadora pero debe llevarse al quirófano si hay peritonitis difusa.",
+   "Los antibióticos de amplio espectro y la reanimación con líquidos resuelven por sí solos la mayoría de los casos.",
+   "El organismo produce una",
+   "La clindamicina debe incluirse en el tratamiento."
+  ],
+  "clave_original": 4,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 7,
+  "motivo": "semana 2",
+  "tema": "iso"
+ },
+ {
+  "k": "bdb30bdad2",
+  "sec": "Pre - post qx",
+  "stem": "Una mujer de 34 años se somete a una tiroidectomía subtotal por enfermedad de Graves. En la sala de recuperación, presenta ansiedad y dificultad respiratoria progresiva con estridor. Su incisión está abultada y tensa al examen. El paso inicial más importante sería:",
+  "opts": [
+   "Epinefrina racémica nebulizada",
+   "Intubación de secuencia rápida",
+   "Aspiración con aguja de la herida del cuello",
+   "Examen ecográfico del cuello",
+   "Apertura rápida de la incisión junto a la cama"
+  ],
+  "clave_original": 4,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 7,
+  "motivo": "semana 2",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "2aa6e00708",
+  "sec": "Pre - post qx",
+  "stem": "Un día después de una colectomía izquierda por diverticulitis recurrente, se observa que un paciente tiene una elevación de su creatinina sérica. Otros análisis de laboratorio no muestran nada destacable. Tiene una diuresis de 30 a 50 ml/hora. Una ecografia renal no muestra evidencia de anormalidades con la excepción ascitis. La tomografía computarizada (TC) muestra discontinuidad del uréter izquierdo con extravasación de contraste a nivel del borde pélvico. ¿Cuál de las siguientes afirmaciones sobre esta ¿La lesión es verdadera?",
+  "opts": [
+   "La colocación de stents ureterales habría prevenido",
+   "No se debe realizar una reoperación inmediata.",
+   "Se debe colocar una nefrostomía percutánea.",
+   "Se debe colocar un stent retrógrado.",
+   "Una ureteroneocistostomía probablemente sea una mejor opción que una ureteroureterostomía."
+  ],
+  "clave_original": 4,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 7,
+  "motivo": "semana 2",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "a697a1f30a",
+  "sec": "Pre - post qx",
+  "stem": "Dos días después de sufrir una lesión por aplastamiento importante en las extremidades inferiores bilaterales a causa de una colisión de vehículos de motor, una mujer de 32 años se vuelve oligúrica y solo produce poca orina oscura. La tira reactiva de orina revela 4+ de sangre y el análisis de orina de seguimiento muestra de 5 a 10 glóbulos rojos por campo de gran aumento. ¿Cuál de las siguientes medidas es la mejor para prevenir la lesión renal aguda?",
+  "opts": [
+   "Fasciotomías urgentes de cuatro compartimentos",
+   "Diuréticos de asa",
+   "Hidratación enérgica con líquidos intravenosos",
+   "Alcalinización de la orina con bicarbonato de sodio intravenoso",
+   "Manitol"
+  ],
+  "clave_original": 2,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 7,
+  "motivo": "semana 2",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "a55a395fbc",
+  "sec": "Pre - post qx",
+  "stem": "Una mujer de 28 años se somete a por una obstrucción aguda del intest Durante el curso de la cirugía, r resección ileal segmentaria con primaria. El día 6 del postoperatorio, que tiene un líquido espeso de col emana de la herida de la línea media la hidratación intravenosa, el siguiente en el tratamiento debe ser:",
+  "opts": [
+   "Tomografía computarizada del abdomen",
+   "Serie gastrointestinal superior hidrosoluble con tratamiento del intestino delgado",
+   "Fistulograma",
+   "Hernia interna que afecta la rama de Roux",
+   "Ruptura de la anastomosis de la bolsa gástrica y el yeyuno"
+  ],
+  "clave_original": 0,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 8,
+  "motivo": "semana 2",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "5e65f89108",
+  "sec": "Pre - post qx",
+  "stem": "Una mujer de 28 años se somete a adhesiólisis por una obstrucción aguda del intestino delgado. Durante el curso de la cirugía, requiere una resección ileal segmentaria con anastomosis primaria. El día 6 del posoperatorio, se observa que tiene un líquido espeso de color bilis que emana de la herida de la línea media. Después de la hidratación intravenosa, el siguiente paso en el tratamiento debe ser: adhesiólisis ino delgado. equiere una anastomosis se observa or bilis que .Después de paso",
+  "opts": [
+   "Tomografía computarizada del abdomen",
+   "Serie gastrointestinal superior hidrosoluble con tratamiento del intestino delgado",
+   "Fistulograma",
+   "Reexploración operatoria",
+   "Octreotida"
+  ],
+  "clave_original": 0,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 8,
+  "motivo": "semana 2",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "f7707d8e98",
+  "sec": "Pre - post qx",
+  "stem": "El predictor más importante de isquemia colónica después de la reparación de un aneurisma aórtico abdominal roto es:",
+  "opts": [
+   "Edad",
+   "Presencia de shock preoperatorio",
+   "Tiempo hasta la operación",
+   "Presencia de enfermedad cardíaca asociada",
+   "Ligadura intraoperatoria de una arteria mesentérica inferior permeable"
+  ],
+  "clave_original": 1,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 8,
+  "motivo": "semana 2",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "5e86f9bded",
+  "sec": "Pre - post qx",
+  "stem": "Cinco días después de una resección gástrica Billroth II por una úlcera sangrante, el paciente presenta fiebre alta, hipotensión, taquicardia y peritonitis generalizada. Esto probablemente represente:",
+  "opts": [
+   "Pancreatitis posoperatoria",
+   "Colecistitis acalculosa",
+   "Explosión del muñón duodenal",
+   "Hemorragia intraabdominal",
+   "Dehiscencia de la herida"
+  ],
+  "clave_original": 2,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 8,
+  "motivo": "semana 2",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "dee69cf8ba",
+  "sec": "Pre - post qx",
+  "stem": "¿Cuál de las siguientes modalidades tiene MENOS probabilidad de ayudar a prevenir complicaciones pulmonares posoperatorias en un fumador varón de 65 años?",
+  "opts": [
+   "Uso posoperatorio de un espirómetro de incentivo",
+   "Ejercicios posoperatorios de respiración profunda",
+   "Uso posoperatorio de presión positiva continua en las vías respiratorias",
+   "Dejar de fumar 1 semana antes de la cirugía",
+   "Colocación de una sonda nasogástrica"
+  ],
+  "clave_original": 4,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 8,
+  "motivo": "semana 2",
+  "tema": "complicaciones"
+ }
+]

@@ -1,0 +1,271 @@
+[
+ {
+  "k": "c974055c90",
+  "sec": "Pre - post qx",
+  "stem": "Un hombre de 45 años con enfermedad renal terminal se somete a la colocación de un catéter de hemodiálisis tunelizado. Durante la operación, el anestesiólogo nota una marcada disminución en la capnografía continua y aumenta el espacio muerto fisiológico calculado. Esto es seguido por un infarto de miocardio masivo y paro cardíaco. ¿Cuál de las siguientes afirmaciones es verdadera con respecto a esta afección?",
+  "opts": [
+   "El electrocardiograma (ECG) mostrará con mayor frecuencia una tensión en el corazón derecho.",
+   "Un defecto cardíaco congénito probablemente contribuyó al paro cardíaco.",
+   "El paciente debe colocarse en posición boca arriba izquierda",
+   "La ecocardiografía transesofágica en la cama del paciente generalmente no es lo suficientemente sensible para detectar esta complicación.",
+   "La aspiración de la vía central suele ser útil."
+  ],
+  "clave_original": 1,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 9,
+  "motivo": "semana 2",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "8ea48918e7",
+  "sec": "Pre - post qx",
+  "stem": "Una mujer de 42 años con lupus eritematoso sistémico (LES) de larga duración complicado con nefritis lúpica y artritis debilitante se encuentra en la UCI después de una resección intestinal de emergencia 4 días antes. Durante las siguientes horas, se vuelve febril, hipotensa y se queja de dolor abdominal. Se le administran bolos de líquidos, pero la presión arterial no responde. Su examen abdominal no muestra nada destacable. Los valores de laboratorio revelan un recuento de glóbulos blancos de 12 000 células/L con eosinofilia, Na sérico de 133 mEq/L, bicarbonato sérico de 20 mEq/L y K sérico de 5,3 mEq/L. ¿Cuál de los siguientes representa el mejor tratamiento de esta afección?",
+  "opts": [
+   "Dos litros de solución salina normal seguidos de 4 mg de dexametasona",
+   "Laparotomía exploratoria",
+   "Vasopresina",
+   "Administración inmediata de antibióticos de amplio espectro y 100 mg de hidrocortisona C. La CNI es equivalente a la"
+  ],
+  "clave_original": 0,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 10,
+  "motivo": "semana 2",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "1862d0116c",
+  "sec": "Pre - post qx",
+  "stem": "¿Cuál de las siguientes afirmaciones es verdadera con respecto a la profilaxis de la tromboembolia venosa (TEV) en pacientes quirúrgicos?",
+  "opts": [
+   "La compresión neumática intermitente (CNI) previene la TVP al aumentar el activador tisular del plasminógeno (tPA) circulante.",
+   "La CNI a la altura del muslo es superior a la CNI a la altura de la rodilla.",
+   "La CNI es equivalente a la profilaxis farmacológica en la mayoría de los pacientes.",
+   "La heparina no fraccionada es superior a la heparina de bajo peso molecular (HBPM).",
+   "La HBPM es superior a la CNI."
+  ],
+  "clave_original": 4,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 11,
+  "motivo": "semana 2",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "2253fbea19",
+  "sec": "Pre - post qx",
+  "stem": "El riesgo de infección del sitio quirúrgico depende de todos los siguientes factores, EXCEPTO:",
+  "opts": [
+   "Estado físico de la American Society of Anesthesiologists (ASA)",
+   "Duración de la operación",
+   "Nivel sérico de glucosa",
+   "Temperatura corporal",
+   "Nivel de hemoglobina"
+  ],
+  "clave_original": 4,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 11,
+  "motivo": "semana 2",
+  "tema": "iso"
+ },
+ {
+  "k": "fa35750a53",
+  "sec": "Pre - post qx",
+  "stem": "Un hombre de 60 años presenta gangrena gaseosa en la pierna izquierda, requiriendo amputación infrapatelar. El cultivo de la herida fue positivo para Clostridium septicum. El estudio adicional debe incluir:",
+  "opts": [
+   "Tomografía computarizada (TC) de cráneo",
+   "Broncoscopia",
+   "Colonoscopía",
+   "Serología para VIH",
+   "Tomografía computarizada de tórax"
+  ],
+  "clave_original": 2,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 11,
+  "motivo": "semana 2",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "5ad9d0d8c2",
+  "sec": "Pre - post qx",
+  "stem": "Un trabajador de gobierno de 30 años abre un sobre y encuentra una sustancia en polvo blanco. La tinción de Gram revela organismos gramnegativos en forma de alfiler de seguridad. La profilaxis postexposición consiste en:",
+  "opts": [
+   "Cloranfenicol",
+   "Ciprofloxacino",
+   "Amoxicilina",
+   "Doxiciclina",
+   "Gentamicina"
+  ],
+  "clave_original": 3,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 11,
+  "motivo": "semana 2",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "14d75ad722",
+  "sec": "Pre - post qx",
+  "stem": "Todas las siguientes afirmaciones sobre la gentamicina son verdaderas, EXCEPTO:",
+  "opts": [
+   "Tiene poca actividad contra estreptococos",
+   "Tiene una alta proporción terapéutica a tóxica",
+   "Es tóxica para el octavo par craneal",
+   "Tiene cierto sinergismo con penicilina contra Enterococcus",
+   "No tiene actividad contra anaerobios"
+  ],
+  "clave_original": 1,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 12,
+  "motivo": "semana 2",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "e152dcbb46",
+  "sec": "Pre - post qx",
+  "stem": "La neuropatía periférica con uso prolongado se asocia más comúnmente con:",
+  "opts": [
+   "Clindamicina",
+   "Metronidazol",
+   "Ciprofloxacino",
+   "Gentamicina",
+   "Vancomicina"
+  ],
+  "clave_original": 1,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 12,
+  "motivo": "semana 2",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "50aadfc56f",
+  "sec": "Pre - post qx",
+  "stem": "El Enterococcus resistente a vancomicina se trata con:",
+  "opts": [
+   "Azitromicina",
+   "Clindamicina",
+   "Linezolid",
+   "Levofloxacino",
+   "Ciprofloxacino"
+  ],
+  "clave_original": 2,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 12,
+  "motivo": "semana 2",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "5fe66bae7e",
+  "sec": "Pre - post qx",
+  "stem": "Todas las siguientes afirmaciones sobre el tétanos son verdaderas, EXCEPTO:",
+  "opts": [
+   "El período de incubación medio es de 7 a 8 días",
+   "Las heridas deben limpiarse extensamente y desbridarse el tejido necrótico",
+   "Puede desarrollarse sin antecedentes evidentes de lesión",
+   "Se indica inmunización incluso después de haber sobrevivido al tétanos",
+   "El diagnóstico se establece demostrando el organismo en la herida"
+  ],
+  "clave_original": 4,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 12,
+  "motivo": "semana 2",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "da0573bb33",
+  "sec": "Pre - post qx",
+  "stem": "Todos los siguientes antibióticos son útiles para tratar S. aureus resistente a meticilina, EXCEPTO:",
+  "opts": [
+   "Vancomicina",
+   "Linezolid",
+   "Rifampicina",
+   "Amoxicilina",
+   "Synercid"
+  ],
+  "clave_original": 3,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 12,
+  "motivo": "semana 2",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "0d31fb4dcc",
+  "sec": "Pre - post qx",
+  "stem": "Los antibióticos con buena penetración biliar alcanzan concentraciones en la bilis superiores al suero. ¿Cuál de los siguientes tiene concentraciones biliares más bajas que en suero?",
+  "opts": [
+   "Mezlocilina",
+   "Gentamicina",
+   "Cefoxitina",
+   "Piperacilina",
+   "Nafcilina"
+  ],
+  "clave_original": 1,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 12,
+  "motivo": "semana 2",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "50eabe9250",
+  "sec": "Pre - post qx",
+  "stem": "Todos los siguientes microorganismos están asociados con la producción de exotoxinas, EXCEPTO:",
+  "opts": [
+   "Streptococcus pyogenes",
+   "Bacteroides fragilis",
+   "Clostridium tetani",
+   "Staphylococcus aureus",
+   "Clostridium perfringens"
+  ],
+  "clave_original": 1,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 12,
+  "motivo": "semana 2",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "ca343964bb",
+  "sec": "Pre - post qx",
+  "stem": "¿Cuál de los siguientes antibióticos se asocia más comúnmente con anemia aplásica?",
+  "opts": [
+   "Anfotericina",
+   "Tetraciclina",
+   "Cloranfenicol",
+   "Eritromicina",
+   "Clindamicina"
+  ],
+  "clave_original": 2,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 12,
+  "motivo": "semana 2",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "faed0720b6",
+  "sec": "Pre - post qx",
+  "stem": "¿Cuál de las siguientes afirmaciones sobre la hepatitis es verdadera?",
+  "opts": [
+   "La inmunoglobulina postexposición para hepatitis C brinda protección",
+   "La causa más común de enfermedad hepática crónica en EE.UU. es la hepatitis B",
+   "La mayoría de los pacientes con hepatitis B evolucionan a estado portador crónico",
+   "Peginterferón alfa-2b más ribavirina es ineficaz para hepatitis C crónica",
+   "La hepatitis C tiene baja tasa de seroconversión por pinchazo accidental"
+  ],
+  "clave_original": 4,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 12,
+  "motivo": "semana 2",
+  "tema": "complicaciones"
+ }
+]

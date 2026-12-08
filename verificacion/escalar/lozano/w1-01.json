@@ -1,0 +1,272 @@
+[
+ {
+  "k": "56792ff9a9",
+  "sec": "Técnicas quirúrgicas 1 -2",
+  "stem": "Instrumental quirúrgico de síntesis, EXCEPTO:",
+  "opts": [
+   "Pinza de Adson",
+   "Pinza de Halsted",
+   "Pinza de Allis",
+   "Tijera de Doyen",
+   "Pinza Mixter"
+  ],
+  "clave_original": 3,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 1,
+  "motivo": "semana 1",
+  "tema": "tecnica"
+ },
+ {
+  "k": "a36f58e5db",
+  "sec": "Drenajes",
+  "stem": "¿Cuál de las siguientes afirmaciones es verdadera respecto a la técnica antiséptica de la piel antes de la cirugía?",
+  "opts": [
+   "Las soluciones a base de yodo son superiores a la clorhexidina para prevenir infecciones del sitio quirúrgico.",
+   "Las soluciones con clorhexidina son seguras en todas las superficies corporales como limpiador preoperatorio.",
+   "El baño preoperatorio con clorhexidina ha",
+   "El efecto bactericida del yodo se debe a su capacidad de formar una matriz cristalina extracelular y desestabilizar membranas.",
+   "El povidona-yodo fue formulado para disminuir la disponibilidad del yodo molecular."
+  ],
+  "clave_original": 4,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 4,
+  "motivo": "semana 1",
+  "tema": "seguridad"
+ },
+ {
+  "k": "e72cf198a5",
+  "sec": "Quirúrgicas",
+  "stem": "Tras una resección anterior baja por cáncer de recto, un hombre de 59 años con insuficiencia cardíaca y fracción de eyección del 20% presenta palpitaciones. El ECG muestra taquicardia ventricular (TV) a 120 lpm. Está despierto y conversando. Su presión es 130/75 mm Hg. El mejor tratamiento inicial es:",
+  "opts": [
+   "Epinefrina 1 mg IV en bolo",
+   "Amiodarona 150 mg IV en 10 minutos",
+   "Desfibrilación inmediata con 360 J",
+   "Bretilio 5 mg/kg IV",
+   "Diltiazem 15 mg IV en 2 minutos"
+  ],
+  "clave_original": 1,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 15,
+  "motivo": "semana 1",
+  "tema": "rcp"
+ },
+ {
+  "k": "b404684e6f",
+  "sec": "Quirúrgicas",
+  "stem": "Tras la escisión de múltiples lipomas subcutáneos con anestesia local, una mujer de 42 años presenta una convulsión violenta. El cirujano debe saber que la dosis máxima segura de anestésico local en una mujer de 70 kg es:",
+  "opts": [
+   "10 a 20 mL de lidocaína al 1%",
+   "40 a 50 mL de lidocaína al 2% con epinefrina",
+   "40 a 50 mL de lidocaína al 1% con epinefrina",
+   "40 a 50 mL de lidocaína al 0.5%",
+   "40 a 50 mL de lidocaína al 1% sin epinefrina"
+  ],
+  "clave_original": 2,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 16,
+  "motivo": "semana 1",
+  "tema": "procedimientos"
+ },
+ {
+  "k": "b653d286cc",
+  "sec": "Quirúrgicas",
+  "stem": "Un hombre obeso de 24 años con traumatismo craneoencefálico está 6 horas post procedimiento tras colocación percutánea de traqueostomía. La enfermera informa que el tubo se desplazó accidentalmente. ¿Cuál de las siguientes es la recomendación?",
+  "opts": [
+   "Reinsertar el tubo de inmediato.",
+   "Reinsertar el tubo de inmediato guiado por ecografía.",
+   "Ventilar con bolsa y transportar urgentemente al quirófano para recolocación abierta.",
+   "Realizar cricotiroidotomía en la cama.",
+   "Intubación endotraqueal."
+  ],
+  "clave_original": 4,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 23,
+  "motivo": "semana 1",
+  "tema": "procedimientos"
+ },
+ {
+  "k": "f8d8706c06",
+  "sec": "Quirúrgicas",
+  "stem": "Un hombre de 52 años es admitido para bypass coronario por enfermedad de tres vasos. Al intentar obtener presión capilar pulmonar con el balón inflado, comienza a toser y presenta hemoptisis leve que se resuelve rápidamente. No hay otros signos de angustia. ¿Cuál es el siguiente paso más apropiado?",
+  "opts": [
+   "Desinflar el balón, retirar el catéter al ventrículo derecho y reflotar al pulmón.",
+   "Desinflar el balón y retirar completamente el catéter de arteria pulmonar.",
+   "Dejar el balón inflado y preparar al paciente para angiografía por catéter.",
+   "Llevar inmediatamente al quirófano para toracotomía de emergencia.",
+   "Hiperinflar el balón y avanzar el catéter lo más posible."
+  ],
+  "clave_original": 2,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 23,
+  "motivo": "semana 1",
+  "tema": "procedimientos"
+ },
+ {
+  "k": "63e45bdd7d",
+  "sec": "Quirúrgicas",
+  "stem": "Un hombre de 68 años presenta taquicardia irregular de complejo estrecho con frecuencia ventricular de 125 lpm. Se le administra una dosis de metoprolol con poco efecto. Posteriormente se torna diaforético y la PA cae a 72/35 mmHg. ¿Cuál es el siguiente mejor paso?",
+  "opts": [
+   "Cardioversión no sincronizada",
+   "Cardioversión sincronizada",
+   "Desfibrilación",
+   "Amiodarona en bolo seguida de infusión continua",
+   "Adenosina IV en bolo"
+  ],
+  "clave_original": 1,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 23,
+  "motivo": "semana 1",
+  "tema": "rcp"
+ },
+ {
+  "k": "1a131e07a6",
+  "sec": "Quirúrgicas",
+  "stem": "Tras resección anterior baja por cáncer de recto, un hombre de 59 años con ICC (FE 20%) desarrolla palpitaciones en la UCI. ECG: taquicardia ventricular a 120 lpm. Está despierto, conversando, PA 130/75 mmHg. ¿Cuál es el mejor tratamiento inicial?",
+  "opts": [
+   "Epinefrina 1 mg IV en bolo",
+   "Amiodarona 150 mg IV en 10 minutos",
+   "Desfibrilación inmediata con 360 J",
+   "Cardioversión sincronizada con 150 J",
+   "Diltiazem 15 mg IV en 2 minutos"
+  ],
+  "clave_original": 1,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 25,
+  "motivo": "semana 1",
+  "tema": "rcp"
+ },
+ {
+  "k": "2ff8c02a59",
+  "sec": "Antibioticoterapia",
+  "stem": "Una mujer de 56 años, VIH positiva (con un recuento bajo de CD4), se presentó en el departamento de emergencias (DE) con un neumotórax espontáneo y se sometió a un procedimiento de toracostomía con tubo. Mientras intentaba volver a tapar la aguja de 20 calibres utilizada para anestesiar la piel, el residente que realizó el procedimiento accidentalmente se pinchó, lo que resultó en un sangrado visible en la piel. ¿Cuál de las siguientes afirmaciones es correcta respecto a esta exposición?",
+  "opts": [
+   "Se debe administrar profilaxis postexposición con un régimen de dos fármacos durante 8 semanas.",
+   "Se debe administrar profilaxis postexposición con un régimen de tres fármacos durante 4 semanas.",
+   "La infección por VIH potencial debe ser comunicada a los pacientes futuros.",
+   "Se recomienda un tratamiento postexposición de al menos 6 meses.",
+   "La aguja de lumen hueco utilizada para este procedimiento disminuye el riesgo de transmisión del VIH"
+  ],
+  "clave_original": 1,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 37,
+  "motivo": "semana 1",
+  "tema": "seguridad"
+ },
+ {
+  "k": "8df63ebd81",
+  "sec": "Antibioticoterapia",
+  "stem": "Un panel serológico típico para hepatitis B muestra niveles para antígeno de superficie de hepatitis B (HBsAg), anticuerpo contra el antígeno de superficie de hepatitis B (anti-HBs), anticuerpo total contra el núcleo de hepatitis B (anti-HBc) y anticuerpo IgM contra el antígeno del núcleo de hepatitis B (IgM anti-HBc). ¿Cuál de los siguientes perfiles esperarías en un paciente con infección crónica por hepatitis B?",
+  "opts": [
+   "HBsAg−, anti-HBs−, anti-HBc−, IgM anti-HBc.",
+   "HBsAg−, anti-HBs+, anti-HBc+, IgM anti-HBc.",
+   "HBsAg−, anti-HBs+, anti-HBc−, IgM anti-HBc.",
+   "HBsAg+, anti-HBs−, anti-HBc+, IgM anti-HBc+.",
+   "HBsAg+, anti-HBs−, anti-HBc+, IgM anti-HBc−."
+  ],
+  "clave_original": 4,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 38,
+  "motivo": "semana 1",
+  "tema": "seguridad"
+ },
+ {
+  "k": "7142ea57c2",
+  "sec": "Antibioticoterapia",
+  "stem": "¿Cuál de los siguientes es cierto respecto al riesgo ocupacional de hepatitis en los trabajadores de la salud?",
+  "opts": [
+   "El riesgo de transmisión es mayor para la hepatitis C que para la hepatitis B.",
+   "Si la persona expuesta ha sido vacunada contra la hepatitis B, no se necesita tratamiento contra la hepatitis B.",
+   "Si el paciente tiene hepatitis C, a la persona expuesta se le debe administrar ribavirina.",
+   "La mayoría de las transmisiones de hepatitis B son el resultado de exposiciones percutáneas o mucosas.",
+   "La transmisión de la hepatitis A es común en los entornos hospitalarios."
+  ],
+  "clave_original": 4,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 39,
+  "motivo": "semana 1",
+  "tema": "seguridad"
+ },
+ {
+  "k": "e075a1322e",
+  "sec": "Bhe - fisiología",
+  "stem": "Después de un paro cardíaco y retorno exitoso de la circulación espontánea en un hombre de 63 años, se inicia hipotermia terapéutica leve (HTL). ¿Cuál de las siguientes afirmaciones es verdadera con respecto a los cambios fisiológicos asociados a este tratamiento?",
+  "opts": [
+   "La presión venosa central disminuirá.",
+   "Durante el recalentamiento, la hipocalemia puede ser problemática.",
+   "La acidosis y el lactato elevado indican fallo del tratamiento.",
+   "La hipotermia induce diuresis por parte de los riñones.",
+   "Frecuentemente es perjudicial para la función cardíaca."
+  ],
+  "clave_original": 3,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 46,
+  "motivo": "semana 1",
+  "tema": "rcp"
+ },
+ {
+  "k": "72feeb2583",
+  "sec": "Trauma vascular",
+  "stem": "Durante la colocación de una vía central, el paciente realiza una inspiración profunda repentina, introduciendo una gran cantidad de aire en la línea. ¿Cuál es el mejor paso inicial en el manejo?",
+  "opts": [
+   "Colocar al paciente en posición de Trendelenburg con el lado izquierdo hacia abajo",
+   "Colocar al paciente en posición de Trendelenburg con el lado derecho hacia abajo",
+   "Colocar al paciente en Trendelenburg invertido",
+   "Aspirar rápidamente desde el catéter",
+   "Retirar inmediatamente el catéter venoso central y aplicar presión"
+  ],
+  "clave_original": 0,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 174,
+  "motivo": "semana 1",
+  "tema": "procedimientos"
+ },
+ {
+  "k": "dfe052275a",
+  "sec": "Trauma vascular",
+  "stem": "Se coloca una vía central en la vena yugular interna izquierda. Quince minutos después, el paciente presenta hipotensión. Se observan venas del cuello distendidas. Los ruidos respiratorios son claros bilateralmente. ¿Cuál es la causa más probable de la hipotensión del paciente?",
+  "opts": [
+   "Perforación de la aurícula derecha",
+   "Perforación de la vena subclavia",
+   "Perforación de la arteria subclavia",
+   "Neumotórax a tensión",
+   "Perforación del ventrículo derecho"
+  ],
+  "clave_original": null,
+  "origen_clave": null,
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 174,
+  "motivo": "sin clave original",
+  "tema": "procedimientos"
+ },
+ {
+  "k": "c10b5ddef9",
+  "sec": "Trauma vascular",
+  "stem": "Un paciente intubado en el quirófano desarrolla una embolia aérea después de la inserción de un catéter venoso central. ¿Cuál los siguientes soplos se asocia con esta condición?",
+  "opts": [
+   "Soplo de Austin-Flint",
+   "Soplo de Carey Coombs",
+   "Frotes pericárdicos de Means-Lerman",
+   "Soplo de Still",
+   "Soplo de rueda hidráulica (Millwheel murm"
+  ],
+  "clave_original": 4,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 175,
+  "motivo": "semana 1",
+  "tema": "procedimientos"
+ }
+]

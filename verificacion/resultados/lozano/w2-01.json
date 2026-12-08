@@ -1,0 +1,311 @@
+[
+ {
+  "k": "eb68f05f5e",
+  "estado": "dudosa",
+  "stem": "Bailarina con antecedentes de anorexia nerviosa, infección post-apendicectomía. ¿Cuál afirmación es cierta sobre cicatrización y desnutrición?",
+  "opts": [
+   "La hipoproteinemia reduce arginina y glutamina necesarias para cicatrización",
+   "Debe tratarse con altas dosis de vitaminas C, A y zinc",
+   "Vitamina D tiene rol inmunomodulador en cicatrización",
+   "Falta de vitamina E deshidrata membranas y retrasa curación",
+   "El zinc es esencial para entrecruzamiento del colágeno"
+  ],
+  "ans": null,
+  "why": "La clave original (A: la hipoproteinemia reduce arginina y glutamina) no aparece en Sabiston ni en ABSITE. En cambio, Sabiston (tabla 5.8) dice que el cinc es 'cofactor esencial' en la 'síntesis y formación de enlaces cruzados de colágeno', lo que respalda la opción E. La opción B es falsa: ABSITE indica que dosis grandes de vitamina C pueden incluso inhibir la cicatrización, y Sabiston limita la vitamina C a no más de 2.000 mg/día. La opción D es falsa: ABSITE dice que no hay evidencia de que la vitamina E mejore la cicatrización. La opción C (vitamina D inmunomoduladora) no la trata ninguna fuente en este contexto. Con una opción sin respaldo (A) y otra respaldada por la fuente (E), no se puede fijar la clave.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 134 del PDF (tabla 5.8, micronutrientes)",
+   "Sabiston 21.ª ed., p. 160 del PDF",
+   "de Virgilio ABSITE 3.ª ed., p. 493 del PDF (nutrientes y cicatrización)"
+  ],
+  "tema": "cicatrizacion",
+  "nota": "Clave original: A (resaltado). Sabiston respalda E (cinc y enlaces cruzados de colágeno); ninguna fuente respalda A. Ver el aula virtual para saber qué esperaba el examen."
+ },
+ {
+  "k": "8c5be9d26e",
+  "estado": "confirmada",
+  "stem": "¿Cuál de las siguientes se considera una herida quirúrgica limpia-contaminada?",
+  "opts": [
+   "Drenaje de absceso subfrénico",
+   "Exploración de las vías biliares",
+   "Apendicectomía por apendicitis complicada",
+   "Mastectomía",
+   "Tiroidectomía"
+  ],
+  "ans": 1,
+  "why": "Sabiston clasifica como herida limpia-contaminada (clase II) la operación en la que se penetra en un aparato respiratorio, digestivo, genital o urinario en condiciones controladas, e incluye de forma explícita 'operaciones de las vías biliares, apéndice, vagina y orofaringe' sin infección. Por eso la exploración de las vías biliares es la correcta. El drenaje de un absceso subfrénico es una herida con infección presente (sucia). La apendicectomía por apendicitis complicada (perforada) es sucia según ABSITE. La mastectomía y la tiroidectomía son cirugías limpias sin entrada a vísceras huecas.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 249 del PDF (tabla 11.2, clasificación de los CDC)",
+   "de Virgilio ABSITE 3.ª ed., p. 432 del PDF (clasificación de heridas)"
+  ],
+  "tema": "cicatrizacion",
+  "nota": "Clave original: B (resaltado); coincide con la fuente."
+ },
+ {
+  "k": "a7dab98307",
+  "estado": "dudosa",
+  "stem": "Paciente con absceso glúteo recurrente y tendencia a formar queloides. ¿Qué afirmación sobre cicatrización es verdadera?",
+  "opts": [
+   "Las cicatrices hipertróficas son más comunes en extremidades inferiores",
+   "Incisión perpendicular a líneas de tensión produce mejor cicatriz",
+   "Los queloides tienen exceso de fibroblastos",
+   "Escisión + esteroides no mejora",
+   "Cicariz hipertrófica se extiende más allá de la herida."
+  ],
+  "ans": null,
+  "why": "La clave original (C: los queloides tienen exceso de fibroblastos) no la respalda directamente Sabiston, que describe en los queloides 'estructuras acelulares similares a nódulos en la dermis profunda, con escasez de células centralmente', mientras que las cicatrices hipertróficas contienen 'islas compuestas por agregados de fibroblastos'. Las demás opciones sí quedan descartadas: E describe al queloide (crece más allá de los bordes) no a la hipertrófica; D es falsa porque la escisión con corticoides o radiación se usa como complemento; B contradice a Sabiston, que dice que las heridas con tensión perpendicular a las líneas de Langer tienen mayor riesgo de cicatrización adversa. La opción A (localización en extremidades inferiores) no tiene fuente. Como ninguna fuente confirma C y A no se puede descartar, no se puede decidir.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 155 del PDF",
+   "Sabiston 21.ª ed., p. 156 del PDF",
+   "de Virgilio ABSITE 3.ª ed., p. 497 del PDF"
+  ],
+  "tema": "cicatrizacion",
+  "nota": "Clave original: C (resaltado). MAL HECHA: la opción E tiene la errata 'Cicariz'. La clave C no se confirma con los libros; hace falta una fuente que diga que el queloide tiene más fibroblastos."
+ },
+ {
+  "k": "d128e2b69f",
+  "estado": "confirmada",
+  "stem": "En la curación de heridas, ¿cuáles son las primeras células en infiltrar el sitio y alcanzar su pico en 24–48 h?",
+  "opts": [
+   "Fibroblastos",
+   "Neutrófilos",
+   "Monocitos",
+   "Macrófagos",
+   "Linfocitos"
+  ],
+  "ans": 1,
+  "why": "ABSITE: 'the first cells to arrive after formation of a platelet plug are neutrophils', y su predominio persiste unas 48 horas, momento en que son reemplazados por macrófagos. La tabla de fases del mismo libro sitúa los PMN en los días 1-3. Los fibroblastos aparecen hacia el día 4-6, los macrófagos predominan después de las 48 h y los linfocitos hacia los días 5-6.",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 497 del PDF",
+   "de Virgilio ABSITE 3.ª ed., p. 493 del PDF (fases de la cicatrización)"
+  ],
+  "tema": "cicatrizacion",
+  "nota": "Clave original: B (resaltado); coincide con la fuente."
+ },
+ {
+  "k": "d80c6801c1",
+  "estado": "dudosa",
+  "stem": "¿Cuál de las siguientes NO es verdadera con respecto a la cicatrización hipertrófica y la formación de queloides?",
+  "opts": [
+   "Ambas tienen un mayor depósito de colágeno.",
+   "Ambas tienen una cantidad normal de fibroblastos.",
+   "Ambas tienen una predisposición genética.",
+   "Ambas tienen una propensión a desarrollarse después de una infección de herida posquirúrgica.",
+   "Ambas tienden a reaparecer con una nueva escisión."
+  ],
+  "ans": null,
+  "why": "Es una pregunta tipo NO/EXCEPTO. La clave original (C: ambas tienen predisposición genética) tiene apoyo indirecto: ABSITE dice que la formación de queloides 'has a large genetic component' (autosómico dominante), mientras que la cicatriz hipertrófica se atribuye a retraso de la cicatrización o tensión excesiva; Sabiston dice que los queloides 'parecen estar predispuestos genéticamente' frente a las hipertróficas, que son reversibles. Pero otras opciones tampoco están respaldadas: ninguna fuente da el número de fibroblastos (B) ni dice que ambas aparezcan tras infección (D), y ABSITE afirma que las hipertróficas responden mejor a la escisión mientras que los queloides recidivan, lo que cuestiona E. Al haber otras opciones sin respaldo, no se puede fijar la clave.",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 497 del PDF",
+   "Sabiston 21.ª ed., p. 155 del PDF"
+  ],
+  "tema": "cicatrizacion",
+  "nota": "Clave original: C (resaltado). Apoyo INDIRECTO a C (genética propia del queloide), pero B, D y E no se pueden descartar con los libros."
+ },
+ {
+  "k": "ed966c0ae0",
+  "estado": "confirmada",
+  "stem": "Un niño de 12 años con desnutrición severa presenta múltiples manchas pigmentadas en sus muslos bilaterales, encías sangrantes, dientes flojos y faltantes y varias heridas supurantes. Recientemente llegó como refugiado de un país subdesarrollado. Su historial médico es escaso. Su dieta consistía principalmente en granos cocidos. ¿Cuál de las siguientes es verdadera con respecto a la deficiencia vitamínica más probable en este paciente?",
+  "opts": [
+   "Desempeña un paso esencial en la síntesis de proteoglicanos.",
+   "La cicatrización tardía de heridas se debe a la falta de hidroxilación de lisina y prolina durante la síntesis de colágeno.",
+   "No afecta la absorción de hierro.",
+   "Se ha demostrado que la administración exógena en animales tiene un efecto similar al de los corticosteroides en la cicatrización de heridas.",
+   "Después de la hidroxilación en el hígado y el riñón, ayuda a la mineralización ósea"
+  ],
+  "ans": 1,
+  "why": "El cuadro (niño desnutrido, dieta de granos, manchas pigmentadas en muslos, encías sangrantes, dientes flojos, heridas) es escorbuto por déficit de vitamina C. ABSITE: la vitamina C es cofactor clave de la hidroxilación de lisina y prolina en la síntesis de colágeno; sin ella el entrecruzamiento del colágeno disminuye y la cicatrización se retrasa. A es falsa (proteoglicanos: vitamina A), C es falsa (la vitamina C participa en la absorción de hierro), D es falsa (el efecto tipo corticoide en animales es de la vitamina E exógena) y E es falsa (la hidroxilación hepática y renal corresponde a la vitamina D).",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 498 del PDF",
+   "de Virgilio ABSITE 3.ª ed., p. 493 del PDF",
+   "Sabiston 21.ª ed., p. 134 del PDF (tabla 5.8)"
+  ],
+  "tema": "cicatrizacion",
+  "nota": "Clave original: B (resaltado); coincide con la fuente (ABSITE cap. 37, pregunta 10)."
+ },
+ {
+  "k": "0fab169fe5",
+  "estado": "dudosa",
+  "stem": "¿Cuál de las siguientes afirmaciones es verdadera con respecto al cuidado de las heridas crónicas?",
+  "opts": [
+   "El tejido necrótico debe desbridar independientemente de la etiología.",
+   "El apósito OPSITE proporciona una barrera impermeable entre el entorno y la herida.",
+   "La compresión es el pilar del tratamiento de las heridas del talón.",
+   "La terapia de presión negativa para heridas funciona principalmente al aumentar la contracción de la herida.",
+   "Los apósitos húmedos y secos pueden provocar la sequedad de la herida, lo que puede retrasar la cicatrización."
+  ],
+  "ans": null,
+  "why": "La clave original (E: los apósitos húmedo-seco pueden causar desecación que retrasa la cicatrización) concuerda con el principio de ambiente húmedo de ABSITE y Sabiston, pero los libros no lo dicen con esas palabras. Sabiston describe la gasa húmeda-seca como no selectiva (elimina tejido necrótico y también el de granulación y epitelio nuevo). Además, la tabla 6.5 de Sabiston describe el apósito Opsite como 'impermeable', lo que hace verdadera la opción B tal como está redactada. La opción A (desbridar siempre) y las opciones C y D no tienen fuente. Con otra opción respaldada por la fuente y la clave original solo apoyada de forma indirecta, no se puede decidir.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 162 del PDF (tabla 6.5, apósitos)",
+   "Sabiston 21.ª ed., p. 161 del PDF (cuadro 6.2, apósito ideal)",
+   "de Virgilio ABSITE 3.ª ed., p. 496 del PDF"
+  ],
+  "tema": "cicatrizacion",
+  "nota": "Clave original: E (resaltado). Sabiston (tabla 6.5) lista Opsite como 'impermeable', compatible con B. Falta una fuente directa para E."
+ },
+ {
+  "k": "453fbb60fb",
+  "estado": "dudosa",
+  "stem": "¿Cuál de los siguientes medicamentos no ha demostrado afectar directamente la cicatrización de heridas?",
+  "opts": [
+   "Corticosteroides",
+   "Antiinflamatorios no esteroideos no selectivos (AINEs)",
+   "Infliximab",
+   "Sirolimus",
+   "Bevacizumab"
+  ],
+  "ans": null,
+  "why": "Es una pregunta tipo NO. Sabiston: los corticoesteroides alteran la cicatrización y los AINE 'en dosis altas retrasan la cicatrización, pero no es probable que las dosis terapéuticas tengan efectos'; ABSITE: el bevacizumab causa retraso de la cicatrización por inhibir el VEGF. Para el sirolimus no se halló ninguna cita sobre cicatrización en los libros. Para el infliximab, Sabiston solo dice que los pacientes tratados con inmunodepresión (infliximab) o esteroides tienen mayor riesgo de fuga anastomótica, lo que va en contra de la clave original (C). Como los AINE a dosis terapéuticas tampoco afectan según Sabiston y no hay fuente sobre sirolimus, no se puede decidir.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 161 del PDF",
+   "Sabiston 21.ª ed., p. 295 del PDF",
+   "de Virgilio ABSITE 3.ª ed., p. 453 del PDF (bevacizumab)"
+  ],
+  "tema": "cicatrizacion",
+  "nota": "Clave original: C, infliximab (resaltado). MAL HECHA: la opción B venía como 'Fármaco antiinflamatorio no esteroideo no'; en el original dice 'Antiinflamatorios no esteroideos no selectivos (AINEs)'. La clave no se confirma con los libros."
+ },
+ {
+  "k": "2c78f4a2d5",
+  "estado": "dudosa",
+  "stem": "Relacione la cirugía, la clase de herida correcta y la recomendación de antibióticos profilácticos:",
+  "opts": [
+   "Cirugía cardíaca, clase I, no es necesario antibióticos profilácticos",
+   "Endarterectomía carotídea, clase I, no es necesario antibióticos profilácticos",
+   "Cirugía de cáncer de mama, clase I, administrar antibióticos profilácticos",
+   "Cirugía de acceso para hemodiálisis, clase II, no es necesario administrar antibióticos profilácticos",
+   "Colecistectomía laparoscópica electiva, clase II, administrar antibióticos profilácticos."
+  ],
+  "ans": null,
+  "why": "La clave original (C: cirugía de cáncer de mama, clase I, administrar antibióticos) no se puede comprobar: la tabla de profilaxis de Sabiston no incluye la cirugía de mama. Sí se descartan otras opciones: la cirugía cardíaca y la cirugía vascular figuran con cefazolina como profilaxis recomendada, por lo que A, B y D (no necesita antibióticos) no se sostienen; D además asigna clase II a un acceso de hemodiálisis, que es cirugía limpia. La opción E depende del riesgo: en colecistectomía laparoscópica programada Sabiston recomienda 'ninguno' si el riesgo es bajo. Sin fuente sobre la mama, aceptar C sería confirmar por descarte.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 233 del PDF (tabla 10.12)",
+   "Sabiston 21.ª ed., p. 234 del PDF (tabla 10.12, cont.)",
+   "Sabiston 21.ª ed., p. 249 del PDF (clasificación de heridas)"
+  ],
+  "tema": "iso",
+  "nota": "Clave original: C (resaltado). Falta fuente directa sobre profilaxis en cirugía de mama."
+ },
+ {
+  "k": "bd925e5401",
+  "estado": "dudosa",
+  "stem": "¿Cuál de las siguientes NO es verdadera respecto a la formación de cicatrices hipertróficas y queloides?",
+  "opts": [
+   "Ambas tienen un aumento en la deposición de colágeno.",
+   "Ambas tienen una cantidad normal de fibroblastos.",
+   "Ambas tienen predisposición genética.",
+   "Ambas tienden a desarrollarse después de una infección de herida postquirúrgica.",
+   "Ambas tienden a recurrir tras la resección."
+  ],
+  "ans": null,
+  "why": "Es una pregunta tipo NO/EXCEPTO. La clave original (C: ambas tienen predisposición genética) tiene apoyo indirecto: ABSITE y Sabiston atribuyen la predisposición genética a los queloides, no a las cicatrices hipertróficas. Pero las otras opciones no tienen respaldo en los libros: no hay datos sobre el número de fibroblastos (B) ni sobre infección (D), y ABSITE dice que las hipertróficas responden mejor a la escisión mientras que los queloides recidivan (E). Al haber otras opciones sin respaldo, no se puede fijar la clave.",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 497 del PDF",
+   "Sabiston 21.ª ed., p. 155 del PDF"
+  ],
+  "tema": "cicatrizacion",
+  "nota": "Clave original: C (resaltado). Apoyo INDIRECTO a C; misma pregunta que d80c6801c1."
+ },
+ {
+  "k": "dd613373ee",
+  "estado": "confirmada",
+  "stem": "Un niño de 12 años gravemente desnutrido se presenta con múltiples manchas pigmentadas en ambos muslos, encías sangrantes, dientes flojos o ausentes, y varias heridas supurativas. Recientemente llegó como refugiado desde un país subdesarrollado. Su historial médico es escaso. Su dieta consistía principalmente en cereales cocidos. ¿Cuál de las siguientes afirmaciones es verdadera respecto a la deficiencia vitamínica más probable?",
+  "opts": [
+   "Participa en un paso esencial de la síntesis de proteoglicanos.",
+   "La cicatrización retardada se debe a la falla en la hidroxilación de lisina y prolina durante la síntesis de colágeno.",
+   "No afecta la absorción de hierro.",
+   "Su administración exógena ha demostrado tener un efecto similar a los corticosteroides en animales respecto a la cicatrización.",
+   "Después de ser hidroxilada por el hígado y riñón, ayuda en la mineralización ósea."
+  ],
+  "ans": 1,
+  "why": "Escorbuto por déficit de vitamina C. ABSITE: es cofactor clave de la hidroxilación de lisina y prolina en la síntesis de colágeno, y sin ella el entrecruzamiento del colágeno disminuye. A corresponde a la vitamina A (proteoglicanos), C es falsa porque la vitamina C participa en la absorción de hierro, D describe a la vitamina E exógena en animales y E describe a la vitamina D.",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 498 del PDF",
+   "de Virgilio ABSITE 3.ª ed., p. 493 del PDF",
+   "Sabiston 21.ª ed., p. 134 del PDF (tabla 5.8)"
+  ],
+  "tema": "cicatrizacion",
+  "nota": "Clave original: B (resaltado); coincide con la fuente. Es la misma pregunta que ed966c0ae0 con otra redacción."
+ },
+ {
+  "k": "d72f56aefb",
+  "estado": "dudosa",
+  "stem": "¿Cuál de las siguientes afirmaciones es verdadera respecto al manejo de heridas crónicas?",
+  "opts": [
+   "El tejido necrótico debe desbridarse independientemente de la causa.",
+   "El apósito OPSITE proporciona una barrera impermeable entre el ambiente y la herida.",
+   "La compresión es el pilar del tratamiento para heridas en el talón.",
+   "La terapia de presión negativa actúa principalmente aumentando la contracción de la herida.",
+   "Las gasas húmedo-secas pueden causar desecación de la herida, lo que puede retrasar la cicatrización."
+  ],
+  "ans": null,
+  "why": "La clave original (E: las gasas húmedo-secas pueden causar desecación de la herida y retrasar la cicatrización) concuerda con el principio de ambiente húmedo de ABSITE y Sabiston, pero no lo dicen de forma literal. Sabiston lista Opsite como apósito 'impermeable', lo que hace verdadera la opción B. Las opciones A, C y D no tienen fuente. Con otra opción respaldada por un libro y la clave original solo indirecta, no se puede decidir.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 162 del PDF (tabla 6.5, apósitos)",
+   "Sabiston 21.ª ed., p. 161 del PDF (cuadro 6.2)",
+   "de Virgilio ABSITE 3.ª ed., p. 496 del PDF"
+  ],
+  "tema": "cicatrizacion",
+  "nota": "Clave original: E (resaltado). MAL HECHA: opciones D y E venían cortadas; en el original son 'La terapia de presión negativa actúa principalmente aumentando la contracción de la herida' y 'Las gasas húmedo-secas pueden causar desecación de la herida, lo que puede retrasar la cicatrización'; A decía 'independientemente de la causa'. Misma pregunta que 0fab169fe5."
+ },
+ {
+  "k": "d67dc4f944",
+  "estado": "dudosa",
+  "stem": "¿Cuál de los siguientes fármacos NO ha demostrado afectar directamente la cicatrización de heridas?",
+  "opts": [
+   "Corticosteroides",
+   "Antiinflamatorios no esteroideos no selectivos (AINEs)",
+   "Infliximab",
+   "Sirolimus",
+   "Bevacizumab"
+  ],
+  "ans": null,
+  "why": "Es una pregunta tipo NO. Sabiston: los corticoesteroides alteran la cicatrización y los AINE 'en dosis altas retrasan la cicatrización, pero no es probable que las dosis terapéuticas tengan efectos'; ABSITE: el bevacizumab retrasa la cicatrización al inhibir el VEGF. No se halló ninguna cita sobre sirolimus y cicatrización, y para el infliximab Sabiston solo menciona mayor riesgo de fuga anastomótica en pacientes inmunodeprimidos (infliximab) o con esteroides, lo que contradice la clave original (C). No se puede decidir.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 161 del PDF",
+   "Sabiston 21.ª ed., p. 295 del PDF",
+   "de Virgilio ABSITE 3.ª ed., p. 453 del PDF (bevacizumab)"
+  ],
+  "tema": "cicatrizacion",
+  "nota": "Clave original: C, infliximab (resaltado). Misma pregunta que 453fbb60fb; la clave no se confirma con los libros."
+ },
+ {
+  "k": "19e6e58a71",
+  "estado": "confirmada",
+  "stem": "¿Cuál de las siguientes enfermedades está correctamente emparejada con el tipo de colágeno afectado?",
+  "opts": [
+   "Síndrome de Alport: colágeno tipo III",
+   "Síndrome de Ehlers-Danlos: colágeno tipo VII",
+   "Epidermólisis ampollosa: colágeno tipo VII",
+   "Osteogénesis imperfecta: colágeno tipo II",
+   "Penfigoide ampolloso: colágeno tipo I"
+  ],
+  "ans": 2,
+  "why": "ABSITE: el colágeno tipo VII se asocia a la epidermólisis ampollosa. Las demás parejas son erróneas: el síndrome de Alport se asocia al colágeno tipo IV (no III), el Ehlers-Danlos más común es el tipo V (el colágeno VII no es el afectado), la osteogénesis imperfecta es del colágeno tipo I (no II) y el penfigoide ampolloso afecta al tipo XVII (no I).",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 498 del PDF (cap. 37, pregunta 11)"
+  ],
+  "tema": "cicatrizacion",
+  "nota": "Clave original: C (resaltado); coincide con la fuente."
+ },
+ {
+  "k": "cb4be71cc6",
+  "estado": "dudosa",
+  "stem": "Relacione la cirugía, la clase de herida quirúrgica correcta y la recomendación antibiótica profiláctica:",
+  "opts": [
+   "Cirugía cardíaca, clase I, no necesita antibióticos profilácticos",
+   "Endarterectomía carotídea, clase I, no necesita antibióticos profilácticos",
+   "Cirugía de cáncer de mama, clase I, administrar antibióticos profilácticos",
+   "Cirugía de acceso a hemodiálisis, clase II, no necesita antibióticos profilácticos",
+   "Colecistectomía laparoscópica electiva, clase II, administrar antibióticos profilácticos"
+  ],
+  "ans": null,
+  "why": "Misma pregunta que 2c78f4a2d5. La clave original (C: cirugía de cáncer de mama, clase I, administrar antibióticos) no se puede comprobar: la tabla de profilaxis de Sabiston no incluye cirugía de mama. La cirugía cardíaca y la vascular figuran con cefazolina como profilaxis recomendada, por lo que A, B y D no se sostienen; E depende del riesgo (colecistectomía laparoscópica programada de bajo riesgo: 'ninguno'). Aceptar C sería confirmar por descarte.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 233 del PDF (tabla 10.12)",
+   "Sabiston 21.ª ed., p. 234 del PDF (tabla 10.12, cont.)",
+   "Sabiston 21.ª ed., p. 249 del PDF (clasificación de heridas)"
+  ],
+  "tema": "iso",
+  "nota": "Clave original: C (resaltado). MAL HECHA: la opción C venía cortada ('Cirugía de cáncer de mama, clase I,'); en el original dice 'administrar antibióticos profilácticos'. Falta fuente directa sobre la mama."
+ }
+]

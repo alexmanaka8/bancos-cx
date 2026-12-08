@@ -1,0 +1,22 @@
+[
+ {
+  "k": "b2ce91e4b6",
+  "estado": "confirmada",
+  "stem": "Se realizó una laparoscopia exploratoria a un hombre de 34 años, después de una apendectomía de urgencia satisfactoria. ¿Cuál de las siguientes relaciones anatómicas se ven claramente, sin disección, cuando el cirujano expone el comienzo del yeyuno?",
+  "opts": [
+   "La segunda porción del duodeno se relaciona anteriormente con el hilio renal derecho.",
+   "La arteria y la vena mesentérica superior pasan posteriores a la tercera porción del duodeno.",
+   "La vena porta cruza anterior al cuello del páncreas.",
+   "La segunda porción del duodeno es cruzada anteriormente por la inserción del mesocolon transverso.",
+   "La tercera porción del duodeno se relaciona anteriormente con el hilio renal izquierdo"
+  ],
+  "ans": 3,
+  "why": "Latarjet describe que la porción descendente (segunda) del duodeno, en su trayecto vertical, es cruzada por la raíz de implantación del mesocolon transverso, relación que se ve en la cara anterior sin disecar. Las demás no cumplen: la arteria y vena mesentéricas superiores pasan por delante (no por detrás) de la porción horizontal del duodeno; la tercera porción tiene por detrás la cava inferior y la aorta (no el hilio renal izquierdo); y la vena porta emerge por detrás del cuello del páncreas.",
+  "fuentes": [
+   "Latarjet, Anatomía humana tomo 2, p. 464 del PDF",
+   "Latarjet, Anatomía humana tomo 2, p. 465 del PDF"
+  ],
+  "nota": "MAL HECHA: la opción A también es una relación anatómica real (Latarjet p. 465 describe la cara posterior del duodeno por delante de la parte medial del riñón derecho y de su raíz), pero es retroperitoneal y no se ve sin disección; solo el enunciado 'se ven claramente, sin disección' permite excluirla. El enunciado además mezcla laparoscopia con 'comienzo del yeyuno'. Clave original: D (resaltado).",
+  "tema": "otros"
+ }
+]

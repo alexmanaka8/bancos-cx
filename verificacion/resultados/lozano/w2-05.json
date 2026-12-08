@@ -1,0 +1,310 @@
+[
+ {
+  "k": "c45d133eb9",
+  "estado": "confirmada",
+  "stem": "Cuatro días después de un procedimiento de Whipple, un hombre de 65 años presenta fiebre, además de edema, enrojecimiento y sensibilidad en la mejilla derecha. ¿Cuál de las siguientes afirmaciones es verdadera sobre esta condición?",
+  "opts": [
+   "Usualmente es causada por Streptococcus.",
+   "El masaje del área es beneficioso.",
+   "Puede prevenirse con antibióticos.",
+   "Está asociada con disminución de la formación de saliva.",
+   "Nunca se requiere traqueostomía."
+  ],
+  "ans": 3,
+  "why": "La parotitis postoperatoria aparece en pacientes con mala ingesta oral, mala higiene oral, sonda nasogástrica prolongada y deshidratación, todo lo cual lleva a una disminución de la producción de saliva; por eso la opción D es verdadera. El germen más frecuente es Staphylococcus, no Streptococcus (A). El tratamiento es con antibióticos de amplio espectro con cobertura para Staphylococcus y compresas tibias, no masaje (B), y los antibióticos profilácticos generalmente no están indicados (C). En casos extremos con obstrucción progresiva de la vía aérea puede requerirse traqueostomía de emergencia (E).",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 474 del PDF (explicación)",
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 469 del PDF (enunciado original)"
+  ],
+  "tema": "complicaciones",
+  "nota": "Clave original: D (resaltado); la fuente la respalda. En el ABSITE la opción del masaje se descarta para este cuadro febril (parotitis supurativa); en otra pregunta del mismo libro (p. 383 del PDF) el masaje parotídeo se menciona solo para parotitis no complicada, sin fiebre ni leucocitosis."
+ },
+ {
+  "k": "d79b0760a5",
+  "estado": "confirmada",
+  "stem": "Un día después de una cirugía de Hartmann de emergencia por diverticulitis perforada, el estoma en el cuadrante inferior izquierdo aparece necrótico. El manejo consiste en:",
+  "opts": [
+   "Reexploración, resección del colon isquémico y traslado del estoma a otro sitio",
+   "Reexploración con resección del segmento de colon y colocación del estoma en el mismo sitio",
+   "Reexploración con preparación intestinal intraoperatoria y anastomosis colónica primaria",
+   "Examen del estoma con linterna y tubo de ensayo, y si la isquemia no llega a la fascia, observar",
+   "Reexploración y conversión a ileostomía con fístula mucosa"
+  ],
+  "ans": 3,
+  "why": "La isquemia del estoma debe evaluarse antes de ir a quirófano: se introduce un tubo de ensayo transparente en el estoma y se ilumina con una linterna para ver la mucosa hasta el nivel de la fascia. Si la isquemia llega a la fascia se requiere reexploración y revisión (opciones A, B, C, E); si es superficial, se observa y se deja cicatrizar por segunda intención, evitando volver al quirófano si se puede hacer con seguridad. La opción D describe exactamente esa conducta.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 165 del PDF (explicación 18)",
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 157 del PDF (enunciado original)",
+   "Sabiston 21.ª ed., p. 290 del PDF (isquemia del estoma, evaluación con linterna)"
+  ],
+  "tema": "complicaciones",
+  "nota": "MAL HECHA: el enunciado dice que el estoma 'aparece necrótico' y omite el dato del libro (mucosa oscura superficial a la fascia en el examen con tubo de ensayo); la opción D lo compensa porque condiciona la observación a que la isquemia no llegue a la fascia. Clave original: D (resaltado)."
+ },
+ {
+  "k": "342b6f4e9b",
+  "estado": "confirmada",
+  "stem": "Doce horas después de una colecistectomía abierta, una mujer de 25 años desarrolla fiebre alta (40 °C). En el examen se observa pus fétido tipo \"agua de lavavajillas\" drenando de la herida. El Gram revela bacilos grampositivos. ¿Cuál de las siguientes afirmaciones es verdadera?",
+  "opts": [
+   "El organismo causal es un aerobio",
+   "Se indica desbridamiento quirúrgico de emergencia de la herida",
+   "El antibiótico de elección es metronidazol en dosis altas",
+   "El organismo produce endotoxina",
+   "Está indicado tratamiento con antitoxina"
+  ],
+  "ans": 1,
+  "why": "El pus 'agua de lavavajillas' es clásico de infección clostridial postoperatoria (C. perfringens, bacilo grampositivo anaerobio) que forma parte de las infecciones necrosantes de tejidos blandos. El tratamiento eficaz exige antibióticos de amplio espectro y control del foco con escisión operatoria urgente del tejido necrótico infectado, incluida la fascia; el manejo conservador no es apropiado. El organismo es anaerobio (A) y produce alfa-toxina, una exotoxina y no una endotoxina (D). El libro no menciona metronidazol como antibiótico de elección ni antitoxina (C, E); destaca la clindamicina para limitar la producción de toxina.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 475 del PDF (explicación 18)",
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 469 del PDF (enunciado original)"
+  ],
+  "tema": "iso",
+  "nota": "Clave original: B (resaltado); la fuente la respalda en el punto del desbridamiento. Las opciones C y E se descartan por no tener respaldo en el libro; el libro respalda clindamicina, que aquí no es opción."
+ },
+ {
+  "k": "9c3d2881fe",
+  "estado": "confirmada",
+  "stem": "Una mujer de 34 años se somete a tiroidectomía subtotal por enfermedad de Graves. En recuperación desarrolla ansiedad y dificultad respiratoria progresiva con estridor. El cuello parece distendido, sugiriendo hematoma bajo la incisión. El paso inicial más importante es:",
+  "opts": [
+   "Terapia con heliox y broncodilatadores",
+   "Intubación rápida con secuencia de inducción",
+   "Aspiración con aguja de la herida del cuello",
+   "Ecografía de cuello",
+   "Abrir rápidamente la incisión al lado de la cama"
+  ],
+  "ans": 4,
+  "why": "Un hematoma cervical tras cirugía tiroidea con estridor es una urgencia: la descompresión inmediata abriendo la incisión al lado de la cama es la forma más rápida de restablecer la vía aérea, y luego se logra hemostasia definitiva en quirófano. La intubación puede ser difícil por la compresión y desviación traqueal y por el edema de la vía aérea (B). La ecografía no debe retrasar la descompresión (D) y la aspiración con aguja no es suficiente (C). Heliox/broncodilatadores no tratan una compresión externa de la vía aérea (A).",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 475 del PDF (explicación 19)",
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 469 del PDF (enunciado original)"
+  ],
+  "tema": "complicaciones",
+  "nota": "Clave original: E (resaltado); la fuente la respalda. La opción A cambió respecto al libro (epinefrina racémica nebulizada), pero no altera la respuesta."
+ },
+ {
+  "k": "db336f874c",
+  "estado": "confirmada",
+  "stem": "Un día después de una colectomía izquierda por diverticulitis perforada, un paciente presenta creatinina elevada y diuresis de 30–50 mL/h. La ecografía renal muestra ascitis pero sin hidronefrosis. La presión intraperitoneal indica extravasación urinaria del uréter izquierdo a nivel del borde pélvico. Todo lo siguiente es verdadero sobre esta lesión EXCEPTO:",
+  "opts": [
+   "La colocación de stents ureterales habría prevenido esta complicación",
+   "La reoperación con ureteroureterostomía sobre un stent es posible",
+   "Puede ser necesario un ureteroneocistostomía",
+   "El uréter izquierdo cruza la arteria ilíaca común cerca de su bifurcación",
+   "La administración IV de índigo carmín o azul de metileno ayuda a identificar estas lesiones"
+  ],
+  "ans": 0,
+  "why": "La colocación preoperatoria de stents ureterales ayuda a identificar los uréteres, pero no se ha correlacionado con una reducción en el número de lesiones; por eso A es la falsa (EXCEPTO). Es verdadero que, si se descubre dentro de la primera semana, se recomienda reoperar (B); en lesiones de uréter medio se prefiere la ureteroureterostomía, y la lesión por encima del borde pélvico se repara con anastomosis término-terminal sobre stent; en lesiones pélvicas se requiere ureteroneocistostomía (C); los uréteres cruzan por delante de las arterias ilíacas comunes cerca de su bifurcación (D); y el azul de metileno o índigo carmín IV es diagnóstico de lesión ureteral (E).",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 475 del PDF (explicación 20)",
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 365 del PDF (lesión sobre el borde pélvico: anastomosis término-terminal sobre stent)",
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 470 del PDF (enunciado original)"
+  ],
+  "tema": "complicaciones",
+  "nota": "MAL HECHA: el enunciado dice 'La presión intraperitoneal indica extravasación urinaria', texto mal conservado; en el libro es la TC la que muestra la discontinuidad del uréter con extravasación de contraste. No cambia la respuesta. Clave original: A (resaltado)."
+ },
+ {
+  "k": "f58d76fe69",
+  "estado": "dudosa",
+  "stem": "Dos días después de un accidente automovilístico con aplastamiento severo en ambas piernas, una paciente presenta orina marrón oscura a 10–20 mL/h. La creatina quinasa es 38,000 U/L. El uroanálisis muestra 4+ sangre pero solo 5–10 eritrocitos. El tratamiento debe incluir todo lo siguiente EXCEPTO:",
+  "opts": [
+   "Medición de presiones compartimentales en ambas piernas",
+   "Cistoscopía y orina de 24 horas para depuración de creatinina",
+   "Hidratación IV agresiva",
+   "Manitol 1 g/kg",
+   "Dextrosa al 5% con 3 ampollas de bicarbonato de sodio"
+  ],
+  "ans": null,
+  "why": "Pasada a dudosa por el supervisor: Es una deducción (INDIRECTA) por descarte: ninguna fuente menciona la cistoscopia ni la depuración de creatinina, y el ABSITE p. 475-476 cuestiona el manitol. (El revisor había propuesto la opción B.) En la rabdomiólisis por aplastamiento el manejo incluye hidratación IV agresiva (mantener diuresis > 100 mL/h), considerar alcalinización de la orina con bicarbonato, manitol (usado históricamente; el libro advierte que su uso rutinario se cuestiona) y descompresión de los compartimentos musculares, que es el pilar cuando hay síndrome compartimental. La cistoscopia y la orina de 24 horas para depuración de creatinina no forman parte del tratamiento descrito en la fuente; la causa de la orina oscura es la mioglobina, no una lesión urinaria baja.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 475 del PDF (explicación 21)",
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 476 del PDF (explicación 21, continuación)",
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 470 del PDF (enunciado original)"
+  ],
+  "tema": "complicaciones",
+  "nota": "INDIRECTA: la fuente no menciona cistoscopia ni depuración de creatinina en 24 h; se elige B como la única opción ausente del tratamiento descrito. El libro cuestiona el manitol y su mejor respuesta es la hidratación IV (C), pero lo menciona como parte del manejo histórico y para disminuir el edema muscular, por eso no se toma como la excepción. Clave original: B (resaltado)."
+ },
+ {
+  "k": "5a98d8d0f1",
+  "estado": "confirmada",
+  "stem": "Una mujer de 28 años se somete a resección ileal segmentaria durante una adhesiolisis por obstrucción intestinal aguda. Al sexto día postoperatorio, presenta salida de líquido espeso, verdoso, por la herida media. Después de hidratación intravenosa, el siguiente paso en el manejo debe ser:",
+  "opts": [
+   "Tomografía computarizada del abdomen",
+   "Tránsito gastrointestinal alto con seguimiento del intestino delgado usando contraste hidrosoluble",
+   "Fistulografía",
+   "Reexploración quirúrgica",
+   "Octreótido"
+  ],
+  "ans": 0,
+  "why": "El cuadro es una fístula enterocutánea (probable fuga anastomótica o lesión intestinal no reconocida). El manejo comienza con estabilización: hidratación agresiva y control de la sepsis. Una vez estabilizado, el mejor estudio inicial es la TC de abdomen, que identifica abscesos intraabdominales que requieran drenaje percutáneo y descarta obstrucción distal. No se recomienda la reexploración temprana porque las adherencias vascularizadas hacen peligroso el reingreso y los cierres tempranos suelen fracasar (D); la fistulografía y el tránsito con contraste son estudios menos útiles como primer paso (B, C).",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 472 del PDF (explicación 4)",
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 467 del PDF (enunciado original)"
+  ],
+  "tema": "complicaciones",
+  "nota": "Clave original: A (resaltado); la fuente la respalda."
+ },
+ {
+  "k": "ef28bf3be2",
+  "estado": "dudosa",
+  "stem": "Un hombre de 50 años con insuficiencia renal terminal presenta hinchazón del brazo derecho. Tiene un catéter yugular interno derecho para hemodiálisis, mientras espera acceso permanente en el brazo izquierdo. La mejor conducta es:",
+  "opts": [
+   "Retiro del catéter y anticoagulación con heparina IV y warfarina 3–6 meses",
+   "Trombólisis a través del catéter",
+   "Solo retiro del catéter",
+   "Anticoagulación sin retirar el catéter",
+   "Heparina de bajo peso molecular diaria con uso continuo del catéter"
+  ],
+  "ans": null,
+  "why": "Pasada a dudosa por el supervisor: No acepto la corrección porque es solo una deducción (INDIRECTA): ninguna fuente trata la trombosis asociada a un catéter de hemodiálisis. La clave original era A. (El revisor había propuesto la opción D.) En la trombosis venosa de miembro superior asociada a catéter se determina si el catéter aún es necesario: si lo es, se mantiene el catéter y se inicia anticoagulación terapéutica, y la anticoagulación se continúa 3 a 6 meses; solo si no es necesario se retira (tras iniciar anticoagulación). Este paciente con insuficiencia renal terminal sigue necesitando el catéter de hemodiálisis mientras espera su acceso permanente, por lo que corresponde anticoagular sin retirarlo (D). Retirarlo (A) o dejar solo el retiro (C) no se justifica; la trombólisis no es el tratamiento estándar (B). La HBPM (E) se excreta por vía renal y no debe usarse en insuficiencia renal.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 293 del PDF (resumen de alto rendimiento, TVP de miembro superior asociada a catéter)",
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 473 del PDF (explicación 10: no es necesario retirar el catéter por la TVP; indicaciones de retiro)",
+   "Sabiston 21.ª ed., p. 1854 del PDF (TVP de extremidad superior: anticoagulación al menos 3 meses; la trombólisis no mejora el pronóstico a largo plazo)",
+   "Sabiston 21.ª ed., p. 565 del PDF (HBPM de excreción renal, no usar en insuficiencia renal)"
+  ],
+  "tema": "complicaciones",
+  "nota": "INDIRECTA: ninguna fuente trata exactamente un catéter de hemodiálisis; se aplica la regla del ABSITE (catéter necesario: se conserva y se anticoagula) al dato del enunciado de que el catéter se necesita hasta tener el acceso definitivo, y se descarta E por la contraindicación renal de la HBPM. Clave original: A (resaltado); no la respalda la fuente porque el catéter sigue siendo necesario."
+ },
+ {
+  "k": "246ad64b23",
+  "estado": "confirmada",
+  "stem": "Cinco días después de una nefrectomía radical derecha por adenocarcinoma, el paciente presenta dolor torácico derecho agudo y disnea. Está taquicárdico a 110 lpm, con PaO₂ de 64 mmHg en máscara al 100%, presión venosa central de 26 mmHg y PA de 102/78 mmHg. Hay alta sospecha de tromboembolismo pulmonar. El siguiente paso en el manejo es:",
+  "opts": [
+   "Angiografía por TC de tórax",
+   "Radiografías de tórax en PA y lateral",
+   "Heparina sódica 100 U/kg IV",
+   "Ecografía dúplex inmediata de ambas extremidades inferiores",
+   "Gammagrafía ventilación/perfusión"
+  ],
+  "ans": 2,
+  "why": "Con alta sospecha clínica de embolia pulmonar y sin contraindicación para anticoagular, se recomienda iniciar la anticoagulación sin demora mientras se completa el estudio diagnóstico (ESC clase I; CHEST sugiere anticoagulante parenteral frente a no tratar mientras se esperan los resultados). Aquí la sospecha es alta (taquicardia, hipoxemia grave, PVC de 26 mmHg) y el paciente es posquirúrgico con estabilidad hemodinámica limítrofe, por lo que la heparina IV es el siguiente paso; la TC, gammagrafía V/Q, radiografía y dúplex confirman el diagnóstico pero no deben retrasar el tratamiento.",
+  "fuentes": [
+   "Benavente K et al., J Clin Med 2024 (PMC11728314), revisión narrativa que resume las recomendaciones de ESC 2019 y CHEST sobre anticoagulación durante el estudio diagnóstico de TEP",
+   "de Virgilio ABSITE 3.ª ed., p. 473-474 del PDF (explicación 13: cuadro de TEP perioperatoria)"
+  ],
+  "tema": "complicaciones",
+  "nota": "Evidencia de guías citada a través de la revisión; los libros de la carpeta no cubren este escenario. La cirugía mayor reciente (5 días) es una consideración de riesgo hemorrágico que el enunciado no menciona como contraindicación. Clave original: C (resaltado)."
+ },
+ {
+  "k": "d85ae2d25e",
+  "estado": "confirmada",
+  "stem": "El síndrome del hombre rojo se asocia más frecuentemente con el uso de cuál de los siguientes antibióticos:",
+  "opts": [
+   "Vancomicina",
+   "Clindamicina",
+   "Gentamicina",
+   "Ciprofloxacina",
+   "Levofloxacina"
+  ],
+  "ans": 0,
+  "why": "La vancomicina, al administrarse rápidamente, induce vasodilatación periférica con rubor cutáneo y, en ocasiones, el síndrome del hombre rojo. Clindamicina, gentamicina, ciprofloxacino y levofloxacino no se asocian a este síndrome en la fuente.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 463 del PDF (explicación 20)"
+  ],
+  "tema": "complicaciones",
+  "nota": "Clave original: A (resaltado); la fuente la respalda. La fuente solo cita la vancomicina para este síndrome; la exclusión de las demás opciones se basa en que no se mencionan."
+ },
+ {
+  "k": "2a4fbf487e",
+  "estado": "dudosa",
+  "stem": "Cinco días después de una gastrectomía Billroth I por úlcera sangrante, el paciente desarrolla fiebre alta, hipotensión y dolor en el hombro derecho. Esto probablemente representa:",
+  "opts": [
+   "Pancreatitis postoperatoria",
+   "Colecistitis alitiásica",
+   "Fuga del muñón duodenal",
+   "Hemorragia intraabdominal",
+   "Dehiscencia de la herida"
+  ],
+  "ans": null,
+  "why": "El libro de referencia describe esta misma viñeta con una gastrectomía Billroth II y la respuesta es fuga del muñón duodenal: la fuga ocurre tras Billroth II, donde la presión retrógrada rompe el cierre del muñón duodenal y causa sepsis abdominal y peritonitis. En el enunciado de este banco la cirugía es Billroth I, que consiste en una gastroduodenostomía y no deja muñón duodenal (Sabiston recoge que la gastroduodenostomía evita la fuga del muñón duodenal). Tal como está escrito, ninguna opción describe con rigor una complicación de ese cuadro (la fuga sería de la anastomosis gastroduodenal), así que la clave no se puede decidir sin saber si el original decía Billroth II.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 472 del PDF (explicación 7: fuga del muñón duodenal tras Billroth II)",
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 467 del PDF (enunciado original: Billroth II)",
+   "Sabiston 21.ª ed., p. 1238 del PDF (la gastroduodenostomía evita la fuga del muñón duodenal)"
+  ],
+  "tema": "complicaciones",
+  "nota": "Clave original: C (resaltado). Probable error de transcripción o de la fuente del banco ('Billroth I' en lugar de 'Billroth II'). No se abrió la imagen del original por la regla del lote; si en el original dice Billroth II, la clave C sería la correcta."
+ },
+ {
+  "k": "3abf8a755f",
+  "estado": "confirmada",
+  "stem": "Una radiografía de tórax que demuestra el signo de Westermark es indicativa de:",
+  "opts": [
+   "Embolismo pulmonar",
+   "Neumonía por aspiración",
+   "Síndrome de dificultad respiratoria aguda",
+   "Lesión pulmonar aguda",
+   "Edema pulmonar"
+  ],
+  "ans": 0,
+  "why": "El signo de Westermark es la oligohemia (hipertransparencia) focal en el parénquima pulmonar distal a una arteria pulmonar obstruida, y es un signo radiográfico específico (aunque poco sensible) de embolia pulmonar, junto con la joroba de Hampton y el signo de Fleischner. Sabiston describe la 'disminución de la red vascular' entre los hallazgos radiográficos de la embolia pulmonar. Neumonía por aspiración, SDRA, lesión pulmonar aguda y edema pulmonar no se definen por este signo.",
+  "fuentes": [
+   "Lim W, Tay TR. Approach to pulmonary embolism for frontline clinicians. Singapore Med J 2024 (PMC11479001): Westermark sign (oligohemia regional), sensibilidad 14%, especificidad 92%",
+   "Sabiston 21.ª ed., p. 274 del PDF (radiografía en EP: joroba de Hampton, disminución de la red vascular)"
+  ],
+  "tema": "complicaciones",
+  "nota": "INDIRECTA: ni el ABSITE ni el Sabiston de la carpeta nombran el signo de Westermark; Sabiston describe el hallazgo sin el epónimo, y la definición viene del artículo citado. Clave original: A (resaltado)."
+ },
+ {
+  "k": "566f0a44c8",
+  "estado": "dudosa",
+  "stem": "¿Cuál de las siguientes intervenciones es MENOS probable que ayude a prevenir complicaciones pulmonares postoperatorias en un hombre de 65 años fumador?",
+  "opts": [
+   "Uso postoperatorio de espirómetro incentivo",
+   "Ejercicios respiratorios profundos postoperatorios",
+   "Uso de presión positiva continua en la vía aérea (CPAP) postoperatoria",
+   "Abandono del tabaco una semana antes de la cirugía",
+   "Colocación de una sonda nasogástrica en un paciente con vómitos"
+  ],
+  "ans": null,
+  "why": "El ABSITE trae esta pregunta con la opción E como 'colocación de una sonda nasogástrica' (sin 'en un paciente con vómitos'); allí el sondaje sistemático aumenta el riesgo de aspiración y neumonía, y la clave del libro es la sonda nasogástrica. El libro dice además que el abandono del tabaco semanas antes no es dañino y debe recomendarse lo antes posible, y que la sonda nasogástrica de uso selectivo en pacientes con náuseas o vómitos es probablemente protectora. Con la redacción de este banco, E es una indicación válida y quedaría D (suspender el tabaco una semana antes) como la menos útil si se sigue a Sabiston, que indica que dejar de fumar al menos 4 semanas antes reduce el riesgo (2 semanas como mínimo y preferiblemente 4-8). Los dos libros no coinciden, por lo que la evidencia no decide.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 468 del PDF (enunciado original)",
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 472-473 del PDF (explicación 8 y 12: tabaco y sonda nasogástrica selectiva)",
+   "Sabiston 21.ª ed., p. 220 del PDF (dejar de fumar al menos 4 semanas antes reduce complicaciones)",
+   "Sabiston 21.ª ed., p. 1612 del PDF (mínimo 2 semanas y preferiblemente 4-8 semanas antes)"
+  ],
+  "tema": "complicaciones",
+  "nota": "Clave original: D (resaltado, aula virtual). Con la versión original del ABSITE la respuesta sería la sonda nasogástrica; con la redacción de este banco, el ABSITE respalda que el tabaco sí ayuda y Sabiston que una semana es insuficiente. No se confirma por descarte."
+ },
+ {
+  "k": "e9fea576e7",
+  "estado": "confirmada",
+  "stem": "¿Cuál de los siguientes agentes ha demostrado reducir clínicamente los efectos adversos de los corticosteroides sobre la cicatrización de heridas?",
+  "opts": [
+   "Vitamina C",
+   "Vitamina A",
+   "Zinc",
+   "Cobre",
+   "Factor de crecimiento transformante beta (TGF-β)"
+  ],
+  "ans": 1,
+  "why": "La vitamina A contrarresta directamente los efectos de los glucocorticoides sobre la cicatrización; se ha demostrado que revierte los efectos de los esteroides sobre la cicatrización de las heridas, y no es necesario que el paciente tenga déficit de vitamina A para beneficiarse. Vitamina C, zinc y cobre son cofactores en la síntesis de colágeno pero la fuente no los señala como antídotos de los esteroides. El TGF-β participa en la reparación, pero la fuente no lo propone como tratamiento clínico para este fin.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 498 del PDF",
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 493 del PDF (tabla de nutrientes y cicatrización)",
+   "Sabiston 21.ª ed., p. 160 del PDF (la vitamina A contrarresta los efectos de los glucocorticoides)"
+  ],
+  "tema": "cicatrizacion",
+  "nota": "Clave original: B (resaltado); respaldada por dos libros."
+ },
+ {
+  "k": "b5ee49fbbb",
+  "estado": "confirmada",
+  "stem": "Un hombre de 60 años se presenta con gangrena gaseosa en la pierna izquierda, que requiere amputación infracondílea. Los cultivos de la herida fueron positivos para Clostridium septicum. La evaluación adicional debe incluir:",
+  "opts": [
+   "Tomografía computarizada (TC) de cráneo",
+   "Broncoscopia",
+   "Colonoscopía",
+   "Serología para VIH",
+   "TC de tórax"
+  ],
+  "ans": 2,
+  "why": "C. septicum causa gangrena gaseosa espontánea y se asocia con neoplasia maligna, en especial colorrectal y hematológica (en una revisión de 162 casos, 81% tenía neoplasia asociada y 34% carcinoma de colon; en 37% la neoplasia era oculta). Por eso a estos pacientes debe hacerse colonoscopia. Cráneo, bronquios, VIH y tórax no tienen esa asociación en la fuente.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 434 del PDF (explicación 18)",
+   "Sabiston 21.ª ed., p. 256 del PDF (C. septicum y cáncer colorrectal: colonoscopia)"
+  ],
+  "tema": "complicaciones",
+  "nota": "Clave original: C (resaltado); respaldada por dos libros."
+ }
+]

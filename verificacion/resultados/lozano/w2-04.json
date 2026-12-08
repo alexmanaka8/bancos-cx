@@ -1,0 +1,300 @@
+[
+ {
+  "k": "d27cb613ea",
+  "estado": "confirmada",
+  "stem": "La profilaxis postexposición para ántrax se logra mejor con:",
+  "opts": [
+   "Ciprofloxacino",
+   "Cefalosporina de segunda generación",
+   "Rifampicina",
+   "Trimetoprim-sulfametoxazol",
+   "Clindamicina, rifampicina y ciprofloxacino"
+  ],
+  "ans": 0,
+  "why": "La guía de los CDC (2023) sobre ántrax señala que el ciprofloxacino está aprobado por la FDA para la profilaxis postexposición (PEP) y que en los estudios in vivo mostró beneficio de supervivencia como PEP. En cambio, trimetoprim-sulfametoxazol no mostró beneficio estadísticamente significativo en PEP y B. anthracis presentó resistencia alta a ceftriaxona (cefalosporina) y a TMP-SMX; la rifampicina no debe usarse sola. La opción E es un esquema combinado de tratamiento, no la PEP.",
+  "fuentes": [
+   "CDC Guidelines for the Prevention and Treatment of Anthrax, 2023, MMWR Recomm Rep (Europe PMC PMC10651316)"
+  ],
+  "tema": "complicaciones",
+  "nota": "INDIRECTA: ninguno de los libros de la carpeta trata el ántrax. La guía CDC aprueba y respalda el ciprofloxacino como PEP y descarta TMP-SMX y la rifampicina sola; que sea 'la mejor' entre estas opciones se deduce de esa comparación, no de una frase que lo diga así. Clave original: A (resaltado)."
+ },
+ {
+  "k": "3fb8ff4240",
+  "estado": "dudosa",
+  "stem": "Todas las siguientes afirmaciones sobre infección necrosante de tejidos blandos son verdaderas, EXCEPTO:",
+  "opts": [
+   "Menos de la mitad de los pacientes presentan signos evidentes de infección necrosante",
+   "Los valores de laboratorio son útiles para diferenciar estas infecciones de la celulitis",
+   "La mayoría de estas infecciones son causadas por especies de Clostridium",
+   "Los pacientes deben someterse a una reintervención quirúrgica programada",
+   "Las demoras quirúrgicas aumentan significativamente la mortalidad"
+  ],
+  "ans": null,
+  "why": "Pasada a dudosa por el supervisor: Pregunta EXCEPTO con dos opciones discutibles: para la opción D el ABSITE (segunda revisión a menudo necesaria) y el Sabiston p. 251 (evita la segunda exploración programada) no coinciden. (El revisor había propuesto la opción C.) Del de Virgilio: menos de la mitad de los pacientes con infección necrosante tiene signos evidentes (ampollas, necrosis cutánea, gas, crepitación); los valores de laboratorio (LRINEC, leucocitos > 15,4 y/o sodio < 135) ayudan a diferenciarla de la celulitis; la mortalidad es del 20-40% y aumenta con retrasos quirúrgicos, sobre todo más allá de 24 h. Entre el 70% y 80% de los casos son polimicrobianos; entre los monomicrobianos, Klebsiella, S. pyogenes y C. perfringens son los más comunes. Por eso afirmar que la mayoría se debe a Clostridium es falso.",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 431 del PDF (respuesta 7)",
+   "de Virgilio ABSITE 3.ª ed., p. 428 del PDF (enunciado)",
+   "Sabiston 21.ª ed., p. 250 del PDF"
+  ],
+  "tema": "piel-partes-blandas",
+  "nota": "Clave original: C (resaltado). Matiz en la opción D: el de Virgilio dice que 'a second-look operation is often required', mientras Sabiston 21.ª ed. (p. 251) prefiere dejar la herida expuesta para evitar 'operaciones programadas de segunda exploración'. La opción C es la única contradicha directamente por la fuente (70-80% polimicrobianas)."
+ },
+ {
+  "k": "bcef89995f",
+  "estado": "confirmada",
+  "stem": "¿Cuál es el hallazgo más común en una radiografía de tórax en un paciente con embolia pulmonar (EP)?",
+  "opts": [
+   "Consolidación de un lóbulo",
+   "Infiltrados difusos bilaterales",
+   "Imagen normal",
+   "Joroba de Hampton (una consolidación pleural en forma de cuña)",
+   "Signo de Westermark (zona de oligemia que lleva al colapso del vaso pulmonar)"
+  ],
+  "ans": 2,
+  "why": "Sabiston indica que en la embolia pulmonar las radiografías de tórax 'suelen ser normales'; pueden mostrar la opacidad en cuña (joroba de Hampton), disminución de la red vascular, atelectasia o derrame pleural, pero no son lo habitual. La consolidación lobar o los infiltrados bilaterales difusos no se describen como hallazgo típico.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 274 del PDF"
+  ],
+  "tema": "complicaciones",
+  "nota": "Clave original: C (resaltado). El libro dice que las radiografías 'suelen ser normales'; la joroba de Hampton se describe como hallazgo clásico, no como el más común."
+ },
+ {
+  "k": "181cb74852",
+  "estado": "confirmada",
+  "stem": "¿Cuál es el hallazgo más común en el ECG de un paciente con embolia pulmonar?",
+  "opts": [
+   "Sobrecarga del ventrículo derecho",
+   "Desviación del eje a la derecha",
+   "S1Q3T3",
+   "Taquicardia sinusal",
+   "Bloqueo de rama derecha"
+  ],
+  "ans": 3,
+  "why": "El de Virgilio establece que el hallazgo electrocardiográfico más común tras una embolia pulmonar es la taquicardia sinusal (presente en casi la mitad de los pacientes). El patrón S1Q3T3 es el hallazgo clásico, pero no es frecuente; indica sobrecarga del ventrículo derecho por una EP grande, y el bloqueo de rama derecha también aparece por esa sobrecarga. Sabiston coincide: el ECG suele mostrar taquicardia, y menos a menudo desviación del eje derecho, bloqueo de rama derecha o S1Q3T3.",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 300 del PDF (respuesta 10) y p. 297 (enunciado)",
+   "Sabiston 21.ª ed., p. 274 del PDF"
+  ],
+  "tema": "complicaciones",
+  "nota": "Clave original: D (resaltado) = taquicardia sinusal."
+ },
+ {
+  "k": "c488149818",
+  "estado": "confirmada",
+  "stem": "¿Cuál es la alteración ácido-base inicial más común observada en pacientes con embolia pulmonar?",
+  "opts": [
+   "Alcalosis respiratoria",
+   "Acidosis respiratoria",
+   "Alcalosis metabólica",
+   "Acidosis metabólica",
+   "Alcalosis respiratoria combinada con acidosis metabólica"
+  ],
+  "ans": 0,
+  "why": "Sabiston: en la embolia pulmonar aguda la gasometría arterial muestra hipoxemia con alcalosis respiratoria por hiperventilación. Las otras alteraciones (acidosis respiratoria, alcalosis o acidosis metabólica, o combinaciones) no se describen como la alteración inicial.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 274 del PDF"
+  ],
+  "tema": "liquidos",
+  "nota": "Clave original: A (resaltado)."
+ },
+ {
+  "k": "a49e7ab50d",
+  "estado": "confirmada",
+  "stem": "Una mujer obesa de 61 años con antecedentes de diabetes se somete a una colecistectomía laparoscópica por colecistitis aguda. La operación es técnicamente difícil y se convierte en una colecistectomía abierta. Doce horas después, la paciente se queja de dolor severo en la herida. Tiene temperatura de 39.3 °C, frecuencia cardíaca de 120/min y presión arterial de 110/70 mmHg. Luce enferma. De la herida sale un drenaje grisáceo, maloliente, y la piel está eritematosa, edematosa, endurecida y dolorosa al tacto. ¿Cuál es el siguiente paso en el manejo?",
+  "opts": [
+   "Reasegurar a la paciente que las infecciones de herida no ocurren tan pronto después de la cirugía",
+   "Abrir algunos puntos para permitir el drenaje",
+   "Antibióticos de amplio espectro",
+   "Regresar a quirófano para cierre de la fascia",
+   "Antibióticos de amplio espectro y regreso a quirófano para desbridamiento agresivo de la herida"
+  ],
+  "ans": 4,
+  "why": "El cuadro (fiebre alta y taquicardia a las 12 h, secreción grisácea maloliente, piel eritematosa, edematosa, indurada y dolorosa en paciente diabética y obesa) corresponde a una infección necrosante postoperatoria. El de Virgilio describe el 'agua de fregar' como clásico de la infección clostridial postoperatoria y afirma que el tratamiento eficaz requiere antibióticos de amplio espectro y control del foco con escisión quirúrgica urgente del tejido necrótico, incluida la fascia; el manejo conservador no es adecuado. Sabiston: el desbridamiento quirúrgico es la pieza fundamental del tratamiento. Tranquilizar, abrir algunos puntos, dar solo antibióticos o cerrar la fascia no controlan la infección.",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 475 del PDF (respuesta 18) y p. 469 (enunciado)",
+   "Sabiston 21.ª ed., p. 250 del PDF"
+  ],
+  "tema": "piel-partes-blandas",
+  "nota": "Clave original: E (resaltado)."
+ },
+ {
+  "k": "a8e7cdf54d",
+  "estado": "dudosa",
+  "stem": "Una mujer de 29 años con 8 meses de embarazo presenta síntomas y signos de colecistitis aguda y se somete a colecistectomía laparoscópica sin complicaciones. Sin embargo, regresa a emergencias en el cuarto día postoperatorio con disnea súbita y dolor torácico pleurítico. Se diagnostica una embolia pulmonar. ¿Cuál es la fuente más probable del tromboembolismo?",
+  "opts": [
+   "Vena ilíaca común derecha",
+   "Vena ilíaca común izquierda",
+   "Vena poplítea derecha",
+   "Vena axilar derecha",
+   "Vena femoral izquierda"
+  ],
+  "ans": null,
+  "why": "La evidencia respalda que la trombosis venosa profunda predomina en el lado izquierdo por la compresión de la vena ilíaca izquierda (síndrome de May-Thurner, de Virgilio) y que en el embarazo el útero grávido comprime la vena ilíaca izquierda, con mayor propensión a TVP proximal izquierda 'iliaca y femoral' (revisión J Clin Med 2026). Eso descarta las opciones del lado derecho y la axilar, pero no distingue entre la vena ilíaca común izquierda (B) y la vena femoral izquierda (E): ambas son venas proximales izquierdas, y ninguna fuente consultada señala cuál es la fuente más probable del émbolo.",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 300 del PDF",
+   "Nwachukwu N, Gaddh M. Venous Thromboembolism and Pregnancy: Prevention and Treatment. J Clin Med 2026 (Europe PMC PMC13764049)"
+  ],
+  "tema": "complicaciones",
+  "nota": "Clave original: B (resaltado, vena ilíaca común izquierda). No se confirma porque la evidencia deja dos opciones defendibles (B y E)."
+ },
+ {
+  "k": "cb8bbc36d5",
+  "estado": "confirmada",
+  "stem": "Una mujer de 50 años se somete a lobectomía hepática derecha por metástasis de cáncer de colon. La cirugía dura 6 horas y se acompaña de sangrado significativo. Estuvo hipotensa durante la operación y recibió múltiples transfusiones. Es admitida a UCI. Recibió solo una dosis de antibiótico profiláctico. En el día 1 postoperatorio, su diuresis es de 10 cc/h durante 5 horas. Creatinina aumentó de 1.2 a 2.0 mg/dl. PA: 140/80, FC: 100. Pulmones limpios. Sodio urinario: 44 mEq/L. FENa: 3.1 %. ¿Cuál es la etiología más probable?",
+  "opts": [
+   "Hipovolemia",
+   "Nefritis intersticial aguda",
+   "Necrosis tubular aguda",
+   "Shock cardiogénico",
+   "Sonda urinaria obstruida"
+  ],
+  "ans": 2,
+  "why": "Sabiston: una excreción fraccional de sodio > 1% confirma una lesión renal aguda intrarrenal, y las intrarrenales se deben en la mayoría de los casos a necrosis tubular aguda. El de Virgilio: una FENa < 1% o sodio urinario < 20 mEq/L indica causa prerrenal (hipovolemia), y la causa más común de oliguria postoperatoria es la NTA. Aquí FENa 3,1% y sodio urinario 44 mEq/L descartan la hipovolemia, en una paciente con cirugía larga, hipotensión intraoperatoria y transfusiones múltiples.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 563 del PDF",
+   "de Virgilio ABSITE 3.ª ed., p. 414 del PDF",
+   "de Virgilio ABSITE 3.ª ed., p. 318 del PDF"
+  ],
+  "tema": "complicaciones",
+  "nota": "INDIRECTA: las fuentes dan el criterio FENa/sodio urinario y que la NTA es la causa intrarrenal más común; descartar nefritis intersticial, shock cardiogénico y sonda obstruida se apoya en los datos del enunciado (hipotensión intraoperatoria, pulmones limpios, PA 140/80) y no en una cita directa. Clave original: C (resaltado)."
+ },
+ {
+  "k": "d6c2f7dbd4",
+  "estado": "dudosa",
+  "stem": "Una mujer de 64 años fue dada de alta tras cirugía bariátrica (gastrectomía en manga). Se complicó con TVP en pierna izquierda, tratada con heparina IV y luego warfarina. Ahora presenta piel de color púrpura oscuro en muslo derecho, muy dolorosa. Afebril, PA y FC normales. Lesión de 6×6 cm en muslo anterior derecho, y otra más pequeña en la pantorrilla. Leucocitos y glucosa normales. ¿Cuál es la causa más probable?",
+  "opts": [
+   "Deficiencia de vitamina K",
+   "Deficiencia de proteína C",
+   "Heparina",
+   "Trombocitopenia",
+   "Hemofilia no reconocida"
+  ],
+  "ans": null,
+  "why": "Pasada a dudosa por el supervisor: Al enunciado le falta un dato que decide: no da las plaquetas, así que no se puede descartar la trombocitopenia por heparina (HIT). (El revisor había propuesto la opción B.) La necrosis cutánea inducida por warfarina es una complicación rara que aparece en los primeros días de iniciar el fármaco, con lesiones dolorosas y hemorrágicas que evolucionan a necrosis; afecta sobre todo a muslos y glúteos, a mujeres de mediana edad u obesas postmenopáusicas, y se asocia con deficiencia de proteína C o S. La paciente (obesa tras manga gástrica, heparina seguida de warfarina, placa púrpura dolorosa en el muslo, afebril y con leucocitos normales) encaja. Deficiencia de vitamina K, trombocitopenia y hemofilia no producen este cuadro de necrosis cutánea trombótica.",
+  "fuentes": [
+   "Warfarin-induced skin necrosis: a narrative review of clinical features, risk factors, and treatment strategies, 2025 (Europe PMC PMC12577927)",
+   "de Virgilio ABSITE 3.ª ed., p. 490 del PDF (la necrosis cutánea también se cita en la trombocitopenia inducida por heparina)"
+  ],
+  "tema": "hemostasia",
+  "nota": "INDIRECTA: ninguno de los libros de la carpeta describe la necrosis por warfarina; la revisión la caracteriza y la asocia a deficiencia de proteína C/S, pero el diagnóstico en este caso se deduce del cuadro. El enunciado no da el recuento de plaquetas; la heparina (HIT) figura como causa rara de necrosis cutánea (de Virgilio p. 490, y la misma revisión la lista entre factores raros), aunque el momento (ya con warfarina) y la localización favorecen la warfarina. Clave original: B (resaltado)."
+ },
+ {
+  "k": "77a642a6f5",
+  "estado": "dudosa",
+  "stem": "Hombre de 40 años es hospitalizado tras reemplazo de cadera. En el día 3, un estudiante observa parálisis facial izquierda. Examen cardíaco: ritmo regular, sin soplos. También hay debilidad y entumecimiento en brazo y pierna izquierdos. Tiene pantorrilla derecha hinchada, 3 cm más que la izquierda. Ecografía venosa: vena femoral derecha no compresible. ¿Qué estudio explicaría mejor la causa del déficit neurológico?",
+  "opts": [
+   "ECG",
+   "Tomografía de tórax",
+   "Estudio de factor V Leiden",
+   "Ecocardiograma con burbuja",
+   "Doppler carotídeo"
+  ],
+  "ans": null,
+  "why": "Pasada a dudosa por el supervisor: Es una deducción (INDIRECTA): la guía respalda el eco con burbujas para buscar un foramen oval, pero que sea la mejor prueba en este paciente no está escrito en ninguna fuente. (El revisor había propuesto la opción D.) El paciente tiene una TVP femoral derecha y un déficit neurológico focal súbito (parálisis facial, debilidad y entumecimiento izquierdos). Esto sugiere una embolia paradójica: un trombo venoso que pasa a la circulación arterial por un cortocircuito derecha-izquierda, típicamente un foramen oval permeable. La guía de la British Society of Echocardiography indica que la ecocardiografía con contraste de suero salino agitado ('burbujas') sirve para identificar el cortocircuito derecha-izquierda, a menudo un foramen oval permeable, y que debe considerarse la embolia paradójica cuando un trombo venoso entra en la circulación arterial por ese cortocircuito. ECG, TC de tórax, factor V Leiden y Doppler carotídeo no demuestran el mecanismo.",
+  "fuentes": [
+   "British Society of Echocardiography: Agitated Saline Contrast Echocardiography in the diagnosis of right to left shunts, 2026 (Europe PMC PMC13224608)"
+  ],
+  "tema": "complicaciones",
+  "nota": "INDIRECTA: los libros de la carpeta no tratan este caso; la guía define la embolia paradójica y el uso del eco con burbujas, pero que sea la mejor prueba para este paciente se deduce del cuadro clínico. Clave original: D (resaltado)."
+ },
+ {
+  "k": "5b0df40485",
+  "estado": "confirmada",
+  "stem": "¿Cuál de los siguientes hallazgos en el análisis de orina apoyaría con más fuerza el diagnóstico de necrosis tubular aguda?",
+  "opts": [
+   "Cilindros marrón oscuro (“muddy brown casts”)",
+   "Osmolaridad urinaria > 500",
+   "Sedimento urinario inerte",
+   "Cilindros hemáticos",
+   "Cilindros leucocitarios"
+  ],
+  "ans": 0,
+  "why": "En la necrosis tubular aguda se descaman células epiteliales tubulares y aparecen cilindros de células epiteliales tubulares y cilindros granulares; los cilindros granulares densos de color marrón se llaman 'muddy brown' y tienen una especificidad y valor predictivo positivo del 100% para NTA en biopsia. Los cilindros hemáticos distinguen el síndrome nefrítico y los leucocitarios se ven en nefritis intersticial, síndrome nefrítico y pielonefritis; hasta el 20% de las nefritis intersticiales tienen sedimento inerte.",
+  "fuentes": [
+   "Diagnostic Utility of Urine Microscopy in Kidney Diseases, 2024 (Europe PMC PMC11303840)"
+  ],
+  "tema": "complicaciones",
+  "nota": "Clave original: A (resaltado). Los libros de la carpeta no mencionan los cilindros marrones; la fuente es una revisión revisada por pares."
+ },
+ {
+  "k": "068b862476",
+  "estado": "confirmada",
+  "stem": "Una mujer de 60 años regresa al hospital por edema en pierna derecha, 1 semana después de hemicolectomía por adenocarcinoma de ciego. Se confirma TVP con ecografía Doppler y se inicia heparina IV. El curso se complica con ITU y neumonía. En el día 7, hemograma muestra plaquetas en 55,000 (previo: 140,000). ¿Cuál es el paso inmediato más adecuado?",
+  "opts": [
+   "Suspender heparina",
+   "Suspender heparina e iniciar inhibidor directo de trombina",
+   "Suspender heparina y cambiar a HBPM",
+   "Transfundir 2 unidades de plaquetas",
+   "Iniciar corticoides"
+  ],
+  "ans": 1,
+  "why": "La caída de plaquetas de 140.000 a 55.000 (más de 50%) al día 7 de heparina, con TVP previa, sugiere trombocitopenia inducida por heparina. El de Virgilio indica que si se sospecha, se debe suspender la heparina e iniciar un inhibidor directo de la trombina (argatrobán es el recomendado si hay insuficiencia renal); sin anticoagulación el riesgo de otro evento tromboembólico es de 5% a 10% por día. Cambiar a HBPM sigue exponiendo a heparina, transfundir plaquetas no trata la causa y los corticoides no están indicados.",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 491 del PDF (respuesta)",
+   "de Virgilio ABSITE 3.ª ed., p. 490 del PDF (criterios: caída > 50%, días 5-10, sin otra causa)",
+   "de Virgilio ABSITE 3.ª ed., p. 291 del PDF"
+  ],
+  "tema": "hemostasia",
+  "nota": "Clave original: B (resaltado). El libro no menciona explícitamente la HBPM como opción a evitar; se descarta porque es heparina (de Virgilio: suspender la heparina)."
+ },
+ {
+  "k": "8d5cca2d6d",
+  "estado": "confirmada",
+  "stem": "Una mujer de 68 años llega a emergencias una semana después de artroplastia total de cadera. Presenta disnea súbita de 2 horas de evolución. Signos vitales: PA 100/60 mmHg, FC 120 lpm, FR 30 rpm. Pulmones claros. Radiografía de tórax: normal. Gases arteriales: pH 7.53, PaCO₂ 28, PaO₂ 70, HCO₃⁻ 25. Recibe oxígeno por cánula nasal. ¿Cuál es el siguiente mejor paso en el manejo?",
+  "opts": [
+   "Angiotomografía torácica (espiral)",
+   "Heparina IV",
+   "Trombolisis IV",
+   "Ecografía venosa Doppler de ambas piernas",
+   "Ecocardiograma"
+  ],
+  "ans": 1,
+  "why": "Cuadro de embolia pulmonar (semana tras artroplastia de cadera, disnea súbita, taquicardia, taquipnea, alcalosis respiratoria con hipoxemia y radiografía normal). Sabiston indica que en la sospecha de EP la anticoagulación parenteral debe iniciarse inmediatamente, salvo contraindicación clara. La trombolisis se reserva para pacientes hemodinámicamente inestables con deterioro pese a anticoagulación; la angiotomografía es la prueba de imagen de elección para confirmar, pero no debe retrasar el tratamiento. La ecografía de piernas y el ecocardiograma no son el siguiente paso.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 275 del PDF",
+   "Sabiston 21.ª ed., p. 274 del PDF"
+  ],
+  "tema": "complicaciones",
+  "nota": "Clave original: B (resaltado). A (angiotomografía) es el estudio confirmatorio que sigue; el libro indica iniciar anticoagulación inmediatamente ante la sospecha."
+ },
+ {
+  "k": "09b8f6e51d",
+  "estado": "confirmada",
+  "stem": "Un hombre de 45 años se somete a reparación de hernia. Es fumador. En el segundo día postoperatorio, la herida parece evolucionar bien y se le da de alta. ¿Qué tipo de herida quirúrgica representa este caso?",
+  "opts": [
+   "Limpia",
+   "Limpia contaminada",
+   "Contaminada",
+   "Sucia infectada",
+   "Electiva"
+  ],
+  "ans": 0,
+  "why": "La reparación de hernia es el ejemplo de herida limpia (clase I) que da el de Virgilio, y Sabiston define la herida limpia como aquella sin entrada a víscera hueca, con cierre primario, sin inflamación ni ruptura de la técnica aséptica y en procedimiento programado. El hecho de que fume o de que evolucione bien no cambia la clasificación.",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 432 del PDF",
+   "Sabiston 21.ª ed., p. 266 del PDF",
+   "Sabiston 21.ª ed., p. 249 del PDF"
+  ],
+  "tema": "cicatrizacion",
+  "nota": "MAL HECHA: la opción E 'Electiva' no es una categoría de la clasificación de heridas (limpia, limpia-contaminada, contaminada, sucia-infectada); no cambia la respuesta. Clave original: A (resaltado)."
+ },
+ {
+  "k": "c0d6dbc9f0",
+  "estado": "corregida",
+  "stem": "Una mujer de 65 años se encuentra en el tercer día postoperatorio de una colectomía izquierda laparoscópica por diverticulitis, y presenta disnea aguda. En la evaluación clínica sospechas que tiene neumonía, pero con una preocupación baja a moderada por embolismo pulmonar. La siguiente prueba de elección es:",
+  "opts": [
+   "Angiografía por tomografía computarizada",
+   "Gammagrafía de ventilación/perfusión",
+   "D-dímero por ELISA",
+   "Ecografía dúplex bilateral de las venas de las piernas",
+   "Arteriografía pulmonar"
+  ],
+  "ans": 0,
+  "why": "Sabiston indica que el dímero D es sensible pero no específico, y que no debe utilizarse para detectar TEV en pacientes quirúrgicos o con traumatismo, que lo tienen elevado, en quienes se prefiere el diagnóstico por imagen. También afirma que la angiografía pulmonar por TC es el procedimiento de imagen de elección para la EP. Esta paciente está en el tercer día postoperatorio, así que la prueba de elección es la angiotomografía. La gammagrafía V/Q se prefiere solo en embarazo, insuficiencia renal o alergia al contraste; la ecografía dúplex es la prueba de la TVP y la arteriografía convencional es más invasiva y se reserva a casos seleccionados.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 274 del PDF"
+  ],
+  "tema": "complicaciones",
+  "nota": "Clave original: C (D-dímero por ELISA, resaltado). Esa clave corresponde al algoritmo general para riesgo bajo-moderado (medir dímero D y añadir imagen si está elevado), pero Sabiston excluye expresamente a los pacientes quirúrgicos de ese algoritmo. Si el aula virtual marcó C, difiere del libro."
+ }
+]

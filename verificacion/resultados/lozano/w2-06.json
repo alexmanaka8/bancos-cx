@@ -1,0 +1,295 @@
+[
+ {
+  "k": "3fbe3bad03",
+  "estado": "dudosa",
+  "stem": "Un trabajador del gobierno de 30 años abre un sobre y encuentra una sustancia blanca en polvo. La tinción de Gram de la sustancia revela organismos gramnegativos en forma de imperdible bipolar. La profilaxis posexposición debe consistir en:",
+  "opts": [
+   "Cloranfenicol",
+   "Ciprofloxacino",
+   "Amoxicilina",
+   "Doxiciclina",
+   "Gentamicina"
+  ],
+  "ans": null,
+  "why": "El cuadro describe Yersinia pestis (coco-bacilo gramnegativo) tras una posible liberación intencional. Las guías de los CDC de 2021 (MMWR) para profilaxis posexposición de peste en adultos listan como primera línea ciprofloxacino, levofloxacino, moxifloxacino Y doxiciclina (100 mg cada 12 h, 7 días). Por tanto tanto ciprofloxacino (B) como doxiciclina (D) están respaldadas como primera línea; cloranfenicol, amoxicilina y gentamicina no aparecen como profilaxis. Ninguna fuente permite elegir una sola de las dos opciones, así que la pregunta es dudosa.",
+  "fuentes": [
+   "Nelson CA et al. Antimicrobial Treatment and Prophylaxis of Plague. MMWR Recomm Rep 2021;70(3), Tabla 4 (https://europepmc.org/article/PMC/PMC8312557)",
+   "Sabiston 21.ª ed. y ABSITE 3.ª ed.: el buscador no encontró peste/ántrax"
+  ],
+  "nota": "Clave original: D doxiciclina (resaltado). Doxiciclina es primera línea según CDC 2021, pero ciprofloxacino también; dos opciones defendibles. En el aula virtual la clave probablemente fue doxiciclina (texto clásico de bioterrorismo), pero la guía vigente no la distingue de ciprofloxacino.",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "574e6b0c96",
+  "estado": "dudosa",
+  "stem": "Todas las siguientes afirmaciones sobre la gentamicina son verdaderas, EXCEPTO:",
+  "opts": [
+   "Tiene poca actividad contra estreptococos",
+   "Tiene una alta relación entre dosis terapéutica y tóxica",
+   "Es tóxica para el octavo par craneal",
+   "Tiene cierto sinergismo con penicilina contra enterococos",
+   "No tiene actividad contra anaerobios"
+  ],
+  "ans": null,
+  "why": "La opción B (alta relación entre dosis terapéutica y tóxica) es falsa: una revisión de 2023 indica que los aminoglucósidos tienen un índice terapéutico estrecho con riesgo de nefrotoxicidad y ototoxicidad, y que son inherentemente inactivos contra anaerobios (E verdadera). El sinergismo con betalactámicos/ampicilina contra enterococos en infecciones graves (D) está respaldado por una revisión de 2026. La ototoxicidad (C) también. Pero no se halló ninguna fuente de la carpeta ni de revisión que respalde la opción A (poca actividad contra estreptococos); al ser una pregunta tipo EXCEPTO con una opción sin respaldo, queda dudosa aunque B parece la respuesta.",
+  "fuentes": [
+   "Aminoglycosides for the Treatment of Severe Infection Due to Resistant Gram-Negative Pathogens, 2023 (https://europepmc.org/article/PMC/PMC10215420)",
+   "When Culture Results Don't Tell the Whole Story. Infect Dis Ther 2026 (https://europepmc.org/article/PMC/PMC13219527)",
+   "ABSITE 3.ª ed., p. 460 del PDF (gentamicina: ototoxicidad y nefrotoxicidad)"
+  ],
+  "nota": "Clave original: B (resaltado). El texto estaba cortado; opciones y enunciado reconstruidos de la imagen original. B es consistente con las fuentes (falsa), pero A no tiene fuente.",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "c81e23b6ee",
+  "estado": "dudosa",
+  "stem": "La neuropatía periférica con uso prolongado se asocia más comúnmente con:",
+  "opts": [
+   "Clindamicina",
+   "Metronidazol",
+   "Ciprofloxacino",
+   "Gentamicina",
+   "Vancomicina"
+  ],
+  "ans": null,
+  "why": "Pasada a dudosa por el supervisor: Las fuentes asocian el metronidazol con neuropatía, pero no lo comparan con el ciprofloxacino, que también causa neuropatía periférica. Nada decide cuál es más común. (El revisor había propuesto la opción B.) El metronidazol se asocia a neuropatía periférica con tratamientos prolongados: las revisiones indican que los regímenes de más de 4 semanas o más de 42 g de dosis acumulada aumentan el riesgo de polineuropatía periférica. Las fuentes consultadas no describen neuropatía periférica por uso prolongado para las otras opciones, pero tampoco las comparan.",
+  "fuentes": [
+   "Metronidazole and Peripheral Neuropathy: A Report of Two Cases. Cureus 2022 (https://europepmc.org/article/PMC/PMC9709505)",
+   "Peripheral Neuropathy Induced by a Short Course of Metronidazole. Clin Case Rep 2026 (https://europepmc.org/article/PMC/PMC13093814)"
+  ],
+  "nota": "INDIRECTA: las fuentes (introducciones de reportes de caso) vinculan el uso prolongado de metronidazol con neuropatía periférica, pero no comparan frecuencia con ciprofloxacino ni con las demás opciones; ningún libro de la carpeta lo trata. Clave original: B (resaltado). Texto cortado reconstruido de la imagen.",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "f6f61c6579",
+  "estado": "confirmada",
+  "stem": "El Enterococcus resistente a vancomicina se trata con:",
+  "opts": [
+   "Azitromicina",
+   "Clindamicina",
+   "Linezolid",
+   "Levofloxacino",
+   "Ciprofloxacino"
+  ],
+  "ans": 2,
+  "why": "Según Sabiston, el tratamiento actual de la infección invasiva por enterococos resistentes a vancomicina (ERV) se basa principalmente en daptomicina o linezolid. Linezolid es la única de ellas entre las opciones. Azitromicina, clindamicina y las fluoroquinolonas no se mencionan como tratamiento de ERV.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 259 del PDF"
+  ],
+  "nota": "Clave original: C (resaltado). Enunciado cortado reconstruido de la imagen original.",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "943fdda76c",
+  "estado": "confirmada",
+  "stem": "Todas las siguientes afirmaciones sobre el tétanos son verdaderas, EXCEPTO:",
+  "opts": [
+   "El período de incubación medio es de 7 a 8 días",
+   "Las heridas deben limpiarse extensamente y el tejido necrótico debe desbridarse",
+   "Puede desarrollarse sin antecedentes evidentes de lesión",
+   "Está indicada la inmunización incluso después de haber sobrevivido al tétanos",
+   "El diagnóstico se establece al demostrar el organismo en una herida"
+  ],
+  "ans": 4,
+  "why": "El diagnóstico del tétanos es clínico; el cultivo de la herida o de sangre no es útil, por eso E es la falsa. Las demás son verdaderas: incubación media de 7-8 días (ABSITE), el desbridamiento quirúrgico del tejido necrótico se requiere incluso en heridas de apariencia inocua, hasta el 30% de los pacientes no tiene herida identificable al ingreso, y la enfermedad natural no confiere inmunidad, por lo que todos los que se recuperan requieren inmunización completa.",
+  "fuentes": [
+   "ABSITE 3.ª ed., p. 434-435 del PDF",
+   "Tetanus: recognition and management. Lancet Infect Dis 2025 (https://europepmc.org/article/PMC/PMC7617864)"
+  ],
+  "nota": "Clave original: E (resaltado), coincide.",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "ed5a2aad97",
+  "estado": "confirmada",
+  "stem": "Todos los siguientes antibióticos son útiles para el tratamiento del Staphylococcus aureus resistente a meticilina (MRSA), EXCEPTO:",
+  "opts": [
+   "Vancomicina",
+   "Linezolid",
+   "Rifampicina",
+   "Amoxicilina",
+   "Synercid"
+  ],
+  "ans": 3,
+  "why": "Sabiston cita vancomicina, daptomicina, linezolid y ceftarolina para SARM. Una revisión de 2009 indica que los genes de resistencia de MRSA confieren resistencia a meticilina y otros betalactámicos, que sigue siendo sensible a vancomicina, linezolid, daptomicina y quinupristina/dalfopristina (Synercid), y que la rifampicina puede usarse solo en combinación con otros agentes. Amoxicilina es un betalactámico sin actividad contra MRSA.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 268 del PDF",
+   "Evidence based approach to the treatment of community-associated MRSA. Infect Drug Resist 2009 (https://europepmc.org/article/PMC/PMC3108727)"
+  ],
+  "nota": "INDIRECTA: la fuente dice que MRSA es resistente a los betalactámicos en general; amoxicilina no se nombra explícitamente. Clave original: D (resaltado).",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "5e2fadd34a",
+  "estado": "dudosa",
+  "stem": "Los antibióticos con buena penetración biliar tienen concentraciones en la bilis más altas que en suero. ¿Cuál de los siguientes tiene concentraciones biliares más bajas que en suero?",
+  "opts": [
+   "Mezlocilina",
+   "Gentamicina",
+   "Cefoxitina",
+   "Piperacilina",
+   "Nafcilina"
+  ],
+  "ans": null,
+  "why": "Una revisión farmacocinética de 50 antibióticos (Thabit, Pharmacotherapy 2020) concluye que solo siete tuvieron mala penetración biliar: amoxicilina, cefadroxilo, cefoxitina, ertapenem, gentamicina, amikacina y trimetoprima/sulfametoxazol. Es decir, tanto la gentamicina (B) como la cefoxitina (C) tienen mala penetración biliar según la fuente. Con dos opciones respaldadas, la pregunta no tiene respuesta única y queda dudosa. Ningún libro de la carpeta trata este tema.",
+  "fuentes": [
+   "Thabit AK. Antibiotics in the Biliary Tract. Pharmacotherapy 2020, PMID 32485056 (resumen, Europe PMC)"
+  ],
+  "nota": "Clave original: B gentamicina (resaltado). Gentamicina está respaldada pero cefoxitina también aparece con mala penetración biliar. Enunciado reconstruido de la imagen original.",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "516a624940",
+  "estado": "confirmada",
+  "stem": "Todas las siguientes bacterias están asociadas con la producción de exotoxinas, EXCEPTO:",
+  "opts": [
+   "Streptococcus pyogenes",
+   "Bacteroides fragilis",
+   "Clostridium tetani",
+   "Staphylococcus aureus",
+   "Clostridium perfringens"
+  ],
+  "ans": 1,
+  "why": "Según ABSITE, B. fragilis es gramnegativo y no produce una exotoxina. S. pyogenes produce estreptocinasa, C. tetani produce tetanospasmina (neurotoxina), S. aureus produce hemolisina y leucocidina (también exfoliatina), y C. perfringens produce una enterotoxina termolábil (además de la toxina alfa).",
+  "fuentes": [
+   "ABSITE 3.ª ed., p. 435 del PDF"
+  ],
+  "nota": "Clave original: B (resaltado), coincide. Enunciado cortado reconstruido de la imagen original.",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "54e13b53a0",
+  "estado": "confirmada",
+  "stem": "¿Cuál de los siguientes antibióticos se asocia con mayor frecuencia al desarrollo de anemia aplásica?",
+  "opts": [
+   "Anfotericina",
+   "Tetraciclina",
+   "Cloranfenicol",
+   "Eritromicina",
+   "Clindamicina"
+  ],
+  "ans": 2,
+  "why": "El cloranfenicol se vincula a anemia aplásica desde el caso descrito en 1950. Esta anemia aplásica es independiente de la dosis, no se previene con recuentos sanguíneos y su fase irreversible aparece semanas o meses después de terminar el tratamiento, con mortalidad histórica de cerca del 50%. Es distinta de la supresión medular reversible dosis-dependiente. Las otras opciones no se describen con esta complicación en las fuentes consultadas.",
+  "fuentes": [
+   "Potentially Hazardous Drugs in the Paediatric ICU. Children (Basel) 2026 (https://europepmc.org/article/PMC/PMC13114626)"
+  ],
+  "nota": "INDIRECTA: la fuente documenta la anemia aplásica por cloranfenicol, pero no compara frecuencia con las otras opciones. Clave original: C (resaltado). Texto de la pregunta muy roto en el banco; reconstruido de la imagen original.",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "b1f3e525be",
+  "estado": "confirmada",
+  "stem": "¿Cuál de las siguientes afirmaciones es verdadera respecto a las hepatitis?",
+  "opts": [
+   "La inmunoglobulina contra hepatitis C confiere protección tras la exposición",
+   "La causa más común de enfermedad hepática crónica en EE. UU. es la hepatitis B",
+   "La mayoría de los pacientes con infección por hepatitis B evolucionan a estado portador crónico",
+   "El peginterferón alfa-2b más ribavirina es ineficaz para la hepatitis C crónica",
+   "La hepatitis C tiene baja tasa de seroconversión tras una punción accidental con aguja"
+  ],
+  "ans": 4,
+  "why": "ABSITE indica que la seroconversión anti-VHC tras exposición a una fuente VHC positiva es muy baja (1,8%). Las demás son falsas: no existe profilaxis eficaz para VHC y la inmunoglobulina no se recomienda (ABSITE); la hepatitis C, no la B, es la causa más frecuente de hepatopatía crónica en EE. UU. (Sabiston); los adultos inmunocompetentes con VHB tienen menos del 5% de riesgo de cronicidad (Sabiston); y peginterferón más ribavirina logró eliminación del virus en cerca del 55% (Sabiston), es decir, no era ineficaz.",
+  "fuentes": [
+   "ABSITE 3.ª ed., p. 431 del PDF",
+   "Sabiston 21.ª ed., p. 1508 del PDF",
+   "Sabiston 21.ª ed., p. 1510 del PDF"
+  ],
+  "nota": "Clave original: E (resaltado), coincide. Enunciado y opciones reconstruidos de la imagen original. Hoy el tratamiento de primera línea del VHC son los antivirales de acción directa.",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "e2e147cbd8",
+  "estado": "confirmada",
+  "stem": "La mejor profilaxis posexposición para el ántrax se logra con:",
+  "opts": [
+   "Ciprofloxacino",
+   "Cefalosporina de segunda generación",
+   "Rifampicina",
+   "Trimetoprima-sulfametoxazol",
+   "Clindamicina, rifampicina y ciprofloxacino"
+  ],
+  "ans": 0,
+  "why": "Las guías de los CDC de 2023 listan como antimicrobianos de primera línea para profilaxis posexposición de ántrax doxiciclina, ciprofloxacino o levofloxacino (considerados equivalentes). Ciprofloxacino es la única de esas opciones presente. El esquema combinado con clindamicina y rifampicina corresponde a tratamiento de la enfermedad, no a profilaxis; cefalosporina de segunda generación, rifampicina sola y TMP-SMX no figuran como primera línea.",
+  "fuentes": [
+   "CDC Guidelines for the Prevention and Treatment of Anthrax, 2023. MMWR Recomm Rep (https://europepmc.org/article/PMC/PMC10651316)"
+  ],
+  "nota": "Clave original: A (resaltado), coincide. Los libros de la carpeta no tratan ántrax. Enunciado cortado reconstruido de la imagen original.",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "bb8a8542be",
+  "estado": "confirmada",
+  "stem": "Todas las siguientes afirmaciones sobre la necrosis de tejidos blandos son verdaderas, EXCEPTO:",
+  "opts": [
+   "Menos de la mitad de los pacientes presentan signos claros de infección necrosante",
+   "Los valores de laboratorio ayudan a distinguir estas infecciones de la celulitis",
+   "La mayoría de estas infecciones se deben a especies de Clostridium",
+   "Los pacientes deben someterse a un desbridamiento planeado en segunda mirada",
+   "Los retrasos quirúrgicos conducen a un aumento significativo de la mortalidad"
+  ],
+  "ans": 2,
+  "why": "Según ABSITE, el 70-80% de las infecciones necrosantes de tejidos blandos son polimicrobianas; entre las monomicrobianas, Klebsiella, S. pyogenes y C. perfringens son las más frecuentes, por lo que C es falsa. Es verdad que menos de la mitad presenta signos duros, que algunos valores de laboratorio (leucocitos, sodio, LRINEC) ayudan a distinguirlas de la celulitis, que suele requerirse una segunda mirada, y que la mortalidad aumenta con retrasos quirúrgicos.",
+  "fuentes": [
+   "ABSITE 3.ª ed., p. 431 del PDF"
+  ],
+  "nota": "Clave original: C (resaltado), coincide.",
+  "tema": "iso"
+ },
+ {
+  "k": "c70a5fc559",
+  "estado": "confirmada",
+  "stem": "Una mujer de 50 años fue admitida a la UCI hace 36 horas por falla respiratoria hipóxica progresiva secundaria a contusión pulmonar tras un accidente de tráfico. La radiografía más reciente muestra infiltrados pulmonares bilaterales. Gases arteriales muestran una PaO₂ de 70 mmHg con FiO₂ al 60% y PEEP de 8 cmH₂O. No tiene antecedentes cardíacos. ¿Cuál es verdadera?",
+  "opts": [
+   "Se debe obtener un sustituto objetivo de la presión capilar pulmonar antes del diagnóstico.",
+   "Se debe iniciar ventilación en decúbito prono, lo cual puede mejorar la supervivencia.",
+   "El óxido nítrico inhalado confiere un beneficio en mortalidad.",
+   "Si se inicia temprano, la ventilación oscilatoria de alta frecuencia (HFOV) puede mejorar la supervivencia.",
+   "El bloqueo neuromuscular en este contexto ha demostrado aumentar los días en ventilador y la estancia hospitalaria."
+  ],
+  "ans": 1,
+  "why": "Con PaO₂/FiO₂ de 117 mmHg es un SDRA moderado (criterios de Berlín). ABSITE indica que la ventilación en prono más de 12 h al día muestra beneficio en mortalidad cuando se instaura temprano en SDRA moderado a grave. Las otras son falsas: Berlín eliminó la presión capilar pulmonar de la definición (A); el óxido nítrico mejora la oxigenación pero no demostró beneficio en mortalidad (C); la HFOV mostró tendencia a mayor mortalidad en OSCILLATE (D); y el bloqueo neuromuscular (cisatracurio) puede disminuir los días de ventilador y UCI, no aumentarlos (E).",
+  "fuentes": [
+   "ABSITE 3.ª ed., p. 243 del PDF"
+  ],
+  "nota": "Clave original: B (resaltado), coincide.",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "d06f5857d5",
+  "estado": "confirmada",
+  "stem": "La neumonía nosocomial en UCI:",
+  "opts": [
+   "Tiene la misma mortalidad que la neumonía adquirida en la comunidad",
+   "Es la infección nosocomial más común",
+   "Puede evitarse con traqueostomía temprana",
+   "Está directamente relacionada con la duración de la intubación",
+   "Se previene con antibióticos IV profilácticos"
+  ],
+  "ans": 3,
+  "why": "Según ABSITE, el riesgo de neumonía asociada al ventilador aumenta 5% por día de ventilación, de modo que se relaciona directamente con la duración de la intubación. La neumonía nosocomial es la segunda infección nosocomial más frecuente (la primera es la urinaria), con mortalidad a 30 días de hasta 40%, mayor que la comunitaria (A, B falsas); la traqueostomía temprana reduce días de ventilador pero no la neumonía (C), y los antibióticos IV profilácticos no reducen la tasa de infección nosocomial (E).",
+  "fuentes": [
+   "ABSITE 3.ª ed., p. 241 del PDF"
+  ],
+  "nota": "Clave original: D (resaltado), coincide. La opción D estaba cortada en el banco; completada de la imagen original (\"duración de la intubación\").",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "c73abe1545",
+  "estado": "confirmada",
+  "stem": "Un hombre de 48 años con obesidad mórbida es admitido en la UCI tras una colecistectomía abierta por incisión media. Su PaO₂ es 50 mmHg con FiO₂ al 60% y PEEP de 5 cmH₂O. Tras aumentar PEEP a 10 cmH₂O, ¿cuál parámetro probablemente aumentará?",
+  "opts": [
+   "PaCO₂",
+   "Gasto cardíaco",
+   "Capacidad residual funcional (CRF)",
+   "Volumen telesistólico ventricular izquierdo",
+   "Edema pulmonar"
+  ],
+  "ans": 2,
+  "why": "El PEEP aumenta la oxigenación arterial al incrementar la capacidad residual funcional (CRF) mediante el reclutamiento de alvéolos colapsados o atelectásicos (ABSITE). No modifica la PaCO₂ (A) ni la contractilidad; tiende a disminuir el gasto cardíaco por menor precarga (B); puede mejorar el gasto en ICC al reducir la poscarga del VI (D, no lo aumenta); y no reduce el edema pulmonar total (E), pero tampoco lo aumenta.",
+  "fuentes": [
+   "ABSITE 3.ª ed., p. 245 del PDF"
+  ],
+  "nota": "Clave original: C (resaltado), coincide. Texto cortado reconstruido de la imagen original.",
+  "tema": "complicaciones"
+ }
+]

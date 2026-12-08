@@ -1,0 +1,269 @@
+[
+ {
+  "k": "c1790b094e",
+  "estado": "dudosa",
+  "stem": "La fase inflamatoria de la cicatrización la vasoconstricción refleja es la primera respuesta a la lesión vascular y se da por presencia de: A. Reflejos axónicos; B. Reflejos espinales; C. Óxido nítrico; D. Oxigenación; E. Hemoglobina",
+  "opts": [
+   "C y D",
+   "A y B",
+   "C, D y E",
+   "A y E",
+   "C y D"
+  ],
+  "ans": null,
+  "why": "Sabiston describe que la lesión de un vaso provoca una vasoconstricción intensa de arteriolas y capilares, seguida de vasodilatación y mayor permeabilidad, y que el tromboxano A2 y la prostaglandina F2α (de la degradación de membranas celulares) colaboran en la vasoconstricción. Ninguno de los libros de la carpeta menciona reflejos axónicos ni espinales, óxido nítrico, oxigenación o hemoglobina como causa de la vasoconstricción refleja, así que no hay fuente que permita decidir entre las combinaciones. Además, las opciones a) y e) son idénticas (C y D).",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 143 del PDF",
+   "Sabiston 21.ª ed., p. 144 del PDF"
+  ],
+  "nota": "En el original está resaltada la opción b) A y B. No se encontró respaldo en Sabiston, Giménez ni ABSITE para reflejos axónicos/espinales. MAL HECHA: las opciones a) y e) están duplicadas (C y D).",
+  "tema": "cicatrizacion"
+ },
+ {
+  "k": "e8e1de9bdd",
+  "estado": "dudosa",
+  "stem": "La trombina tiene las siguientes funciones:",
+  "opts": [
+   "Profibrinolitica",
+   "Anticoagulante",
+   "Antifibrinolítica",
+   "Procoagulante",
+   "Todas",
+   "Ninguna"
+  ],
+  "ans": null,
+  "why": "Sabiston dice que la trombina activa las plaquetas y cataliza la conversión de fibrinógeno en fibrina (función procoagulante). Una revisión de Indian J Anaesth 2014 añade que la proteína C es activada por la trombina (la trombomodulina endotelial se une a la trombina; vía anticoagulante) y que la trombina activa el TAFI, que protege el coágulo de la fibrinólisis (efecto antifibrinolítico). Por tanto b), c) y d) tienen respaldo, pero ninguna fuente leída afirma que la trombina sea profibrinolítica, así que no se puede validar ni descartar 'Todas'.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 144 del PDF",
+   "Overview of the coagulation system. Indian J Anaesth 2014 (Europe PMC, PMC4260295)"
+  ],
+  "nota": "Sin clave original. Varias opciones son verdaderas y falta evidencia sobre la opción a) (profibrinolítica), de la que depende 'Todas'. En los libros de la carpeta no aparecen trombomodulina ni TAFI.",
+  "tema": "hemostasia"
+ },
+ {
+  "k": "5b04119c9a",
+  "estado": "dudosa",
+  "stem": "Se considera un factor de riesgo para ISO relacionado con el paciente:",
+  "opts": [
+   "Ascitis",
+   "obesidad",
+   "operación reciente",
+   "urgencia quirúrgica",
+   "infección remota"
+  ],
+  "ans": null,
+  "why": "Sabiston (cuadro 11.1 y tabla 12.3) lista como factores del paciente para ISQ la ascitis, la obesidad/aumento del IMC y la infección remota coexistente; en cambio el procedimiento de urgencia aparece entre los factores relacionados con la cirugía y el tratamiento. Por tanto A, B y E son factores del paciente con respaldo directo y la pregunta (respuesta única) tiene varias opciones correctas.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 249 del PDF",
+   "Sabiston 21.ª ed., p. 266 del PDF"
+  ],
+  "nota": "Sin clave original. 'Operación reciente' no aparece como tal en las tablas leídas. MAL HECHA: el enunciado en el original dice 'relacionado con el paciente' y ofrece tres opciones verdaderas.",
+  "tema": "iso"
+ },
+ {
+  "k": "7d137638f0",
+  "estado": "nueva",
+  "stem": "El acúmulo de grasa líquida, suero y líquido linfático bajo la incisión es:",
+  "opts": [
+   "Hematoma",
+   "Seroma",
+   "Linfangioma",
+   "ISO",
+   "Levitis"
+  ],
+  "ans": 1,
+  "why": "Sabiston define el seroma como una colección de líquido que contiene grasa, suero y linfa que se desarrolla en la herida quirúrgica o en un espacio muerto, y se presenta como colección subcutánea bajo la incisión. El hematoma es una colección de sangre; el linfangioma no es una complicación de la herida y la ISO implica infección (no es solo acúmulo de líquido).",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 263 del PDF"
+  ],
+  "nota": "MAL HECHA: la opción E dice 'levitis' en el original (probablemente flebitis); no cambia la respuesta. Lo de linfangioma/ISO se explica solo con la definición de Sabiston de seroma y hematoma.",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "2ba42f8c15",
+  "estado": "dudosa",
+  "stem": "En cirugía laparoscópica son instrumentos de electrofulguración, excepto:",
+  "opts": [
+   "Pinza bipolar",
+   "Pinza de Babcock laparoscópica, es de tracción y sujeción",
+   "Pinza armónica. Ultracision",
+   "Pinza Hook"
+  ],
+  "ans": null,
+  "why": "MEHU describe la pinza de Babcock como instrumento de sujeción y fijación (atraumática), no de energía. Pero también describe el bisturí ultrasónico/armónico (Ultracision) como un mecanismo de vibración ultrasónica 'diferente al de la electrocirugía o cirugía láser'. Así, tanto B como C no son de electrofulguración y la pregunta tipo EXCEPTO tiene dos opciones sin respaldo como electrofulguración.",
+  "fuentes": [
+   "MEHU, Técnica quirúrgica, p. 35 del PDF",
+   "MEHU, Técnica quirúrgica, p. 40 del PDF"
+  ],
+  "nota": "Clave original: B (resaltado). Probablemente el examen esperaba B por la aclaración 'es de tracción y sujeción' en la opción, pero la opción C también cumple el EXCEPTO según MEHU.",
+  "tema": "laparoscopia"
+ },
+ {
+  "k": "56a00d66c5",
+  "estado": "confirmada",
+  "stem": "Son efectos sistémicos de la insuflación de dióxido de carbono en la cavidad peritoneal, excepto:",
+  "opts": [
+   "Hipercapnia",
+   "Alcalosis",
+   "Disminuye el retorno venoso",
+   "Incremento de las catecolaminas",
+   "Incremento de carga miocárdica"
+  ],
+  "ans": 1,
+  "why": "La revisión de Indian J Anaesth 2009 sobre laparoscopia recoge hipercapnia, reducción del retorno venoso, aumento de la resistencia vascular sistémica (poscarga) y aumento de catecolaminas plasmáticas con el neumoperitoneo de CO2, y en su figura de efectos fisiológicos incluye acidosis respiratoria. La alcalosis no es un efecto descrito; el CO2 retenido produce acidosis, por lo que B es la excepción.",
+  "fuentes": [
+   "Challenges in paediatric laparoscopic surgeries. Indian J Anaesth 2009 (Europe PMC, PMC2900088)"
+  ],
+  "nota": "INDIRECTA: la fuente es un artículo pediátrico; la acidosis respiratoria solo consta en la leyenda de la figura y 'carga miocárdica' se apoya en el aumento de SVR. Clave original: B (resaltado). Los libros de la carpeta no tratan este tema directamente.",
+  "tema": "laparoscopia"
+ },
+ {
+  "k": "2849c36c22",
+  "estado": "nueva",
+  "stem": "¿En qué posición se coloca típicamente al paciente para realizar una apendicectomía laparoscópica?",
+  "opts": [
+   "Posición de Lloyd-Davies",
+   "Decúbito lateral izquierdo",
+   "Trendelenburg invertida",
+   "Posición dorsolitotomía",
+   "Decúbito supino"
+  ],
+  "ans": 4,
+  "why": "Sabiston: 'Para la apendicectomía laparoscópica, el paciente es colocado en posición de decúbito supino', con el brazo izquierdo pegado al cuerpo. Giménez también describe al paciente en decúbito dorsal. Las otras posiciones no se indican para este procedimiento en los libros leídos.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1330 del PDF",
+   "Giménez, Cirugía 2.ª ed., p. 690 del PDF"
+  ],
+  "nota": "Sin clave original. El enunciado original dice 'apendicectomía laparoscópica' (la extracción lo cortó).",
+  "tema": "laparoscopia"
+ },
+ {
+  "k": "2ef9fd1cc5",
+  "estado": "dudosa",
+  "stem": "¿Cuál de las siguientes es una contraindicación relativa para realizar una apendicectomía laparoscópica?",
+  "opts": [
+   "Apendicitis aguda supurada",
+   "Embarazo en el primer trimestre",
+   "Paciente con obesidad mórbida",
+   "Paciente pediátrico",
+   "Apendicitis complicada con absceso"
+  ],
+  "ans": null,
+  "why": "Sabiston afirma que la apendicectomía laparoscópica es el abordaje más habitual en embarazadas y es segura si el cirujano tiene experiencia, y también segura en ancianos; Giménez no lista contraindicaciones. Ninguno de los libros leídos define una lista de contraindicaciones relativas de la apendicectomía laparoscópica, por lo que no se puede decidir entre las opciones.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1338 del PDF",
+   "Giménez, Cirugía 2.ª ed., p. 690-693 del PDF"
+  ],
+  "nota": "Sin clave original. No hay fuente que respalde ninguna opción como contraindicación relativa.",
+  "tema": "laparoscopia"
+ },
+ {
+  "k": "b81037020e",
+  "estado": "dudosa",
+  "stem": "¿En qué caso esperaría encontrar un ISO III, operado por laparoscopia?",
+  "opts": [
+   "Úlcera duodenal perforada",
+   "Úlcera gástrica perforada",
+   "Apendicitis perforada",
+   "Hernia crural estrangulada",
+   "Diverticulitis H. III"
+  ],
+  "ans": null,
+  "why": "Sabiston clasifica la ISQ en superficial, incisional profunda y de órgano/espacio, sin numerarlas como I, II y III, y su clasificación de herida usa categorías (limpia, limpia-contaminada, contaminada, sucia). El enunciado no aclara si 'ISO III' es órgano/espacio o clase de herida, y las fuentes no indican cuál de estas cirugías laparoscópicas produce con más probabilidad ese tipo. No se puede decidir.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 266 del PDF"
+  ],
+  "nota": "Sin clave original. Falta en el enunciado el dato que decide qué significa 'ISO III'. Varias opciones (úlcera perforada, apendicitis perforada, diverticulitis H III) son contaminadas/sucias.",
+  "tema": "iso"
+ },
+ {
+  "k": "30e153354b",
+  "estado": "nueva",
+  "stem": "Mortalidad de las fístulas enterocutáneas:",
+  "opts": [
+   "100%",
+   "50%",
+   "30%",
+   "10%"
+  ],
+  "ans": 3,
+  "why": "Sabiston: 'la mortalidad de las fístulas enterocutáneas sigue siendo alta, del 10% en los últimos informes', a pesar de las mejoras en nutrición y cuidados críticos. Las otras cifras no figuran en el texto.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1315 del PDF"
+  ],
+  "nota": "Sin clave original.",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "fbba2ad611",
+  "estado": "nueva",
+  "stem": "Las fístulas enterocutáneas se asocian con:",
+  "opts": [
+   "Fuga anastomótica",
+   "Lesión intestinal o del riego sanguíneo",
+   "Erosión por catéter de aspiración",
+   "Todas las anteriores"
+  ],
+  "ans": 3,
+  "why": "Sabiston: entre el 75 y el 85% de las fístulas enterocutáneas ocurren durante la cirugía, por ejemplo por fuga anastomótica, lesión intestinal o del riego sanguíneo y erosión por catéteres de aspiración. Las tres causas aparecen, así que la respuesta es 'Todas las anteriores'.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1315 del PDF"
+  ],
+  "nota": "Sin clave original. MAL HECHA: en el original 'asocian com' y 'catêter' tienen erratas; no cambian la respuesta.",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "01b541af13",
+  "estado": "nueva",
+  "stem": "Las fístulas proximales se asocian con:",
+  "opts": [
+   "Un menor drenaje",
+   "Una mayor pérdida de líquido y electrolitos",
+   "Una menor merma de la capacidad de digestión",
+   "Una mayor posibilidad de cierre espontáneo"
+  ],
+  "ans": 1,
+  "why": "Sabiston: 'Las fístulas proximales se asocian a un mayor drenaje, una mayor pérdida de líquido y electrólitos, y una mayor merma de la capacidad de digestión'. Las distales drenan menos y tienen mayor probabilidad de cierre espontáneo, por lo que A, C y D son falsas.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1315 del PDF"
+  ],
+  "nota": "Sin clave original. MAL HECHA: la opción D dice 'espontánco' en el original; no cambia la respuesta.",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "4129448e32",
+  "estado": "nueva",
+  "stem": "Las fístulas muy secretoras son las que producen más de:",
+  "opts": [
+   "1000 ml/24 h",
+   "500 ml/24 h",
+   "400 ml/24 h",
+   "230 ml/24 h"
+  ],
+  "ans": 1,
+  "why": "Sabiston: 'Las fístulas muy secretoras son las que producen 500 ml o más/24 h'. El resto de las cifras no son el umbral que da el libro.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1315 del PDF"
+  ],
+  "nota": "Sin clave original. MAL HECHA: en el original el texto está roto ('Astulas', 'mát', '400 mU24 h'); se reparó 'fístulas', 'más' y 'ml'. El libro dice '500 ml o más'.",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "3534121cfd",
+  "estado": "nueva",
+  "stem": "Factores que impiden el cierre espontáneo de una fístula enterocutánea:",
+  "opts": [
+   "Infección",
+   "No epitelización del trayecto fistuloso",
+   "Ausencia de neoplasia",
+   "Obstrucción proximal"
+  ],
+  "ans": 0,
+  "why": "Sabiston cita entre los factores que impiden el cierre espontáneo la retención de cuerpos extraños, la enteritis por irradiación, la enfermedad inflamatoria intestinal o la infección, la epitelización del trayecto, la neoplasia y la obstrucción distal. Por tanto la infección (A) es correcta; 'ausencia de neoplasia' es lo contrario, y la obstrucción es distal, no proximal.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1315 del PDF"
+  ],
+  "nota": "Sin clave original. MAL HECHA: la opción B ('No epitelización') parece invertida respecto al libro (que cita la epitelización del trayecto como factor); además 'fistulaso,' tiene errata en el original. La clave A no cambia.",
+  "tema": "complicaciones"
+ }
+]

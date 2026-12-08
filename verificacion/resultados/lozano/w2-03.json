@@ -1,0 +1,294 @@
+[
+ {
+  "k": "c974055c90",
+  "estado": "confirmada",
+  "stem": "Un hombre de 45 años con enfermedad renal terminal se somete a la colocación de un catéter de hemodiálisis tunelizado. Durante la operación, el anestesiólogo nota una marcada disminución en la capnografía continua y aumenta el espacio muerto fisiológico calculado. Esto es seguido por un infarto de miocardio masivo y paro cardíaco. ¿Cuál de las siguientes afirmaciones es verdadera con respecto a esta afección?",
+  "opts": [
+   "El electrocardiograma (ECG) mostrará con mayor frecuencia una tensión en el corazón derecho.",
+   "Un defecto cardíaco congénito probablemente contribuyó al paro cardíaco.",
+   "El paciente debe colocarse en posición boca arriba izquierda",
+   "La ecocardiografía transesofágica en la cama del paciente generalmente no es lo suficientemente sensible para detectar esta complicación.",
+   "La aspiración de la vía central suele ser útil."
+  ],
+  "ans": 1,
+  "why": "El cuadro (caída brusca de la capnografía, aumento del espacio muerto durante la colocación de un catéter central, seguido de infarto masivo y paro) corresponde a una embolia gaseosa venosa. El IAM es poco frecuente en la embolia venosa y suele deberse a que el aire pasa al sistema arterial por un defecto cardíaco congénito, como el foramen oval permeable, y ocluye las coronarias; por eso B es verdadera. El ECG con sobrecarga derecha es propio de la embolia pulmonar, la ETE es el examen más sensible a la cabecera, y la aspiración por la vía central suele devolver poco aire. Sabiston coincide en que los pacientes con comunicación interauricular tienen riesgo de embolia gaseosa cerebral y colapso del ventrículo izquierdo.",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 470 (pregunta) y p. 476 (respuesta 23)",
+   "Sabiston 21.ª ed., p. 242 del PDF"
+  ],
+  "nota": "MAL HECHA: la opción C dice 'posición boca arriba izquierda', traducción defectuosa del original 'left side up' (el libro la descarta; Durant = decúbito lateral izquierdo/Trendelenburg, y Sabiston indica decúbito lateral izquierdo solo si no hay colapso cardiovascular). No cambia la respuesta. Clave original B (resaltado), coincide con el libro.",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "8ea48918e7",
+  "estado": "confirmada",
+  "stem": "Una mujer de 42 años con lupus eritematoso sistémico (LES) de larga duración complicado con nefritis lúpica y artritis debilitante se encuentra en la UCI después de una resección intestinal de emergencia 4 días antes. Durante las siguientes horas, se vuelve febril, hipotensa y se queja de dolor abdominal. Se le administran bolos de líquidos, pero la presión arterial no responde. Su examen abdominal no muestra nada destacable. Los valores de laboratorio revelan un recuento de glóbulos blancos de 12 000 células/L con eosinofilia, Na sérico de 133 mEq/L, bicarbonato sérico de 20 mEq/L y K sérico de 5,3 mEq/L. ¿Cuál de los siguientes representa el mejor tratamiento de esta afección?",
+  "opts": [
+   "Dos litros de solución salina normal seguidos de 4 mg de dexametasona",
+   "Laparotomía exploratoria",
+   "Vasopresina",
+   "Administración inmediata de antibióticos de amplio espectro y 100 mg de hidrocortisona",
+   "Reanimación con líquidos, apoyo vasopresor y prueba de cosintropina AM"
+  ],
+  "ans": 0,
+  "why": "Paciente con LES, probablemente en tratamiento crónico con esteroides, con hipotensión refractaria a líquidos en el posoperatorio, fiebre, dolor abdominal, eosinofilia, hiponatremia, hiperpotasemia y acidosis: sugiere insuficiencia suprarrenal aguda. Se trata de inmediato, sin esperar pruebas: reanimación con volumen y 4 mg de dexametasona o 100 mg de hidrocortisona; se prefiere dexametasona porque no interfiere con la prueba de cosintropina de la mañana siguiente. Por eso A es la respuesta. La laparotomía no corresponde (examen abdominal sin hallazgos), y el libro indica que la sepsis temprana es posible pero la viñeta no da datos suficientes para ella (antibióticos, opción D). Esperar la prueba con vasopresores (E) retrasa el tratamiento y la vasopresina (C) no trata la causa.",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 471 (pregunta 25) y p. 477 (respuesta 25)"
+  ],
+  "nota": "MAL HECHA: en el banco la opción D estaba pegada con texto de otra pregunta ('...100 mg de hidrocortisona C. La CNI es equivalente a la') y faltaba la opción E; se reparó con la imagen original (D: antibióticos de amplio espectro e hidrocortisona 100 mg; E: reanimación con líquidos, apoyo vasopresor y prueba de cosintropina AM). No cambia la respuesta. Clave original A (resaltado), coincide con el libro.",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "1862d0116c",
+  "estado": "confirmada",
+  "stem": "¿Cuál de las siguientes afirmaciones es verdadera con respecto a la profilaxis de la tromboembolia venosa (TEV) en pacientes quirúrgicos?",
+  "opts": [
+   "La compresión neumática intermitente (CNI) previene la TVP al aumentar el activador tisular del plasminógeno (tPA) circulante.",
+   "La CNI a la altura del muslo es superior a la CNI a la altura de la rodilla.",
+   "La CNI es equivalente a la profilaxis farmacológica en la mayoría de los pacientes.",
+   "La heparina no fraccionada es superior a la heparina de bajo peso molecular (HBPM).",
+   "La HBPM es superior a la CNI."
+  ],
+  "ans": 4,
+  "why": "El libro señala que la HBPM suele considerarse más eficaz que otras opciones de profilaxis, y da como correcta la afirmación E (HBPM superior a la CNI). Las demás son falsas: la CNI parece actuar disminuyendo el PAI-1 (el tPA circulante se mantiene constante), no hay evidencia de que un dispositivo de CNI sea superior a otro (muslo vs. rodilla), la CNI solo equivale a la profilaxis farmacológica en pacientes de bajo riesgo, y la HBPM se considera más eficaz que la heparina no fraccionada.",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 469 (pregunta 16) y p. 474 (respuesta 16)"
+  ],
+  "nota": "Clave original E (resaltado), coincide con el libro.",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "2253fbea19",
+  "estado": "confirmada",
+  "stem": "El riesgo de infección del sitio quirúrgico depende de todos los siguientes factores, EXCEPTO:",
+  "opts": [
+   "Estado físico de la American Society of Anesthesiologists (ASA)",
+   "Duración de la operación",
+   "Nivel sérico de glucosa",
+   "Temperatura corporal",
+   "Nivel de hemoglobina"
+  ],
+  "ans": 4,
+  "why": "El riesgo de ISQ depende del tiempo y de factores del paciente: el índice NNIS incluye ASA > 2, clase de herida y duración de la operación; la diabetes y la hiperglucemia aumentan el riesgo, y la hipotermia triplica la infección en cirugía colorrectal (19% vs. 6%). Los niveles de hemoglobina no han demostrado aumentar el riesgo de infección de la herida, por eso E es la excepción.",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 428 (pregunta 8) y p. 432 (respuesta 8)"
+  ],
+  "nota": "Clave original E (resaltado), coincide con el libro. En el libro la pregunta dice 'least likely to contribute' (menos probable); el banco la reformuló como EXCEPTO sin cambiar el sentido.",
+  "tema": "iso"
+ },
+ {
+  "k": "fa35750a53",
+  "estado": "confirmada",
+  "stem": "Un hombre de 60 años presenta gangrena gaseosa en la pierna izquierda, requiriendo amputación infrapatelar. El cultivo de la herida fue positivo para Clostridium septicum. El estudio adicional debe incluir:",
+  "opts": [
+   "Tomografía computarizada (TC) de cráneo",
+   "Broncoscopia",
+   "Colonoscopía",
+   "Serología para VIH",
+   "Tomografía computarizada de tórax"
+  ],
+  "ans": 2,
+  "why": "La infección por Clostridium septicum se asocia a neoplasias colónicas y hematológicas: en una revisión de 162 casos, 81% tenía una neoplasia asociada (34% carcinoma de colon) y en 37% era oculta. Por eso el estudio adicional debe incluir una colonoscopía. La TC de cráneo, la broncoscopia, la serología de VIH y la TC de tórax no se asocian a este hallazgo.",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 429 (pregunta 18) y p. 434 (respuesta 18)"
+  ],
+  "nota": "Clave original C (resaltado), coincide con el libro.",
+  "tema": "piel-partes-blandas"
+ },
+ {
+  "k": "5ad9d0d8c2",
+  "estado": "dudosa",
+  "stem": "Un trabajador de gobierno de 30 años abre un sobre y encuentra una sustancia en polvo blanco. La tinción de Gram revela organismos gramnegativos en forma de alfiler de seguridad. La profilaxis postexposición consiste en:",
+  "opts": [
+   "Cloranfenicol",
+   "Ciprofloxacino",
+   "Amoxicilina",
+   "Doxiciclina",
+   "Gentamicina"
+  ],
+  "ans": null,
+  "why": "Gram negativo 'en alfiler de seguridad' (tinción bipolar) apunta a Yersinia pestis (peste). Para la profilaxis postexposición de peste los CDC recomiendan por igual ciprofloxacino, levofloxacino, moxifloxacino o doxiciclina (7 días), de modo que B (ciprofloxacino) y D (doxiciclina) son ambas defendibles. Además, el escenario 'sobre con polvo blanco' es el clásico del ántrax (Bacillus anthracis, grampositivo), para el que también se usan ciprofloxacino y doxiciclina; el enunciado no aclara el agente. Ni Sabiston ni el ABSITE tratan este tema, así que no hay fuente que decida una sola opción.",
+  "fuentes": [
+   "CDC, Clinical Care of Plague (https://www.cdc.gov/plague/hcp/clinical-care/index.html), tabla de profilaxis pre y postexposición, mayo 2024"
+  ],
+  "nota": "Clave original D (resaltado, doxiciclina). La doxiciclina es una de las opciones de primera línea de los CDC, pero el ciprofloxacino también lo es; por eso no se puede fijar una sola clave. Los libros de la carpeta no cubren peste ni ántrax.",
+  "tema": "otros"
+ },
+ {
+  "k": "14d75ad722",
+  "estado": "dudosa",
+  "stem": "Todas las siguientes afirmaciones sobre la gentamicina son verdaderas, EXCEPTO:",
+  "opts": [
+   "Tiene poca actividad contra estreptococos",
+   "Tiene una alta proporción terapéutica a tóxica",
+   "Es tóxica para el octavo par craneal",
+   "Tiene cierto sinergismo con penicilina contra Enterococcus",
+   "No tiene actividad contra anaerobios"
+  ],
+  "ans": null,
+  "why": "La opción B es falsa con respaldo: los aminoglucósidos tienen un índice terapéutico estrecho (riesgo de nefrotoxicidad y ototoxicidad que obliga a monitorizar niveles), y no tienen actividad intrínseca contra anaerobios; el sinergismo con penicilina frente a Enterococcus está descrito. Pero la opción A ('poca actividad contra estreptococos') no tiene respaldo directo en las fuentes disponibles: un artículo de revisión incluso cita la gentamicina entre los fármacos aprobados para infecciones por enterococos y estreptococos (en combinación). Al ser una pregunta tipo EXCEPTO y quedar una opción sin fuente, no se confirma.",
+  "fuentes": [
+   "Aminoglycosides for the Treatment of Severe Infection Due to Resistant Gram-Negative Pathogens, Antibiotics 2023 (PMC10215420)",
+   "Intrinsic and acquired resistance mechanisms in enterococcus, Virulence 2012 (PMC3485979)",
+   "Antibiotics and bacterial resistance in the 21st century, Perspect Medicin Chem 2014 (PMC4159373)"
+  ],
+  "nota": "Clave original B (resaltado). B es muy probablemente la excepción (índice terapéutico estrecho), pero no hay fuente que respalde 'poca actividad contra estreptococos' ni que sitúe el 'octavo par craneal' de forma explícita; Sabiston y ABSITE no tratan las propiedades de la gentamicina.",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "e152dcbb46",
+  "estado": "dudosa",
+  "stem": "La neuropatía periférica con uso prolongado se asocia más comúnmente con:",
+  "opts": [
+   "Clindamicina",
+   "Metronidazol",
+   "Ciprofloxacino",
+   "Gentamicina",
+   "Vancomicina"
+  ],
+  "ans": null,
+  "why": "La neuropatía periférica por metronidazol con tratamiento prolongado está descrita en la literatura, pero las fuentes la describen como un efecto 'raramente reportado'. Las fluoroquinolonas (ciprofloxacino) también se asocian a neuropatía periférica en bases de farmacovigilancia. No hay en las fuentes consultadas ninguna que compare frecuencias entre los cinco fármacos, y los libros de la carpeta no tratan el tema, así que 'más comúnmente' no se puede decidir con evidencia.",
+  "fuentes": [
+   "Metronidazole and Peripheral Neuropathy: A Report of Two Cases, Cureus/PMC 2022 (PMC9709505)",
+   "Disproportionality Analysis of Fluoroquinolone-Associated Peripheral Neuropathy in the FAERS Database (PMC13079070)"
+  ],
+  "nota": "Clave original B (metronidazol, resaltado). Es la respuesta clásica de los bancos, pero no hay fuente comparativa en los libros ni en las publicaciones revisadas.",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "50aadfc56f",
+  "estado": "confirmada",
+  "stem": "El Enterococcus resistente a vancomicina se trata con:",
+  "opts": [
+   "Azitromicina",
+   "Clindamicina",
+   "Linezolid",
+   "Levofloxacino",
+   "Ciprofloxacino"
+  ],
+  "ans": 2,
+  "why": "Para las infecciones invasivas por enterococo resistente a vancomicina (ERV), Sabiston indica que el tratamiento actual se basa principalmente en daptomicina o linezolid. Entre las opciones solo aparece linezolid. Azitromicina, clindamicina, levofloxacino y ciprofloxacino no se mencionan como tratamiento de ERV.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 259 del PDF"
+  ],
+  "nota": "Clave original C (resaltado), coincide con Sabiston.",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "5fe66bae7e",
+  "estado": "confirmada",
+  "stem": "Todas las siguientes afirmaciones sobre el tétanos son verdaderas, EXCEPTO:",
+  "opts": [
+   "El período de incubación medio es de 7 a 8 días",
+   "Las heridas deben limpiarse extensamente y desbridarse el tejido necrótico",
+   "Puede desarrollarse sin antecedentes evidentes de lesión",
+   "Se indica inmunización incluso después de haber sobrevivido al tétanos",
+   "El diagnóstico se establece demostrando el organismo en la herida"
+  ],
+  "ans": 4,
+  "why": "El diagnóstico de tétanos es clínico: el cultivo de la herida o de la sangre no es útil y C. tetani se recupera de la herida en solo ~30% de los casos (y puede aislarse en personas sin tétanos), por lo que E es falsa. Las demás son verdaderas: la incubación media es de 7 a 8 días, todas las heridas deben limpiarse y retirarse el tejido necrótico, la transmisión puede ser por heridas aparentes o inaparentes, y el tétanos no confiere inmunidad, por lo que se indica inmunización activa.",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 434 y p. 435 (respuesta 19)",
+   "CDC Pink Book, Tetanus (https://www.cdc.gov/pinkbook/hcp/table-of-contents/chapter-21-tetanus.html)"
+  ],
+  "nota": "Clave original E (resaltado), coincide con el libro. En el libro la pregunta es de tipo 'cuál es verdadera' (respuesta B, trismo); el banco la reformuló como EXCEPTO. Las opciones B y C se verificaron con el CDC Pink Book.",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "da0573bb33",
+  "estado": "confirmada",
+  "stem": "Todos los siguientes antibióticos son útiles para tratar S. aureus resistente a meticilina, EXCEPTO:",
+  "opts": [
+   "Vancomicina",
+   "Linezolid",
+   "Rifampicina",
+   "Amoxicilina",
+   "Synercid"
+  ],
+  "ans": 3,
+  "why": "Vancomicina y linezolid son tratamientos del SARM (Sabiston cita vancomicina, daptomicina, linezolid y ceftarolina en el contexto de ISQ). La rifampicina se usa como agente asociado y la quinupristina/dalfopristina (Synercid) como opción cuando hay sensibilidad reducida a vancomicina, según una revisión de manejo de SARM. La amoxicilina es un betalactámico sin cobertura frente a S. aureus resistente a meticilina y no figura en ninguna lista de tratamiento de SARM.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 268 y p. 259 del PDF",
+   "Incidence, prevalence, and management of MRSA bacteremia across patient populations, Ann Clin Microbiol Antimicrob 2017 (PMC5557425), tabla de tratamiento"
+  ],
+  "nota": "INDIRECTA: ninguna fuente dice textualmente que la amoxicilina no sirva para SARM; se deduce de que no figura entre los tratamientos y de la propia definición de resistencia a meticilina (betalactámico). Clave original D (resaltado).",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "0d31fb4dcc",
+  "estado": "dudosa",
+  "stem": "Los antibióticos con buena penetración biliar alcanzan concentraciones en la bilis superiores al suero. ¿Cuál de los siguientes tiene concentraciones biliares más bajas que en suero?",
+  "opts": [
+   "Mezlocilina",
+   "Gentamicina",
+   "Cefoxitina",
+   "Piperacilina",
+   "Nafcilina"
+  ],
+  "ans": null,
+  "why": "Los libros de la carpeta (Sabiston, ABSITE, Giménez) no contienen datos de concentración biliar de estos antibióticos, y no se encontró una fuente revisada por pares accesible que compare gentamicina, mezlocilina, cefoxitina, piperacilina y nafcilina. Sin una fuente que lo respalde, no se puede confirmar que la gentamicina sea la única con concentración biliar menor que la sérica.",
+  "fuentes": [
+   "Búsqueda sin resultado en libros.py (sabiston, absite, gimenez) y en Europe PMC"
+  ],
+  "nota": "Clave original B (gentamicina, resaltado). Es la respuesta habitual de los bancos pero no se pudo verificar con fuente.",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "50eabe9250",
+  "estado": "confirmada",
+  "stem": "Todos los siguientes microorganismos están asociados con la producción de exotoxinas, EXCEPTO:",
+  "opts": [
+   "Streptococcus pyogenes",
+   "Bacteroides fragilis",
+   "Clostridium tetani",
+   "Staphylococcus aureus",
+   "Clostridium perfringens"
+  ],
+  "ans": 1,
+  "why": "Como regla, los grampositivos producen exotoxinas y los gramnegativos tienen endotoxinas. S. pyogenes produce estreptoquinasa, C. tetani tetanoespasmina (neurotoxina), S. aureus hemolisina y leucocidina, y C. perfringens una enterotoxina termolábil. Bacteroides fragilis, gramnegativo, no produce exotoxina, por lo que es la excepción.",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 429 (pregunta 20) y p. 435 (respuesta 20)"
+  ],
+  "nota": "Clave original B (resaltado), coincide con el libro. La pregunta del libro dice 'asociado a una endotoxina'; el banco la reformuló como EXCEPTO exotoxinas, con la misma respuesta.",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "ca343964bb",
+  "estado": "confirmada",
+  "stem": "¿Cuál de los siguientes antibióticos se asocia más comúnmente con anemia aplásica?",
+  "opts": [
+   "Anfotericina",
+   "Tetraciclina",
+   "Cloranfenicol",
+   "Eritromicina",
+   "Clindamicina"
+  ],
+  "ans": 2,
+  "why": "El libro señala que el cloranfenicol puede causar anemia aplásica potencialmente mortal, razón por la que se usa poco en países desarrollados. Anfotericina, tetraciclina, eritromicina y clindamicina no se mencionan con esa toxicidad.",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 461 (respuesta de farmacología)"
+  ],
+  "nota": "Clave original C (resaltado), coincide con el libro.",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "faed0720b6",
+  "estado": "confirmada",
+  "stem": "¿Cuál de las siguientes afirmaciones sobre la hepatitis es verdadera?",
+  "opts": [
+   "La inmunoglobulina postexposición para hepatitis C brinda protección",
+   "La causa más común de enfermedad hepática crónica en EE.UU. es la hepatitis B",
+   "La mayoría de los pacientes con hepatitis B evolucionan a estado portador crónico",
+   "Peginterferón alfa-2b más ribavirina es ineficaz para hepatitis C crónica",
+   "La hepatitis C tiene baja tasa de seroconversión por pinchazo accidental"
+  ],
+  "ans": 4,
+  "why": "El riesgo de seroconversión anti-VHC tras un pinchazo con sangre de un paciente VHC positivo es muy bajo (1,8%), y con aguja sólida es despreciable, así que E es verdadera. No hay profilaxis eficaz contra el VHC: no se recomiendan inmunoglobulina ni antivirales postexposición (A falsa). En adultos inmunocompetentes el riesgo de hepatitis B crónica es menor de 5% (C falsa). El interferón pegilado más ribavirina sí logró eliminar el virus en ~55% de los pacientes con hepatitis C (D falsa, aunque hoy lo sustituyen los antivirales de acción directa).",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 431 (respuesta 6)",
+   "Sabiston 21.ª ed., p. 1508 y p. 1510 del PDF"
+  ],
+  "nota": "Clave original E (resaltado), coincide con el libro. La opción B (hepatitis B como causa más común de hepatopatía crónica en EE.UU.) no se contrastó con una fuente directa; no afecta a la respuesta porque E está respaldada por el libro.",
+  "tema": "seguridad"
+ }
+]

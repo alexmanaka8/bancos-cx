@@ -1,0 +1,303 @@
+[
+ {
+  "k": "7d0aa47aeb",
+  "estado": "confirmada",
+  "stem": "¿Cuál de los siguientes está asociado con una endotoxina?",
+  "opts": [
+   "Streptococcus pyogenes.",
+   "Bacteroides fragilis.",
+   "Clostridium tetani.",
+   "Staphylococcus aureus.",
+   "Clostridium perfringens."
+  ],
+  "ans": 1,
+  "why": "El ABSITE de Virgilio responde B: como regla general los grampositivos producen exotoxinas y los gramnegativos tienen endotoxinas, y B. fragilis es gramnegativo. S. pyogenes produce estreptocinasa, C. tetani produce tetanospasmina (neurotoxina), S. aureus produce hemolisina y leucocidina, y C. perfringens produce una enterotoxina termolábil; todos son productos de exotoxina, no endotoxina.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 435 del PDF (respuesta 20; la pregunta está en p. 429)"
+  ],
+  "nota": "Clave original: B (resaltado). Coincide con el libro. Nota del libro: indica que B. fragilis tiene un lipopolisacárido/lípido A defectuoso, pero aun así lo da como la opción asociada a endotoxina.",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "da4fd4e8d2",
+  "estado": "confirmada",
+  "stem": "Una mujer de 65 años se presenta en el departamento de emergencias (DE) con dolor abdominal difuso leve, distensión y diarrea. Recientemente está recuperándose de un episodio de neumonía. Su temperatura es de 101°F, la presión arterial es de 110/70 mm Hg, y la frecuencia cardíaca (FC) es de 100 lpm. El conteo de leucocitos (WBC) es de 24,000 células/μL y el lactato es normal. La tomografía computarizada (TC) muestra un colon moderadamente dilatado en su totalidad, con un leve engrosamiento de la pared cecal, sin evidencia de obstrucción o líquido libre. La paciente es ingresada, se le coloca en ayuno (NPO) y se inicia empíricamente con metronidazol oral para colitis presumiblemente por Clostridium difficile. Sin embargo, al día siguiente, desarrolla un sensorio alterado, con una presión arterial de 80/50 mm Hg. El recuento de leucocitos repetido es de 30,000 células/μL y el lactato ahora es de 5.0 mmol/L. Se le administran líquidos y soporte con vasopresores a baja dosis. ¿Cuál de las siguientes es la recomendación de manejo?",
+  "opts": [
+   "Cambiar a vancomicina oral.",
+   "Añadir vancomicina oral y por vía rectal.",
+   "Añadir vancomicina oral y por vía rectal y cambiar el metronidazol a vía intravenosa.",
+   "Colectomía subtotal de emergencia.",
+   "Repetir la tomografía computarizada"
+  ],
+  "ans": 3,
+  "why": "La paciente tiene colitis fulminante por C. difficile (hipotensión/shock) con deterioro y disfunción orgánica (alteración del sensorio, lactato 5, vasopresores). Sabiston indica que los pacientes con ICD fulminante con signos de toxicidad sistémica deben operarse de urgencia y que la colectomía de urgencia da ventaja de supervivencia frente a continuar solo con antibióticos; la técnica es colectomía total o subtotal con conservación del recto. La guía WSES 2019 dice que quien presenta fallo orgánico, con lactato elevado o necesidad de vasopresores, debe evaluarse de inmediato para cirugía temprana. Cambiar o añadir vancomicina (A, B, C) son medidas médicas que se mantienen como complemento pero no sustituyen la cirugía en este cuadro; repetir la TC (E) solo retrasa el tratamiento.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1380 del PDF (sección Cirugía de la ICD) y p. 1381 (tabla 52.4)",
+   "Sabiston 21.ª ed., p. 255-256 del PDF (ICD fulminante, colectomía total abdominal)",
+   "WSES 2019 update of the guidelines for management of Clostridioides difficile infection in surgical patients (World J Emerg Surg; Europe PMC PMC6394026)"
+  ],
+  "nota": "INDIRECTA: las fuentes dicen que la ICD fulminante con toxicidad sistémica / fallo orgánico (lactato, vasopresores) debe valorarse para colectomía urgente; la aplicación a esta viñeta concreta (no hay peritonitis ni perforación descrita) es una deducción. Clave original: D (resaltado).",
+  "tema": "colon"
+ },
+ {
+  "k": "24dc59051d",
+  "estado": "dudosa",
+  "stem": "Un hombre de 48 años en el postoperatorio de una cirugía gastrointestinal mayor presenta taquicardia persistente, fiebre y sudoración. Está agitado y su presión arterial está elevada. ¿Cuál de los siguientes trastornos debe considerarse primero?",
+  "opts": [
+   "Trombosis venosa profunda",
+   "Sepsis",
+   "Hemorragia postoperatoria",
+   "Hipertiroidismo",
+   "Abstinencia de alcohol"
+  ],
+  "ans": null,
+  "why": "Ninguna fuente de los libros decide cuál 'debe considerarse primero'. Sabiston enumera los síndromes de abstinencia entre las causas de fiebre posoperatoria y, en el diagnóstico diferencial de la hipertensión posquirúrgica, menciona la abstinencia de alcohol o benzodiacepinas y también la tormenta tiroidea (hipertiroidismo, opción D), de modo que dos opciones encajan con el cuadro. Faltan datos que decidan (antecedente de consumo de alcohol, hora de inicio, signos tiroideos). Sepsis y hemorragia (B, C) suelen cursar con hipotensión, pero el libro no lo usa para ordenar el diagnóstico en esta pregunta.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 270 del PDF (tabla de causas de fiebre posoperatoria, síndromes de abstinencia e hipertiroidismo)",
+   "Sabiston 21.ª ed., p. 278 del PDF (hipertensión posquirúrgica: abstinencia de alcohol o benzodiacepinas y tormenta tiroidea)"
+  ],
+  "nota": "Clave original: E, abstinencia de alcohol (resaltado). Es clínicamente plausible, pero el enunciado no incluye el antecedente de consumo de alcohol y la tormenta tiroidea también cursa con taquicardia, fiebre, sudoración, agitación e hipertensión; no encontré fuente que respalde 'primero' una sobre la otra. No se encontró esta pregunta en el ABSITE.",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "211a954c7f",
+  "estado": "dudosa",
+  "stem": "Un paciente de 64 años presenta fiebre, taquicardia y letargo 24 horas después de una colecistectomía complicada. Su presión arterial es de 85/55 mmHg. Ha recibido 3 litros de solución salina sin mejoría. ¿Cuál de los siguientes estudios se debe solicitar a continuación?",
+  "opts": [
+   "Gasometría arterial",
+   "Radiografía de tórax",
+   "Tomografía abdominal",
+   "ECG",
+   "Ecografía cardíaca"
+  ],
+  "ans": null,
+  "why": "El cuadro es de shock séptico posoperatorio refractario a fluidos; la guía Surviving Sepsis recogida en el ABSITE pide control temprano del foco y reanimación, pero no establece cuál es el estudio que se pide 'a continuación' en esta viñeta. La tomografía abdominal (C) es plausible para buscar un foco intraabdominal tras una colecistectomía complicada, pero faltan datos que lo decidan (exploración abdominal, drenajes, antecedentes cardíacos) y otras opciones también son defendibles (ECG o ecografía cardíaca si se sospecha causa cardiogénica). No encontré en los libros esta pregunta ni una fuente que la resuelva.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 426 del PDF (Surviving Sepsis: control del foco lo antes posible)",
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 430 del PDF (manejo de sepsis y shock séptico)"
+  ],
+  "nota": "Clave original: C, tomografía abdominal (resaltado). No hay fuente que la confirme ni que la descarte; no se confirma por descarte.",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "12e7d05865",
+  "estado": "dudosa",
+  "stem": "¿Qué organismos son más frecuentemente asociados en pacientes que reciben diálisis peritoneal?",
+  "opts": [
+   "Staphylococcus epidermidis",
+   "Streptococcus fecalis",
+   "Staphylococcus aureus + S. epidermidis",
+   "Staphylococcus aureus",
+   "Todas las anteriores"
+  ],
+  "ans": null,
+  "why": "Las fuentes no coinciden con la clave ni entre sí. El ABSITE dice que los estafilococos coagulasa negativos (S. epidermidis) son, con mucho, la causa más frecuente de infecciones relacionadas con el catéter peritoneal y que S. aureus es coagulasa positivo (distinto), lo que haría verdadera la opción A. Sabiston (peritonitis por diálisis peritoneal ambulatoria) dice que cerca del 75% son grampositivos, con S. epidermidis en 30-50% y S. aureus, gramnegativos entéricos y hongos como otras causas importantes (apoya A y, en parte, C). Otro pasaje de Sabiston dice que en adultos en diálisis peritoneal los microorganismos más vistos son E. coli y Klebsiella. Con dos opciones defendibles (A y C) y fuentes que se contradicen, no se puede fijar una clave.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 25 del PDF (respuesta 5: S. epidermidis, causa más frecuente)",
+   "Sabiston 21.ª ed., p. 1117 del PDF (peritonitis asociada con DPAC)",
+   "Sabiston 21.ª ed., p. 1159 del PDF (E. coli y Klebsiella en adultos en diálisis peritoneal)"
+  ],
+  "nota": "Clave original: C, S. aureus + S. epidermidis (resaltado). Ningún libro dice exactamente esa combinación como 'las más frecuentes'; el ABSITE respalda S. epidermidis solo (opción A).",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "7eac4aab3e",
+  "estado": "confirmada",
+  "stem": "Un hombre de 65 años, obeso, con diabetes y antecedentes de uso de drogas IV acude con pierna izquierda dolorosa e inflamada. Examen: decoloración púrpura oscura y grandes ampollas en la pantorrilla. T° 101.1 °F, FC 120/min, TA 92/68 mmHg. PCR 200 mg/L (normal <10), leucocitos 28.3 ×10³/mm³, creatinina 2.0 mg/dL (normal 0.5–1.5), sodio 127 mEq/L. Pulsos pedios distales 1+. Se administran líquidos IV y antibióticos. ¿Cuál es el siguiente mejor paso?",
+  "opts": [
+   "Radiografía de la pierna",
+   "TC con contraste IV de la pierna",
+   "Dúplex venoso de la pierna izquierda",
+   "Medición de presiones compartimentales",
+   "Desbridamiento quirúrgico urgente"
+  ],
+  "ans": 4,
+  "why": "El cuadro es una infección necrotizante de partes blandas (ampollas, color violáceo, sepsis, leucocitosis, hiponatremia, creatinina elevada, factores de riesgo: diabetes y uso de drogas IV). El ABSITE indica que en la sospecha de NSTI el desbridamiento quirúrgico temprano de todo el tejido necrótico es el tratamiento más importante para reducir la mortalidad, y que la mortalidad aumenta con el retraso quirúrgico, sobre todo más allá de 24 horas. Las ampollas y la necrosis cutánea son signos duros que no requieren más imágenes. Radiografía, TC o dúplex (A-C) retrasarían la cirugía; la medición de presiones compartimentales (D) no es el tratamiento de la NSTI.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 229 del PDF (respuesta 1 del capítulo Piel y partes blandas)",
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 431 del PDF (respuesta 7 del capítulo de Infección)"
+  ],
+  "nota": "Clave original: E (resaltado). Coincide con el libro. La pregunta de TC (B) es la alternativa más tentadora: el ABSITE reconoce que la TC es relativamente sensible, pero afirma que el desbridamiento temprano es lo más importante.",
+  "tema": "piel-partes-blandas"
+ },
+ {
+  "k": "ec858b3d45",
+  "estado": "confirmada",
+  "stem": "Un día después de desbridamiento extenso de pierna derecha por una infección necrotizante de tejidos blandos, un hombre de 40 años permanece en UCI, intubado, y con requerimiento de FIO₂ al 70 %. Leucocitos preoperatorios: 16 ×10³/μL, postoperatorios: 34 ×10³/μL. Lactato sérico elevado. ¿Cuál es el mejor siguiente paso terapéutico?",
+  "opts": [
+   "Segunda cirugía (revisión)",
+   "Amputación de la pierna derecha",
+   "Ampliar cobertura antibiótica",
+   "TC de la pierna",
+   "Iniciar vasopresores"
+  ],
+  "ans": 0,
+  "why": "El ABSITE responde B de su versión (second-look): un aumento de leucocitos y de lactato tras el desbridamiento sugiere fuertemente progresión de la NSTI, y se requiere con frecuencia una segunda cirugía de revisión para asegurar que no quede tejido afectado; solo esa reintervención confirma si hay más tejido comprometido. La amputación puede ser necesaria pero solo la revisión lo indica; la TC posoperatoria es poco útil por los cambios posquirúrgicos; los vasopresores no son el tratamiento definitivo y no se dan datos hemodinámicos; ampliar la cobertura (por ejemplo antifúngica) no es una intervención definitiva.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 428 del PDF (pregunta 7)",
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 431 del PDF (respuesta 7)",
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 229 del PDF (segunda cirugía temprana recomendada)"
+  ],
+  "nota": "Clave original: A (resaltado). Coincide con el libro. En esta versión la opción 'Ampliar cobertura antibiótica' reemplaza a 'antifúngica' del ABSITE; no cambia la respuesta.",
+  "tema": "piel-partes-blandas"
+ },
+ {
+  "k": "2fc525cc9e",
+  "estado": "confirmada",
+  "stem": "Una mujer de 76 años se encuentra en el cuarto día postoperatorio de una resección de colon sigmoide. Su evolución postoperatoria ha sido sin complicaciones, pero aún no ha comenzado a eliminar flatos. Durante la noche, la diuresis ha disminuido a 20 cc/hora y la paciente ha tenido varios episodios de vómito. Los análisis de laboratorio incluyen nitrógeno ureico (BUN) de 40 mg/dL y creatinina sérica de 1.5 mg/dL. El sodio urinario es de 10 mEq/L. ¿Cuál es la etiología más probable de la oliguria en esta paciente?",
+  "opts": [
+   "Íleo postoperatorio",
+   "Hemorragia intraabdominal",
+   "Hipotensión intraoperatoria",
+   "Ligadura inadvertida del uréter izquierdo",
+   "Nefrotoxicidad inducida por medicamentos"
+  ],
+  "ans": 0,
+  "why": "Un sodio urinario bajo (<20 mEq/L) indica causa prerrenal, y con vómitos y ausencia de flatos el íleo es el diagnóstico más probable: el íleo secuestra líquido intraabdominal y, sin reposición suficiente, disminuye el flujo renal y la diuresis. La hemorragia intraabdominal y la hipotensión intraoperatoria aparecerían antes (día 0-1). La nefrotoxicidad es una lesión renal intrínseca y el sodio urinario no sería bajo; la ligadura de un solo uréter típicamente no produce oliguria.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 414 del PDF (respuesta 5; la pregunta está en p. 410)"
+  ],
+  "nota": "Clave original: A (resaltado). Coincide con el libro.",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "796a81db77",
+  "estado": "confirmada",
+  "stem": "Un obrero está cavando una zanja cuando se corta el brazo con un clavo oxidado enterrado en el suelo. Tiene 45 años y no ha ido al médico desde que era adolescente, pero está seguro de haber recibido todas sus vacunas hasta los 18 años. ¿Cuál es el siguiente paso en el tratamiento?",
+  "opts": [
+   "Inmunoglobulina antitetánica solamente",
+   "Vacunación antitetánica solamente",
+   "Inmunoglobulina y vacuna antitetánica",
+   "Cierre primario de la herida",
+   "Clindamicina por 3 semanas"
+  ],
+  "ans": 1,
+  "why": "Es una herida sucia o mayor (punzante, con suciedad del suelo). El paciente refiere serie primaria completa, y la última dosis fue hace mucho más de 5 años. Según los CDC, en heridas sucias con serie primaria completa y última dosis hace 5 años o más se recomienda la vacuna antitetánica, mientras que la inmunoglobulina (TIG) está indicada solo si el historial es desconocido, nunca vacunado o con serie incompleta, o en VIH/inmunodeficiencia grave. El ABSITE también indica toxoide si la última dosis fue hace más de 10 años. No se recomienda profilaxis antibiótica para prevenir el tétanos, y las heridas sucias no se cierran primariamente.",
+  "fuentes": [
+   "CDC, Clinical Guidance for Tetanus, evaluación de heridas, vacunación e indicaciones de TIG (https://www.cdc.gov/tetanus/hcp/clinical-guidance/index.html)",
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 435 del PDF (toxoide cada 10 años y en heridas con serie incompleta/desconocida o última dosis >10 años)"
+  ],
+  "nota": "Clave original: B (resaltado). La respuesta depende de creer el antecedente vacunal referido por el paciente ('está seguro'); si fuera desconocido, la CDC indicaría también TIG (opción C). El Sabiston (p. 516) solo trata la profilaxis en quemados.",
+  "tema": "iso"
+ },
+ {
+  "k": "a52b67f133",
+  "estado": "confirmada",
+  "stem": "Un hombre de 28 años se presenta a urgencias dos días después de una pelea en un bar, donde golpeó a otra persona en la boca. Su mano derecha muestra signos de infección de tejidos blandos. ¿Cuál es el patógeno más probable?",
+  "opts": [
+   "Treponema pallidum",
+   "Prevotella spp.",
+   "Virus de la hepatitis C",
+   "Propionibacterium spp.",
+   "Bacteroides"
+  ],
+  "ans": 1,
+  "why": "Es una herida por mordedura humana (lesión por puñetazo contra los dientes). El ABSITE responde B: entre los organismos aislados en mordeduras humanas infectadas, además de Streptococcus y Staphylococcus, se encuentran Eikenella, Fusobacterium, Prevotella y Porphyromonas. T. pallidum es posible pero raro, la hepatitis C se transmite raramente, y Propionibacterium y Bacteroides son anaerobios poco probables en una mordedura humana. Sabiston confirma el predominio de estreptococos alfa-hemolíticos y S. aureus, y que E. corrodens aparece en 7-29%.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 265 del PDF (respuesta 24)",
+   "Sabiston 21.ª ed., p. 1998 del PDF (mordeduras humanas y de animales)"
+  ],
+  "nota": "Clave original: B (resaltado). Coincide con el libro. Los gérmenes más frecuentes son Streptococcus y Staphylococcus, que no se ofrecen entre las opciones; entre las ofrecidas, el libro respalda Prevotella.",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "8601734ac1",
+  "estado": "confirmada",
+  "stem": "Un hombre obeso de 55 años se presenta al hospital para su procedimiento de gastrectomía en manga bariátrica. Sus comorbilidades incluyen diabetes e hipertensión, y afirma que fue diagnosticado con \"neumonía ambulante\" hace 2 semanas y recibió antibióticos, los cuales ha completado. ¿Cuál de las siguientes no sería beneficiosa si se siguen las medidas SCIP para el cuidado pre y postoperatorio?",
+  "opts": [
+   "Colocar al paciente en una escala deslizante de insulina para mantener niveles de glucosa entre 80 y 120 mg/dL",
+   "Recortar el vello abdominal del paciente con una rasuradora eléctrica antes de operar",
+   "Administrar anticoagulación en el día postoperatorio 1",
+   "Administrar antibióticos dentro de 1 hora antes de la cirugía",
+   "Suspender los antibióticos para el día postoperatorio 1"
+  ],
+  "ans": 0,
+  "why": "El ABSITE responde A: el control estricto de glucosa (80-120 mg/dL) no es beneficioso, ya que el estudio NICE-SUGAR mostró peores resultados con el control estricto y la meta aceptada es mantener la glucosa por debajo de 180 mg/dL. Las demás medidas sí son beneficiosas: antibióticos dentro de 1 hora antes de la incisión (D), suspender los antibióticos dentro de 24 horas (E), recortar el vello con clipper eléctrico, no rasurar (B), y profilaxis de TEV en las primeras 24 horas (C).",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 33 del PDF (respuesta 11; la pregunta está en p. 30)",
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 425 del PDF (recomendaciones SCIP)"
+  ],
+  "nota": "Clave original: A (resaltado). Coincide con el libro.",
+  "tema": "iso"
+ },
+ {
+  "k": "c5b5e3569b",
+  "estado": "dudosa",
+  "stem": "Un hombre de 60 años es llevado a cirugía por una hernia inguinal encarcelada. Durante la reparación se observa necrosis intestinal y se realiza resección del intestino delgado. ¿Cuál es la complicación postoperatoria más común asociada a este procedimiento?",
+  "opts": [
+   "Dehiscencia de sutura",
+   "Formación de fístula entero-cutánea",
+   "Infección del sitio quirúrgico",
+   "Obstrucción intestinal recurrente",
+   "Hernia incisional"
+  ],
+  "ans": null,
+  "why": "No encontré en el ABSITE, Sabiston ni Giménez una fuente que diga cuál es la complicación posoperatoria más frecuente tras la resección intestinal por hernia inguinal estrangulada. Sabiston menciona la resección intestinal como factor de riesgo de complicaciones de la pared abdominal y de infección de la herida, y da una tasa de infección del sitio quirúrgico de 1,4% en la reparación inguinal electiva, pero ese dato no corresponde a este escenario. Sin fuente que la ordene frente a las otras opciones, la clave no puede confirmarse.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1142 del PDF (tabla 45.1, complicaciones de la reparación inguinal electiva; hernias inguinales estranguladas)",
+   "Sabiston 21.ª ed., p. 454 del PDF (factores de riesgo de complicaciones de la pared abdominal: cirugía de obstrucción con resección, infección de la herida)"
+  ],
+  "nota": "Clave original: C, infección del sitio quirúrgico (resaltado). Es plausible (herida limpia-contaminada) pero no hay fuente directa; no se confirma por descarte.",
+  "tema": "hernias"
+ },
+ {
+  "k": "6b15bf8a6c",
+  "estado": "dudosa",
+  "stem": "Un hombre de 56 años se somete a una operación de Whipple por adenocarcinoma de páncreas. Dos días después, hay 30 cc de drenaje opalescente y blanco desde el drenaje quirúrgico. ¿Cuál es el siguiente paso más apropiado?",
+  "opts": [
+   "Tomografía abdominal",
+   "Ultrasonido abdominal",
+   "Medir niveles de amilasa en el líquido",
+   "Iniciar octreótido",
+   "Iniciar nutrición parenteral total (NPT)"
+  ],
+  "ans": null,
+  "why": "El drenaje opalescente y blanco hace pensar en fuga de quilo. Según Sabiston y el ABSITE, el diagnóstico de ascitis quilosa se establece analizando el líquido, con triglicéridos elevados (>110 mg/dL en Sabiston; usualmente >200, aunque algunos usan >110, en el ABSITE), no con amilasa; la medición de triglicéridos no está entre las opciones. El tratamiento inicial es una dieta con triglicéridos de cadena media o NPT (Sabiston), y el ABSITE reserva NPO/NPT con octreótido para cuando falla la dieta. La amilasa (C) es la prueba de la fístula pancreática, no de la fuga quilosa, de modo que la clave original no queda respaldada, y la respuesta que dan las fuentes (triglicéridos del líquido) no está entre las opciones.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1864 del PDF (ascitis quilosa posoperatoria: triglicéridos >110 mg/dL, dieta con TCM o NPT)",
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 141 del PDF (diagnóstico y tratamiento de la ascitis quilosa)"
+  ],
+  "nota": "Clave original: C, medir amilasa (resaltado). La respuesta del libro (triglicéridos en el líquido) no está entre las opciones, y otras opciones (D, E) son tratamientos posibles.",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "4443417f23",
+  "estado": "confirmada",
+  "stem": "Trombocitopenia inducida por heparina (TIH):",
+  "opts": [
+   "Transfusión de plaquetas",
+   "Heparina de bajo peso molecular",
+   "Warfarina en dosis alta",
+   "Argatroban",
+   "Ninguna terapia"
+  ],
+  "ans": 3,
+  "why": "En la TIH tipo 2 se deben suspender todas las heparinas (incluida la de bajo peso molecular) e iniciar un inhibidor directo de la trombina por vía i.v. Argatroban es un inhibidor directo de la trombina usado en la TIH. Transfundir plaquetas (A) no corrige un cuadro protrombótico, la HBPM (B) mantiene la exposición a heparina, la warfarina en dosis alta (C) no es el tratamiento agudo y no tratar (E) deja al paciente con alto riesgo de trombosis (20-68% de los casos de TIH tipo 2 tienen eventos tromboembólicos).",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 564 del PDF (TIH: interrumpir todas las heparinas, inhibidor directo de la trombina i.v.; riesgo de eventos tromboembólicos)",
+   "Sabiston 21.ª ed., p. 276 del PDF (hirudina, argatrobán y bivalirudina para TIH)",
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 242 del PDF (respuesta 12: argatrobán, inhibidor directo de la trombina para TIH)"
+  ],
+  "nota": "MAL HECHA: el enunciado quedó incompleto en el original (\"Trombocitopenia inducida por heparina (TIH):\", sin indicar que se pregunta el tratamiento) y la opción B aparecía cortada (\"molecul\"); se repararon según la imagen del original. Clave original: D (resaltado).",
+  "tema": "hemostasia"
+ },
+ {
+  "k": "186b693c8d",
+  "estado": "confirmada",
+  "stem": "¿Cuál de los siguientes ha demostrado ser el método más eficaz para reducir el íleo postoperatorio?",
+  "opts": [
+   "Deambulación temprana",
+   "Eritromicina",
+   "Alvimopan",
+   "Ketorolaco combinado con reducción del uso de opioides",
+   "Cisaprida"
+  ],
+  "ans": 2,
+  "why": "El ABSITE indica que el agente más eficaz es el alvimopan, un antagonista de receptores opioides mu que actúa en el tubo digestivo sin afectar la analgesia opioide, con ensayos aleatorizados que muestran mejoría del íleo posoperatorio en pacientes sometidos a resección intestinal. Es el primer fármaco aprobado por la FDA para el íleo posoperatorio, solo para uso hospitalario de corta duración. Las otras medidas citadas en el libro (deambulación, masticar chicle, ketorolaco con menos opioides) tienen algún beneficio, pero el libro las presenta como menos eficaces.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 148 del PDF (respuesta 26; la pregunta está en p. 140)"
+  ],
+  "nota": "Clave original: C (resaltado). Coincide con el libro. MAL HECHA: al enunciado le falta la precisión \"en pacientes sometidos a resección intestinal\" que sí trae la pregunta del libro; no cambia la respuesta. Eritromicina y cisaprida no son opciones del libro.",
+  "tema": "complicaciones"
+ }
+]

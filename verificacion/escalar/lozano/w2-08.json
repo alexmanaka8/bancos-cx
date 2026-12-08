@@ -1,0 +1,272 @@
+[
+ {
+  "k": "7d0aa47aeb",
+  "sec": "Antibioticoterapia",
+  "stem": "¿Cuál de los siguientes está asociado con una endotoxina?",
+  "opts": [
+   "Streptococcus pyogenes.",
+   "Bacteroides fragilis.",
+   "Clostridium tetani.",
+   "Staphylococcus aureus.",
+   "Clostridium perfringens."
+  ],
+  "clave_original": 1,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 39,
+  "motivo": "semana 2",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "da4fd4e8d2",
+  "sec": "Antibioticoterapia",
+  "stem": "Una mujer de 65 años se presenta en el departamento de emergencias (DE) con dolor abdominal difuso leve, distensión y diarrea. Recientemente está recuperándose de un episodio de neumonía. Su temperatura es de 101°F, la presión arterial es de 110/70 mm Hg, y la frecuencia cardíaca (FC) es de 100 lpm. El conteo de leucocitos (WBC) es de 24,000 células/μL y el lactato es normal. La tomografía computarizada (TC) muestra un colon moderadamente dilatado en su totalidad, con un leve engrosamiento de la pared cecal, sin evidencia de obstrucción o líquido libre. La paciente es ingresada, se le coloca en ayuno (NPO) y se inicia empíricamente con metronidazol oral para colitis presumiblemente por Clostridium difficile. Sin embargo, al día siguiente, desarrolla un sensorio alterado, con una presión arterial de 80/50 mm Hg. El recuento de leucocitos repetido es de 30,000 células/μL y el lactato ahora es de 5.0 mmol/L. Se le administran líquidos y soporte con vasopresores a baja dosis. ¿Cuál de las siguientes es la recomendación de manejo?",
+  "opts": [
+   "Cambiar a vancomicina oral.",
+   "Añadir vancomicina oral y por vía rectal.",
+   "Añadir vancomicina oral y por vía rectal y cambiar el metronidazol a vía intravenosa.",
+   "Colectomía subtotal de emergencia.",
+   "Repetir la tomografía computarizada"
+  ],
+  "clave_original": 3,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 39,
+  "motivo": "semana 2",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "24dc59051d",
+  "sec": "Bhe - fisiología",
+  "stem": "Un hombre de 48 años en el postoperatorio de una cirugía gastrointestinal mayor presenta taquicardia persistente, fiebre y sudoración. Está agitado y su presión arterial está elevada. ¿Cuál de los siguientes trastornos debe considerarse primero?",
+  "opts": [
+   "Trombosis venosa profunda",
+   "Sepsis",
+   "Hemorragia postoperatoria",
+   "Hipertiroidismo",
+   "Abstinencia de alcohol"
+  ],
+  "clave_original": 4,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 41,
+  "motivo": "semana 2",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "211a954c7f",
+  "sec": "Bhe - fisiología",
+  "stem": "Un paciente de 64 años presenta fiebre, taquicardia y letargo 24 horas después de una colecistectomía complicada. Su presión arterial es de 85/55 mmHg. Ha recibido 3 litros de solución salina sin mejoría. ¿Cuál de los siguientes estudios se debe solicitar a continuación?",
+  "opts": [
+   "Gasometría arterial",
+   "Radiografía de tórax",
+   "Tomografía abdominal",
+   "ECG",
+   "Ecografía cardíaca"
+  ],
+  "clave_original": 2,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 42,
+  "motivo": "semana 2",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "12e7d05865",
+  "sec": "Bhe - fisiología",
+  "stem": "¿Qué organismos son más frecuenteme asociados en pacientes que reciben diál peritoneal? Opciones:",
+  "opts": [
+   "Staphylococcus epidermidis",
+   "Streptococcus fecalis",
+   "Staphylococcus aureus + S. epidermidis",
+   "Staphylococcus aureus",
+   "Todas las anteriores"
+  ],
+  "clave_original": 2,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 43,
+  "motivo": "semana 2",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "7eac4aab3e",
+  "sec": "Bhe - fisiología",
+  "stem": "Un hombre de 65 años, obeso, con diabetes y antecedentes de uso de drogas IV acude con pierna izquierda dolorosa e inflamada. Examen: decoloración púrpura oscura y grandes ampollas en la pantorrilla. T° 101.1 °F, FC 120/min, TA 92/68 mmHg. PCR 200 mg/L (normal <10), leucocitos 28.3 ×10³/mm³, creatinina 2.0 mg/dL (normal 0.5–1.5), sodio 127 mEq/L. Pulsos pedios distales 1+. Se administran líquidos IV y antibióticos. ¿Cuál es el siguiente mejor paso?",
+  "opts": [
+   "Radiografía de la pierna",
+   "TC con contraste IV de la pierna",
+   "Dúplex venoso de la pierna izquierda",
+   "Medición de presiones compartimentales",
+   "Desbridamiento quirúrgico urgente"
+  ],
+  "clave_original": 4,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 44,
+  "motivo": "semana 2",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "ec858b3d45",
+  "sec": "Bhe - fisiología",
+  "stem": "Un día después de desbridamiento extenso de pierna derecha por una infección necrotizante de tejidos blandos, un hombre de 40 años permanece en UCI, intubado, y con requerimiento de FIO₂ al 70 %. Leucocitos preoperatorios: 16 ×10³/μL, postoperatorios: 34 ×10³/μL. Lactato sérico elevado. ¿Cuál es el mejor siguiente paso terapéutico?",
+  "opts": [
+   "Segunda cirugía (revisión)",
+   "Amputación de la pierna derecha",
+   "Ampliar cobertura antibiótica",
+   "TC de la pierna",
+   "Iniciar vasopresores"
+  ],
+  "clave_original": 0,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 44,
+  "motivo": "semana 2",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "2fc525cc9e",
+  "sec": "Bhe - fisiología",
+  "stem": "Una mujer de 76 años se encuentra en el cuarto día postoperatorio de una resección de colon sigmoide. Su evolución postoperatoria ha sido sin complicaciones, pero aún no ha comenzado a eliminar flatos. Durante la noche, la diuresis ha disminuido a 20 cc/hora y la paciente ha tenido varios episodios de vómito. Los análisis de laboratorio incluyen nitrógeno ureico (BUN) de 40 mg/dL y creatinina sérica de 1.5 mg/dL. El sodio urinario es de 10 mEq/L. ¿Cuál es la etiología más probable de la oliguria en esta paciente?",
+  "opts": [
+   "Íleo postoperatorio",
+   "Hemorragia intraabdominal",
+   "Hipotensión intraoperatoria",
+   "Ligadura inadvertida del uréter izquierdo",
+   "Nefrotoxicidad inducida por medicamentos"
+  ],
+  "clave_original": 0,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 44,
+  "motivo": "semana 2",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "796a81db77",
+  "sec": "Politraumatizados",
+  "stem": "Un obrero está cavando una zanja cuando se corta el brazo con un clavo oxidado enterrado en el suelo. Tiene 45 años y no ha ido al médico desde que era adolescente, pero está seguro de haber recibido todas sus vacunas hasta los 18 años. ¿Cuál es el siguiente paso en el tratamiento?",
+  "opts": [
+   "Inmunoglobulina antitetánica solamente",
+   "Vacunación antitetánica solamente",
+   "Inmunoglobulina y vacuna antitetánica",
+   "Cierre primario de la herida",
+   "Clindamicina por 3 semanas"
+  ],
+  "clave_original": 1,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 60,
+  "motivo": "semana 2",
+  "tema": "iso"
+ },
+ {
+  "k": "a52b67f133",
+  "sec": "Politraumatizados",
+  "stem": "Un hombre de 28 años se presenta a urgencias dos días después de una pelea en un bar, donde golpeó a otra persona en la boca. Su mano derecha muestra signos de infección de tejidos blandos. ¿Cuál es el patógeno más probable?",
+  "opts": [
+   "Treponema pallidum",
+   "Prevotella spp.",
+   "Virus de la hepatitis C",
+   "Propionibacterium spp.",
+   "Bacteroides"
+  ],
+  "clave_original": 1,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 63,
+  "motivo": "semana 2",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "8601734ac1",
+  "sec": "Abdomen general",
+  "stem": "Un hombre obeso de 55 años se presenta al hospital para su procedimiento de gastrectomía en manga bariátrica. Sus comorbilidades incluyen diabetes e hipertensión, y afirma que fue diagnosticado con \"neumonía ambulante\" hace 2 semanas y recibió antibióticos, los cuales ha completado. ¿Cuál de las siguientes no sería beneficiosa si se siguen las medidas SCIP para el cuidado pre y postoperatorio?",
+  "opts": [
+   "Colocar al paciente en una escala deslizante de insulina para mantener niveles de glucosa entre 80 y 120 mg/dL",
+   "Recortar el vello abdominal del paciente con una rasuradora eléctrica antes de operar",
+   "Administrar anticoagulación en el día postoperatorio 1",
+   "Administrar antibióticos dentro de 1 hora antes de la cirugía",
+   "Suspender los antibióticos para el día postoperatorio 1"
+  ],
+  "clave_original": 0,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 71,
+  "motivo": "semana 2",
+  "tema": "iso"
+ },
+ {
+  "k": "c5b5e3569b",
+  "sec": "Abdomen general",
+  "stem": "Un hombre de 60 años es llevado a cirugía por una hernia inguinal encarcelada. Durante la reparación se observa necrosis intestinal y se realiza resección del intestino delgado. ¿Cuál es la complicación postoperatoria más común asociada a este procedimiento?",
+  "opts": [
+   "Dehiscencia de sutura",
+   "Formación de fístula entero-cutánea",
+   "Infección del sitio quirúrgico",
+   "Obstrucción intestinal recurrente",
+   "Hernia incisional"
+  ],
+  "clave_original": 2,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 74,
+  "motivo": "semana 2",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "6b15bf8a6c",
+  "sec": "Vías biliares",
+  "stem": "Un hombre de 56 años se somete a una operación de Whipple por adenocarcinoma de páncreas. Dos días después, hay 30 cc de drenaje opalescente y blanco desde el drenaje quirúrgico. ¿Cuál es el siguiente paso más apropiado?",
+  "opts": [
+   "Tomografía abdominal",
+   "Ultrasonido abdominal",
+   "Medir niveles de amilasa en el líquido",
+   "Iniciar octreótido",
+   "Iniciar nutrición parenteral total (NPT)"
+  ],
+  "clave_original": 2,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 88,
+  "motivo": "semana 2",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "4443417f23",
+  "sec": "Pancreas",
+  "stem": "Trombocitopenia inducida por",
+  "opts": [
+   "Transfusión de plaquetas",
+   "Heparina de bajo peso molecul",
+   "Warfarina en dosis alta",
+   "Argatroban",
+   "Ninguna terapia"
+  ],
+  "clave_original": 3,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 115,
+  "motivo": "semana 2",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "186b693c8d",
+  "sec": "Intestino delgado",
+  "stem": "¿Cuál de los siguientes ha demostrado ser el método más eficaz para reducir el íleo postoperatorio?",
+  "opts": [
+   "Deambulación temprana",
+   "Eritromicina",
+   "Alvimopan",
+   "Ketorolaco combinado con reducción del uso de opioides",
+   "Cisaprida"
+  ],
+  "clave_original": 2,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 128,
+  "motivo": "semana 2",
+  "tema": "complicaciones"
+ }
+]

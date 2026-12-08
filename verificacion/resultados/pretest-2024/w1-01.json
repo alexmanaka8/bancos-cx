@@ -1,0 +1,80 @@
+[
+ {
+  "k": "aeb69efde3",
+  "estado": "nueva",
+  "stem": "¿Qué descubrimiento médico fue crucial para hacer que las transfusiones de sangre fueran menos arriesgadas?",
+  "opts": [
+   "Descubrimiento del factor Rh por Landsteiner.",
+   "Desarrollo de un método para almacenar sangre refrigerada por Lewisohn.",
+   "Separación de la sangre en componentes principales por Drew.",
+   "Identificación de los grupos sanguíneos humanos por Landsteiner."
+  ],
+  "ans": 3,
+  "why": "Sabiston dice que en 1901 Landsteiner descubrió los principales grupos sanguíneos humanos y que con ello \"la transfusión de sangre se volvió menos peligrosa\". El factor Rh (1939) fue un avance posterior para las reacciones inmunitarias persistentes, el almacenamiento refrigerado con citrato (Lewisohn) permitió conservar la sangre unos días, y la separación en componentes (Drew) permitió almacenar plasma a largo plazo.",
+  "fuentes": ["Sabiston 21.ª ed., p. 32 del PDF"],
+  "nota": "Sin clave original. El Rh (opción A) también es de Landsteiner, pero Sabiston lo presenta como un avance posterior a la compatibilización; la frase de 'menos peligrosa' se atribuye a los grupos sanguíneos.",
+  "tema": "historia"
+ },
+ {
+  "k": "b3f987975d",
+  "estado": "nueva",
+  "stem": "¿Quién fue el primer cirujano en realizar una operación durante la cual se utilizó una transfusión de sangre y el paciente sobrevivió?",
+  "opts": [
+   "Karl Landsteiner.",
+   "Richard Lewisohn.",
+   "George Crile.",
+   "Bernard Fantus."
+  ],
+  "ans": 2,
+  "why": "Sabiston: George Crile, cirujano de Cleveland, \"realizó la primera intervención quirúrgica durante la cual se utilizó una transfusión de sangre\" y el paciente sobrevivió 5 años más. Landsteiner descubrió los grupos sanguíneos, Lewisohn el anticoagulante con citrato y Fantus creó el primer banco de sangre hospitalario.",
+  "fuentes": ["Sabiston 21.ª ed., p. 32 del PDF"],
+  "tema": "historia"
+ },
+ {
+  "k": "3ea0f248c3",
+  "estado": "nueva",
+  "stem": "¿Qué desarrollo permitió el almacenamiento a largo plazo de plasma sanguíneo?",
+  "opts": [
+   "Descubrimiento del factor Rh.",
+   "Separación de la sangre en componentes principales.",
+   "Reemplazo de botellas de vidrio con bolsas de plástico.",
+   "Añadir sodio, citrato y glucosa como anticoagulante."
+  ],
+  "ans": 1,
+  "why": "Sabiston: Drew mostró cómo separar la sangre en eritrocitos y plasma y que el plasma se podía congelar para almacenarlo a largo plazo. El citrato de sodio con glucosa y la refrigeración solo permitían conservar la sangre durante varios días, las bolsas plásticas refinaron el almacenamiento en los años cincuenta, y el factor Rh se relaciona con las reacciones inmunitarias, no con el almacenamiento.",
+  "fuentes": ["Sabiston 21.ª ed., p. 32 del PDF"],
+  "nota": "MAL HECHA: al enunciado le faltaba el signo de cierre '?' (agregado; no cambia la respuesta). Sin clave original.",
+  "tema": "historia"
+ },
+ {
+  "k": "79c8f713e1",
+  "estado": "nueva",
+  "stem": "¿Quién estableció el primer \"banco de sangre\" hospitalario en los Estados Unidos?",
+  "opts": [
+   "Karl Landsteiner.",
+   "George Crile.",
+   "Richard Lewisohn.",
+   "Bernard Fantus."
+  ],
+  "ans": 3,
+  "why": "Sabiston: en 1937 Bernard Fantus, del Cook County Hospital de Chicago, creó el primer \"banco de sangre\" hospitalario en EE. UU. Landsteiner descubrió los grupos sanguíneos, Crile hizo la primera cirugía con transfusión y Lewisohn mostró el uso de citrato y refrigeración.",
+  "fuentes": ["Sabiston 21.ª ed., p. 32 del PDF"],
+  "tema": "historia"
+ },
+ {
+  "k": "ae5ed0006d",
+  "estado": "nueva",
+  "stem": "¿Qué contribución significativa hizo Charles Drew al campo de la medicina transfusional?",
+  "opts": [
+   "Desarrollo de un método para almacenar sangre refrigerada.",
+   "Identificación del factor Rh en la sangre.",
+   "Creación de un sistema de almacenamiento a gran escala de sangre y plasma",
+   "Realización de la primera operación con transfusión de sangre."
+  ],
+  "ans": 2,
+  "why": "Sabiston: Drew mostró cómo separar la sangre en eritrocitos y plasma y que el plasma se podía congelar para almacenarlo a largo plazo; su descubrimiento \"determinó la creación de bancos de sangre en gran escala\", sobre todo para uso militar en la Segunda Guerra Mundial. La opción C resume ese resultado. A es de Lewisohn, B de Landsteiner y D de Crile.",
+  "fuentes": ["Sabiston 21.ª ed., p. 32 del PDF"],
+  "nota": "INDIRECTA: el libro atribuye a Drew la separación de la sangre y el almacenamiento del plasma, y dice que eso llevó a bancos de sangre en gran escala; la opción C lo parafrasea, no es una cita literal. Es la única opción con respaldo; las otras tres pertenecen a otros autores según la misma página. Sin clave original.",
+  "tema": "historia"
+ }
+]

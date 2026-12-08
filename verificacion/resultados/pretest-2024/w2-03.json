@@ -1,0 +1,256 @@
+[
+ {
+  "k": "524742780d",
+  "estado": "confirmada",
+  "stem": "Son factores pronósticos de cierre no quirúrgico de una fístula intestinal",
+  "opts": [
+   "Etiología no quirúrgica",
+   "Enfermedad Inflamatoria intestinal",
+   "Longitud de la fístula > 2 cm",
+   "Producción > 300 ml/24 horas"
+  ],
+  "ans": 2,
+  "why": "La tabla 50.12 del Sabiston (factores pronósticos del cierre no quirúrgico) lista como favorable la longitud del trayecto > 2 cm (fístula terminal) y como desfavorable la longitud < 2 cm. Etiología no quirúrgica y enfermedad inflamatoria intestinal figuran entre los factores desfavorables. En la misma tabla el gasto desfavorable es > 500 ml/24 h (el gasto favorable es < 200 ml/24 h), por lo que una producción > 300 ml no es un factor favorable.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1316 del PDF"
+  ],
+  "nota": "Sin clave original. En la traducción del Sabiston la tabla rotula el gasto como 'Diuresis' (< 200 favorable, > 500 desfavorable); se interpreta como gasto de la fístula.",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "d8df295fe2",
+  "estado": "confirmada",
+  "stem": "Las fístulas entero atmosféricas:",
+  "opts": [
+   "Cierran más rápido que las enterocutáneas",
+   "Son las que se forman en el trayecto de los drenes",
+   "Usan dispositivos de vacío para ayudar a contraer la herida",
+   "Son de buen pronóstico"
+  ],
+  "ans": 2,
+  "why": "El Sabiston indica que los dispositivos de vacío son útiles en las fístulas enteroatmosféricas para ayudar a contraer la herida abdominal abierta alrededor de la fístula. Las describe como una forma más virulenta de fístula del intestino delgado (no de buen pronóstico), con un segmento de intestino expuesto a través de un gran defecto fascial sin borde epidérmico, y que pueden requerir varios meses para estabilizar la herida (no cierran más rápido). No se definen como las del trayecto de drenes.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1315 del PDF",
+   "Sabiston 21.ª ed., p. 1316 del PDF"
+  ],
+  "nota": "MAL HECHA: en el original la opción C dice 'dispositivos de vado' (error de tipeo); se corrigió a 'vacío', que es lo que dice el Sabiston. Sin clave original.",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "2ccb914a16",
+  "estado": "confirmada",
+  "stem": "Para programar quirúrgicamente a un paciente con fístula enterocutánea se debe tomar con consideración:",
+  "opts": [
+   "Paciente clínicamente estable",
+   "Albúmina > 25 g/L",
+   "Convalecencia > 6 semanas",
+   "Todas las anteriores"
+  ],
+  "ans": 3,
+  "why": "El cuadro 50.7 del Sabiston (programación de la cirugía en fístula enterocutánea) incluye: clínicamente estable, albúmina > 25 g/l y convalecencia > 6 semanas. Las tres condiciones de las opciones A, B y C figuran en esa lista, por lo que la correcta es 'Todas las anteriores'.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1317 del PDF",
+   "Sabiston 21.ª ed., p. 1316 del PDF"
+  ],
+  "nota": "MAL HECHA: el original tiene erratas ('semenas', 'antenares', 'Albúmina > 25. g/L') y el enunciado dice 'se debe consideración' (falta 'tomar con'); se repararon según la imagen y no cambia la respuesta. Sin clave original.",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "537ca93f56",
+  "estado": "confirmada",
+  "stem": "En el tratamiento quirúrgico de la fístula intestinal, se considera más adecuado:",
+  "opts": [
+   "Cierre simple de la fístula",
+   "Resección segmentaria de segmento afectado y anastomosis",
+   "Tratamiento escalonado (dos intervenciones)",
+   "Más de dos anastomosis"
+  ],
+  "ans": 1,
+  "why": "El Sabiston dice que la operación preferida es la extirpación del trayecto fistuloso y la resección segmentaria del segmento afectado con reanastomosis. El cierre simple casi siempre da lugar a recidiva. El abordaje escalonado (derivación y luego resección) puede ser necesario en circunstancias extremas pero 'ciertamente no es el tratamiento quirúrgico preferido', y entre los principios figura un número mínimo de anastomosis.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1317 del PDF"
+  ],
+  "nota": "MAL HECHA: la opción A dice 'Gerre simple' en el original (error de tipeo por 'Cierre'); se corrigió. Sin clave original.",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "254d0efba8",
+  "estado": "confirmada",
+  "stem": "Para evaluar longitud del intestino, localización del origen de la fístula enterocutánea, presencia de estenosis y obstrucción, es más adecuado:",
+  "opts": [
+   "Azul de metileno",
+   "Radiografía de abdomen simple",
+   "Ecografía abdominal",
+   "Tomografía contrastada"
+  ],
+  "ans": 3,
+  "why": "En el cuadro 50.7 del Sabiston la evaluación preoperatoria de la fístula enterocutánea es 'fistulografía o tomografía computarizada con contraste' para conocer la longitud del intestino, la localización del origen, estenosis, obstrucción y colecciones. De las opciones, solo la tomografía contrastada figura ahí. El azul de metileno se menciona aparte, como método para la anatomía (identificar la fístula), no para estas variables; radiografía simple y ecografía no se citan.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1317 del PDF",
+   "Sabiston 21.ª ed., p. 297 del PDF"
+  ],
+  "nota": "Sin clave original. Se reparó el enunciado según la imagen (en el lote decía 'de estenosis'; el original dice 'presencia de estenosis y obstrucción') y se quitó el '10:'.",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "d9670d902b",
+  "estado": "dudosa",
+  "stem": "Cuál de las siguientes patologías de fístula, produce un mayor trastorno hidroelectrolítico:",
+  "opts": [
+   "Fístula yeyunal",
+   "Fístula gástrica",
+   "Fístula duodenal",
+   "Fístula esofágica",
+   "Fístula ileal"
+  ],
+  "ans": null,
+  "why": "El Sabiston indica que las fístulas proximales se asocian a mayor drenaje, mayor pérdida de líquido y electrolitos y mayor merma de la digestión, y las distales drenan menos. El de Virgilio (ABSITE) define las de alto gasto como > 500 ml/día, con significativos problemas de líquidos y electrolitos. Ninguno de los libros consultados jerarquiza entre fístula yeyunal, gástrica y duodenal ni las ordena por magnitud del trastorno, por lo que la evidencia no alcanza para elegir una sola opción.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1315 del PDF",
+   "de Virgilio, Review of Surgery for ABSITE, p. 472 del PDF"
+  ],
+  "nota": "Sin clave original. Las opciones en el original están en dos columnas (A yeyunal, B gástrica, C duodenal, D esofágica, E ileal); se reordenaron. Solo puede descartarse la ileal por ser más distal; entre yeyunal, gástrica y duodenal no hay fuente que decida.",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "17cde17c59",
+  "estado": "dudosa",
+  "stem": "Las fístulas enterocutáneas que cierran espontáneamente, con cuidados y Tto médico son él:",
+  "opts": [
+   "20%",
+   "50%",
+   "70%",
+   "40%",
+   "90%"
+  ],
+  "ans": null,
+  "why": "Las fuentes dan cifras distintas según el contexto. El Sabiston cita un estudio retrospectivo amplio en el que el 54% de las fístulas enterocutáneas cerró espontáneamente (y el 18% necesitó cirugía definitiva), pero también que, tras controlar la sepsis, más del 90% de las fístulas del intestino delgado se cierra en menos de 1 mes. El ABSITE dice que aproximadamente el 50% cierra espontáneamente. Dos cifras (50% y 90%) están respaldadas y el enunciado no precisa el contexto, por lo que no se puede elegir una.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1316 del PDF",
+   "de Virgilio, Review of Surgery for ABSITE, p. 472 del PDF"
+  ],
+  "nota": "Sin clave original. Las opciones están en dos columnas en el original (A 20%, B 50%, C 70%, D 40%, E 90%); se reordenaron. El enunciado original termina en 'son él:' (probable 'son el:').",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "181f765382",
+  "estado": "dudosa",
+  "stem": "En las siguientes afirmaciones, para identificar el nivel de la fístula es cierto :",
+  "opts": [
+   "Ingestión de sustancias colorantes como azul de metileno.",
+   "Examen del material excretado por la fístula.",
+   "Exámenes radiológicos, TAC y ultrasonografía.",
+   "A y C",
+   "Todas"
+  ],
+  "ans": null,
+  "why": "El cuadro 50.7 del Sabiston, en 'Anatomía de la fístula enterocutánea', lista: macroscópica, análisis bioquímico del líquido (bilirrubina/amilasa), azul de metileno y fistulografía o TC con contraste; la p. 297 añade fistulograma y series GI. Esto respalda A, B y la parte radiológica/TAC de C, y vuelve falsa la opción 'A y C' por excluir B. Pero la ultrasonografía no aparece en ninguna fuente consultada, de modo que no se puede confirmar C completa ni, por tanto, 'Todas'.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1317 del PDF",
+   "Sabiston 21.ª ed., p. 297 del PDF"
+  ],
+  "nota": "Sin clave original. Probable intención del examen: 'Todas', pero la ecografía no tiene respaldo en las fuentes.",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "81fbc18af5",
+  "estado": "nueva",
+  "stem": "En el Tto de las fístulas enterocutáneas debemos tener en cuenta, excepto :",
+  "opts": [
+   "Tto de las complicaciones metabólicas.",
+   "Tto de la sepsis",
+   "Control del flujo de la fístula y proteger la herida.",
+   "Tto quirúrgico inmediato.",
+   "Apoyo nutricional."
+  ],
+  "ans": 3,
+  "why": "Los objetivos del tratamiento según el Sabiston son controlar la sepsis, prevenir la depleción de líquidos y electrólitos (corregir el equilibrio ácido-base), controlar el drenaje de la fístula, proteger la piel y optimizar la nutrición. La cirugía no es inmediata: se recomienda un período de convalecencia de 6 semanas (al menos 8 según otro capítulo) y no reexplorar de inmediato, porque la reintervención temprana se asocia a adherencias densas y peores resultados. Por eso el tratamiento quirúrgico inmediato es la excepción.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 297 del PDF",
+   "Sabiston 21.ª ed., p. 1316 del PDF",
+   "de Virgilio, Review of Surgery for ABSITE, p. 472 del PDF"
+  ],
+  "nota": "Sin clave original. Opciones en dos columnas en el original (A, B, C, D, E); se reordenaron.",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "2a37a01d90",
+  "estado": "dudosa",
+  "stem": "Los factores de riesgo locales para la fistulización de una anastomosis intestinal son, excepto :",
+  "opts": [
+   "La irrigación de los cabos intestinales.",
+   "La infección y las adherencias.",
+   "Una sutura a tensión.",
+   "Diabetes Mellitus.",
+   "La válvula ileocecal"
+  ],
+  "ans": null,
+  "why": "La tabla 12.17 del Sabiston (factores de riesgo de fuga anastomótica) incluye como locales: entorno séptico, recogida de líquidos y factores del intestino (radioterapia, Crohn, afectación de la luz distal), además de tensión en la línea de sutura; el texto añade el riego sanguíneo y la diabetes no controlada como factor que retrasa la cicatrización (factor del paciente). La irrigación, la infección y la sutura a tensión están respaldadas; la diabetes es un factor sistémico. Pero ni la válvula ileocecal ni las adherencias figuran como factores de riesgo en las fuentes, así que hay dos opciones sin respaldo y no se puede decidir.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 294 del PDF"
+  ],
+  "nota": "Sin clave original. Probable intención del examen: Diabetes mellitus (factor general), pero la válvula ileocecal no tiene respaldo como factor local ni como excluida.",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "77ea1d27dd",
+  "estado": "confirmada",
+  "stem": "Paciente en el 5to día postoperatorio presenta fiebre alta, taquicardia y signos inflamatorios en la herida operatoria ¿Cuál es la conducta prioritaria a seguir?",
+  "opts": [
+   "Apertura amplia de la herida",
+   "Cambiar antibióticos",
+   "Aplicación de hielo",
+   "Colocar un dren laminar",
+   "Observación y antipiréticos"
+  ],
+  "ans": 0,
+  "why": "El Sabiston establece que las heridas quirúrgicas infectadas deben abrirse para permitir que la infección drene (control de la fuente), con desbridamiento si hay tejido desvitalizado; los antibióticos se añaden cuando hay signos sistémicos. El cuadro 11.2 pone como segundo paso el control de la fuente mediante la apertura de la incisión. Cambiar antibióticos, hielo, dren laminar u observación no controlan la fuente.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 267 del PDF",
+   "Sabiston 21.ª ed., p. 249 del PDF"
+  ],
+  "nota": "Clave original: A (resaltado), coincide con la fuente.",
+  "tema": "iso"
+ },
+ {
+  "k": "90cd525810",
+  "estado": "confirmada",
+  "stem": "Paciente en el séptimo día postoperatorio por peritonitis debida a apendicitis aguda perforada, presenta fiebre, dolor abdominal, y en la TC abdominal se evidencia colección con características de absceso intraabdominal. La complicación hallada será catalogada como:",
+  "opts": [
+   "ISO profunda",
+   "Peritonitis primaria",
+   "ISO superficial",
+   "Infección de órgano o espacio quirúrgico",
+   "Plastrón apendicular"
+  ],
+  "ans": 3,
+  "why": "Según la clasificación CDC/NHSN del Sabiston, la ISQ de órganos/espacios afecta a cualquier parte del cuerpo distinta de la incisión cutánea, la fascia y las capas musculares, y se acepta como criterio un absceso hallado por examen radiográfico o en reintervención. Un absceso intraabdominal en el día 7 tras la cirugía cumple ese criterio. La ISQ profunda se refiere a los tejidos blandos profundos de la incisión (fascia y músculo) y la superficial a piel y tejido subcutáneo. La peritonitis primaria y el plastrón no son categorías de ISQ.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 248 del PDF",
+   "Sabiston 21.ª ed., p. 266 del PDF"
+  ],
+  "nota": "Clave original: D (resaltado), coincide con la fuente.",
+  "tema": "iso"
+ },
+ {
+  "k": "9dcce3750a",
+  "estado": "corregida",
+  "stem": "Paciente postoperado de resección intestinal más anastomosis por hernia inguinal estrangulada. Al tercer día presenta dolor abdominal, taquicardia, hipotensión, leucocitosis. ¿Cuál es la primera patología que el cirujano tiene que descartar?",
+  "opts": [
+   "Neumonia",
+   "Absceso intraperitoneal.",
+   "Atelectasia",
+   "Dehiscencia de anastomosis.",
+   "Infección de sitio operatorio"
+  ],
+  "ans": 3,
+  "why": "El ABSITE indica que fiebre, escalofríos, taquicardia, hipotensión e irritación peritoneal dentro de la primera semana de una cirugía con una nueva anastomosis intestinal deben hacer sospechar de inmediato una dehiscencia de la anastomosis; ante hipotensión y signos de peritonitis se requiere exploración quirúrgica. El Sabiston describe la dehiscencia de herida como manifestación de un proceso intraabdominal como un absceso o una fuga anastomótica. En este caso (día 3, dolor, taquicardia, hipotensión, leucocitosis) la primera entidad a descartar es la fuga anastomótica; neumonía, atelectasia e ISO no corresponden al cuadro abdominal con inestabilidad.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE, p. 471-472 del PDF",
+   "Sabiston 21.ª ed., p. 265 del PDF",
+   "Sabiston 21.ª ed., p. 294 del PDF"
+  ],
+  "nota": "Clave original: B, absceso intraperitoneal (resaltado). La fuente respalda D: el ABSITE pide sospechar dehiscencia anastomótica en la primera semana con este cuadro; un absceso intraperitoneal no figura como primera sospecha. El enunciado del original está completo (la versión del lote lo traía cortado en 'leuc').",
+  "tema": "complicaciones"
+ }
+]

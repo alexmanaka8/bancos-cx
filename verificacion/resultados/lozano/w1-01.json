@@ -1,0 +1,294 @@
+[
+ {
+  "k": "56792ff9a9",
+  "estado": "dudosa",
+  "stem": "Instrumental quirúrgico de síntesis, EXCEPTO:",
+  "opts": [
+   "Pinza de Adson",
+   "Pinza de Halsted",
+   "Pinza de Allis",
+   "Tijera de Doyen",
+   "Pinza Mixter"
+  ],
+  "ans": null,
+  "why": "Ninguna fuente de la carpeta clasifica estos instrumentos como 'de síntesis'. MEHU (p. 38-40 del PDF) describe la pinza de Adson y la de Allis en la categoría 'sujeción y fijación', y la pinza de Mixter en 'pinzado y oclusión'; Boros (p. 1 del PDF) agrupa el instrumental en corte/disección, pinzamiento-sujeción-oclusión, exposición-separación y unificación/cierre de heridas, y MEHU (p. 26) pone las tijeras en la diéresis. Con esos grupos casi todas las opciones quedan fuera de 'síntesis' (Halsted y Mixter son hemostáticas; Adson y Allis, de sujeción), así que la clave 'Tijera de Doyen' solo se sostiene por una clasificación del curso que no aparece en los libros, y ninguno de ellos menciona una 'tijera de Doyen'.",
+  "fuentes": [
+   "MEHU. Técnica quirúrgica, p. 26, 38, 39 y 40 del PDF",
+   "Boros. Técnica quirúrgica, p. 1 y 3 del PDF",
+   "Archundia. Cirugía 1, p. 21 del PDF"
+  ],
+  "nota": "Clave original: D (Tijera de Doyen, resaltado). No hay fuente que respalde ninguna opción como 'no de síntesis'; depende de la clasificación de la clase de Técnica quirúrgica.",
+  "tema": "tecnica"
+ },
+ {
+  "k": "a36f58e5db",
+  "estado": "confirmada",
+  "stem": "¿Cuál de las siguientes afirmaciones es verdadera respecto a la técnica antiséptica de la piel antes de la cirugía?",
+  "opts": [
+   "Las soluciones a base de yodo son superiores a la clorhexidina para prevenir infecciones del sitio quirúrgico.",
+   "Las soluciones con clorhexidina son seguras en todas las superficies corporales como limpiador preoperatorio.",
+   "El baño preoperatorio con clorhexidina ha demostrado reducir la incidencia de infecciones del sitio quirúrgico.",
+   "El efecto bactericida del yodo se debe a su capacidad de formar una matriz cristalina extracelular y desestabilizar membranas.",
+   "El povidona-yodo fue formulado para disminuir la disponibilidad del yodo molecular."
+  ],
+  "ans": 4,
+  "why": "El yodo es tóxico para tejidos normales, por lo que se combina con una molécula transportadora (povidona) para reducir la disponibilidad sistémica de yodo molecular y su toxicidad: la E es correcta. La A es falsa: una revisión Cochrane de 2015 halló superior a la clorhexidina. La B es falsa: no se recomienda por encima del mentón por ototoxicidad y daño corneal. La C es falsa: el baño preoperatorio reduce la colonización cutánea pero no se ha demostrado que disminuya la ISO. La D es falsa: el yodo actúa atravesando la membrana bacteriana y oxidando estructuras intracelulares; la que desestabiliza membranas es la clorhexidina.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 495 (pregunta) y p. 497 (respuesta 7) del PDF"
+  ],
+  "nota": "MAL HECHA: la opción C estaba cortada en el banco ('El baño preoperatorio con clorhexidina ha'); el texto completo se lee en el original (p. 4) y coincide con la pregunta del ABSITE. No cambia la respuesta. Clave original: E (resaltado), coincide con el libro.",
+  "tema": "seguridad"
+ },
+ {
+  "k": "e72cf198a5",
+  "estado": "confirmada",
+  "stem": "Tras una resección anterior baja por cáncer de recto, un hombre de 59 años con insuficiencia cardíaca y fracción de eyección del 20% presenta palpitaciones. El ECG muestra taquicardia ventricular (TV) a 120 lpm. Está despierto y conversando. Su presión es 130/75 mm Hg. El mejor tratamiento inicial es:",
+  "opts": [
+   "Epinefrina 1 mg IV en bolo",
+   "Amiodarona 150 mg IV en 10 minutos",
+   "Desfibrilación inmediata con 360 J",
+   "Bretilio 5 mg/kg IV",
+   "Diltiazem 15 mg IV en 2 minutos"
+  ],
+  "ans": 1,
+  "why": "El paciente está estable (despierto, conversando, PA 130/75), sin hipotensión, alteración del estado mental ni signos de shock: en la TV estable el tratamiento es farmacológico y la amiodarona es el fármaco de elección. La desfibrilación o cardioversión eléctrica se reserva para el paciente inestable (alteración mental o hipotensión) o la TV sin pulso. El diltiazem no sirve: la TV no responde a antagonistas del calcio ni a β-bloqueantes. El bretilio no figura entre los tratamientos que describen las fuentes revisadas, y la epinefrina 1 mg es un fármaco de paro, no de TV con pulso.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 246 del PDF (respuesta 30) y p. 239 (pregunta 30)",
+   "Sabiston 21.ª ed., p. 549 del PDF"
+  ],
+  "nota": "INDIRECTA: la pregunta del ABSITE (p. 239, ítem 30) es la versión inestable (alteración mental, PA 95/65, TV a 150 lpm) y su clave es cardioversión sincronizada; este ítem es la versión estable y se resuelve con el párrafo de manejo de la respuesta (p. 246: sin hipotensión ni alteración mental, 'amiodarone is the drug of choice'). La dosis exacta (150 mg en 10 min) y el descarte del bretilio no están en las fuentes revisadas. Sabiston p. 549 cita un estudio donde la procainamida superó a la amiodarona en TV estable, pero no es opción aquí. Clave original: B (resaltado).",
+  "tema": "rcp"
+ },
+ {
+  "k": "b404684e6f",
+  "estado": "confirmada",
+  "stem": "Tras la escisión de múltiples lipomas subcutáneos con anestesia local, una mujer de 42 años presenta una convulsión violenta. El cirujano debe saber que la dosis máxima segura de anestésico local en una mujer de 70 kg es:",
+  "opts": [
+   "10 a 20 mL de lidocaína al 1%",
+   "40 a 50 mL de lidocaína al 2% con epinefrina",
+   "40 a 50 mL de lidocaína al 1% con epinefrina",
+   "40 a 50 mL de lidocaína al 0.5%",
+   "40 a 50 mL de lidocaína al 1% sin epinefrina"
+  ],
+  "ans": 2,
+  "why": "Las dosis máximas de lidocaína son 5 mg/kg sin epinefrina y 7 mg/kg con epinefrina. En 70 kg: 490 mg con epinefrina, que equivalen a 49 mL de lidocaína al 1% (10 mg/mL), es decir 40-50 mL: opción C. Sin epinefrina serían 350 mg = 35 mL al 1%, por lo que la E se pasa. Al 2% con epinefrina el máximo sería 24,5 mL (B se pasa), y al 0,5% el máximo con epinefrina sería 70 mL, de modo que 40-50 mL al 0,5% no es el máximo (D). 10-20 mL al 1% (A) tampoco es el máximo.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 397 (pregunta) y p. 401 (respuesta 7) del PDF"
+  ],
+  "nota": "Clave original: C (resaltado), coincide con el libro.",
+  "tema": "procedimientos"
+ },
+ {
+  "k": "b653d286cc",
+  "estado": "confirmada",
+  "stem": "Un hombre obeso de 24 años con traumatismo craneoencefálico está 6 horas post procedimiento tras colocación percutánea de traqueostomía. La enfermera informa que el tubo se desplazó accidentalmente. ¿Cuál de las siguientes es la recomendación?",
+  "opts": [
+   "Reinsertar el tubo de inmediato.",
+   "Reinsertar el tubo de inmediato guiado por ecografía.",
+   "Ventilar con bolsa y transportar urgentemente al quirófano para recolocación abierta.",
+   "Realizar cricotiroidotomía en la cama.",
+   "Intubación endotraqueal."
+  ],
+  "ans": 4,
+  "why": "Antes de formarse un trayecto maduro, el tubo desplazado puede colocarse de forma inadvertida en el tejido subcutáneo (enfisema subcutáneo y desaturación). Aunque un experto puede reponerlo, el manejo recomendado es la intubación endotraqueal inmediata (E). Reinsertar de inmediato (A) o con ecografía (B) arriesga una falsa vía, porque la ecografía o el obturador facilitan la colocación pero no la eliminan; llevar al quirófano (C) y la cricotiroidotomía (D) tampoco son la recomendación.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 238 (pregunta 16) y p. 243 (respuesta 16) del PDF"
+  ],
+  "nota": "Clave original: E (resaltado), coincide con el libro.",
+  "tema": "procedimientos"
+ },
+ {
+  "k": "f8d8706c06",
+  "estado": "confirmada",
+  "stem": "Un hombre de 52 años es admitido para bypass coronario por enfermedad de tres vasos. Al intentar obtener presión capilar pulmonar con el balón inflado, comienza a toser y presenta hemoptisis leve que se resuelve rápidamente. No hay otros signos de angustia. ¿Cuál es el siguiente paso más apropiado?",
+  "opts": [
+   "Desinflar el balón, retirar el catéter al ventrículo derecho y reflotar al pulmón.",
+   "Desinflar el balón y retirar completamente el catéter de arteria pulmonar.",
+   "Dejar el balón inflado y preparar al paciente para angiografía por catéter.",
+   "Llevar inmediatamente al quirófano para toracotomía de emergencia.",
+   "Hiperinflar el balón y avanzar el catéter lo más posible."
+  ],
+  "ans": 2,
+  "why": "La hemoptisis pequeña tras inflar el balón anuncia una rotura de la arteria pulmonar contenida en un pseudoaneurisma. En los casos sospechosos se deja el balón inflado y se lleva al paciente a angiografía por catéter: el catéter in situ da acceso inmediato y el balón puede frenar el sangrado (C). Sobreinflar o repetir intentos (A, E) puede agravar la lesión; la reparación abierta (D) es morbosa y lenta, y el tratamiento preferido es la embolización del pseudoaneurisma. Retirar el catéter (B) pierde el acceso y el efecto de taponamiento.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 238 (pregunta 18) y p. 243 (respuesta 18) del PDF"
+  ],
+  "nota": "Clave original: C (resaltado), coincide con el libro.",
+  "tema": "procedimientos"
+ },
+ {
+  "k": "63e45bdd7d",
+  "estado": "confirmada",
+  "stem": "Un hombre de 68 años presenta taquicardia irregular de complejo estrecho con frecuencia ventricular de 125 lpm. Se le administra una dosis de metoprolol con poco efecto. Posteriormente se torna diaforético y la PA cae a 72/35 mmHg. ¿Cuál es el siguiente mejor paso?",
+  "opts": [
+   "Cardioversión no sincronizada",
+   "Cardioversión sincronizada",
+   "Desfibrilación",
+   "Amiodarona en bolo seguida de infusión continua",
+   "Adenosina IV en bolo"
+  ],
+  "ans": 1,
+  "why": "Es probablemente una fibrilación auricular con respuesta ventricular rápida que se volvió inestable (diaforesis, hipotensión). La taquicardia inestable requiere cardioversión eléctrica sincronizada inmediata, como indica el ACLS (B). La cardioversión no sincronizada o desfibrilación (A, C) se reserva para TV/FV sin pulso, donde cualquier retraso empeora el pronóstico. La amiodarona (D) se usa con cautela si la FA es paroxística o de duración desconocida, y en el paciente inestable no es el paso siguiente.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 238 (pregunta 19), p. 243-244 (respuesta 19) del PDF"
+  ],
+  "nota": "Clave original: B (resaltado), coincide con el libro. La opción E (adenosina) no se comenta en la explicación del libro.",
+  "tema": "rcp"
+ },
+ {
+  "k": "1a131e07a6",
+  "estado": "confirmada",
+  "stem": "Tras resección anterior baja por cáncer de recto, un hombre de 59 años con ICC (FE 20%) desarrolla palpitaciones en la UCI. ECG: taquicardia ventricular a 120 lpm. Está despierto, conversando, PA 130/75 mmHg. ¿Cuál es el mejor tratamiento inicial?",
+  "opts": [
+   "Epinefrina 1 mg IV en bolo",
+   "Amiodarona 150 mg IV en 10 minutos",
+   "Desfibrilación inmediata con 360 J",
+   "Cardioversión sincronizada con 150 J",
+   "Diltiazem 15 mg IV en 2 minutos"
+  ],
+  "ans": 1,
+  "why": "El paciente está estable (despierto, conversando, PA 130/75), sin hipotensión ni alteración del estado mental: en la TV estable el tratamiento es farmacológico y la amiodarona es el fármaco de elección. La cardioversión sincronizada (D) y la desfibrilación (C) son para el paciente inestable (alteración mental o hipotensión) o TV sin pulso; en el ítem original del libro la cardioversión era la clave porque el paciente estaba inestable. El diltiazem (E) no sirve: la TV no responde a antagonistas del calcio. La epinefrina (A) es un fármaco de paro.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 246 del PDF (respuesta 30) y p. 239 (pregunta 30)",
+   "Sabiston 21.ª ed., p. 549 del PDF"
+  ],
+  "nota": "INDIRECTA: la pregunta del ABSITE (p. 239, ítem 30) es la versión inestable (alteración mental, PA 95/65, TV a 150 lpm), cuya clave es cardioversión sincronizada; este ítem es la versión estable y se resuelve con el párrafo de manejo de la respuesta (p. 246: sin hipotensión ni alteración mental, amiodarona es el fármaco de elección). La dosis exacta (150 mg en 10 min) no está en las fuentes revisadas. Es duplicado casi idéntico de e72cf198a5 (aquí la opción D es cardioversión sincronizada en lugar de bretilio). Clave original: B (resaltado).",
+  "tema": "rcp"
+ },
+ {
+  "k": "2ff8c02a59",
+  "estado": "confirmada",
+  "stem": "Una mujer de 56 años, VIH positiva (con un recuento bajo de CD4), se presentó en el departamento de emergencias (DE) con un neumotórax espontáneo y se sometió a un procedimiento de toracostomía con tubo. Mientras intentaba volver a tapar la aguja de 20 calibres utilizada para anestesiar la piel, el residente que realizó el procedimiento accidentalmente se pinchó, lo que resultó en un sangrado visible en la piel. ¿Cuál de las siguientes afirmaciones es correcta respecto a esta exposición?",
+  "opts": [
+   "Se debe administrar profilaxis postexposición con un régimen de dos fármacos durante 8 semanas.",
+   "Se debe administrar profilaxis postexposición con un régimen de tres fármacos durante 4 semanas.",
+   "La infección por VIH potencial debe ser comunicada a los pacientes futuros.",
+   "Se recomienda un tratamiento postexposición de al menos 6 meses.",
+   "La aguja de lumen hueco utilizada para este procedimiento disminuye el riesgo de transmisión del VIH"
+  ],
+  "ans": 1,
+  "why": "Pinchazo con aguja hueca, con penetración visible de la piel y sangre fresca (exposición de alta gravedad) de un paciente VIH positivo con CD4 bajo: se recomienda el régimen de tres fármacos durante 4 semanas (B); el libro indica 3 fármacos siempre que una aguja hueca atraviesa la piel y el paciente es VIH positivo. La A es falsa por duración y número (4 semanas, no 8). La E es falsa: el riesgo con aguja hueca con sangre fresca es mayor que con aguja sólida. La D es falsa: lo recomendado es la prueba de seguimiento a los 3-6 meses, no tratamiento de 6 meses.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 429 (pregunta 15) y p. 433-434 (respuesta 15) del PDF"
+  ],
+  "nota": "Clave original: B (resaltado), coincide con el libro. El libro cita esquemas antiguos (zidovudina y lamivudina, con indinavir o nelfinavir); la pregunta solo evalúa número de fármacos y duración. La opción C no se comenta en la respuesta del libro.",
+  "tema": "seguridad"
+ },
+ {
+  "k": "8df63ebd81",
+  "estado": "confirmada",
+  "stem": "Un panel serológico típico para hepatitis B muestra niveles para antígeno de superficie de hepatitis B (HBsAg), anticuerpo contra el antígeno de superficie de hepatitis B (anti-HBs), anticuerpo total contra el núcleo de hepatitis B (anti-HBc) y anticuerpo IgM contra el antígeno del núcleo de hepatitis B (IgM anti-HBc). ¿Cuál de los siguientes perfiles esperarías en un paciente con infección crónica por hepatitis B?",
+  "opts": [
+   "HBsAg−, anti-HBs−, anti-HBc−, IgM anti-HBc.",
+   "HBsAg−, anti-HBs+, anti-HBc+, IgM anti-HBc.",
+   "HBsAg−, anti-HBs+, anti-HBc−, IgM anti-HBc.",
+   "HBsAg+, anti-HBs−, anti-HBc+, IgM anti-HBc+.",
+   "HBsAg+, anti-HBs−, anti-HBc+, IgM anti-HBc−."
+  ],
+  "ans": 4,
+  "why": "En la infección crónica el HBsAg está presente, todos los pacientes son anti-HBs negativos, el anti-HBc total es positivo de por vida y el IgM anti-HBc solo aparece durante los primeros 6 meses (infección reciente): HBsAg+, anti-HBs−, anti-HBc+, IgM anti-HBc− (E). La D, con IgM positivo, corresponde a infección aguda; las que tienen anti-HBs+ indican inmunidad (previa por infección o por vacunación) y las que son todo negativo, susceptibilidad.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 427 (pregunta 5) y p. 431 (respuesta 5) del PDF"
+  ],
+  "nota": "MAL HECHA: en las opciones A-C el 'IgM anti-HBc' no lleva signo (+/−), así como se ve en el original; no cambia la respuesta porque solo E combina HBsAg+, anti-HBs− e IgM negativo. Clave original: E (resaltado), coincide con el libro.",
+  "tema": "seguridad"
+ },
+ {
+  "k": "7142ea57c2",
+  "estado": "dudosa",
+  "stem": "¿Cuál de los siguientes es cierto respecto al riesgo ocupacional de hepatitis en los trabajadores de la salud?",
+  "opts": [
+   "El riesgo de transmisión es mayor para la hepatitis C que para la hepatitis B.",
+   "Si la persona expuesta ha sido vacunada contra la hepatitis B, no se necesita tratamiento contra la hepatitis B.",
+   "Si el paciente tiene hepatitis C, a la persona expuesta se le debe administrar ribavirina.",
+   "La mayoría de las transmisiones de hepatitis B son el resultado de exposiciones percutáneas o mucosas.",
+   "La transmisión de la hepatitis A es común en los entornos hospitalarios."
+  ],
+  "ans": null,
+  "why": "La pregunta del ABSITE (ítem 6) tiene otras opciones D y E: D 'la mayoría de las transmisiones de hepatitis B son por pinchazos' y E 'el virus de la hepatitis B sobrevive en sangre seca al menos una semana', y su clave es E. En este banco la E fue reemplazada por 'la transmisión de la hepatitis A es común en entornos hospitalarios' y la D fue reescrita ('percutáneas o mucosas'), de modo que la respuesta del libro ya no está entre las opciones. El libro refuta A (el riesgo es mayor con hepatitis B que con C), B (a los no vacunados o seronegativos se les da HBIG y vacuna; el libro no trata al vacunado) y C (no hay profilaxis eficaz para VHC; no se recomienda ribavirina). Sobre la D del banco, el libro solo dice que la mayoría de los trabajadores infectados con VHB no recuerdan un pinchazo; sobre la E, el libro no trata la hepatitis A. Ninguna fuente leída decide entre D y E.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 427 (pregunta 6) y p. 431 (respuesta 6) del PDF"
+  ],
+  "nota": "Clave original: E (hepatitis A común en hospitales, resaltado). El libro respalda otra afirmación (el VHB sobrevive en sangre seca al menos una semana), que no está entre las opciones. Opciones modificadas respecto al ABSITE.",
+  "tema": "seguridad"
+ },
+ {
+  "k": "e075a1322e",
+  "estado": "dudosa",
+  "stem": "Después de un paro cardíaco y retorno exitoso de la circulación espontánea en un hombre de 63 años, se inicia hipotermia terapéutica leve (HTL). ¿Cuál de las siguientes afirmaciones es verdadera con respecto a los cambios fisiológicos asociados a este tratamiento?",
+  "opts": [
+   "La presión venosa central disminuirá.",
+   "Durante el recalentamiento, la hipocalemia puede ser problemática.",
+   "La acidosis y el lactato elevado indican fallo del tratamiento.",
+   "La hipotermia induce diuresis por parte de los riñones.",
+   "Frecuentemente es perjudicial para la función cardíaca."
+  ],
+  "ans": null,
+  "why": "Ni el ABSITE ni el Sabiston traen esta pregunta ni sus datos (Sabiston p. 78 solo menciona el enfriamiento a 32-34 °C tras paro). En una revisión narrativa de control de temperatura tras paro (2023), la diuresis inducida por el frío puede causar depleción de volumen e hipotensión, apoyando D; pero la misma revisión dice que la vasoconstricción puede aumentar la PVC al inicio (contra A), que durante el recalentamiento los desplazamientos de electrolitos se revierten (el problema es el potasio que sube, contra B), y que el gasto cardíaco puede caer 25-40% a 32-34 °C por menor frecuencia y contractilidad (lo que da algún apoyo a E). Como E y A tienen respaldo parcial y la pregunta no precisa fase ni grado, la evidencia no basta para fijar una sola respuesta.",
+  "fuentes": [
+   "Temperature Control After Cardiac Arrest: A Narrative Review, 2023 (Europe PMC, PMC10129937)",
+   "Target temperature management in traumatic brain injury (Europe PMC, PMC9732187)",
+   "Sabiston 21.ª ed., p. 78 del PDF"
+  ],
+  "nota": "Clave original: D (la hipotermia induce diuresis, resaltado). La revisión narrativa sustenta D de forma directa, pero E (perjudicial para la función cardíaca) también tiene respaldo parcial en la misma fuente. Marcada dudosa por no haber libro de la carpeta que resuelva la pregunta.",
+  "tema": "rcp"
+ },
+ {
+  "k": "72feeb2583",
+  "estado": "confirmada",
+  "stem": "Durante la colocación de una vía central, el paciente realiza una inspiración profunda repentina, introduciendo una gran cantidad de aire en la línea. ¿Cuál es el mejor paso inicial en el manejo?",
+  "opts": [
+   "Colocar al paciente en posición de Trendelenburg con el lado izquierdo hacia abajo",
+   "Colocar al paciente en posición de Trendelenburg con el lado derecho hacia abajo",
+   "Colocar al paciente en Trendelenburg invertido",
+   "Aspirar rápidamente desde el catéter",
+   "Retirar inmediatamente el catéter venoso central y aplicar presión"
+  ],
+  "ans": 0,
+  "why": "Ante sospecha de embolia aérea venosa el paciente se coloca de inmediato en Trendelenburg y en decúbito lateral izquierdo (maniobra de Durant), para atrapar el aire en el ventrículo derecho y evitar que pase a las arterias pulmonares: opción A. El lado derecho hacia abajo (B) y el Trendelenburg invertido (C) hacen lo contrario; aspirar del catéter puede intentarse pero después de colocar al paciente, y retirar el catéter no es el paso inicial.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 234 del PDF (Durant: decúbito lateral izquierdo y Trendelenburg)",
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 476 del PDF (respuesta 23)"
+  ],
+  "nota": "Clave original: A (resaltado), coincide con el libro. Este ítem exacto no está en el ABSITE; la clave se apoya en el manejo de la embolia aérea descrito en p. 234 y 476.",
+  "tema": "procedimientos"
+ },
+ {
+  "k": "dfe052275a",
+  "estado": "nueva",
+  "stem": "Se coloca una vía central en la vena yugular interna izquierda. Quince minutos después, el paciente presenta hipotensión. Se observan venas del cuello distendidas. Los ruidos respiratorios son claros bilateralmente. ¿Cuál es la causa más probable de la hipotensión del paciente?",
+  "opts": [
+   "Perforación de la aurícula derecha",
+   "Perforación de la vena subclavia",
+   "Perforación de la arteria subclavia",
+   "Neumotórax a tensión",
+   "Perforación del ventrículo derecho"
+  ],
+  "ans": 0,
+  "why": "Hipotensión más venas del cuello distendidas tras un procedimiento torácico indica taponamiento cardíaco (tríada de Beck), aquí por perforación de la aurícula derecha por la guía, el introductor o el catéter. La aurícula se perfora con más frecuencia que el ventrículo derecho por tener la pared más delgada. La lesión de la vena o arteria subclavia produciría hemotórax, no taponamiento, y el neumotórax a tensión no cursaría con ruidos respiratorios claros bilaterales.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 307 (pregunta 8) y p. 310 (respuesta 8) del PDF"
+  ],
+  "nota": "El banco no tenía clave; en el original (p. 174) aparecen resaltadas A y B. El libro respalda A.",
+  "tema": "procedimientos"
+ },
+ {
+  "k": "c10b5ddef9",
+  "estado": "confirmada",
+  "stem": "Un paciente intubado en el quirófano desarrolla una embolia aérea después de la inserción de un catéter venoso central. ¿Cuál de los siguientes soplos se asocia con esta condición?",
+  "opts": [
+   "Soplo de Austin-Flint",
+   "Soplo de Carey Coombs",
+   "Frotes pericárdicos de Means-Lerman",
+   "Soplo de Still",
+   "Soplo de rueda hidráulica (Millwheel murmur)"
+  ],
+  "ans": 4,
+  "why": "En el paciente intubado con embolia aérea la auscultación puede mostrar el soplo de 'rueda de molino' (millwheel), descrito como un sonido fuerte de chapoteo. El soplo de Austin-Flint es un retumbo mesodiastólico de la insuficiencia aórtica; el de Carey Coombs es un retumbo mesodiastólico de la fiebre reumática; el de Means-Lerman es un roce parecido al pericárdico en el hipertiroidismo; y el de Still es un soplo vibratorio sistólico.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 307 (pregunta 11) y p. 310 (respuesta 11) del PDF"
+  ],
+  "nota": "MAL HECHA: la opción E aparece cortada en el texto extraído ('Millwheel murm'); el original muestra 'Soplo de rueda hidráulica (Millwheel murmur)'. No cambia la respuesta. Clave original: E (resaltado), coincide con el libro.",
+  "tema": "procedimientos"
+ }
+]

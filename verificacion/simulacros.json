@@ -1415,5 +1415,353 @@
   ],
   "nota": "Sin clave original.",
   "tema": "trauma"
+ },
+ "23ce17621e": {
+  "k": "23ce17621e",
+  "estado": "dudosa",
+  "stem": "Paciente mujer de 68 años con DM II en tratamiento irregular, quien se realizó cirugía de colecistectomía abierta de emergencia por peritonitis biliar. En el postoperatorio inmediato cursa con tos persistente. Personal de turno evidencia que protruye asa intestinal a través de herida operatoria. Indique cuáles son los factores de riesgo que condicionaron dicha evolución: 1) DM en tratamiento irregular. 2) Edad. 3) Peritonitis biliar 4) Tos persistente:",
+  "opts": [
+   "1, 2, 3, 4",
+   "2, 3, 4",
+   "1, 2, 4",
+   "1, 2",
+   "NA"
+  ],
+  "ans": null,
+  "why": "Pasada a dudosa por el supervisor: Ningún libro cita la tos como factor de riesgo y el libro pone el corte de edad en más de 70 años (la paciente tiene 68); la clave solo se deduce. (El revisor había propuesto la opción A.) El cuadro clínico es una evisceración (dehiscencia fascial con eventración). Sabiston lista como factores de riesgo de complicaciones de la sutura de la pared abdominal la diabetes mellitus y la edad avanzada (cuadro 18.1), y la peritonitis/sepsis (cuadro 18.2); además menciona el aumento de la presión intraabdominal como factor de fallo de la herida y que el paciente nota el desgarro 'con la tos intensa'. Por eso los cuatro factores (1, 2, 3 y 4) contribuyen. Las demás opciones omiten alguno de ellos.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 454 del PDF (cuadros 18.1 y 18.2, factores de riesgo de dehiscencia fascial)",
+   "Sabiston 21.ª ed., p. 264 del PDF (factores de fallo agudo de la herida: diabetes, edad avanzada, sepsis, aumento de la PIA)",
+   "Sabiston 21.ª ed., p. 265 del PDF (dehiscencia: sensación de desgarro con la tos intensa)"
+  ],
+  "nota": "INDIRECTA: ningún libro enumera 'tos persistente' como factor de riesgo; se apoya en 'aumento de la presión intraabdominal' (p. 264) y en la descripción del desgarro con la tos intensa (p. 265). Además el cuadro 18.1 pone el corte de edad en >70 años y la paciente tiene 68; la p. 264 habla de 'edad avanzada' sin cifra. Sin clave original.",
+  "tema": "complicaciones"
+ },
+ "3118d97e8f": {
+  "k": "3118d97e8f",
+  "estado": "nueva",
+  "stem": "Paciente mujer de 35 años, ingresa a emergencia con dolor abdominal localizado en HCD, asociado a ingesta de grasas. Refiere náuseas, vómitos y fiebre. Se realiza ECO abdominal donde se encuentra pared vesicular engrosada, y cálculo biliar de 2 cm de diámetro. ¿Qué incisión se emplea para la intervención?",
+  "opts": [
+   "Incisión de Chevron",
+   "Incisión de McBurney",
+   "Incisión de Kocher",
+   "Incisión Pfannenstiel",
+   "NA"
+  ],
+  "ans": 2,
+  "why": "El cuadro es de colecistitis aguda litiásica, cuya intervención es la colecistectomía. La incisión subcostal derecha de Kocher es la que se emplea con frecuencia en intervenciones de las vías biliares y el hígado (Archundia), y Sabiston indica que la colecistectomía abierta se hace por incisión en la línea media o subcostal derecha. McBurney es para apendicectomía y Pfannenstiel es una incisión transversa suprapúbica para órganos genitales internos de la mujer. La incisión de Chevron no se describe en las fuentes revisadas para este fin.",
+  "fuentes": [
+   "Archundia, Cirugía 1, p. 5 del PDF (incisión subcostal derecha de Kocher; McBurney; Pfannenstiel)",
+   "Sabiston 21.ª ed., p. 1532 del PDF (colecistectomía abierta por línea media o subcostal derecha)"
+  ],
+  "nota": "MAL HECHA: el enunciado no nombra la operación (colecistectomía abierta); hay que inferirla del cuadro clínico. No cambia la respuesta. Sin clave original.",
+  "tema": "suturas"
+ },
+ "fd03ceb4d9": {
+  "k": "fd03ceb4d9",
+  "estado": "dudosa",
+  "stem": "Con relación a la clasificación de las heridas quirúrgicas en función de la magnitud de la carga bacteriana estimada, una enterotomía durante una obstrucción intestinal se clasifica como:",
+  "opts": [
+   "Herida sucia (clase IV).",
+   "Herida contaminada (clase III).",
+   "Herida limpia/contaminada (clase II).",
+   "Herida limpia (clase I)"
+  ],
+  "ans": null,
+  "why": "Los libros no clasifican de forma explícita la enterotomía durante una obstrucción. Sabiston define limpia-contaminada como entrada a víscera hueca con técnica controlada, contaminada como pérdidas incontroladas desde vísceras con inflamación evidente y sucia como derrame incontrolado con pus o inflamación grave. De Virgilio (ABSITE) pone como ejemplo de clase III la lesión intestinal por trauma o la enterotomía inadvertida. La enterotomía de una obstrucción es voluntaria y, según el grado de derrame de contenido intestinal, cabe tanto clase II como clase III; el enunciado no da ese dato, por lo que no se puede decidir sin adivinar.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 266 del PDF (tabla 12.4, clasificación de heridas quirúrgicas)",
+   "de Virgilio ABSITE 3.ª ed., p. 432 del PDF (clase III: lesión intestinal por trauma o enterotomía inadvertida)"
+  ],
+  "nota": "Dudosa: ninguna fuente trata la enterotomía en obstrucción; falta en el enunciado si hubo derrame de contenido. Sin clave original.",
+  "tema": "cicatrizacion"
+ },
+ "0ec59aec13": {
+  "k": "0ec59aec13",
+  "estado": "nueva",
+  "stem": "¿Qué tipo de cicatrización se lleva a cabo cuando tratamos una herida por várices con ISO, la preparamos con curaciones diarias, y luego de algunos días la suturamos?",
+  "opts": [
+   "Cicatrización por tercera intención",
+   "Cicatrización por primera intención",
+   "Cierre de espesor parcial",
+   "Cicatrización por segunda intención"
+  ],
+  "ans": 0,
+  "why": "Dejar la herida abierta con curaciones diarias y suturarla días después es el cierre primario diferido, que corresponde a la cicatrización por tercera intención. Sabiston describe el cierre primario diferido en heridas contaminadas, habitualmente entre los días 2 y 5, y lo diferencia de la cicatrización por segunda intención (herida abierta que granula y cierra sola). La revisión de Plast Reconstr Surg Glob Open 2023 clasifica la cicatrización en primaria, secundaria y terciaria, esta última equivalente al cierre primario diferido. La primera intención es el cierre inmediato y el cierre de espesor parcial no es un tipo de cicatrización de este esquema.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 239 del PDF (cierre primario diferido entre los días 2 y 5)",
+   "Sabiston 21.ª ed., p. 265 del PDF (heridas abiertas: curaciones y cierre primario diferido)",
+   "Practical Review on Delayed Primary Closure, Plast Reconstr Surg Glob Open 2023 (PMC10402984, doi 10.1097/GOX.0000000000005172)"
+  ],
+  "nota": "MAL HECHA: el enunciado es confuso ('herida por várices con ISO'); el original se lee así y la respuesta no cambia. Los libros de la carpeta no usan el término 'tercera intención'; la equivalencia con cierre primario diferido sale del artículo. Sin clave original.",
+  "tema": "cicatrizacion"
+ },
+ "1d6c5940a8": {
+  "k": "1d6c5940a8",
+  "estado": "dudosa",
+  "stem": "Respecto a la fiebre en el posoperatorio, es falso:",
+  "opts": [
+   "Puede aparecer por infección urinaria (sobre todo en pacientes con sonda)",
+   "La fiebre por infección de herida suele aparecer al cuarto día posoperatorio",
+   "La que aparece al séptimo día es compatible con fuga de anastomosis",
+   "Requiere manejo con antibióticos",
+   "La que se inicia poco después del postoperatorio en un paciente apirético, se relaciona con atelectasia"
+  ],
+  "ans": null,
+  "why": "Es una pregunta EXCEPTO con dos candidatas a falsa. La B (infección de herida al cuarto día) choca con De Virgilio, que ubica la infección de herida en los días 5 a 14, y con la diapositiva del banco (día 5). La D ('requiere manejo con antibióticos') tampoco se sostiene como regla: Sabiston explica que la fiebre de las primeras 48 h suele ser respuesta inflamatoria normal y que hay muchas causas no infecciosas (tabla 12.8), de modo que no toda fiebre se trata con antibióticos. La A es cierta (Sabiston: IVU y sondaje) y la E coincide con Sabiston ('la atelectasia es la causa más frecuente de fiebre posquirúrgica en el postoperatorio inmediato'). Ninguna fuente permite elegir entre B y D sin adivinar.",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 425 del PDF (fiebre postoperatoria: wind POD 1-5, water POD 3-9, walk POD 6-11, wound POD 5-14)",
+   "Sabiston 21.ª ed., p. 270 del PDF (fiebre posoperatoria: causas, tabla 12.8, fiebre en las primeras 48 h)",
+   "Sabiston 21.ª ed., p. 271 del PDF (atelectasia, causa más frecuente de fiebre en el postoperatorio inmediato)"
+  ],
+  "nota": "Dudosa: dos opciones (B y D) pueden ser la 'falsa'. Sin clave original.",
+  "tema": "complicaciones"
+ },
+ "4283feca8d": {
+  "k": "4283feca8d",
+  "estado": "nueva",
+  "stem": "Son fenómenos que se dan en la fase de remodelación de la cicatrización: 1. Colagenolisis. 2. Coagulación. 3. Aumento de la peremeabilidad vascular. 4. Maduración. 5. Granulación",
+  "opts": [
+   "2 y 4",
+   "3 y 4",
+   "1, 4 y 5",
+   "1 y 4",
+   "4 y 5"
+  ],
+  "ans": 3,
+  "why": "En la remodelación (maduración) la síntesis de colágeno se iguala con su destrucción por la colagenasa (MMP-1), es decir, hay colagenólisis, y la herida pasa a la fase de maduración del colágeno con entrecruzamiento, regresión de los capilares y aumento de la fortaleza (Sabiston). La coagulación pertenece a la hemostasia, el aumento de la permeabilidad vascular a la fase inflamatoria y la granulación (con angiogénesis) a la fase proliferativa (De Virgilio). Por eso la respuesta es 1 y 4.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 150 del PDF (tasa de síntesis de colágeno se equilibra con la destrucción por colagenasa; fase de maduración)",
+   "Sabiston 21.ª ed., p. 154 del PDF (remodelado: involución capilar, entrecruzamiento)",
+   "Sabiston 21.ª ed., p. 143 del PDF (la fase inflamatoria se caracteriza por mayor permeabilidad vascular)",
+   "de Virgilio ABSITE 3.ª ed., p. 493 y p. 497 del PDF (fases: hemostasia, inflamatoria, proliferativa con granulación, remodelación)"
+  ],
+  "nota": "Sin clave original. El texto estaba bien (solo la errata 'peremeabilidad').",
+  "tema": "cicatrizacion"
+ },
+ "e592ac2a69": {
+  "k": "e592ac2a69",
+  "estado": "nueva",
+  "stem": "Paciente en el quinto día posoperatorio, presenta fiebre alta, taquicardia y signos inflamatorios en la herida operatoria, ¿Cuál es la conducta a seguir?:",
+  "opts": [
+   "Colocar un dren laminar",
+   "Aplicación de hielo",
+   "Observación y antipiréticos",
+   "Apertura amplia de la herida",
+   "Cambiar antibióticos"
+  ],
+  "ans": 3,
+  "why": "Fiebre al quinto día con signos inflamatorios en la herida indica infección del sitio quirúrgico incisional. Sabiston indica que las heridas quirúrgicas infectadas deben abrirse para permitir que la infección drene (con desbridamiento si hay tejido desvitalizado) y que los antibióticos se añaden cuando hay signos sistémicos como fiebre >38,5 °C o taquicardia >110. La apertura amplia es, entonces, la conducta. Un dren laminar sin abrir la herida no drena una colección profunda, el hielo y la observación con antipiréticos no tratan la infección y cambiar antibióticos no sustituye el drenaje (el enunciado no menciona antibióticos previos).",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 267 del PDF (las heridas quirúrgicas infectadas deben abrirse para drenar; antibióticos si hay signos sistémicos)"
+  ],
+  "nota": "Texto reparado con el original (la extracción cortó 'presenta', 'en la herida', 'a seguir' y las opciones d y e). Sin clave original.",
+  "tema": "iso"
+ },
+ "226f8f68e8": {
+  "k": "226f8f68e8",
+  "estado": "dudosa",
+  "stem": "Un paciente de 65 años de edad es operado de urgencia por cuadro clínico compatible con colecistitis aguda, realizándose colecistectomía convencional por incisión subcostal derecha. A las 24 horas presenta fiebre 39° con examen clínico esencialmente negativo para focos sépticos. Su diagnóstico será:",
+  "opts": [
+   "Atelectasia pulmonar",
+   "Infección urinaria",
+   "Fiebre natural de la operación",
+   "Dehiscencia de la herida operatoria",
+   "Infección de la herida operatoria"
+  ],
+  "ans": null,
+  "why": "Dos opciones son defendibles con la misma fuente. Sabiston dice que la atelectasia es la causa más frecuente de fiebre posquirúrgica en el postoperatorio inmediato, pero también que la fiebre de las primeras 48 h se debe probablemente a la respuesta inflamatoria a la cirugía (SRIS) y que la que aparece a las 72 h o más es más probablemente infecciosa. A las 24 h, con examen negativo, tanto la atelectasia como la fiebre inflamatoria de la operación encajan; el enunciado no da datos respiratorios que decidan. La infección urinaria, la dehiscencia y la infección de herida corresponden a días posteriores.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 270 del PDF (fiebre en las primeras 48 h por respuesta inflamatoria; >72 h más probable infección)",
+   "Sabiston 21.ª ed., p. 271 del PDF (atelectasia, causa más frecuente de fiebre en el postoperatorio inmediato)",
+   "de Virgilio ABSITE 3.ª ed., p. 425 del PDF (cronología de la fiebre postoperatoria)"
+  ],
+  "nota": "Dudosa: 'atelectasia' (a) y 'fiebre natural de la operación' (c) son defendibles. La diapositiva del banco coloca la atelectasia en el día 1, pero no es una fuente. Texto reparado con el original: faltaban 3 opciones. Sin clave original.",
+  "tema": "complicaciones"
+ },
+ "213010dc43": {
+  "k": "213010dc43",
+  "estado": "dudosa",
+  "stem": "¿Cuál es el factor de riesgo más importante de infección de herida quirúrgica?",
+  "opts": [
+   "Contaminación en sala de operaciones",
+   "Colonización por MRSA",
+   "Falta de profilaxis antimicrobiana",
+   "Bacterias resistentes a betalactámicos",
+   "NA"
+  ],
+  "ans": null,
+  "why": "Ninguna fuente jerarquiza un factor como 'el más importante'. Sabiston dice que las ISQ se deben normalmente a la contaminación del sitio quirúrgico por bacterias endógenas o a una infracción de la esterilidad, y su tabla 12.3 lista muchos factores (colonización estafilocócica, clase de herida, duración, etc.) con la profilaxis antibiótica como factor protector. De Virgilio cita la contaminación microbiana durante la cirugía junto a la duración, la diabetes, la nutrición y otros, sin ordenarlos. Elegir una opción sería adivinar.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 265 del PDF (las ISQ se deben a contaminación por bacterias endógenas o ruptura de la esterilidad)",
+   "Sabiston 21.ª ed., p. 266 del PDF (tabla 12.3, factores de riesgo y de protección de ISQ)",
+   "de Virgilio ABSITE 3.ª ed., p. 432 del PDF (factores que contribuyen a la ISQ)"
+  ],
+  "nota": "Dudosa: pregunta de jerarquía sin respaldo directo; la opción A es la más cercana a lo que dicen las fuentes pero no se afirma que sea 'la más importante'. Texto reparado con el original. Sin clave original.",
+  "tema": "iso"
+ },
+ "e53e31ef53": {
+  "k": "e53e31ef53",
+  "estado": "nueva",
+  "stem": "¿Qué tipo de herida quirúrgica se considera cuando se opera un divertículo de colon perforado?",
+  "opts": [
+   "Sucia",
+   "Contaminada",
+   "Limpia contaminada",
+   "Limpia",
+   "NA"
+  ],
+  "ans": 0,
+  "why": "La perforación de un divertículo de colon es un derrame de contenido intestinal con infección establecida, lo que corresponde a herida sucia (clase IV). De Virgilio da como ejemplos de clase IV la apendicitis perforada y la diverticulitis, y Sabiston define la herida sucia como derrame no tratado e incontrolado de vísceras, con pus o inflamación grave. Contaminada (clase III) es la lesión intestinal con pérdida de contenido sin infección previa (trauma, enterotomía inadvertida), y limpia-contaminada o limpia no aplican a una víscera perforada.",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 432 del PDF (clase IV: apendicitis perforada, diverticulitis, infecciones necrosantes)",
+   "Sabiston 21.ª ed., p. 266 del PDF (tabla 12.4: herida sucia, derrame incontrolado de vísceras y pus)"
+  ],
+  "nota": "Texto reparado con el original (la extracción lo cortó: 'quirúrgic', 'colon perforado'; el original dice 'divertículo de colon perforado'). Sin clave original.",
+  "tema": "cicatrizacion"
+ },
+ "ce15bd5611": {
+  "k": "ce15bd5611",
+  "estado": "nueva",
+  "stem": "Un paciente operado presenta dolor en pantorrilla, edema unilateral y signo de Homans positivo al 5° día postoperatorio. ¿Cuál es la complicación más probable?",
+  "opts": [
+   "Linfedema",
+   "Trombosis venosa profunda",
+   "Celulitis",
+   "Hematoma",
+   "NA"
+  ],
+  "ans": 1,
+  "why": "Dolor en la pantorrilla con edema unilateral y signo de Homans (dolor en la pantorrilla con la dorsiflexión del pie) en un postoperado es la presentación de la trombosis venosa profunda. Sabiston señala que el paciente está predispuesto a TVP en el postoperatorio de toda cirugía mayor y que el signo de Homans, aunque su ausencia no descarta, debe motivar confirmar el diagnóstico. El linfedema es crónico, la celulitis cursa con eritema y fiebre y el hematoma se presenta en la zona operada, no como dolor de pantorrilla con Homans.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1851 del PDF (predisposición postoperatoria a TVP; signo de Homans: dolor en la pantorrilla con flexión dorsal del pie)"
+  ],
+  "nota": "Texto reparado con el original (faltaban 'dolor en pantorrilla, edema unilateral y signo de Homans positivo al 5° día postoperatorio'). Sin clave original.",
+  "tema": "complicaciones"
+ },
+ "e827286eca": {
+  "k": "e827286eca",
+  "estado": "dudosa",
+  "stem": "Mujer de 29 años programada para incisión y drenaje de un absceso glúteo que ha recurrido tres veces. Tiene antecedente de formación de queloides y le preocupa la cicatriz. ¿Cuál de las siguientes afirmaciones sobre la cicatrización de heridas es verdadera?",
+  "opts": [
+   "Las cicatrices hipertróficas ocurren con mayor frecuencia en las extremidades inferiores",
+   "Una incisión perpendicular a las líneas de tensión natural de la piel deja una cicatriz menos evidente",
+   "Los queloides contienen una sobreabundancia de fibroblastos",
+   "La escisión aislada del queloide, sin tratamiento adyuvante, es la conducta de elección",
+   "La cicatriz hipertrófica se extiende más allá de los límites de la herida original"
+  ],
+  "ans": null,
+  "why": "Tres opciones se descartan con las fuentes: la B (Sabiston: las heridas con tensión perpendicular a las líneas de Langer tienen mayor riesgo de cicatrización adversa), la D (la escisión exclusiva del queloide tiene recidiva del 50-100% y requiere tratamiento complementario) y la E (los queloides, no las cicatrices hipertróficas, crecen más allá de los bordes de la herida). Quedan A y C sin respaldo claro: ninguna fuente de la carpeta dice que las cicatrices hipertróficas predominen en las extremidades inferiores, y Sabiston describe el queloide como nódulos de colágeno acelulares con escasez de células en el centro (las islas de fibroblastos son de la cicatriz hipertrófica), lo que no confirma la opción C.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 154 del PDF (cicatrices hipertróficas dentro de los bordes; queloides más allá)",
+   "Sabiston 21.ª ed., p. 155 del PDF (histología: queloide con escasez de células central; hipertrófica con agregados de fibroblastos; tensión perpendicular a Langer = mayor riesgo)",
+   "Sabiston 21.ª ed., p. 156 del PDF (escisión exclusiva del queloide: recidiva 50-100%)",
+   "de Virgilio ABSITE 3.ª ed., p. 497 del PDF (queloides y cicatrices hipertróficas)"
+  ],
+  "nota": "Dudosa: es tipo 'verdadera' y ni A ni C tienen respaldo suficiente. Probablemente la clave esperada sea C (enseñanza habitual), pero no hay fuente que la sostenga. Sin clave original.",
+  "tema": "cicatrizacion"
+ },
+ "ce90dd680a": {
+  "k": "ce90dd680a",
+  "estado": "nueva",
+  "stem": "Paciente con antecedente de apendicectomía por apendicitis complicada. La ecografía de partes blandas informa, en tejido celular subcutáneo, una colección de 3 × 3 cm de contenido ecogénico y paredes irregulares, sugestiva de absceso. De acuerdo con los hallazgos, ¿cómo clasifica la infección de sitio operatorio?",
+  "opts": [
+   "Infección de órgano/espacio",
+   "Infección incisional profunda",
+   "Infección incisional superficial",
+   "Dehiscencia aséptica de la herida",
+   "Seroma no infectado"
+  ],
+  "ans": 2,
+  "why": "La definición CDC que recoge Sabiston separa la ISQ superficial incisional (solo piel y tejido subcutáneo de la incisión), la profunda incisional (partes blandas profundas: fascia y músculo) y la de órgano/espacio (distinta de la incisión). Un absceso localizado en el tejido celular subcutáneo es, por su plano, una infección incisional superficial. No es profunda (no afecta fascia ni músculo), no es de órgano/espacio, y la colección es un absceso, no una dehiscencia aséptica ni un seroma no infectado.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 266 del PDF (cuadro 12.1, criterios CDC de ISQ superficial, profunda y de órgano/espacio)"
+  ],
+  "nota": "Texto reparado con el original (faltaban letras: 'apendicitis', 'tejido', 'contenido', 'infección de sitio operatorio'). Los criterios formales de la ISQ superficial incluyen además datos clínicos (drenaje purulento, cultivo o diagnóstico del cirujano); el enunciado solo aporta la ubicación por ecografía. Sin clave original.",
+  "tema": "iso"
+ },
+ "9a2f53c9c0": {
+  "k": "9a2f53c9c0",
+  "estado": "dudosa",
+  "stem": "Durante una colecistectomía laparoscópica se insufla CO₂ hasta una presión de 14 mmHg. ¿Cuál es el principal efecto hemodinámico del neumoperitoneo?",
+  "opts": [
+   "Aumento del gasto cardíaco",
+   "Disminución del retorno venoso",
+   "Aumento del volumen sistólico",
+   "Disminución de la presión arterial media por vasodilatación",
+   "Bradicardia sostenida por estímulo simpático"
+  ],
+  "ans": null,
+  "why": "Los libros de la carpeta no describen la hemodinámica del neumoperitoneo de forma que se pueda citar. Sabiston solo menciona 'efectos hemodinámicos negativos del neumoperitoneo' y recomienda mantener la presión intraabdominal por debajo de 12 mmHg en pacientes sépticos, sin detallar cuáles son. La búsqueda en Europe PMC solo devolvió reportes de caso, no una guía ni una revisión sobre el tema. Sin fuente fiable, no se puede marcar ninguna opción.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1165 del PDF (efectos hemodinámicos negativos del neumoperitoneo; presión intraabdominal <12 mmHg en sepsis)"
+  ],
+  "nota": "Dudosa: falta de fuente directa (no es dudosa por ambigüedad: la respuesta esperada es probablemente B, 'disminución del retorno venoso', pero no se pudo respaldar con las fuentes permitidas). Texto reparado con el original ('hasta una presión', 'vasodilatación'). Sin clave original.",
+  "tema": "laparoscopia"
+ },
+ "a7414ff4dc": {
+  "k": "a7414ff4dc",
+  "estado": "dudosa",
+  "stem": "¿Cuál de las siguientes afirmaciones es cierta con respecto a la fiebre postoperatoria?",
+  "opts": [
+   "El análisis de orina, el urocultivo y la radiografía de tórax deben obtenerse como parte de un estudio completo de fiebre dentro de las 72 horas posteriores a la operación",
+   "Las infecciones de la herida en las primeras 24 a 48 horas son poco frecuentes pero, si están presentes, son preocupantes por infección estreptocócica del grupo A o clostridial",
+   "En todo paciente postoperado febril se deben obtener cultivos de la herida, independientemente del aspecto de esta",
+   "Se espera que la fiebre persista más de 96 horas en la infección intraabdominal difusa, incluso con tratamiento quirúrgico adecuado",
+   "Todas las anteriores son ciertas"
+  ],
+  "ans": null,
+  "why": "De las afirmaciones, solo la B tiene respaldo parcial: De Virgilio describe como rara la infección de herida en las primeras 48 h (síndrome de shock tóxico, con S. aureus o más raramente S. pyogenes) y la infección posquirúrgica necrosante por S. pyogenes o Clostridium perfringens. Para la A, la C y la D no hay fuente de la carpeta que las confirme o las refute (Sabiston solo dice que se envían cultivos de la herida cuando hay infección y que la fiebre desde las 72 h es más probablemente infecciosa). Sin poder descartar A y D, no se puede asegurar que B sea la única verdadera ni que E sea falsa.",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 432 del PDF (infección de herida rara en las primeras 48 h: shock tóxico, S. pyogenes)",
+   "de Virgilio ABSITE 3.ª ed., p. 475 del PDF (infección necrosante posquirúrgica: S. pyogenes, Clostridium perfringens)",
+   "Sabiston 21.ª ed., p. 270 del PDF (fiebre >72 h más probablemente infecciosa)",
+   "Sabiston 21.ª ed., p. 267 del PDF (cultivo de la secreción cuando se trata una infección de herida)"
+  ],
+  "nota": "MAL HECHA: la extracción fusionó dos preguntas en un solo ítem (esta y la 8, el íleo del cuarto día, que va en 'dividir'); el texto fue reparado con el original. Dudosa: la clave probable es B, pero A y D no se pudieron refutar con las fuentes. Sin clave original.",
+  "tema": "complicaciones",
+  "dividir": [
+   {
+    "estado": "nueva",
+    "stem": "Varón de 25 años en el cuarto día postoperatorio de laparotomía por apendicitis complicada con peritonitis generalizada. Presenta distensión abdominal, náuseas y vómitos. Examen: abdomen distendido y doloroso, ruidos hidroaéreos ausentes. Sonda nasogástrica: 1 000 mL de líquido verdoso. Electrolitos normales. ¿Cuál es el diagnóstico más probable?",
+    "opts": [
+     "Perforación intestinal",
+     "Obstrucción por bridas",
+     "Íleo paralítico",
+     "Síndrome de Ogilvie",
+     "Dehiscencia de anastomosis"
+    ],
+    "ans": 2,
+    "why": "Distensión, náuseas, vómitos, ruidos ausentes y gran débito por sonda nasogástrica en el cuarto día tras una laparotomía por peritonitis es el cuadro de íleo posquirúrgico (paralítico). Sabiston indica que en el íleo los ruidos están disminuidos o ausentes y que el intestino dilatado causa distensión, dolor, náuseas, vómitos y estreñimiento; en cambio, en la obstrucción mecánica parcial los ruidos son agudos, con acometidas metálicas. La apendicectomía no lleva anastomosis (descarta la dehiscencia de anastomosis), la perforación se presentaría con peritonitis y el síndrome de Ogilvie es una seudoobstrucción del colon.",
+    "fuentes": [
+     "Sabiston 21.ª ed., p. 287 del PDF (ruidos ausentes en el íleo; síntomas del intestino dilatado)",
+     "Sabiston 21.ª ed., p. 286 del PDF (íleo posquirúrgico, forma más frecuente de obstrucción funcional)",
+     "Sabiston 21.ª ed., p. 1364 del PDF (seudoobstrucción de colon de Ogilvie como obstrucción funcional del colon)"
+    ],
+    "nota": "INDIRECTA: Sabiston describe el íleo y la obstrucción mecánica, pero no resuelve este caso; la respuesta se deduce descartando las otras opciones (sin imágenes, una obstrucción precoz por adherencias no se excluye del todo). Sin clave original.",
+    "tema": "complicaciones"
+   }
+  ]
+ },
+ "4366b7003a": {
+  "k": "4366b7003a",
+  "estado": "dudosa",
+  "stem": "Mujer de 28 años sometida a colecistectomía laparoscópica sin complicaciones, con profilaxis antibiótica adecuada. Una semana después acude a emergencia por dolor abdominal y diarrea. No presenta fiebre ni signos de irritación peritoneal. Leucocitos 12 000/mm³. ¿Cuál es el enfoque más apropiado?",
+  "opts": [
+   "Loperamida y dieta astringente",
+   "Únicamente tratamiento de soporte",
+   "Vancomicina oral",
+   "Ciprofloxacino oral",
+   "Corticoides sistémicos"
+  ],
+  "ans": null,
+  "why": "Falta el dato que decide: Sabiston indica que a los pacientes con tres o más deposiciones sin consistencia, inexplicables y de nueva aparición en 24 h hay que hacerles pruebas de infección por C. difficile, y que el tratamiento (vancomicina oral 125 mg cada 6 h o fidaxomicina 10 días en el episodio inicial no grave) se da a la infección diagnosticada. El enunciado no dice el número de deposiciones ni que se haya confirmado C. difficile, y una dosis profiláctica única es un riesgo bajo. Sin ese dato, vancomicina oral (si es ICD confirmada) y tratamiento de soporte (si es diarrea inespecífica) son ambas defendibles.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 255 del PDF (indicación de pruebas para ICD y tratamiento del episodio inicial)",
+   "Sabiston 21.ª ed., p. 256 del PDF (tabla 11.5, recomendaciones IDSA/SHEA)",
+   "de Virgilio ABSITE 3.ª ed., p. 471 del PDF (ICD tras antibióticos; clasificación no grave: leucocitos <15 000 y creatinina <1,5)"
+  ],
+  "nota": "Dudosa: falta un dato que decide (número de deposiciones y prueba de C. difficile). La clave esperada por el examen es probablemente vancomicina oral, pero el enunciado no confirma el diagnóstico. Sin clave original.",
+  "tema": "complicaciones"
  }
 }

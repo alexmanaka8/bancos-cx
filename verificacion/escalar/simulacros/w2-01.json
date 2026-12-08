@@ -1,0 +1,283 @@
+[
+ {
+  "k": "23ce17621e",
+  "sec": "Simulacro 2",
+  "stem": "Paciente mujer de 68 años con DM II en tratamiento irregular, quien se realizó cirugía de colecistectomía abierta de emergencia por peritonitis biliar. En el postoperatorio inmediato cursa con tos persistente. Personal de turno evidencia que protruye asa intestinal a través de herida operatoria. Indique cuáles son los factores de riesgo que condicionaron dicha evolución: 1) DM en tratamiento irregular. 2) Edad. 3) Peritonitis biliar 4) Tos persistente:",
+  "opts": [
+   "1, 2, 3, 4",
+   "2, 3, 4",
+   "1, 2, 4",
+   "1, 2",
+   "NA"
+  ],
+  "clave_original": null,
+  "origen_clave": null,
+  "archivo": "Simulacro 2.pdf",
+  "pagina": 2,
+  "motivo": "sin clave original",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "3118d97e8f",
+  "sec": "Simulacro 2",
+  "stem": "Paciente mujer de 35 años, ingresa a emergencia con dolor abdominal localizado en HCD, asociado a ingesta de grasas. Refiere náuseas, vómitos y fiebre. Se realiza ECO abdominal donde se encuentra pared vesicular engrosada, y cálculo biliar de 2 cm de diámetro. ¿Qué incisión se emplea para la intervención?",
+  "opts": [
+   "Incisión de Chevron",
+   "Incisión de McBurney",
+   "Incisión de Kocher",
+   "Incisión Pfannenstiel",
+   "NA"
+  ],
+  "clave_original": null,
+  "origen_clave": null,
+  "archivo": "Simulacro 2.pdf",
+  "pagina": 2,
+  "motivo": "sin clave original",
+  "tema": "suturas"
+ },
+ {
+  "k": "fd03ceb4d9",
+  "sec": "Simulacro 2",
+  "stem": "Con relación a la clasificación de las heridas quirúrgicas en función de la magnitud de la carga bacteriana estimada, una enterotomía durante una obstrucción intestinal se clasifica como:",
+  "opts": [
+   "Herida sucia (clase IV).",
+   "Herida contaminada (clase III).",
+   "Herida limpia/contaminada (clase II).",
+   "Herida limpia (clase I)"
+  ],
+  "clave_original": null,
+  "origen_clave": null,
+  "archivo": "Simulacro 2.pdf",
+  "pagina": 3,
+  "motivo": "sin clave original",
+  "tema": "cicatrizacion"
+ },
+ {
+  "k": "0ec59aec13",
+  "sec": "Simulacro 2",
+  "stem": "¿Qué tipo de cicatriza várices con ISO, la pr la suturamos?",
+  "opts": [
+   "Cicatrización por",
+   "Cicatrización por",
+   "Cierre de espesor",
+   "Cicatrización por"
+  ],
+  "clave_original": null,
+  "origen_clave": null,
+  "archivo": "Simulacro 2.pdf",
+  "pagina": 3,
+  "motivo": "sin clave original",
+  "tema": "cicatrizacion"
+ },
+ {
+  "k": "1d6c5940a8",
+  "sec": "Simulacro 2",
+  "stem": "Respecto a la fiebre en el posoperatorio, es falso:",
+  "opts": [
+   "Puede aparecer por infección urinaria (sobre todo en pacientes con sonda)",
+   "La fiebre por infección de herida suele aparecer al cuarto día posoperatorio",
+   "La que aparece al séptimo día es compatible con fuga de anastomosis",
+   "Requiere manejo con antibióticos",
+   "La que se inicia poco después del postoperatorio en un paciente apirético, se relaciona con atelectasia"
+  ],
+  "clave_original": null,
+  "origen_clave": null,
+  "archivo": "Simulacro 2.pdf",
+  "pagina": 3,
+  "motivo": "sin clave original",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "4283feca8d",
+  "sec": "Simulacro 2",
+  "stem": "Son fenómenos que se dan en la fase de remodelación de la cicatrización: 1. Colagenolisis. 2. Coagulación. 3. Aumento de la peremeabilidad vascular. 4. Maduración. 5. Granulación",
+  "opts": [
+   "2 y 4",
+   "3 y 4",
+   "1, 4 y 5",
+   "1 y 4",
+   "4 y 5"
+  ],
+  "clave_original": null,
+  "origen_clave": null,
+  "archivo": "Simulacro 2.pdf",
+  "pagina": 3,
+  "motivo": "sin clave original",
+  "tema": "cicatrizacion"
+ },
+ {
+  "k": "e592ac2a69",
+  "sec": "Simulacro 2",
+  "stem": "Paciente en el quinto día posoperatorio, pr fiebre alta, taquicardia y signos inflamatorios herida operatoria, ¿Cuál es la conducta seguir?:",
+  "opts": [
+   "Colocar un drenen laminar",
+   "Aplicación de hielo",
+   "Observación y antipiréticos d."
+  ],
+  "clave_original": null,
+  "origen_clave": null,
+  "archivo": "Simulacro 2.pdf",
+  "pagina": 4,
+  "motivo": "sin clave original",
+  "tema": "iso"
+ },
+ {
+  "k": "226f8f68e8",
+  "sec": "Simulacro 2",
+  "stem": "Un paciente de 65 años de edad es operado de urgencia por cuadro clínico compatible con colecistitis aguda, realizándose colecistectomía convencional por incisión subcostal derecha. A las 24 horas presenta fiebre 39° con examen clínico esencialmente negativo para focos sépticos. Su diagnóstico será:",
+  "opts": [
+   "Atelectasia pulmonar",
+   "Infección urinaria c."
+  ],
+  "clave_original": null,
+  "origen_clave": null,
+  "archivo": "Simulacro 2.pdf",
+  "pagina": 4,
+  "motivo": "sin clave original",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "213010dc43",
+  "sec": "Simulacro 2",
+  "stem": "¿Cuál es el factor de riesgo mas imp infección de herida quirúrgica?",
+  "opts": [
+   "Contaminación en sala de operaciones",
+   "Colonización por MRSA",
+   "Falta de profilaxis antimicrobiana",
+   "Bacterias resistentes a betalactámicos",
+   "NA"
+  ],
+  "clave_original": null,
+  "origen_clave": null,
+  "archivo": "Simulacro 2.pdf",
+  "pagina": 4,
+  "motivo": "sin clave original",
+  "tema": "iso"
+ },
+ {
+  "k": "e53e31ef53",
+  "sec": "Simulacro 2",
+  "stem": "¿Que tipo de herida quirúrgic colon perforado?",
+  "opts": [
+   "Sucia",
+   "Contaminada",
+   "Limpia contaminada",
+   "Limpia",
+   "NA"
+  ],
+  "clave_original": null,
+  "origen_clave": null,
+  "archivo": "Simulacro 2.pdf",
+  "pagina": 4,
+  "motivo": "sin clave original",
+  "tema": "cicatrizacion"
+ },
+ {
+  "k": "ce15bd5611",
+  "sec": "Simulacro 2",
+  "stem": "Un paciente operado presenta más probable?",
+  "opts": [
+   "Linfedema",
+   "Trombosis venosa profunda",
+   "Celulitis",
+   "Hematoma",
+   "NA"
+  ],
+  "clave_original": null,
+  "origen_clave": null,
+  "archivo": "Simulacro 2.pdf",
+  "pagina": 4,
+  "motivo": "sin clave original",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "e827286eca",
+  "sec": "Simulacro Pre Parcial",
+  "stem": "Mujer de 29 años programada para incisión y drenaje de un absceso glúteo que ha recurrido tres veces. Tiene antecedente de formación de queloides y le preocupa la cicatriz. ¿Cuál de las siguientes afirmaciones sobre la cicatrización de heridas es verdadera?",
+  "opts": [
+   "Las cicatrices hipertróficas ocurren con mayor frecuencia en las extremidades inferiores",
+   "Una incisión perpendicular a las líneas de tensión natural de la piel deja una cicatriz menos evidente",
+   "Los queloides contienen una sobreabundancia de fibroblastos",
+   "La escisión aislada del queloide, sin tratamiento adyuvante, es la conducta de elección",
+   "La cicatriz hipertrófica se extiende más allá de los límites de la herida original"
+  ],
+  "clave_original": null,
+  "origen_clave": null,
+  "archivo": "Simulacro Pre Parcial.pdf",
+  "pagina": 2,
+  "motivo": "sin clave original",
+  "tema": "cicatrizacion"
+ },
+ {
+  "k": "ce90dd680a",
+  "sec": "Simulacro Pre Parcial",
+  "stem": "Paciente con antecedente de apendicectomía por apendici complicada. La ecografía de partes blandas informa, en te celular subcutáneo, una colección de 3 × 3 cm de conteni ecogénico y paredes irregulares, sugestiva de absceso. De acuerdo con los hallazgos, ¿cómo clasifica la infección de operatorio?",
+  "opts": [
+   "Infección de órgano/espacio",
+   "Infección incisional profunda",
+   "Infección incisional superficial",
+   "Dehiscencia aséptica de la herida",
+   "Seroma no infectado"
+  ],
+  "clave_original": null,
+  "origen_clave": null,
+  "archivo": "Simulacro Pre Parcial.pdf",
+  "pagina": 3,
+  "motivo": "sin clave original",
+  "tema": "iso"
+ },
+ {
+  "k": "9a2f53c9c0",
+  "sec": "Simulacro Pre Parcial",
+  "stem": "Durante una colecistectomía laparoscópica se insufla CO₂ una presión de 14 mmHg. ¿Cuál es el principal efecto hemodinámico del neumoperitoneo?",
+  "opts": [
+   "Aumento del gasto cardíaco",
+   "Disminución del retorno venoso",
+   "Aumento del volumen sistólico",
+   "Disminución de la presión arterial media por vasodilataci",
+   "Bradicardia sostenida por estímulo simpático"
+  ],
+  "clave_original": null,
+  "origen_clave": null,
+  "archivo": "Simulacro Pre Parcial.pdf",
+  "pagina": 3,
+  "motivo": "sin clave original",
+  "tema": "laparoscopia"
+ },
+ {
+  "k": "a7414ff4dc",
+  "sec": "Simulacro Pre Parcial",
+  "stem": "7 7. ¿Cu a la a. b. c. d. e. ál de las siguientes afirmaciones es cierta con respecto fiebre postoperatoria? El análisis de orina, el urocultivo y la radiografía de tórax deben obtenerse como parte de un estudio completo de fiebre dentro de las 72 horas posteriores a la operación Las infecciones de la herida en las primeras 24 a 48 horas son poco frecuentes pero, si están presentes, son preocupantes por infección estreptocócica del grupo A o clostridial En todo paciente postoperado febril se deben obtener cultivos de la herida, independientemente del aspecto de esta Se espera que la fiebre persista más de 96 horas en la infección intraabdominal difusa, incluso con tratamiento quirúrgico adecuado Todas las anteriores son ciertas 8. Varón de 25 años en el cuarto día postoperatorio de laparotomía por apendicitis complicada con peritonitis generalizada. Presenta distensión abdominal, náuseas y vómitos. Examen: abdomen distendido y doloroso, ruidos hidroaéreos ausentes. Sonda nasogástrica: 1 000 mL de líquido verdoso. Electrolitos normales. ¿Cuál es el diagnóstico más probable?",
+  "opts": [
+   "Perforación intestinal",
+   "Obstrucción por bridas",
+   "Íleo paralítico",
+   "Síndrome de Ogilvie",
+   "Dehiscencia de anastomosis"
+  ],
+  "clave_original": null,
+  "origen_clave": null,
+  "archivo": "Simulacro Pre Parcial.pdf",
+  "pagina": 4,
+  "motivo": "sin clave original",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "4366b7003a",
+  "sec": "Simulacro Pre Parcial",
+  "stem": "Mujer de 28 años sometida a colecistectomía laparoscópica sin complicaciones, con profilaxis antibiótica adecuada. Una semana después acude a emergencia por dolor abdominal y diarrea. No presenta fiebre ni signos de irritación peritoneal. Leucocitos 12 000/mm³. ¿Cuál es el enfoque más apropiado?",
+  "opts": [
+   "Loperamida y dieta astringente",
+   "Únicamente tratamiento de soporte",
+   "Vancomicina oral",
+   "Ciprofloxacino oral",
+   "Corticoides sistémicos"
+  ],
+  "clave_original": null,
+  "origen_clave": null,
+  "archivo": "Simulacro Pre Parcial.pdf",
+  "pagina": 5,
+  "motivo": "sin clave original",
+  "tema": "complicaciones"
+ }
+]

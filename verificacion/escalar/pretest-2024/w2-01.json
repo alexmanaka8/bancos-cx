@@ -1,0 +1,246 @@
+[
+ {
+  "k": "a263fa283d",
+  "sec": "Semana 1 · Tema 3",
+  "stem": "Paciente con taquipnea y disminución de sp02, post transfusió Lo más probable sería:",
+  "opts": [
+   "Reacción febril",
+   "Hemólisis mortal",
+   "Sobrecarga circulatoria asociada a la transfusión",
+   "Lesión pulmonar aguda relacionada con la transfusión"
+  ],
+  "clave_original": 2,
+  "origen_clave": "resaltado",
+  "archivo": "CX. GENERALES_PRETEST 2024.2.pdf",
+  "pagina": 1,
+  "motivo": "semana 2",
+  "tema": "complicaciones"
+ },
+ {
+  "k": "145760daa7",
+  "sec": "Semana 1 · Tema 3",
+  "stem": "Paciente de 63 años que será operado por apendicitis aguda. n de concentra sgo alto (>5%). al consentimien Presenta como do de eritrocitos. [European Society to informado: antecedentes: 8. La administración de antibiótico profilaxis en un paciente debe ser:",
+  "opts": [
+   "No necesita profilaxis antibiótica",
+   "En los 90 minutos previos de la incisión",
+   "30 minutos antes de la incisión",
+   "30 minutos después de la incisión"
+  ],
+  "clave_original": null,
+  "origen_clave": null,
+  "archivo": "CX. GENERALES_PRETEST 2024.2.pdf",
+  "pagina": 1,
+  "motivo": "sin clave original",
+  "tema": "iso"
+ },
+ {
+  "k": "f835d795ba",
+  "sec": "Semana 2 · Tema 4",
+  "stem": "No es factor de riego dependiente del paciente para ISO",
+  "opts": [
+   "Hipoalbuminemia",
+   "Obesidad",
+   "Hiperbilirrubinemia",
+   "Hipotermia"
+  ],
+  "clave_original": 3,
+  "origen_clave": "resaltado",
+  "archivo": "CX. GENERALES_PRETEST 2024.2.pdf",
+  "pagina": 3,
+  "motivo": "semana 2",
+  "tema": "iso"
+ },
+ {
+  "k": "1e58baafba",
+  "sec": "Semana 2 · Tema 4",
+  "stem": "Es una medida preventiva de infección de sitio operatorio",
+  "opts": [
+   "Evitar uso de",
+   "Aplicar antibiótico tópico en las incisiones",
+   "Control glicémico objetivo debajo de 200 mg/dl",
+   "Evitar uso de oxígeno suplementario durante"
+  ],
+  "clave_original": 2,
+  "origen_clave": "resaltado",
+  "archivo": "CX. GENERALES_PRETEST 2024.2.pdf",
+  "pagina": 4,
+  "motivo": "semana 2",
+  "tema": "iso"
+ },
+ {
+  "k": "184e1328df",
+  "sec": "Semana 2 · Tema 4",
+  "stem": "No es factor de riesgo para ISO relacionado al tratamiento:",
+  "opts": [
+   "Mala técnica de lavado quirúrgico",
+   "Profilaxis antibiótica inadecuada",
+   "Intervención prolongada",
+   "Ventilación inadecuada"
+  ],
+  "clave_original": 3,
+  "origen_clave": "resaltado",
+  "archivo": "CX. GENERALES_PRETEST 2024.2.pdf",
+  "pagina": 4,
+  "motivo": "semana 2",
+  "tema": "iso"
+ },
+ {
+  "k": "b2ac166a76",
+  "sec": "Semana 2 · Tema 4",
+  "stem": "¿Cual de las siguientes presenta una herida contaminada?",
+  "opts": [
+   "Apendicectomía por apendicitis aguda no complicada",
+   "Masaje cardiaco abierto",
+   "Amigdalectomía",
+   "Perforación colónica de más de 48h de evolución"
+  ],
+  "clave_original": 1,
+  "origen_clave": "resaltado",
+  "archivo": "CX. GENERALES_PRETEST 2024.2.pdf",
+  "pagina": 4,
+  "motivo": "semana 2",
+  "tema": "cicatrizacion"
+ },
+ {
+  "k": "1be4bee977",
+  "sec": "Semana 2 · Tema 4",
+  "stem": "Luego de 7 días de ser intervenida por perforación difusa secundaria a apendicit perforada, paciente presenta dolor en fosa iliaca derecha y temperatura de 38.5° observan signos de flogosis en herida operatoria ni salida de secreciones purule Diagnóstico más probable:",
+  "opts": [
+   "ISO de órgano/espacio",
+   "ISO superficial",
+   "ISO profunda",
+   "Ninguna de las anteriores"
+  ],
+  "clave_original": null,
+  "origen_clave": null,
+  "archivo": "CX. GENERALES_PRETEST 2024.2.pdf",
+  "pagina": 4,
+  "motivo": "sin clave original",
+  "tema": "iso"
+ },
+ {
+  "k": "9b5bf75436",
+  "sec": "Semana 2 · Tema 4",
+  "stem": "Paciente que fue intervenido por perforación ileal, se observa en incisión median eritema de bordes. Al explorar herida se encuentra fascia dehiscente, con tejido y secreción purulenta fétidafétida. Tipo de infección del sitio operatorio.",
+  "opts": [
+   "ISO superficial",
+   "ISO de órgano/espacio",
+   "ISO profundo",
+   "Absceso intrabdominal"
+  ],
+  "clave_original": null,
+  "origen_clave": null,
+  "archivo": "CX. GENERALES_PRETEST 2024.2.pdf",
+  "pagina": 4,
+  "motivo": "sin clave original",
+  "tema": "iso"
+ },
+ {
+  "k": "f196fd43c3",
+  "sec": "Semana 2 · Tema 4",
+  "stem": "En el tratamiento para evitar complicaciones po es ¿cuál de los ítems no consideraría?",
+  "opts": [
+   "ATB gram (-) y anaerobios",
+   "ATB gram (+) y aerobios",
+   "Uso de laparoscopia",
+   "Uso de drenajes",
+   "Laparotomía"
+  ],
+  "clave_original": 0,
+  "origen_clave": "resaltado",
+  "archivo": "CX. GENERALES_PRETEST 2024.2.pdf",
+  "pagina": 6,
+  "motivo": "semana 2",
+  "tema": "iso"
+ },
+ {
+  "k": "53402f8715",
+  "sec": "Semana 2",
+  "stem": "Se considera un factor modificable que incluye",
+  "opts": [
+   "Edad",
+   "Malnutrición",
+   "alcoholismo",
+   "radiación",
+   "DM"
+  ],
+  "clave_original": 4,
+  "origen_clave": "resaltado",
+  "archivo": "CX. GENERALES_PRETEST 2024.2.pdf",
+  "pagina": 6,
+  "motivo": "semana 2",
+  "tema": "cicatrizacion"
+ },
+ {
+  "k": "8f54e61ebe",
+  "sec": "Semana 2",
+  "stem": "la angiogénesis ocurre en la fase ………………",
+  "opts": [
+   "inflamatoria",
+   "madurativa",
+   "proliferativa",
+   "cascada de coagulación",
+   "Opsonización"
+  ],
+  "clave_original": 2,
+  "origen_clave": "resaltado",
+  "archivo": "CX. GENERALES_PRETEST 2024.2.pdf",
+  "pagina": 6,
+  "motivo": "semana 2",
+  "tema": "cicatrizacion"
+ },
+ {
+  "k": "53286fa8dd",
+  "sec": "Semana 2",
+  "stem": "una apendicectomía laparoscópica por apendic de tipo:",
+  "opts": [
+   "sucia",
+   "limpia",
+   "estéril",
+   "limpia-contaminada",
+   "contaminada"
+  ],
+  "clave_original": 0,
+  "origen_clave": "resaltado",
+  "archivo": "CX. GENERALES_PRETEST 2024.2.pdf",
+  "pagina": 6,
+  "motivo": "semana 2",
+  "tema": "cicatrizacion"
+ },
+ {
+  "k": "9980e164e4",
+  "sec": "Semana 2",
+  "stem": "Una colecistectomía Laparoscópica por colelitia",
+  "opts": [
+   "Limpia",
+   "Sucia",
+   "Contamina",
+   "Limpia - Contaminada",
+   "Compleja"
+  ],
+  "clave_original": 3,
+  "origen_clave": "resaltado",
+  "archivo": "CX. GENERALES_PRETEST 2024.2.pdf",
+  "pagina": 6,
+  "motivo": "semana 2",
+  "tema": "cicatrizacion"
+ },
+ {
+  "k": "bc329d1978",
+  "sec": "Semana 2",
+  "stem": "Se consideran apósitos no biológicos, excepto:",
+  "opts": [
+   "Sustitutos piel",
+   "Hidrocoloides",
+   "Alginatos",
+   "Hidrogeles",
+   "Películas"
+  ],
+  "clave_original": null,
+  "origen_clave": null,
+  "archivo": "CX. GENERALES_PRETEST 2024.2.pdf",
+  "pagina": 6,
+  "motivo": "sin clave original",
+  "tema": "cicatrizacion"
+ }
+]

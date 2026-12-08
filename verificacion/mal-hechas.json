@@ -36,7 +36,26 @@
   "8b3d8d964e": "Usa el nombre antiguo 'absceso pancreático'; hoy una colección con gas tras pancreatitis se llama necrosis infectada. Es la única opción infectada, por eso la clave se mantiene.",
   "cf555c161f": "La opción E venía pegada con texto de la C ('Yeyuno.Segunda porción del duodeno.').",
   "b12fa85242": "Pregunta EXCEPTO cuya respuesta es 'Ninguna (N.A.)'; la opción A junta dos gérmenes en una sola opción.",
-  "c047a4d590": "La opción B está cortada (\"...al momento de la\")."
+  "c047a4d590": "La opción B está cortada (\"...al momento de la\").",
+  "a36f58e5db": "La opción C venía cortada (reparada con el original).",
+  "c10b5ddef9": "La opción E venía cortada ('Millwheel murm'; reparada con el original).",
+  "8df63ebd81": "En las opciones A a C falta el signo (+/−) de 'IgM anti-HBc', como en el original.",
+  "59e40be230": "El enunciado dice 'peritonitis aumentada' (el libro dice purulenta) y el original solo trae 4 opciones.",
+  "2a8c80da70": "La opción D venía cortada (reparada con el original).",
+  "2aa6e00708": "Enunciado cortado y opción A incompleta (reparados con el original).",
+  "a55a395fbc": "Copia rota de 5e65f89108: sus opciones D y E eran restos de otra pregunta (reparada).",
+  "5e65f89108": "El enunciado traía texto basura de conversión al final (eliminado).",
+  "c974055c90": "La opción C ('boca arriba izquierda') es una mala traducción de 'left side up'.",
+  "8ea48918e7": "La opción D venía pegada con texto de otra pregunta y faltaba la E (reparadas con el original).",
+  "b2ce91e4b6": "La opción A también es una relación real del duodeno (retroperitoneal); solo la frase \"sin disección\" del enunciado la descarta.",
+  "4443417f23": "El enunciado y la opción B venían cortados (reparados con el original).",
+  "186b693c8d": "Al enunciado le falta 'en pacientes con resección intestinal', que es la indicación del alvimopan según el ABSITE p. 148.",
+  "d79b0760a5": "El enunciado omite el hallazgo de la prueba del tubo de ensayo (isquemia superficial a la fascia, ABSITE p. 165).",
+  "db336f874c": "El enunciado atribuye la extravasación a la 'presión intraperitoneal'; en el libro la muestra la TC (ABSITE p. 470 y 475).",
+  "2a4fbf487e": "El enunciado dice Billroth I, pero la clave (fuga del muñón duodenal) solo vale con Billroth II, como en el ABSITE p. 467.",
+  "09b8f6e51d": "La opción E (Electiva) no es una categoría de la clasificación de heridas.",
+  "bd57d2e9a6": "La opción A está cortada, la C reformulada y la E cambiada (irreversiblemente); además repite a4041e6e5c.",
+  "f82eea0bf0": "El enunciado omite los datos que deciden (fumador, pérdida de peso) que trae el ABSITE p. 432-433."
  },
  "pretest-2024": {
   "f861052452": "La opción C está mal escrita en el original (repite 'calcio').",
@@ -44,7 +63,18 @@
   "cdc175a5bd": "La opción B está mal escrita ('cólices colecistitis aguda').",
   "56809cdfca": "La opción D tiene texto basura en el original ('términLoos').",
   "b33e97a986": "Erratas en el original ('aflos', 'Willl').",
-  "c66a9fef39": "Errata en el original ('perioperatoriaa')."
+  "c66a9fef39": "Errata en el original ('perioperatoriaa').",
+  "d8df295fe2": "La opción C dice 'vado' en vez de 'vacío'.",
+  "2ccb914a16": "Erratas 'semenas' y 'antenares'; falta 'tomar con' en el enunciado.",
+  "537ca93f56": "La opción A dice 'Gerre' en vez de 'Cierre'.",
+  "f835d795ba": "El original dice 'riego' en vez de 'riesgo'.",
+  "1e58baafba": "Las opciones A y D están cortadas en el original.",
+  "9980e164e4": "La opción C dice 'Contamina' (incompleta) en el original.",
+  "7d137638f0": "La opción E dice 'levitis'.",
+  "fbba2ad611": "Erratas 'com' y 'catêter'.",
+  "01b541af13": "Errata 'espontánco'.",
+  "4129448e32": "Texto roto en el original ('Astulas', 'mát', '400 mU24 h'); reparado.",
+  "3534121cfd": "La opción B 'No epitelización' está invertida respecto al libro (la epitelización del trayecto impide el cierre)."
  },
  "recopilacion-2021": {
   "75d985761d": "El resultado depende de la fórmula de agua corporal (50% o 60% del peso) y la unidad de las opciones está mal (debe ser mEq, no mEq/L).",
@@ -58,5 +88,9 @@
   "cd2cad1889": "El enunciado está cortado ('conllev de'). En el libro dice: ¿cuál tiene el MAYOR riesgo de sepsis después de la esplenectomía?",
   "78a028ea8f": "El enunciado está cortado ('causa más mundo'). En el libro dice: causa más frecuente de rotura espontánea del bazo en el mundo.",
   "8de9e991c6": "El enunciado está cortado ('electiv'). En el libro dice: indicación más frecuente de esplenectomía electiva."
+ },
+ "simulacros": {
+  "3118d97e8f": "El enunciado no nombra la operación (colecistectomía abierta); hay que deducirla del cuadro.",
+  "0ec59aec13": "Enunciado confuso ('herida por várices con ISO')."
  }
 }

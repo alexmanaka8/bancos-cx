@@ -4456,5 +4456,198 @@
   ],
   "nota": "Sin clave original en el lote; la imagen marca A, coincide con el libro. El libro no discute explícitamente las opciones B y E, solo indica que el primer paso es la TC.",
   "tema": "bariatrica"
+ },
+ "90bea2eac3": {
+  "k": "90bea2eac3",
+  "estado": "confirmada",
+  "stem": "Un hombre de 56 años se somete a la colocación laparoscópica de un catéter para diálisis peritoneal (DP). Varios meses después acude a Emergencias porque tiene problemas con el catéter. Refiere que puede introducir el líquido de diálisis sin dificultad, pero no puede extraerlo. Presenta distensión abdominal y dolor abdominal leve. Está afebril y no tiene taquicardia. ¿Cuál es el siguiente paso más adecuado?",
+  "opts": [
+   "Retirar inmediatamente el catéter de diálisis peritoneal.",
+   "Realizar una radiografía abdominal.",
+   "Instilar activador tisular del plasminógeno (tPA) a través del catéter.",
+   "Administrar antibióticos intraperitoneales.",
+   "Administrar antibióticos intravenosos."
+  ],
+  "ans": 1,
+  "why": "Instilar dializado sin poder retirarlo causa distensión abdominal y dolor leve, y el primer paso ante un catéter de DP sospechoso de estar mal posicionado (volteado o acodado) es una radiografía simple de abdomen (KUB). Si el catéter está mal posicionado, el siguiente paso razonable es la laparoscopía diagnóstica para reposicionarlo. El tPA (C) se reserva para catéteres obstruidos, no como primer paso aquí. Los antibióticos intraperitoneales (D) son el manejo inicial de la peritonitis (dolor, fiebre, dializado turbio), y los intravenosos (E) se usan si empeora con sepsis; este paciente está afebril y sin taquicardia. El retiro inmediato (A) se requiere, por ejemplo, en infección fúngica.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 22 del PDF (enunciado, pregunta 1)",
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 26 del PDF (explicación de la pregunta 1)"
+  ],
+  "nota": "Clave original: B (resaltado); coincide con la respuesta del ABSITE (pregunta 1 de Abdomen-General), que la explica directamente.",
+  "tema": "procedimientos"
+ },
+ "2b625b512d": {
+  "k": "2b625b512d",
+  "estado": "confirmada",
+  "stem": "Un paciente de 30 años se sometió a una laparotomía exploratoria por traumatismo. ¿Cuál de las siguientes técnicas de cierre se asocia con el menor riesgo de desarrollar una hernia incisional?",
+  "opts": [
+   "Colocar los puntos separados 1 cm entre sí y a 1 cm del borde fascial.",
+   "Colocar los puntos separados 5 mm entre sí y a 5 mm del borde fascial.",
+   "Colocar los puntos separados 1 cm entre sí y a 5 mm del borde fascial.",
+   "Utilizar sutura continua con una relación entre la longitud de la sutura y la longitud de la herida de 2:1.",
+   "Utilizar sutura continua con una relación entre la longitud de la sutura y la longitud de la herida de 3:1."
+  ],
+  "ans": 1,
+  "why": "Los puntos pequeños (5 mm de mordida fascial, separados 5 mm) tienen una tasa significativamente menor de hernia incisional que las mordidas grandes de 1 cm separadas 1 cm (A y C). Además se recomienda una relación longitud de sutura:longitud de herida de al menos 4:1, mayor que 2:1 o 3:1 (D y E). Sabiston indica que la estrategia de 5 mm/5 mm da una relación incluso superior a 4:1.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., pp. 42-43 del PDF (pregunta 3 y respuesta)",
+   "Sabiston 21.ª ed., p. 453 del PDF"
+  ],
+  "tema": "suturas",
+  "nota": "Clave original B (resaltado); coincide con ABSITE y Sabiston."
+ },
+ "da4d57023c": {
+  "k": "da4d57023c",
+  "estado": "nueva",
+  "stem": "Una mujer de 61 años se somete a una pancreatoduodenectomía (procedimiento de Whipple). En el quinto día posoperatorio presenta hipotensión, taquicardia y dolor abdominal intenso. La sonda nasogástrica muestra contenido bilioso. Tras administrar 2 litros de líquidos, la presión arterial mejora a 110 mmHg. La tomografía revela una cantidad importante de líquido libre con una atenuación de 25 unidades Hounsfield. ¿Cuál es el siguiente paso en el manejo?",
+  "opts": [
+   "Angiografía con embolización.",
+   "Reintervención quirúrgica inmediata.",
+   "Infusión intravenosa de octreótido.",
+   "Transfusión de sangre y traslado a cuidados intensivos.",
+   "Endoscopia digestiva alta."
+  ],
+  "ans": 0,
+  "why": "Hipotensión, taquicardia y dolor intenso al 5.º día tras Whipple, con líquido libre de 25 UH en la TC, sugieren sangrado tardío, casi siempre por fuga del muñón de la arteria gastroduodenal. Tras reanimar con sangre, el siguiente paso es la angiografía con embolización, porque en el día 5 los planos están frágiles y es difícil controlar el sangrado en quirófano (B). Transfundir y pasar a UCI es adecuado pero no resuelve la causa (D). La endoscopia no ayuda sin sangre en la SNG (E) y el octreótido no tiene papel en el sangrado del muñón de la GDA (C).",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 84 del PDF (pregunta 27); p. 90 del PDF (respuesta 27)"
+  ],
+  "tema": "pancreas-bazo",
+  "nota": "Sin clave original. El libro dice 'HU >25 es lo más consistente con sangre'; el enunciado dice 25 UH. Ítem tomado tal cual del ABSITE, que da A."
+ },
+ "bc500a99bc": {
+  "k": "bc500a99bc",
+  "estado": "nueva",
+  "stem": "Una mujer de 62 años acude al control dos semanas después de una resección anterior baja con ileostomía en asa de protección por cáncer rectal. Sus incisiones están cicatrizando bien. Refiere que la ostomía produce 1,9 litros diarios y que ha duplicado su ingesta de líquidos debido al aumento de la sed. La creatinina sérica es normal y no presenta alteraciones electrolíticas. ¿Cuál es el mejor tratamiento?",
+  "opts": [
+   "Hospitalización para hidratación intravenosa.",
+   "Loperamida oral y seguimiento ambulatorio estrecho.",
+   "Revisión de la ostomía hacia una ubicación más distal.",
+   "Metilnaltrexona y seguimiento ambulatorio estrecho.",
+   "Observación."
+  ],
+  "ans": 1,
+  "why": "Un gasto de ileostomía mayor de 1,2 L/día es alto. Sin deshidratación ni alteraciones electrolíticas que requieran ingreso, se maneja ambulatoriamente con seguimiento estrecho y titulación de loperamida o Lomotil oral. Se hospitaliza solo si hay deshidratación sintomática o trastornos electrolíticos (A). La revisión de la ostomía no suele ser necesaria (C), la metilnaltrexona es un antagonista opioide para íleo por opioides (D) y observar no es apropiado (E).",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 137 del PDF (pregunta 2); p. 141 del PDF (respuesta 2)"
+  ],
+  "tema": "complicaciones",
+  "nota": "Sin clave original."
+ },
+ "fd6769e18f": {
+  "k": "fd6769e18f",
+  "estado": "nueva",
+  "stem": "Un hombre de 55 años con antecedente de uso intensivo de antiinflamatorios no esteroideos es hospitalizado por una úlcera antral perforada. Se realiza una reconstrucción de Billroth II. En el cuarto día posoperatorio presenta dolor abdominal agudo e inestabilidad hemodinámica. ¿Cuál es la complicación más probable?",
+  "opts": [
+   "Fuga de la anastomosis gastroyeyunal.",
+   "Síndrome del asa eferente.",
+   "Dehiscencia del muñón duodenal.",
+   "Úlcera marginal.",
+   "Hernia interna."
+  ],
+  "ans": 2,
+  "why": "La complicación más grave tras Billroth II es la dehiscencia (blowout) del muñón duodenal: la inflamación de la úlcera perforada debilita el duodeno cerrado, y la obstrucción del asa aferente y la pancreatitis también la causan. La fuga de la anastomosis gastroyeyunal es posible pero menos frecuente y catastrófica (A). El síndrome del asa eferente produce vómito bilioso (B), la úlcera marginal cursa con dolor y posible sangrado digestivo alto (D) y la hernia interna suele ser indolente (E).",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 137 del PDF (pregunta 3); p. 141 del PDF (respuesta 3)",
+   "Sabiston 21.ª ed., p. 1239 del PDF (fuga del muñón duodenal tras Billroth II)"
+  ],
+  "tema": "complicaciones",
+  "nota": "Sin clave original."
+ },
+ "d92803d174": {
+  "k": "d92803d174",
+  "estado": "nueva",
+  "stem": "¿Cuál de las siguientes intervenciones ha demostrado ser la más eficaz para reducir el íleo posoperatorio en pacientes sometidos a resección intestinal?",
+  "opts": [
+   "Deambulación temprana.",
+   "Masticar chicle.",
+   "Alvimopán.",
+   "Ketorolaco combinado con reducción del uso de opioides.",
+   "Colocación de una sonda nasogástrica."
+  ],
+  "ans": 2,
+  "why": "El alvimopán, antagonista de receptores mu opioides en el tubo digestivo, es el agente más eficaz: mejora el íleo posoperatorio tras resección intestinal en ensayos aleatorizados. Deambulación temprana y sonda nasogástrica no han mostrado resolución más temprana del íleo (A, E). El chicle tiene resultados contradictorios, aunque un ensayo mostró reducción (B). Ketorolac con menos opioides reduce el íleo pero se asocia a sangrado y reintervenciones (D).",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 140 del PDF (pregunta 26); p. 148 del PDF (respuesta 26)"
+  ],
+  "tema": "complicaciones",
+  "nota": "Sin clave original."
+ },
+ "aab2bdc248": {
+  "k": "aab2bdc248",
+  "estado": "nueva",
+  "stem": "Un hombre de 50 años se somete a una colonoscopia de cribado bajo sedación intravenosa. Cerca del final del procedimiento queda brevemente inconsciente y necesita estímulo esternal para despertar. Se suspende la anestesia y se completa el procedimiento. En recuperación se realiza una radiografía de tórax para descartar aspiración: no hay consolidación pulmonar, pero se observa aire libre bajo el diafragma. El paciente no tiene molestias, el abdomen está blando, desea comer y sus signos vitales son normales. ¿Cuál es el siguiente paso?",
+  "opts": [
+   "Laparotomía exploratoria.",
+   "Laparoscopia diagnóstica.",
+   "Exámenes abdominales seriados durante seis horas.",
+   "Hospitalización, antibióticos intravenosos y reposo intestinal.",
+   "Alta a domicilio."
+  ],
+  "ans": 3,
+  "why": "El neumoperitoneo benigno tras colonoscopia, por microperforación o paso transmural de aire, en un paciente sin dolor, sin signos de sepsis y con abdomen blando, se trata con ingreso, antibióticos IV y reposo intestinal. Un neumoperitoneo sintomático suele requerir cirugía urgente (A, B). Los exámenes seriados solos no bastan: se hacen además de ingresar y dar antibióticos (C). Si hay sospecha de perforación no debe darse de alta (E).",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 157 del PDF (pregunta 16); p. 165 del PDF (respuesta 16)"
+  ],
+  "tema": "complicaciones",
+  "nota": "Sin clave original. El libro apoya el manejo con base en reportes de casos y un estudio prospectivo piloto."
+ },
+ "5a351af483": {
+  "k": "5a351af483",
+  "estado": "nueva",
+  "stem": "Un hombre de 47 años con obesidad mórbida se sometió ayer por la mañana a sigmoidectomía de urgencia con colostomía terminal por diverticulitis perforada. Durante la evaluación posoperatoria, la mucosa del estoma se observa difusamente oscura. Al examinarla con un tubo de ensayo y una luz, el área oscura parece superficial a la fascia. ¿Cuál es la conducta?",
+  "opts": [
+   "Reexploración en quirófano, resección del colon isquémico y reubicación del estoma.",
+   "Reexploración en quirófano, resección segmentaria del colon y colocación del estoma en el mismo sitio.",
+   "Reexploración en quirófano, preparación intestinal intraoperatoria y anastomosis colónica primaria.",
+   "Observación y reevaluación de la colostomía en 12–24 horas.",
+   "Antibióticos intravenosos."
+  ],
+  "ans": 3,
+  "why": "Se evalúa la extensión de la isquemia del estoma con un tubo de ensayo y linterna. Si la isquemia es superficial a la fascia, se observa y se reevalúa: la unión mucocutánea se forma por segunda intención, con posible retracción o estenosis tratable después. Si llega hasta la fascia, se requiere reexploración y revisión (A-C). En obeso mórbido puede ser imposible ganar longitud, así que se evita volver al quirófano si es seguro. Los antibióticos IV no tienen papel (E).",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 157 del PDF (pregunta 18); p. 165 del PDF (respuesta 18)"
+  ],
+  "tema": "complicaciones",
+  "nota": "Sin clave original. El ABSITE no cita '12 a 24 horas' en la explicación; la opción D coincide con el manejo expectante descrito."
+ },
+ "4648e11f9a": {
+  "k": "4648e11f9a",
+  "estado": "nueva",
+  "stem": "Un hombre de 55 años se somete a una colonoscopia de cribado. Se reseca con asa fría un pólipo pediculado de aspecto benigno, de 1 cm, en el colon sigmoide. Cuatro horas después presenta dolor intenso en el cuadrante inferior izquierdo. La tomografía muestra aire intraperitoneal libre y mínima inflamación de la grasa alrededor del sigmoide. ¿Cuál es el mejor tratamiento?",
+  "opts": [
+   "Colostomía proximal derivativa.",
+   "Resección del sigmoide con colostomía terminal y cierre del recto.",
+   "Resección del sigmoide con anastomosis primaria.",
+   "Cierre primario de la perforación.",
+   "Antibióticos de amplio espectro y descompresión nasogástrica."
+  ],
+  "ans": 3,
+  "why": "En un pólipo pediculado de aspecto benigno resecado por completo, no se necesita resección colónica. La mayoría de las lesiones colónicas iatrogénicas se reparan primariamente, y el paciente tiene preparación intestinal, con menor carga bacteriana. La resección con colostomía (A-C) se reserva para perforaciones prolongadas con contaminación fecal difusa. El manejo conservador (E) no es apropiado en una perforación iatrogénica sintomática. Si se usó electrocauterio, una lesión térmica no reconocida puede hacer fallar la reparación primaria.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 159 del PDF (pregunta 28); p. 168 del PDF (respuesta 28)"
+  ],
+  "tema": "colon",
+  "nota": "Sin clave original."
+ },
+ "98cf3f1d28": {
+  "k": "98cf3f1d28",
+  "estado": "nueva",
+  "stem": "Cinco días después de una apendicectomía, se observa salida de heces líquidas por la herida del cuadrante inferior derecho. El paciente está hemodinámicamente estable, afebril y tolera la alimentación oral. ¿Cuál de las siguientes afirmaciones sobre esta condición es verdadera?",
+  "opts": [
+   "Debe mantenerse en ayuno y recibir nutrición parenteral.",
+   "Debe iniciarse octreótido.",
+   "Debe someterse inmediatamente a reexploración y cecostomía.",
+   "Debe someterse inmediatamente a reexploración y colectomía derecha.",
+   "Esta condición se resuelve espontáneamente en la mayoría de los casos."
+  ],
+  "ans": 4,
+  "why": "Es una fístula cecal por deslizamiento de la sutura o necrosis del muñón apendicular. Es de bajo gasto, no causa pérdidas importantes de líquidos, electrolitos o nutrientes, por lo que no requiere NPT (A). El cierre espontáneo es la regla en la mayoría. Se hace imagen para descartar absceso y la cirugía inmediata no es el manejo inicial (C, D). El octreótido no ayuda al cierre (B). Si no cierra, sospechar neoplasia cecal, EII, tuberculosis u obstrucción distal.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE, 3.ª ed., p. 159 del PDF (pregunta 29); p. 168 del PDF (respuesta 29)"
+  ],
+  "tema": "complicaciones",
+  "nota": "Sin clave original."
  }
 }
