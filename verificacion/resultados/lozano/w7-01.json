@@ -1,0 +1,251 @@
+[
+ {
+  "k": "6bd3f965de",
+  "estado": "confirmada",
+  "stem": "Cinco días después de un bypass gástrico laparoscópico en Y de Roux, un paciente presenta fiebre con escalofríos, hipotensión, taquicardia y dolor en el hombro izquierdo. Esto probablemente representa:",
+  "opts": [
+   "Síndrome de distensión",
+   "Colecistitis acalculosa",
+   "Dehiscencia de la herida",
+   "Hernia interna que afecta la rama de Roux",
+   "Ruptura de la anastomosis de la bolsa gástrica y el yeyuno"
+  ],
+  "ans": 4,
+  "why": "Fiebre, escalofríos, taquicardia, hipotensión e irritación peritoneal en la primera semana tras una cirugía con anastomosis nueva deben hacer sospechar una disrupción anastomótica. El dolor en el hombro izquierdo se debe a irritación del diafragma izquierdo y en este caso se correlaciona con la anastomosis bolsa gástrica-yeyuno. Las demás opciones (distensión por gas, hernia interna, dehiscencia de herida, vólvulo gástrico o colecistitis) no explican este cuadro según la fuente.",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 467 (pregunta 3) y p. 471 (respuesta 3) del PDF"
+  ],
+  "tema": "bariatrica",
+  "nota": "Clave original: E (resaltado). Coincide con la respuesta E del libro. La pregunta es traducción de la 3 del capítulo 35 del ABSITE."
+ },
+ {
+  "k": "affff71541",
+  "estado": "confirmada",
+  "stem": "La infección viral más importante clínicamente en receptores de trasplante es:",
+  "opts": [
+   "Virus varicela-zóster",
+   "Citomegalovirus (CMV)",
+   "Virus de Epstein-Barr",
+   "Virus de la hepatitis C",
+   "Virus del herpes simple"
+  ],
+  "ans": 1,
+  "why": "El citomegalovirus (CMV) es el miembro de la familia herpesvirus que el libro describe como la infección viral clínicamente más significativa en receptores de trasplante; en inmunosuprimidos se asocia con mayor mortalidad. Las otras opciones (VZV, EBV, VHC, VHS) no son la respuesta del libro.",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 315 (pregunta 7) y p. 317 (respuesta) del PDF"
+  ],
+  "tema": "trasplantes",
+  "nota": "Clave original: B (resaltado)."
+ },
+ {
+  "k": "fc7df3e5af",
+  "estado": "confirmada",
+  "stem": "Cinco días después de una derivación gástrica laparoscópica en Y de Roux, una paciente desarrolla fiebre con escalofríos, hipotensión y dolor en el hombro izquierdo. Esto representa probablemente:",
+  "opts": [
+   "Síndrome de distensión por gas",
+   "Colecistitis alitiásica",
+   "Dehiscencia de la herida",
+   "Hernia interna del asa de Roux",
+   "Disrupción de la anastomosis gastroyeyunal"
+  ],
+  "ans": 4,
+  "why": "Fiebre, escalofríos, taquicardia, hipotensión e irritación peritoneal en la primera semana tras una cirugía con anastomosis nueva deben hacer sospechar una disrupción anastomótica. El dolor en el hombro izquierdo se debe a irritación del diafragma izquierdo y en este caso se correlaciona con la anastomosis bolsa gástrica-yeyuno. Las demás opciones (distensión por gas, hernia interna, dehiscencia de herida, vólvulo gástrico o colecistitis) no explican este cuadro según la fuente.",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 467 (pregunta 3) y p. 471 (respuesta 3) del PDF"
+  ],
+  "tema": "bariatrica",
+  "nota": "Clave original: E (resaltado). Misma pregunta que 6bd3f965de reformulada."
+ },
+ {
+  "k": "9f664f76fd",
+  "estado": "confirmada",
+  "stem": "La infección viral clínicamente más importante en pacientes trasplantados es:",
+  "opts": [
+   "Varicela-zóster",
+   "Citomegalovirus (CMV)",
+   "Virus de Epstein-Barr",
+   "Virus de hepatitis C",
+   "Herpes simple"
+  ],
+  "ans": 1,
+  "why": "El libro define al CMV como la infección viral clínicamente más significativa en receptores de trasplante, asociada a mayor mortalidad en inmunosuprimidos. Varicela-zóster, EBV, hepatitis C y herpes simple no son la respuesta del libro.",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 315 (pregunta 7) y p. 317 (respuesta) del PDF"
+  ],
+  "tema": "trasplantes",
+  "nota": "Clave original: B (resaltado). Misma pregunta que affff71541."
+ },
+ {
+  "k": "1a8e11a523",
+  "estado": "confirmada",
+  "stem": "Una niña de 12 años es llevada al servicio de urgencias en estado de urgencia tras una pérdida masiva de sangre. Su madre se niega a permitir la transfusión de productos sanguíneos porque son testigos de Jehová. ¿Cuál de los siguientes es el siguiente paso más adecuado en el tratamiento?",
+  "opts": [
+   "Proceder a la transfusión de concentrado de glóbulos rojos.",
+   "Obedecer a la madre y documentar cuidadosamente sus deseos.",
+   "Pedir a la madre que firme un consentimiento de rechazo de sangre y continuar con la reanimación con líquidos.",
+   "Administrar hetastarch como sustituto de la reposición de sangre.",
+   "Administrar albúmina como sustituto de la reposición de sangre."
+  ],
+  "ans": 0,
+  "why": "Una fuente revisada por pares indica que los tribunales de EE. UU. han sostenido (desde Prince v. Massachusetts, 1944) que los padres no pueden negar legalmente un tratamiento que salva la vida de sus hijos por motivos religiosos, y que los proveedores están legalmente obligados a transfundir si la vida o la salud del niño está en riesgo. Por eso en una menor con hemorragia masiva en urgencia corresponde transfundir concentrado de glóbulos rojos. Obedecer a la madre (B) o hacerle firmar un rechazo y solo continuar líquidos (C) contradicen ese principio. Hetastarch y albúmina (D, E) no aparecen en las fuentes consultadas como sustitutos de la sangre en hemorragia masiva.",
+  "fuentes": [
+   "Hematol Rep 2026, 'What to Do When You Can't Transfuse: Update on Optimizing Outcomes for Jehovah's Witness Patients' (Europe PMC PMC13703984)",
+   "de Virgilio ABSITE 3.ª ed., p. 263 del PDF (el adulto TJ sí puede rechazar sangre; no aplica a menores)"
+  ],
+  "tema": "etica",
+  "nota": "INDIRECTA: la pregunta con niña de 12 años no está en los libros de la carpeta; el libro solo trata el caso de una adulta (p. 254/263). La conclusión se apoya en el artículo citado, que habla de niños en general, no de este viñeta exacta. Clave original: A (resaltado)."
+ },
+ {
+  "k": "6cf6570890",
+  "estado": "confirmada",
+  "stem": "Un hombre de 45 años llega al servicio de urgencias con una GSW en la cabeza. En su licencia de conducir figura que rechazó la donación de órganos, aunque el documento es de varios años atrás. Es declarado con muerte cerebral al día siguiente. Sus padres y hermana llegan desde otro estado. Su hermana tiene enfermedad renal terminal y afirma que su hermano era compatible y que él habría querido donar. Sus padres también están de acuerdo. ¿Qué debe hacer el médico tratante?",
+  "opts": [
+   "Organizar la extracción del órgano y coordinar el trasplante renal",
+   "Contactar con el servicio de donación de órganos para hablar con la familia",
+   "Retirar el soporte ventilatorio",
+   "Administrar una dosis letal de morfina",
+   "Consultar al comité de ética del hospital"
+  ],
+  "ans": 1,
+  "why": "Con un paciente con muerte cerebral, el libro indica que se puede mantener la ventilación un tiempo limitado para que la familia asimile la pérdida y se coordine la posible donación, y que esto siempre debe facilitarlo un servicio de donación de órganos y no el médico. Cualquier inconsistencia sobre los deseos del paciente (aquí, el rechazo antiguo en la licencia) debe investigarla ese servicio. Por eso se contacta con el servicio de donación (B), y no se organiza la extracción (A), ni se retira soporte (C), ni se aplica morfina letal (D). El libro no menciona al comité de ética como paso (E).",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 255 (pregunta 25) y p. 265 (respuesta 25) del PDF"
+  ],
+  "tema": "etica",
+  "nota": "Clave original: B (resaltado). Es la pregunta 25 del capítulo 16 del ABSITE."
+ },
+ {
+  "k": "4a1a2751db",
+  "estado": "confirmada",
+  "stem": "Una mujer de 48 años con antecedentes de bypass gástrico presenta dolor abdominal postprandial, vómitos y pérdida de peso. La TAC revela asas de intestino delgado dilatadas. ¿Cuál es la causa más probable?",
+  "opts": [
+   "Estenosis anastomótica",
+   "Bridas postoperatorias",
+   "Hernia interna",
+   "Íleo paralítico",
+   "Fístula gastroyeyunal"
+  ],
+  "ans": 2,
+  "why": "Según el libro, la hernia interna es la causa más común de obstrucción de intestino delgado tras un bypass gástrico en Y de Roux laparoscópico (incidencia 1-5 %), y se presenta de forma indolente con dolor vago, náuseas y vómitos. Las adherencias son la causa común en general pero no en estos pacientes, y la compresión por cicatriz del mesocolon y el acodamiento de la yeyuno-yeyunostomía son menos frecuentes.",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 125 (respuesta 5, cap. 8) del PDF",
+   "de Virgilio ABSITE 3.ª ed., p. 141 (respuesta 3, cap. 9) del PDF"
+  ],
+  "tema": "bariatrica",
+  "nota": "INDIRECTA: la viñeta exacta (mujer de 48 años, TAC con asas dilatadas) no está en el libro; la clave se apoya en que la hernia interna es la causa más común de obstrucción tras bypass. 'Estenosis anastomótica' y 'fístula' no se descartan con una fuente directa. Clave original: C (resaltado)."
+ },
+ {
+  "k": "22be22639d",
+  "estado": "confirmada",
+  "stem": "Un hombre de 35 años operado con bypass gástrico en Y de Roux hace 9 semanas presenta sudoración, mareos, escalofríos y vómitos después de comer. En el último episodio, se desmayó mientras iba al baño a vomitar. ¿Cuál es la explicación más probable para estos hallazgos?",
+  "opts": [
+   "Ulceración anastomótica con fuga",
+   "Trastorno conversivo",
+   "Síndrome de vaciamiento rápido (dumping)",
+   "Obstrucción parcial de intestino delgado"
+  ],
+  "ans": 2,
+  "why": "El síndrome de dumping combina síntomas vasomotores (sudación, taquicardia, palpitaciones, síncope) y gastrointestinales (náuseas, vómitos) por vaciamiento gástrico rápido tras la comida; el libro lo lista entre las complicaciones del bypass en Y de Roux. Una fuga con ulceración, un trastorno conversivo o una obstrucción parcial no explican este patrón postprandial con síncope según las fuentes.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1241 del PDF (síndrome de dumping)",
+   "de Virgilio ABSITE 3.ª ed., p. 116 del PDF (dumping como complicación del RYGB)"
+  ],
+  "tema": "bariatrica",
+  "nota": "INDIRECTA: la viñeta exacta no aparece en los libros; se deduce por la descripción de síntomas de dumping. Los escalofríos no figuran en la descripción. Clave original: C (resaltado)."
+ },
+ {
+  "k": "f79b5be8dd",
+  "estado": "confirmada",
+  "stem": "Tres años después de una derivación gástrica laparoscópica en Y de Roux (LRYGB), un hombre de 45 años se presenta con síntomas y signos de una obstrucción intestinal (SBO). Reporta una pérdida de peso de 68 kg (150 lb). ¿Cuál de las siguientes es la etiología más probable?",
+  "opts": [
+   "Hernia interna",
+   "Adherencias",
+   "Compresión del asa de Roux por cicatrización del mesocolon",
+   "Acodamiento de la yeyuno-yeyunostomía",
+   "Hernia de la pared abdominal encarcelada"
+  ],
+  "ans": 0,
+  "why": "Aunque las adherencias son la causa más común de obstrucción de intestino delgado en general, tras un bypass gástrico laparoscópico en Y de Roux la causa más común es la hernia interna (espacio de Petersen), con incidencia de 1-5 %. La compresión del asa de Roux por cicatriz del mesocolon es la segunda causa, seguida de adherencias; el acodamiento de la yeyuno-yeyunostomía y la hernia de pared son menos frecuentes.",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 120 (pregunta 5) y p. 125 (respuesta 5) del PDF"
+  ],
+  "tema": "bariatrica",
+  "nota": "Clave original: A (resaltado)."
+ },
+ {
+  "k": "fad287c52c",
+  "estado": "dudosa",
+  "stem": "¿Cuál de las siguientes afirmaciones es verdadera respecto al manejo de la obesidad?",
+  "opts": [
+   "Las indicaciones para cirugía bariátrica incluyen IMC >30 con comorbilidades relacionadas al peso o IMC >35.",
+   "La sibutramina inhibe la lipasa pancreática, reduce la absorción de grasa y causa pérdida de peso.",
+   "El bypass gástrico en Y de Roux (RYGB) no tiene componente restrictivo.",
+   "El RYGB tiene menor mortalidad a 30 días comparado con la derivación biliopancreática (BPD).",
+   "Los pacientes con comorbilidades relacionadas a obesidad no necesitan manejo no quirúrgico antes de la cirugía."
+  ],
+  "ans": null,
+  "why": "Pasada a dudosa por el supervisor: Dos opciones defendibles: la D es verdadera según ABSITE y Sabiston, pero la opción A (IMC >30 con comorbilidad o >35) coincide con la guía ASMBS/IFSO 2022 (PMID 36336720), que recomienda cirugía con IMC >35 sin importar las comorbilidades y la considera con IMC 30-34.9 y enfermedad metabólica. (El revisor había propuesto la opción D.) El libro indica que el RYGB tiene menor mortalidad a 30 días que la derivación biliopancreática. Las otras opciones son falsas: la cirugía se indica con IMC >35 con comorbilidades o >40 (A), la sibutramina bloquea la recaptación de serotonina y es el orlistat el que inhibe la lipasa pancreática (B), el RYGB tiene componente restrictivo y malabsortivo (C), y todos los pacientes deben haber fracasado en el manejo no quirúrgico (E).",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 121 (pregunta 7) y p. 126 (respuesta 7) del PDF"
+  ],
+  "tema": "bariatrica",
+  "nota": "Clave original: D (resaltado)."
+ },
+ {
+  "k": "c047a4d590",
+  "estado": "confirmada",
+  "stem": "¿Cuál de las siguientes afirmaciones es verdadera respecto a la colelitiasis después de cirugía bariátrica?",
+  "opts": [
+   "La tasa de colecistectomía postoperatoria es la misma sin importar el tipo de cirugía.",
+   "Debe realizarse colecistectomía profiláctica en la mayoría de los pacientes al momento de la",
+   "Se recomienda ursodiol por 6 meses después del bypass gástrico.",
+   "La disminución de la secreción de calcio y mucina contribuye a la formación de cálculos.",
+   "La colecistitis aguda después de cirugía bariátrica es poco común."
+  ],
+  "ans": 4,
+  "why": "Tras la cirugía bariátrica la colecistitis aguda es poco común, aun cuando el 30-52 % forma cálculos y solo 7-15 % son sintomáticos. Las otras son falsas: la tasa de colecistectomía es mayor tras bypass que tras banda o manga (A), la colecistectomía profiláctica de rutina no la respalda la ASMBS (B), y la formación de cálculos se asocia a mayor secreción de calcio y mucina, no menor (D). El ursodiol reduce la formación de cálculos pero no se recomienda de forma rutinaria porque no ha demostrado ser costo-efectivo ni mejorar resultados (C).",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 121 (pregunta 9), p. 126-127 (respuesta 9) del PDF"
+  ],
+  "tema": "bariatrica",
+  "nota": "MAL HECHA: la opción B está cortada ('...al momento de la'; en el libro dice 'at the time of surgery'); no cambia la respuesta. Clave original: E (resaltado)."
+ },
+ {
+  "k": "a13dd55650",
+  "estado": "confirmada",
+  "stem": "¿Cuál de las siguientes es la primera manifestación de fuga gástrica después de un bypass en Y de Roux?",
+  "opts": [
+   "Dolor abdominal",
+   "Taquicardia",
+   "Náuseas",
+   "Glucosa sérica elevada",
+   "Taquipnea"
+  ],
+  "ans": 1,
+  "why": "Según el libro, las primeras manifestaciones de una fuga gástrica tras bypass en Y de Roux son la taquicardia y la fiebre; puede acompañarse después de taquipnea, dolor abdominal, dolor torácico, oliguria o hipotensión. Por eso dolor, náuseas, glucosa elevada y taquipnea no son la primera manifestación.",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 121 (pregunta 10) y p. 127 (respuesta 10) del PDF"
+  ],
+  "tema": "bariatrica",
+  "nota": "Clave original: B (resaltado)."
+ },
+ {
+  "k": "7ab7910643",
+  "estado": "confirmada",
+  "stem": "Un hombre de 45 años con antecedente de banda gástrica laparoscópica hace 5 años se presenta a urgencias por dolor en el sitio del puerto. Lo notó hace algunos días después de un ajuste en la clínica. El sitio del puerto está eritematoso, caliente y doloroso a la palpación. Está afebril y normotenso. ¿Cuál es el mejor paso a seguir?",
+  "opts": [
+   "TC de abdomen",
+   "Hospitalización, antibióticos IV y líquidos",
+   "Endoscopía digestiva alta (EGD)",
+   "Incisión y drenaje",
+   "Alta con antibióticos orales"
+  ],
+  "ans": 0,
+  "why": "Un puerto con eritema, calor y dolor tras un ajuste de banda gástrica puede deberse a erosión de la banda, que puede aparecer años después y se asocia a ajustes. El libro indica que se debe hacer TC de abdomen. La EGD puede no ver una erosión parcial (C), la incisión y drenaje no está indicada porque no hay absceso (D), y primero se debe descartar la erosión antes de tratar como infección de piel (B, E).",
+  "fuentes": [
+   "de Virgilio ABSITE 3.ª ed., p. 121 (pregunta 11) y p. 127 (respuesta 11) del PDF"
+  ],
+  "tema": "bariatrica",
+  "nota": "Clave original: A (resaltado)."
+ }
+]

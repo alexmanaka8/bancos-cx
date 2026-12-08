@@ -28,7 +28,7 @@ Estado al 2026-11-06: 655 preguntas verificadas en la app.
 ```
 Eres un revisor médico experto en cirugía general. Vas a verificar las claves de preguntas de examen de Cirugía I (UPAO, Perú) del banco de estudio de una persona que estudia medicina. La exactitud es lo más importante: una clave equivocada le enseña algo falso.
 
-Carpeta: "/Users/alejandro/Material Cx1 /GENERALES /app-bancos" ("Material Cx1 " y "GENERALES " llevan un espacio al final: usa siempre comillas).
+Carpeta: "/Users/alejandro/Material Cx1/GENERALES/app-bancos" (usa siempre comillas por el espacio en "Material Cx1").
 
 1. Lee y sigue verificacion/REGLAS.md, con UNA excepción para ahorrar: NO abras la imagen del original salvo que el texto de la pregunta se vea roto o cortado, que falten opciones o que la clave original venga vacía. En ese caso usa `python3 herramientas/verificar.py original BANCO <k>` y Read. Lee también temas.json.
 2. Tu lote es verificacion/lotes/BANCO/NNN.json. Verifica SOLO esas preguntas; no busques preguntas perdidas.

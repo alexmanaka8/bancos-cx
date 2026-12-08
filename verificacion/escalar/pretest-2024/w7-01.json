@@ -1,0 +1,206 @@
+[
+ {
+  "k": "56809cdfca",
+  "sec": "Semana 1 · Tema 3",
+  "stem": "Paciente que será operado por colecistitis aguda. En relación",
+  "opts": [
+   "Constituye una exoneración de responsabilidad",
+   "No considera la probabilidad de éxito.",
+   "Incluye riesgos relacionados con la intervención",
+   "Descripción del procedimiento en términLoos técnicos."
+  ],
+  "clave_original": 2,
+  "origen_clave": "resaltado",
+  "archivo": "CX. GENERALES_PRETEST 2024.2.pdf",
+  "pagina": 1,
+  "motivo": "semana 7",
+  "tema": "etica"
+ },
+ {
+  "k": "6343782792",
+  "sec": "Semana 1 · Tema 3",
+  "stem": "Paciente que será operado por colecistitis aguda. En relación al consentimiento informado",
+  "opts": [
+   "Incluye riesgos reales y potenciales del procedimiento",
+   "Constituye una exoneración de responsabilidad",
+   "Incluye nombre y firma del médico o enfermera",
+   "Descripción del procedimiento en términos técnicos."
+  ],
+  "clave_original": 0,
+  "origen_clave": "resaltado",
+  "archivo": "CX. GENERALES_PRETEST 2024.2.pdf",
+  "pagina": 2,
+  "motivo": "semana 7",
+  "tema": "etica"
+ },
+ {
+  "k": "b33e97a986",
+  "sec": "Semana 4 · Tema 12",
+  "stem": "Paciente varón de 35 aflos con IMC de 42 y resistencia a la insulina, las patologías a que contraindiquen la cirugía bariátrica incluyen, excepto",
+  "opts": [
+   "Sd. Prader WillI",
+   "Esteatohepatitis crónica",
+   "Alcoholismo",
+   "Colitis Ulcerativa"
+  ],
+  "clave_original": 1,
+  "origen_clave": "resaltado",
+  "archivo": "CX. GENERALES_PRETEST 2024.2.pdf",
+  "pagina": 22,
+  "motivo": "semana 7",
+  "tema": "bariatrica"
+ },
+ {
+  "k": "aaa36ae053",
+  "sec": "Semana 4 · Tema 12",
+  "stem": "El porcentaje actual de obesidad en el Perú es del:",
+  "opts": [
+   "20 al 30 %.",
+   "Mayor al 26%.",
+   "Menor del 10 %",
+   "10 al 20 %"
+  ],
+  "clave_original": 1,
+  "origen_clave": "resaltado",
+  "archivo": "CX. GENERALES_PRETEST 2024.2.pdf",
+  "pagina": 22,
+  "motivo": "semana 7",
+  "tema": "bariatrica"
+ },
+ {
+  "k": "c66a9fef39",
+  "sec": "Semana 4 · Tema 12",
+  "stem": "La preparación perioperatoriaa del paciente que se someterá a cirugía bariátrica inclu",
+  "opts": [
+   "Antibioticoprofilaxis con ceftriaxona de rutina",
+   "Dieta hipocalórica para reducción del lóbulo izquierdo hepático.",
+   "Uso de Enoxaparina para pacientes con IMC alto y enfermedad vascula",
+   "Uso de CPAP postoperatoria a pacientes con apnea obstructiva del sue"
+  ],
+  "clave_original": 0,
+  "origen_clave": "resaltado",
+  "archivo": "CX. GENERALES_PRETEST 2024.2.pdf",
+  "pagina": 22,
+  "motivo": "semana 7",
+  "tema": "bariatrica"
+ },
+ {
+  "k": "7daf4581c6",
+  "sec": "Semana 4 · Tema 12",
+  "stem": "Los pacientes con exceso de adiposidad poseen un incremento del riesgo de desarrollar neoplasias debido a:",
+  "opts": [
+   "Incremento y aceleración de la apoptosis celular",
+   "Resistencia a la insulina",
+   "Incremento de los niveles séricos de progestágenos.",
+   "Angiogénesis"
+  ],
+  "clave_original": 1,
+  "origen_clave": "resaltado",
+  "archivo": "CX. GENERALES_PRETEST 2024.2.pdf",
+  "pagina": 23,
+  "motivo": "semana 7",
+  "tema": "bariatrica"
+ },
+ {
+  "k": "426b25d896",
+  "sec": "Semana 4 · Tema 12",
+  "stem": "Son factores etiopatógenicos de obesidad, excepto:",
+  "opts": [
+   "Mutaciones genéticas",
+   "Cambios microbioma intestinal",
+   "Disminución producción de grelina por el fundo gástrico",
+   "Socio económicos."
+  ],
+  "clave_original": 2,
+  "origen_clave": "resaltado",
+  "archivo": "CX. GENERALES_PRETEST 2024.2.pdf",
+  "pagina": 23,
+  "motivo": "semana 7",
+  "tema": "bariatrica"
+ },
+ {
+  "k": "faaef5cfad",
+  "sec": "Semana 4 · Tema 12",
+  "stem": "Mujer de 26 años con IMC de 48 y diabetes mellitus, será sometido a una cirugía bariátrica. Respecto a la dieta preoperatoria que iniciará la paciente es cierto que:",
+  "opts": [
+   "Debe perder al menor 20% de su peso preoperatorio.",
+   "Está constituida por dieta hipograsa, normocalórica con suplementación proteica",
+   "Debe durar no más de 7 días preoperatorios.",
+   "La finalidad es disminuir el depósito graso del hígado y mesenterio y reducir el riesgo de complicaciones intra y postoperatorias."
+  ],
+  "clave_original": 3,
+  "origen_clave": "resaltado",
+  "archivo": "CX. GENERALES_PRETEST 2024.2.pdf",
+  "pagina": 23,
+  "motivo": "semana 7",
+  "tema": "bariatrica"
+ },
+ {
+  "k": "88cc79a9b9",
+  "sec": "Semana 4 · Tema 12",
+  "stem": "Mujer de 63 años con antecedente de obesidad mórbida con más de 10 años refractario a tratamiento médico y farmacológico. En su control ginecológico se debería descartar las neoplasias de, excepto:",
+  "opts": [
+   "Vulvar",
+   "Mama",
+   "Endometrio",
+   "Cérvix"
+  ],
+  "clave_original": 0,
+  "origen_clave": "resaltado",
+  "archivo": "CX. GENERALES_PRETEST 2024.2.pdf",
+  "pagina": 23,
+  "motivo": "semana 7",
+  "tema": "bariatrica"
+ },
+ {
+  "k": "5853fe6da2",
+  "sec": "Semana 4 · Tema 12",
+  "stem": "Los cuidados postoperatorios de un paciente sometido a un bypass Gástrico de una sola anastomosis (BAGUA), como prodecimiento bariátrico, son los siguientes excepto:",
+  "opts": [
+   "Analgesía con AINES potentes.",
+   "Evitar la sobrecarga hídrica con cristaloides.",
+   "Profilaxis antitrombótica con enoxaparina.",
+   "Uso de antieméticos potentes como ondasentrón."
+  ],
+  "clave_original": 0,
+  "origen_clave": "resaltado",
+  "archivo": "CX. GENERALES_PRETEST 2024.2.pdf",
+  "pagina": 23,
+  "motivo": "semana 7",
+  "tema": "bariatrica"
+ },
+ {
+  "k": "351908ca5d",
+  "sec": "Semana 4 · Tema 12",
+  "stem": "Las comorbilidades incrementan el riesgo de muerte en el paciente con obesidad por los sgtes, excepto:",
+  "opts": [
+   "Diabetes",
+   "Cirrosis",
+   "Colecistitis aguda",
+   "Cáncer"
+  ],
+  "clave_original": 2,
+  "origen_clave": "resaltado",
+  "archivo": "CX. GENERALES_PRETEST 2024.2.pdf",
+  "pagina": 23,
+  "motivo": "semana 7",
+  "tema": "bariatrica"
+ },
+ {
+  "k": "c803e4ceaf",
+  "sec": "Semana 4 · Tema 12",
+  "stem": "Las hormonas relacionadas al incremento o disminución del apetito, causantes de obesidad mórbida incluye, excepto:",
+  "opts": [
+   "Grelina",
+   "GLP 1",
+   "Péptido YY",
+   "Pepsina"
+  ],
+  "clave_original": 3,
+  "origen_clave": "resaltado",
+  "archivo": "CX. GENERALES_PRETEST 2024.2.pdf",
+  "pagina": 23,
+  "motivo": "semana 7",
+  "tema": "bariatrica"
+ }
+]

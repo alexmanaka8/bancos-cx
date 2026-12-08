@@ -1,0 +1,235 @@
+[
+ {
+  "k": "6bd3f965de",
+  "sec": "Pre - post qx",
+  "stem": "Cinco días después de un bypass gástrico laparoscópico en Y de Roux, un paciente presenta fiebre con escalofríos, hipotensión, taquicardia y dolor en el hombro izquierdo. Esto probablemente representa:",
+  "opts": [
+   "Síndrome de distensión",
+   "Colecistitis acalculosa",
+   "Dehiscencia de la herida",
+   "Hernia interna que afecta la rama de Roux",
+   "Ruptura de la anastomosis de la bolsa gástrica y el yeyuno"
+  ],
+  "clave_original": 4,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 7,
+  "motivo": "semana 7",
+  "tema": "bariatrica"
+ },
+ {
+  "k": "affff71541",
+  "sec": "Pre - post qx",
+  "stem": "La infección viral más importante clínicamente en receptores de trasplante es:",
+  "opts": [
+   "Virus varicela-zóster",
+   "Citomegalovirus (CMV)",
+   "Virus de Epstein-Barr",
+   "Virus de la hepatitis C",
+   "Virus del herpes simple"
+  ],
+  "clave_original": 1,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 12,
+  "motivo": "semana 7",
+  "tema": "trasplantes"
+ },
+ {
+  "k": "fc7df3e5af",
+  "sec": "Quirúrgicas",
+  "stem": "Cinco días después de una derivación gástrica laparoscópica en Y de Roux, una paciente desarrolla fiebre con escalofríos, hipotensión y dolor en el hombro izquierdo. Esto representa probablemente:",
+  "opts": [
+   "Síndrome de distensión por gas",
+   "Colecistitis alitiásica",
+   "Dehiscencia de la herida",
+   "Hernia interna del asa de Roux",
+   "Disrupción de la anastomosis gastroyeyunal"
+  ],
+  "clave_original": 4,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 16,
+  "motivo": "semana 7",
+  "tema": "bariatrica"
+ },
+ {
+  "k": "9f664f76fd",
+  "sec": "Quirúrgicas",
+  "stem": "La infección viral clínicamente más importante en pacientes trasplantados es:",
+  "opts": [
+   "Varicela-zóster",
+   "Citomegalovirus (CMV)",
+   "Virus de Epstein-Barr",
+   "Virus de hepatitis C",
+   "Herpes simple"
+  ],
+  "clave_original": 1,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 20,
+  "motivo": "semana 7",
+  "tema": "trasplantes"
+ },
+ {
+  "k": "1a8e11a523",
+  "sec": "Coagulación",
+  "stem": "Una niña de 12 años es llevada al servicio de urgencias en estado de urgencia tras una pérdida masiva de sangre. Su madre se niega a permitir la transfusión de productos sanguíneos porque son testigos de Jehová. ¿Cuál de los siguientes es el siguiente paso más adecuado en el tratamiento?",
+  "opts": [
+   "Proceder a la transfusión de concentrado de glóbulos rojos.",
+   "Obedecer a la madre y documentar cuidadosamente sus deseos.",
+   "Pedir a la madre que firme un consentimiento de rechazo de sangre y continuar con la reanimación con líquidos.",
+   "Administrar hetastarch como sustituto de la reposición de sangre.",
+   "Administrar albúmina como sustituto de la reposición de sangre."
+  ],
+  "clave_original": 0,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 28,
+  "motivo": "semana 7",
+  "tema": "etica"
+ },
+ {
+  "k": "6cf6570890",
+  "sec": "Politraumatizados",
+  "stem": "Un hombre de 45 años llega al servicio de urgencias con una GSW en la cabeza. En su licencia de conducir figura que rechazó la donación de órganos, aunque el documento es de varios años atrás. Es declarado con muerte cerebral al día siguiente. Sus padres y hermana llegan desde otro estado. Su hermana tiene enfermedad renal terminal y afirma que su hermano era compatible y que él habría querido donar. Sus padres también están de acuerdo. ¿Qué debe hacer el médico tratante?",
+  "opts": [
+   "Organizar la extracción del órgano y coordinar el trasplante renal",
+   "Contactar con el servicio de donación de órganos para hablar con la familia",
+   "Retirar el soporte ventilatorio",
+   "Administrar una dosis letal de morfina",
+   "Consultar al comité de ética del hospital"
+  ],
+  "clave_original": 1,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 63,
+  "motivo": "semana 7",
+  "tema": "etica"
+ },
+ {
+  "k": "4a1a2751db",
+  "sec": "Abdomen general",
+  "stem": "Una mujer de 48 años con antecedentes de bypass gástrico presenta dolor abdominal postprandial, vómitos y pérdida de peso. La TAC revela asas de intestino delgado dilatadas. ¿Cuál es la causa más probable?",
+  "opts": [
+   "Estenosis anastomótica",
+   "Bridas postoperatorias",
+   "Hernia interna",
+   "Íleo paralítico",
+   "Fístula gastroyeyunal"
+  ],
+  "clave_original": 2,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 68,
+  "motivo": "semana 7",
+  "tema": "bariatrica"
+ },
+ {
+  "k": "22be22639d",
+  "sec": "Estómago",
+  "stem": "Un hombre de 35 años operado con bypass gástrico en Y de Roux hace 9 semanas presenta sudoración, mareos, escalofríos y vómitos después de comer. En el último episodio, se desmayó mientras iba al baño a vomitar. ¿Cuál es la explicación más probable para estos hallazgos?",
+  "opts": [
+   "Ulceración anastomótica con fuga",
+   "Trastorno conversivo",
+   "Síndrome de vaciamiento rápido (dumping)",
+   "Obstrucción parcial de intestino delgado"
+  ],
+  "clave_original": 2,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 123,
+  "motivo": "semana 7",
+  "tema": "bariatrica"
+ },
+ {
+  "k": "f79b5be8dd",
+  "sec": "Estómago",
+  "stem": "Tres años después de una derivación gástrica laparoscópica en Y de Roux (LRYGB), un hombre de 45 años se presenta con síntomas y signos de una obstrucción intestinal (SBO). Reporta una pérdida de peso de 68 kg (150 lb). ¿Cuál de las siguientes es la etiología más probable?",
+  "opts": [
+   "Hernia interna",
+   "Adherencias",
+   "Compresión del asa de Roux por cicatrización del mesocolon",
+   "Acodamiento de la yeyuno-yeyunostomía",
+   "Hernia de la pared abdominal encarcelada"
+  ],
+  "clave_original": 0,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 123,
+  "motivo": "semana 7",
+  "tema": "bariatrica"
+ },
+ {
+  "k": "fad287c52c",
+  "sec": "Estómago",
+  "stem": "¿Cuál de las siguientes afirmaciones es verdadera respecto al manejo de la obesidad?",
+  "opts": [
+   "Las indicaciones para cirugía bariátrica incluyen IMC >30 con comorbilidades relacionadas al peso o IMC >35.",
+   "La sibutramina inhibe la lipasa pancreática, reduce la absorción de grasa y causa pérdida de peso.",
+   "El bypass gástrico en Y de Roux (RYGB) no tiene componente restrictivo.",
+   "El RYGB tiene menor mortalidad a 30 días comparado con la derivación biliopancreática (BPD).",
+   "Los pacientes con comorbilidades relacionadas a obesidad no necesitan manejo no quirúrgico antes de la cirugía."
+  ],
+  "clave_original": 3,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 123,
+  "motivo": "semana 7",
+  "tema": "bariatrica"
+ },
+ {
+  "k": "c047a4d590",
+  "sec": "Estómago",
+  "stem": "¿Cuál de las siguientes afirmaciones es verdadera respecto a la colelitiasis después de cirugía bariátrica?",
+  "opts": [
+   "La tasa de colecistectomía postoperatoria es la misma sin importar el tipo de cirugía.",
+   "Debe realizarse colecistectomía profiláctica en la mayoría de los pacientes al momento de la",
+   "Se recomienda ursodiol por 6 meses después del bypass gástrico.",
+   "La disminución de la secreción de calcio y mucina contribuye a la formación de cálculos.",
+   "La colecistitis aguda después de cirugía bariátrica es poco común."
+  ],
+  "clave_original": 4,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 123,
+  "motivo": "semana 7",
+  "tema": "bariatrica"
+ },
+ {
+  "k": "a13dd55650",
+  "sec": "Estómago",
+  "stem": "¿Cuál de las siguientes es la primera manifestación de fuga gástrica después de un bypass en Y de Roux?",
+  "opts": [
+   "Dolor abdominal",
+   "Taquicardia",
+   "Náuseas",
+   "Glucosa sérica elevada",
+   "Taquipnea"
+  ],
+  "clave_original": 1,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 123,
+  "motivo": "semana 7",
+  "tema": "bariatrica"
+ },
+ {
+  "k": "7ab7910643",
+  "sec": "Estómago",
+  "stem": "Un hombre de 45 años con antecedente de banda gástrica laparoscópica hace 5 años se presenta a urgencias por dolor en el sitio del puerto. Lo notó hace algunos días después de un ajuste en la clínica. El sitio del puerto está eritematoso, caliente y doloroso a la palpación. Está afebril y normotenso. ¿Cuál es el mejor paso a seguir?",
+  "opts": [
+   "TC de abdomen",
+   "Hospitalización, antibióticos IV y líquidos",
+   "Endoscopía digestiva alta (EGD)",
+   "Incisión y drenaje",
+   "Alta con antibióticos orales"
+  ],
+  "clave_original": 0,
+  "origen_clave": "resaltado",
+  "archivo": "JIJAS LOZANO.pdf",
+  "pagina": 123,
+  "motivo": "semana 7",
+  "tema": "bariatrica"
+ }
+]

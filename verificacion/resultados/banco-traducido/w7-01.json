@@ -1,0 +1,144 @@
+[
+ {
+  "k": "6a63cb4e78",
+  "estado": "nueva",
+  "stem": "Un hombre obeso de 55 años ingresa para someterse a una gastrectomía en manga como tratamiento de la obesidad. Sus comorbilidades incluyen diabetes e hipertensión arterial. Refiere que fue diagnosticado de «neumonía atípica» hace dos semanas y que ya terminó el tratamiento antibiótico. ¿Cuál de las siguientes medidas NO sería beneficiosa si se siguen las recomendaciones del Surgical Care Improvement Project (SCIP) para la atención preoperatoria y posoperatoria?",
+  "opts": [
+   "Utilizar una escala móvil de insulina para mantener la glucemia entre 80 y 120 mg/dL.",
+   "Recortar el vello abdominal con una máquina eléctrica antes de la cirugía.",
+   "Administrar anticoagulación profiláctica el primer día posoperatorio.",
+   "Administrar antibióticos dentro de la hora previa a la cirugía.",
+   "Suspender los antibióticos antes de finalizar el primer día posoperatorio."
+  ],
+  "ans": 0,
+  "why": "El control estricto de glucosa (80-120 mg/dL) no es lo recomendado: tras el estudio NICE-SUGAR (2009) el control estricto se asoció con peores resultados y la meta aceptada es mantener la glucemia por debajo de 180 mg/dL. Las demás sí son medidas SCIP beneficiosas: antibióticos dentro de la hora previa a la incisión, suspenderlos dentro de las 24 h, retirar el vello con máquina eléctrica (no rasurar) y profilaxis de TEV dentro de las 24 h de la cirugía.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE and Boards 3.ª ed., p. 33 del PDF (respuesta 11)",
+   "de Virgilio, Review of Surgery for ABSITE and Boards 3.ª ed., p. 30 del PDF (pregunta 11)",
+   "de Virgilio, Review of Surgery for ABSITE and Boards 3.ª ed., p. 425 del PDF (recomendaciones SCIP)"
+  ],
+  "nota": "Sin clave original en el lote. El libro responde esta misma pregunta con la opción de la escala de insulina 80-120 mg/dL.",
+  "tema": "bariatrica"
+ },
+ {
+  "k": "1c5bb12f53",
+  "estado": "nueva",
+  "stem": "Una mujer de 41 años acude al servicio de emergencias por dolor abdominal agudo intenso y náuseas, sin vómitos. Refiere antecedente de bypass gástrico en Y de Roux sin complicaciones realizado años atrás, pero niega otras cirugías abdominales. El examen abdominal muestra sensibilidad leve, sin defensa ni rebote. La tomografía revela dilatación del intestino delgado proximal, sin aire libre ni líquido intraabdominal. ¿Cuál es el siguiente paso más apropiado?",
+  "opts": [
+   "Recomendar comidas más pequeñas y frecuentes.",
+   "Laparotomía exploratoria.",
+   "Descompresión con sonda nasogástrica, seguida de una prueba con contraste hidrosoluble a las 24 horas.",
+   "Tratamiento antibiótico.",
+   "Endoscopia digestiva alta."
+  ],
+  "ans": 1,
+  "why": "Tras un bypass en Y de Roux, la obstrucción proximal con dolor intenso sugiere hernia interna con obstrucción en asa cerrada, que tiene alto riesgo de perforación y requiere exploración quirúrgica urgente. Las comidas pequeñas son para el dumping precoz; la sonda nasogástrica con contraste hidrosoluble es manejo conservador de la obstrucción adherencial y aquí no es apropiado; los antibióticos son para sobrecrecimiento bacteriano; la endoscopia sirve para gastritis por reflujo o úlcera marginal.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE and Boards 3.ª ed., p. 125 del PDF (respuesta 3)",
+   "de Virgilio, Review of Surgery for ABSITE and Boards 3.ª ed., p. 120 del PDF (pregunta 3)"
+  ],
+  "nota": "Sin clave original en el lote; en la imagen del original la B aparece marcada, coincide con el libro.",
+  "tema": "bariatrica"
+ },
+ {
+  "k": "e0919ffbcd",
+  "estado": "nueva",
+  "stem": "Tres años después de un bypass gástrico laparoscópico en Y de Roux, un hombre de 45 años presenta signos y síntomas de obstrucción del intestino delgado. Refiere una pérdida de peso de 150 libras. ¿Cuál es la etiología más probable?",
+  "opts": [
+   "Hernia interna.",
+   "Adherencias.",
+   "Compresión del asa de Roux debido a cicatrización del mesocolon.",
+   "Acodamiento de la yeyunoyeyunostomía.",
+   "Hernia incarcerada de la pared abdominal."
+  ],
+  "ans": 0,
+  "why": "Tras un bypass gástrico laparoscópico la causa más frecuente de obstrucción intestinal es la hernia interna (incidencia 1-5 %, p. ej. espacio de Petersen), a diferencia de la población general donde dominan las adherencias. La compresión del asa de Roux por cicatriz del mesocolon es la segunda causa, seguida de las adherencias; el acodamiento de la yeyunoyeyunostomía y la hernia de pared son menos frecuentes.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE and Boards 3.ª ed., p. 125 del PDF (respuesta 5)",
+   "de Virgilio, Review of Surgery for ABSITE and Boards 3.ª ed., p. 120 del PDF (pregunta 5)"
+  ],
+  "nota": "Sin clave original en el lote; la imagen del original marca A. El texto del lote estaba cortado (faltaba «un hombre» y «obstrucción del intestino delgado») y se reparó con el original.",
+  "tema": "bariatrica"
+ },
+ {
+  "k": "753a903bc9",
+  "estado": "dudosa",
+  "stem": "¿Cuál de las siguientes afirmaciones sobre el tratamiento de la obesidad es verdadera?",
+  "opts": [
+   "Las indicaciones para cirugía bariátrica incluyen un índice de masa corporal (IMC) mayor de 30 con comorbilidades relacionadas con el peso, o un IMC mayor de 35.",
+   "La sibutramina actúa inhibiendo la lipasa pancreática.",
+   "El bypass gástrico en Y de Roux no tiene un componente restrictivo.",
+   "El bypass gástrico en Y de Roux presenta una mortalidad a 30 días menor que la derivación biliopancreática.",
+   "Los pacientes con comorbilidades relacionadas con la obesidad no necesitan intentar primero un tratamiento no quirúrgico."
+  ],
+  "ans": null,
+  "why": "Pasada a dudosa por el supervisor: Dos opciones defendibles: la D es verdadera según ABSITE y Sabiston, pero la opción A (IMC >30 con comorbilidad o >35) coincide con la guía ASMBS/IFSO 2022 (PMID 36336720), que recomienda cirugía con IMC >35 sin importar las comorbilidades y la considera con IMC 30-34.9 y enfermedad metabólica. (El revisor había propuesto la opción D.) Comparado con la derivación biliopancreática, el bypass en Y de Roux tiene menor mortalidad a 30 días; Sabiston también muestra mortalidad de 0,11 % para el bypass frente a 1,9 % para DBP/cruce duodenal. Las otras son falsas: la indicación del libro es IMC >35 con comorbilidades o >40; el que inhibe la lipasa pancreática es el orlistat (la sibutramina bloquea la recaptación de serotonina); el bypass es una técnica mixta con componente restrictivo; y todos deben haber fracasado antes con manejo no quirúrgico.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE and Boards 3.ª ed., p. 126 del PDF (respuesta 7)",
+   "de Virgilio, Review of Surgery for ABSITE and Boards 3.ª ed., p. 121 del PDF (pregunta 7)",
+   "Sabiston 21.ª ed., p. 1209 del PDF (tabla 48.9)"
+  ],
+  "nota": "Sin clave original en el lote; la imagen marca D, coincide con el libro. Los criterios de IMC del libro son los clásicos (>35 con comorbilidades o >40); no pude acceder al texto de la guía ASMBS/IFSO 2022, que los modifica, pero D es verdadera con cualquiera de los criterios.",
+  "tema": "bariatrica"
+ },
+ {
+  "k": "6099dded04",
+  "estado": "nueva",
+  "stem": "¿Cuál de las siguientes afirmaciones sobre la enfermedad por cálculos biliares después de una cirugía para perder peso es verdadera?",
+  "opts": [
+   "La tasa de colecistectomía posoperatoria es la misma independientemente del tipo de cirugía bariátrica.",
+   "En la mayoría de los pacientes debe realizarse una colecistectomía profiláctica durante la cirugía bariátrica.",
+   "Se recomienda ursodiol durante seis meses después de un bypass gástrico.",
+   "La disminución de la secreción de calcio y mucina contribuye a la formación de cálculos biliares después de la cirugía bariátrica.",
+   "La colecistitis aguda después de una cirugía bariátrica es poco frecuente."
+  ],
+  "ans": 4,
+  "why": "Entre los pacientes que se hacen sintomáticos tras cirugía para bajar de peso, la colecistitis aguda es poco frecuente. Las otras son falsas: la colecistectomía posoperatoria es más común tras bypass que tras banda o manga; la colecistectomía profiláctica rutinaria no está respaldada por la ASMBS (tasa posoperatoria <15 %); la formación de cálculos se asocia a AUMENTO (no disminución) de calcio y mucina en la bilis; y el ursodiol reduce los cálculos tras bypass pero no se recomienda de rutina por falta de costo-efectividad.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE and Boards 3.ª ed., p. 126 del PDF (respuesta 9)",
+   "de Virgilio, Review of Surgery for ABSITE and Boards 3.ª ed., p. 127 del PDF (continuación de la respuesta 9)"
+  ],
+  "nota": "Sin clave original en el lote; la imagen marca E, coincide con el libro. La opción D está mal planteada a propósito (el libro dice «aumento»), por eso es falsa.",
+  "tema": "bariatrica"
+ },
+ {
+  "k": "4c28b8fe6e",
+  "estado": "nueva",
+  "stem": "¿Cuál es la primera manifestación de una fuga gástrica después de un bypass gástrico en Y de Roux?",
+  "opts": [
+   "Dolor abdominal.",
+   "Taquicardia.",
+   "Náuseas.",
+   "Aumento de la glucemia sérica.",
+   "Taquipnea."
+  ],
+  "ans": 1,
+  "why": "Las primeras manifestaciones de una fuga gástrica tras bypass en Y de Roux son taquicardia y fiebre; puede acompañarse después de taquipnea, dolor abdominal, dolor torácico, oliguria o hipotensión. Por eso el dolor, las náuseas, la glucemia y la taquipnea no son la primera señal.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE and Boards 3.ª ed., p. 127 del PDF (respuesta 10)",
+   "de Virgilio, Review of Surgery for ABSITE and Boards 3.ª ed., p. 121 del PDF (pregunta 10)"
+  ],
+  "nota": "Sin clave original en el lote; la imagen marca B, coincide con el libro. El texto del lote estaba cortado y se reparó con el original.",
+  "tema": "bariatrica"
+ },
+ {
+  "k": "c8d56dca60",
+  "estado": "nueva",
+  "stem": "Un hombre de 45 años con antecedente de colocación laparoscópica de una banda gástrica hace cinco años acude a emergencias por dolor en el sitio del puerto de acceso. Notó el dolor varios días después de que ajustaran la banda en consulta. El sitio está eritematoso, caliente y doloroso a la palpación. El paciente está afebril y normotenso. ¿Cuál es el siguiente paso más apropiado?",
+  "opts": [
+   "Tomografía computarizada de abdomen.",
+   "Hospitalización, antibióticos intravenosos y reposición de líquidos.",
+   "Endoscopia digestiva alta.",
+   "Incisión y drenaje.",
+   "Alta con antibióticos orales."
+  ],
+  "ans": 0,
+  "why": "El eritema del puerto tras un ajuste puede ser erosión de la banda hacia el estómago, no una simple infección del puerto; el primer paso es una TC de abdomen. Si se confirma, se desinfla el puerto y se programa retiro laparoscópico de la banda. La endoscopia puede pasar por alto una erosión parcial y la incisión y drenaje no está indicada porque no hay absceso.",
+  "fuentes": [
+   "de Virgilio, Review of Surgery for ABSITE and Boards 3.ª ed., p. 127 del PDF (respuesta 11)",
+   "de Virgilio, Review of Surgery for ABSITE and Boards 3.ª ed., p. 121 del PDF (pregunta 11)"
+  ],
+  "nota": "Sin clave original en el lote; la imagen marca A, coincide con el libro. El libro no discute explícitamente las opciones B y E, solo indica que el primer paso es la TC.",
+  "tema": "bariatrica"
+ }
+]

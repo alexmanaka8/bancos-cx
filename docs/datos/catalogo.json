@@ -16,21 +16,21 @@
    "nombre": "Pretest Cx Generales 2024-2",
    "tipo": "preguntas",
    "url": "banco.html?id=pretest-2024",
-   "n": 98,
-   "conClave": 98,
+   "n": 102,
+   "conClave": 102,
    "secciones": 20,
-   "verificadas": 98,
-   "altoValor": 8
+   "verificadas": 102,
+   "altoValor": 9
   },
   {
    "id": "final-2021",
    "nombre": "Final Cx General 2021-2 (aula virtual)",
    "tipo": "preguntas",
    "url": "banco.html?id=final-2021",
-   "n": 38,
-   "conClave": 38,
+   "n": 37,
+   "conClave": 37,
    "secciones": 0,
-   "verificadas": 38,
+   "verificadas": 37,
    "altoValor": 1
   },
   {
@@ -49,22 +49,22 @@
    "nombre": "Banco traducido Cx 1",
    "tipo": "preguntas",
    "url": "banco.html?id=banco-traducido",
-   "n": 219,
-   "conClave": 219,
+   "n": 225,
+   "conClave": 225,
    "secciones": 8,
-   "verificadas": 219,
-   "altoValor": 94
+   "verificadas": 225,
+   "altoValor": 96
   },
   {
    "id": "lozano",
    "nombre": "Banco Lozano",
    "tipo": "preguntas",
    "url": "banco.html?id=lozano",
-   "n": 649,
-   "conClave": 649,
+   "n": 659,
+   "conClave": 659,
    "secciones": 21,
-   "verificadas": 649,
-   "altoValor": 126
+   "verificadas": 659,
+   "altoValor": 128
   },
   {
    "id": "simulacros",
@@ -224,7 +224,7 @@
    "nombre": "Complicaciones quirúrgicas y antibioticoterapia",
    "clase": "11",
    "semana": 2,
-   "n": 38,
+   "n": 37,
    "alto": 14
   },
   {
@@ -382,16 +382,24 @@
    "nombre": "Cirugía bariátrica y metabólica",
    "clase": "33",
    "semana": 7,
-   "n": 2,
-   "alto": 0
+   "n": 17,
+   "alto": 4
   },
   {
    "id": "trasplantes",
    "nombre": "Trasplantes y procura de órganos",
    "clase": "34",
    "semana": 7,
-   "n": 1,
+   "n": 3,
    "alto": 0
+  },
+  {
+   "id": "etica",
+   "nombre": "Ética y profesionalismo en cirugía",
+   "clase": "35",
+   "semana": 7,
+   "n": 3,
+   "alto": 1
   },
   {
    "id": "onco-digestivo",

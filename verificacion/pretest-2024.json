@@ -4237,5 +4237,232 @@
   ],
   "tema": "trauma",
   "nota": "Sin clave original. El libro dice que la neuropraxia no causa dolor con la distensión pasiva (Sabiston p. 1999)."
+ },
+ "56809cdfca": {
+  "k": "56809cdfca",
+  "estado": "confirmada",
+  "stem": "Paciente que será operado por colecistitis aguda. En relación al consentimiento informado:",
+  "opts": [
+   "Constituye una exoneración de responsabilidad",
+   "No considera la probabilidad de éxito.",
+   "Incluye riesgos relacionados con la intervención",
+   "Descripción del procedimiento en términos técnicos."
+  ],
+  "ans": 2,
+  "why": "Sabiston indica que los componentes habituales del diálogo del consentimiento incluyen el diagnóstico, la intervención propuesta, los riesgos relacionados con la intervención, la probabilidad de éxito, la capacidad mental del paciente y las alternativas de tratamiento. Por eso C es correcta y B es falsa (sí considera la probabilidad de éxito). D es incorrecta porque el libro pide comunicar con claridad y evitar la jerga técnica. A no figura entre los fines ni los componentes del consentimiento: es un proceso de comunicación de riesgos y beneficios, no una exoneración.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 213 del PDF"
+  ],
+  "nota": "MAL HECHA: en el original la opción D trae basura de texto (\"términLoos\"); el extractor además había cortado el enunciado. La clave original (C, resaltado) coincide con Sabiston. La opción A no se menciona de forma directa en la fuente; se descarta por no ser componente del consentimiento.",
+  "tema": "etica"
+ },
+ "6343782792": {
+  "k": "6343782792",
+  "estado": "confirmada",
+  "stem": "Paciente que será operado por colecistitis aguda. En relación al consentimiento informado",
+  "opts": [
+   "Incluye riesgos reales y potenciales del procedimiento",
+   "Constituye una exoneración de responsabilidad",
+   "Incluye nombre y firma del médico o enfermera",
+   "Descripción del procedimiento en términos técnicos."
+  ],
+  "ans": 0,
+  "why": "Sabiston exige la comunicación exhaustiva, transparente y clara de los riesgos perioperatorios y los beneficios potenciales, y lista entre los componentes del consentimiento los riesgos relacionados con la intervención, junto con los posibles inconvenientes y complicaciones. Por eso A es la correcta. D es incorrecta porque el libro indica evitar la jerga técnica. B y C no figuran entre los componentes del consentimiento que describe la fuente (no es una exoneración de responsabilidad ni su contenido esencial es la firma de personal sanitario).",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 213 del PDF"
+  ],
+  "nota": "Clave original: A (resaltado), coincide. La opción A está redactada como \"riesgos reales y potenciales\"; Sabiston dice \"riesgos relacionados con la intervención\" y \"posibles inconvenientes y complicaciones\" (equivalente). Es la misma pregunta que la anterior (k 56809cdfca) con otras opciones.",
+  "tema": "etica"
+ },
+ "b33e97a986": {
+  "k": "b33e97a986",
+  "estado": "confirmada",
+  "stem": "Paciente varón de 35 años con IMC de 42 y resistencia a la insulina, las patologías a descartar que contraindiquen la cirugía bariátrica incluyen, excepto",
+  "opts": [
+   "Sd. Prader Willi",
+   "Esteatohepatitis crónica",
+   "Alcoholismo",
+   "Colitis Ulcerativa"
+  ],
+  "ans": 1,
+  "why": "Sabiston dice que la esteatohepatitis no alcohólica no es una contraindicación para la cirugía bariátrica si no hay cirrosis, hipertensión portal o descompensación hepatocelular; incluso la cirugía mejora su pronóstico. En cambio, el síndrome de Prader-Willi es una contraindicación absoluta, el criterio de selección exige no tener dependencia del alcohol (Giménez también lista el abuso de alcohol como contraindicación), y la enfermedad inflamatoria intestinal figura entre las contraindicaciones de la banda gástrica.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1200 del PDF",
+   "Sabiston 21.ª ed., p. 1198 del PDF",
+   "Giménez, Cirugía 2.ª ed., p. 918 del PDF"
+  ],
+  "nota": "Clave original: B (resaltado), coincide. MAL HECHA: el original trae erratas (\"aflos\", \"Willl\") y el extractor omitió \"descartar\". Matiz: Sabiston lista la enfermedad inflamatoria intestinal como contraindicación específicamente de la banda gástrica ajustable, no de toda cirugía bariátrica; aun así es la opción con respaldo frente a la esteatohepatitis, que el libro dice expresamente que no contraindica.",
+  "tema": "bariatrica"
+ },
+ "aaa36ae053": {
+  "k": "aaa36ae053",
+  "estado": "dudosa",
+  "stem": "El porcentaje actual de obesidad en el Perú es del:",
+  "opts": [
+   "20 al 30 %.",
+   "Mayor al 26%.",
+   "Menor del 10 %",
+   "10 al 20 %"
+  ],
+  "ans": null,
+  "why": "Los libros de la carpeta (Sabiston, Giménez, ABSITE) no traen cifras de prevalencia de obesidad en el Perú. En la literatura, un análisis de la ENDES 2015-2024 (preprint, no revisado por pares) reporta una prevalencia de IMC >= 30 en adultos de 20,4% en 2015 y 29,1% en 2024. Con una cifra de ese orden, tanto \"20 al 30 %\" como \"Mayor al 26%\" son verdaderas, y la respuesta depende del año de la encuesta que usó el docente, dato que el enunciado no da (\"actual\"). Sin una fuente oficial revisada por pares que fije la cifra y con dos opciones defendibles, no se puede decidir.",
+  "fuentes": [
+   "Trends in obesity and socioeconomic status in the Peruvian population 2015-2024 (preprint, Research Square, doi 10.21203/rs.3.rs-10008795/v1)"
+  ],
+  "nota": "Clave original: B (resaltado); probablemente toma una cifra de clase (>26%). No se pudo confirmar con una fuente oficial usable (INEI/ENDES) ni con los libros. Faltaría el año o la fuente de la cifra.",
+  "tema": "bariatrica"
+ },
+ "c66a9fef39": {
+  "k": "c66a9fef39",
+  "estado": "confirmada",
+  "stem": "La preparación perioperatoria del paciente que se someterá a cirugía bariátrica incluye, excepto:",
+  "opts": [
+   "Antibioticoprofilaxis con ceftriaxona de rutina",
+   "Dieta hipocalórica para reducción del lóbulo izquierdo hepático.",
+   "Uso de Enoxaparina para pacientes con IMC alto y enfermedad vascular periférica.",
+   "Uso de CPAP postoperatoria a pacientes con apnea obstructiva del sueño."
+  ],
+  "ans": 0,
+  "why": "Para la cirugía bariátrica Sabiston indica una cefalosporina de primera generación (cefazolina) preoperatoria, a dosis ajustada al peso y durante menos de 24 h; la ceftriaxona no figura como profilaxis de la cirugía digestiva con entrada a la luz (bariátrica). Las demás sí se recomiendan: restricción calórica de 5 a 10 días en esteatosis con lóbulo izquierdo agrandado, heparina de bajo peso molecular en pacientes de riesgo de TEV según su valoración individual, y CPAP/BiPAP postoperatorio en apnea del sueño.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1199 del PDF",
+   "Sabiston 21.ª ed., p. 1200 del PDF",
+   "Sabiston 21.ª ed., p. 233 del PDF"
+  ],
+  "nota": "INDIRECTA: la fuente dice que la profilaxis es cefazolina y no menciona la ceftriaxona para bariátrica; el error de A se deduce de eso. Enoxaparina en \"enfermedad vascular periférica\" no está nombrada literalmente; Sabiston respalda heparina de bajo peso molecular según riesgo individual de TEV. Clave original: A (resaltado), coincide. MAL HECHA: erratas en el original (\"perioperatoriaa\") y el extractor cortó el enunciado y las opciones.",
+  "tema": "bariatrica"
+ },
+ "7daf4581c6": {
+  "k": "7daf4581c6",
+  "estado": "dudosa",
+  "stem": "Los pacientes con exceso de adiposidad poseen un incremento del riesgo de desarrollar neoplasias debido a:",
+  "opts": [
+   "Incremento y aceleración de la apoptosis celular",
+   "Resistencia a la insulina",
+   "Incremento de los niveles séricos de progestágenos.",
+   "Angiogénesis"
+  ],
+  "ans": null,
+  "why": "Pasada a dudosa por el supervisor: La angiogénesis no se pudo respaldar ni descartar con los libros; podría ser otra opción defendible. (El revisor había propuesto la opción B.) Sabiston explica que el exceso de tejido adiposo genera resistencia funcional a la insulina con hiperinsulinemia crónica, que aumenta el riesgo de cáncer de colon y endometrio y probablemente de otros tejidos. Es un mecanismo citado de forma directa. La obesidad eleva los estrógenos (no los progestágenos), y el libro no describe un aumento de la apoptosis como mecanismo, que de hecho sería protector.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 682 del PDF",
+   "Sabiston 21.ª ed., p. 1193 del PDF"
+  ],
+  "nota": "Clave original: B (resaltado), coincide. La angiogénesis no se menciona en las páginas citadas de Sabiston como mecanismo de la obesidad; no se pudo respaldar ni descartar con los libros, por lo que la respuesta se apoya en el mecanismo que el libro sí cita.",
+  "tema": "bariatrica"
+ },
+ "426b25d896": {
+  "k": "426b25d896",
+  "estado": "confirmada",
+  "stem": "Son factores etiopatógenicos de obesidad, excepto:",
+  "opts": [
+   "Mutaciones genéticas",
+   "Cambios microbioma intestinal",
+   "Disminución producción de grelina por el fundo gástrico",
+   "Socio económicos."
+  ],
+  "ans": 2,
+  "why": "Sabiston describe la obesidad como multifactorial: predisposición genética (FTO, MC4R, mutaciones monogénicas), alteración del microbioma intestinal y factores como el nivel de ingresos. La grelina, producida en el fundus gástrico, es la hormona orexígena: sus concentraciones elevadas aumentan la ingesta de alimentos, de modo que una disminución de su producción no causa obesidad.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1192 del PDF"
+  ],
+  "nota": "Clave original: C (resaltado), coincide.",
+  "tema": "bariatrica"
+ },
+ "faaef5cfad": {
+  "k": "faaef5cfad",
+  "estado": "dudosa",
+  "stem": "Mujer de 26 años con IMC de 48 y diabetes mellitus, será sometido a una cirugía bariátrica. Respecto a la dieta preoperatoria que iniciará la paciente es cierto que:",
+  "opts": [
+   "Debe perder al menor 20% de su peso preoperatorio.",
+   "Está constituida por dieta hipograsa, normocalórica con suplementación proteica",
+   "Debe durar no más de 7 días preoperatorios.",
+   "La finalidad es disminuir el depósito graso del hígado y mesenterio y reducir el riesgo de complicaciones intra y postoperatorias."
+  ],
+  "ans": null,
+  "why": "Pasada a dudosa por el supervisor: Ninguna fuente nombra el mesenterio; la clave solo se confirma por descarte de las otras opciones. (El revisor había propuesto la opción D.) Sabiston indica restricción calórica antes de la cirugía en pacientes con esteatosis hepática agrandada, porque el lóbulo izquierdo hepático grande limita la vía laparoscópica; una revisión sistemática encontró que la dieta hipocalórica reduce el volumen hepático y que las dietas de muy bajo aporte calórico reducen las complicaciones perioperatorias (OR 0,59). A es falsa: el consenso citado por Giménez recomienda perder al menos 8% del peso, no 20%. B es falsa porque la dieta es hipocalórica, no normocalórica. C es falsa porque las dietas estudiadas duran de 2 a 4 semanas (Sabiston habla de 5 a 10 días como mínimo útil).",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1200 del PDF",
+   "Giménez, Cirugía 2.ª ed., p. 920 del PDF",
+   "Low-energy diets before metabolic bariatric surgery: systematic review (PMID 39627030)",
+   "Effectiveness and safety of preoperative nutritional interventions in metabolic and bariatric surgery: meta-analysis (PMID 40362842)"
+  ],
+  "nota": "INDIRECTA: ninguna fuente nombra el mesenterio ni enuncia literalmente la finalidad de D; se confirma por la reducción de volumen hepático y de complicaciones, y por refutar A, B y C. Clave original: D (resaltado), coincide.",
+  "tema": "bariatrica"
+ },
+ "88cc79a9b9": {
+  "k": "88cc79a9b9",
+  "estado": "dudosa",
+  "stem": "Mujer de 63 años con antecedente de obesidad mórbida con más de 10 años refractario a tratamiento médico y farmacológico. En su control ginecológico se debería descartar las neoplasias de, excepto:",
+  "opts": [
+   "Vulvar",
+   "Mama",
+   "Endometrio",
+   "Cérvix"
+  ],
+  "ans": null,
+  "why": "Pasada a dudosa por el supervisor: Pregunta EXCEPTO: ninguna fuente dice que la obesidad no se asocie al cáncer de vulva; la clave solo se deduce de que no aparece en la lista del libro. (El revisor había propuesto la opción A.) Sabiston lista los cánceres con riesgo aumentado en la obesidad: mama (posmenopáusica), endometrio, ovarios y cuello uterino, entre otros. El cáncer de vulva no figura en esa lista, por lo que es la excepción.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1193 del PDF"
+  ],
+  "nota": "INDIRECTA: la respuesta se deduce de que la vulva no aparece en la lista del libro; ninguna fuente afirma que la obesidad no se asocie con cáncer vulvar. Clave original: A (resaltado), coincide.",
+  "tema": "bariatrica"
+ },
+ "5853fe6da2": {
+  "k": "5853fe6da2",
+  "estado": "dudosa",
+  "stem": "Los cuidados postoperatorios de un paciente sometido a un bypass gástrico de una sola anastomosis (BAGUA), como procedimiento bariátrico, son los siguientes excepto:",
+  "opts": [
+   "Analgesia con AINES potentes.",
+   "Evitar la sobrecarga hídrica con cristaloides.",
+   "Profilaxis antitrombótica con enoxaparina.",
+   "Uso de antieméticos potentes como ondasentrón."
+  ],
+  "ans": null,
+  "why": "Pasada a dudosa por el supervisor: La pregunta es sobre el BAGUA (bypass de una anastomosis), pero la fuente solo habla del bypass en Y de Roux; la clave se deduce. (El revisor había propuesto la opción A.) Tras la derivación gástrica la úlcera anastomótica aparece en el 2 a 10% de los casos y su tratamiento incluye evitar los antiinflamatorios no esteroideos; además los protocolos posquirúrgicos bariátricos usan analgesia multimodal sin opioides y limitan los líquidos intravenosos. La profilaxis de la TVP con heparina de bajo peso molecular reduce el TEV al 0,23%, y las náuseas y vómitos se tratan de forma intensiva. Por tanto, los AINE potentes son lo que no se indica.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1212 del PDF",
+   "Sabiston 21.ª ed., p. 1208 del PDF"
+  ],
+  "nota": "INDIRECTA: Sabiston habla de la derivación gástrica en Y de Roux y no menciona el bypass de una anastomosis (BAGUA/OAGB) ni el ondansetrón en bariátrica; se extrapola por tener también una anastomosis gastroyeyunal. Clave original: A (resaltado), coincide. MAL HECHA: erratas en el original (\"prodecimiento\", \"ondasentrón\").",
+  "tema": "bariatrica"
+ },
+ "351908ca5d": {
+  "k": "351908ca5d",
+  "estado": "dudosa",
+  "stem": "Las comorbilidades incrementan el riesgo de muerte en el paciente con obesidad por los sgtes, excepto:",
+  "opts": [
+   "Diabetes",
+   "Cirrosis",
+   "Colecistitis aguda",
+   "Cáncer"
+  ],
+  "ans": null,
+  "why": "Sabiston asocia la obesidad con diabetes tipo 2 y con múltiples cánceres, y con esteatohepatitis no alcohólica y colelitiasis; no lista la cirrosis ni la colecistitis aguda como comorbilidades que aumenten la mortalidad. Como es una pregunta de tipo excepto, dos opciones (cirrosis y colecistitis aguda) carecen de respaldo directo en los libros, y el enunciado no indica qué fuente define las comorbilidades que elevan el riesgo de muerte. No se puede decidir sin elegir por descarte.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1193 del PDF"
+  ],
+  "nota": "Clave original: C (resaltado); es plausible (la colelitiasis se asocia a la obesidad pero no se cita como causa de muerte), pero no hay fuente que lo demuestre. Falta una fuente que enumere las causas de mortalidad ligadas a la obesidad.",
+  "tema": "bariatrica"
+ },
+ "c803e4ceaf": {
+  "k": "c803e4ceaf",
+  "estado": "dudosa",
+  "stem": "Las hormonas relacionadas al incremento o disminución del apetito, causantes de obesidad mórbida incluye, excepto:",
+  "opts": [
+   "Grelina",
+   "GLP 1",
+   "Péptido YY",
+   "Pepsina"
+  ],
+  "ans": null,
+  "why": "Pasada a dudosa por el supervisor: Pregunta EXCEPTO: el péptido YY no aparece en los libros, así que una opción queda sin respaldo. (El revisor había propuesto la opción D.) Sabiston describe la grelina como la hormona orexígena (del hambre) y el GLP-1 con efectos anorexígenos, ambos ligados al control del apetito. La pepsina, en cambio, es una enzima proteolítica gástrica (derivada del pepsinógeno) que participa en la digestión de proteínas, no una hormona reguladora del apetito.",
+  "fuentes": [
+   "Sabiston 21.ª ed., p. 1192 del PDF",
+   "Sabiston 21.ª ed., p. 1197 del PDF",
+   "Sabiston 21.ª ed., p. 1227 del PDF"
+  ],
+  "nota": "INDIRECTA: el papel del péptido YY en el apetito no se encontró en los libros de la carpeta; la clave se apoya en que la pepsina es una enzima digestiva (directo) y en que grelina y GLP-1 sí regulan el apetito. Clave original: D (resaltado), coincide.",
+  "tema": "bariatrica"
  }
 }

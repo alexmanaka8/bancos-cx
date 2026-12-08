@@ -35,12 +35,16 @@
   "7fdb23f9e4": "Depende de la pregunta anterior del banco (el mismo paciente hispano de 30 años con absceso hepático); sola no trae todos los datos del caso.",
   "8b3d8d964e": "Usa el nombre antiguo 'absceso pancreático'; hoy una colección con gas tras pancreatitis se llama necrosis infectada. Es la única opción infectada, por eso la clave se mantiene.",
   "cf555c161f": "La opción E venía pegada con texto de la C ('Yeyuno.Segunda porción del duodeno.').",
-  "b12fa85242": "Pregunta EXCEPTO cuya respuesta es 'Ninguna (N.A.)'; la opción A junta dos gérmenes en una sola opción."
+  "b12fa85242": "Pregunta EXCEPTO cuya respuesta es 'Ninguna (N.A.)'; la opción A junta dos gérmenes en una sola opción.",
+  "c047a4d590": "La opción B está cortada (\"...al momento de la\")."
  },
  "pretest-2024": {
   "f861052452": "La opción C está mal escrita en el original (repite 'calcio').",
   "c1369bf0cb": "La mejor prueba según la guía WSES (TC con contraste) no está entre las opciones.",
-  "cdc175a5bd": "La opción B está mal escrita ('cólices colecistitis aguda')."
+  "cdc175a5bd": "La opción B está mal escrita ('cólices colecistitis aguda').",
+  "56809cdfca": "La opción D tiene texto basura en el original ('términLoos').",
+  "b33e97a986": "Erratas en el original ('aflos', 'Willl').",
+  "c66a9fef39": "Errata en el original ('perioperatoriaa')."
  },
  "recopilacion-2021": {
   "75d985761d": "El resultado depende de la fórmula de agua corporal (50% o 60% del peso) y la unidad de las opciones está mal (debe ser mEq, no mEq/L).",
