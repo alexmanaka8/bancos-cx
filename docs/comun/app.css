@@ -1,11 +1,11 @@
 /* Estilos comunes: menú con secciones, motor de preguntas, estadísticas y biblioteca.
-   Identidad: azul clínico + ámbar, tipografía Newsreader / IBM Plex Sans. */
+   Identidad: grafito + coral (antes azul clínico), tipografía Newsreader / IBM Plex Sans. */
 :root{
-  --bg:#F2F4F7; --surface:#FCFDFE; --raised:#E7ECF2; --neutro:#C9D3DF; --ink:#0F1D2E; --muted:#4A5A6E; --line:#D5DCE6;
-  --accent:#1E5FA8; --accent-ink:#FFFFFF; --accent-soft:#DCE8F6; --amber:#F2B134; --amber-ink:#3A2600; --amber-soft:#FCEFD2;
-  --ok:#1C7A43; --ok-soft:#DFF2E6; --bad:#B42B23; --bad-soft:#FBE4E1; --warn:#8F5600; --warn-soft:#FBEED6;
-  --grad:linear-gradient(135deg,#1E5FA8 0%,#2C7BC9 55%,#3E93D6 100%);
-  --sombra:0 1px 2px rgba(15,29,46,.06),0 4px 14px rgba(15,29,46,.06);
+  --bg:#F4F3F1; --surface:#FFFFFF; --raised:#ECEAE7; --neutro:#D3D0CB; --ink:#1A1A1A; --muted:#5A5753; --line:#E0DDD8;
+  --accent:#C2410C; --accent-ink:#FFFFFF; --accent-soft:#FCE5DA; --amber:#F5B82E; --amber-ink:#3A2600; --amber-soft:#FCF0D2;
+  --ok:#1C7A43; --ok-soft:#DFF2E6; --bad:#BE123C; --bad-soft:#FDE4EA; --warn:#8F5600; --warn-soft:#FBEED6;
+  --grad:linear-gradient(135deg,#232323 0%,#2F2F2F 60%,#3B3B3B 100%);
+  --sombra:0 1px 2px rgba(20,20,20,.06),0 4px 14px rgba(20,20,20,.06);
   --f-display:"Newsreader",Georgia,"Times New Roman",serif;
   --f-body:"IBM Plex Sans",-apple-system,"Segoe UI",system-ui,sans-serif;
   --f-mono:"JetBrains Mono",ui-monospace,"SF Mono",Menlo,monospace;
@@ -13,15 +13,15 @@
   --r:10px; --nav-h:64px; --nav-w:236px;
 }
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
-  --bg:#0B1C33; --surface:#132A4A; --raised:#17325A; --neutro:#2D4A74; --ink:#EDF2F8; --muted:#AEBED3; --line:#24406A;
-  --accent:#7FB2EE; --accent-ink:#08172B; --accent-soft:#1B3B66; --amber:#F2B134; --amber-ink:#2A1B00; --amber-soft:#3A2B12;
-  --ok:#6DD69A; --ok-soft:#123A2A; --bad:#FF8F86; --bad-soft:#3E1D22; --warn:#F2B865; --warn-soft:#3A2B12; --on-ok:#062315; --on-bad:#3A0905;
-  --grad:linear-gradient(135deg,#17406F 0%,#1D5490 60%,#2563A6 100%); --sombra:0 1px 2px rgba(0,0,0,.25),0 6px 18px rgba(0,0,0,.18); color-scheme:dark}}
+  --bg:#141414; --surface:#1F1F1F; --raised:#2A2A2A; --neutro:#3D3D3D; --ink:#F2F2F2; --muted:#ABABAB; --line:#333333;
+  --accent:#FF8A65; --accent-ink:#2A0E04; --accent-soft:#3D241B; --amber:#FFD166; --amber-ink:#2A1B00; --amber-soft:#3A3019;
+  --ok:#7BD88F; --ok-soft:#173A20; --bad:#FF6B81; --bad-soft:#3D1A20; --warn:#FFD166; --warn-soft:#3A3019; --on-ok:#06230F; --on-bad:#3A0510;
+  --grad:linear-gradient(135deg,#2A2320 0%,#382B26 60%,#46322A 100%); --sombra:0 1px 2px rgba(0,0,0,.3),0 6px 18px rgba(0,0,0,.22); color-scheme:dark}}
 :root[data-theme="dark"]{
-  --bg:#0B1C33; --surface:#132A4A; --raised:#17325A; --neutro:#2D4A74; --ink:#EDF2F8; --muted:#AEBED3; --line:#24406A;
-  --accent:#7FB2EE; --accent-ink:#08172B; --accent-soft:#1B3B66; --amber:#F2B134; --amber-ink:#2A1B00; --amber-soft:#3A2B12;
-  --ok:#6DD69A; --ok-soft:#123A2A; --bad:#FF8F86; --bad-soft:#3E1D22; --warn:#F2B865; --warn-soft:#3A2B12; --on-ok:#062315; --on-bad:#3A0905;
-  --grad:linear-gradient(135deg,#17406F 0%,#1D5490 60%,#2563A6 100%); --sombra:0 1px 2px rgba(0,0,0,.25),0 6px 18px rgba(0,0,0,.18); color-scheme:dark}
+  --bg:#141414; --surface:#1F1F1F; --raised:#2A2A2A; --neutro:#3D3D3D; --ink:#F2F2F2; --muted:#ABABAB; --line:#333333;
+  --accent:#FF8A65; --accent-ink:#2A0E04; --accent-soft:#3D241B; --amber:#FFD166; --amber-ink:#2A1B00; --amber-soft:#3A3019;
+  --ok:#7BD88F; --ok-soft:#173A20; --bad:#FF6B81; --bad-soft:#3D1A20; --warn:#FFD166; --warn-soft:#3A3019; --on-ok:#06230F; --on-bad:#3A0510;
+  --grad:linear-gradient(135deg,#2A2320 0%,#382B26 60%,#46322A 100%); --sombra:0 1px 2px rgba(0,0,0,.3),0 6px 18px rgba(0,0,0,.22); color-scheme:dark}
 
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;-webkit-tap-highlight-color:transparent}
@@ -121,8 +121,8 @@ body.shell{padding:0}
 .chips-ro a{display:inline-block;padding:5px 11px;border-radius:99px;background:rgba(255,255,255,.15);color:#fff;text-decoration:none;font-size:14px;line-height:1.3}
 .chips-ro a:hover{background:rgba(255,255,255,.26)}
 .semana-hoy .aviso{font-size:14px;margin:8px 0 0;padding:8px 10px;border-radius:10px;background:rgba(0,0,0,.18)}
-.semana-hoy .track{background:rgba(255,255,255,.2)} .semana-hoy .track .ok{background:#fff}
-.semana-hoy .btn{background:#fff;color:#123B6B} .semana-hoy .btn.amber{background:var(--amber);color:var(--amber-ink)}
+.semana-hoy .track{background:rgba(255,255,255,.2)} .semana-hoy .track .ok{background:#FF8A65}
+.semana-hoy .btn{background:#fff;color:#1A1A1A} .semana-hoy .btn.amber{background:var(--amber);color:var(--amber-ink)}
 .semana-hoy .btn.ghost{background:transparent;color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.5)}
 .opciones{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 @media (min-width:700px){.opciones{grid-template-columns:repeat(4,1fr)}}

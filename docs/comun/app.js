@@ -107,7 +107,7 @@ const App = (() => {
     if (t === 'light' || t === 'dark') el.setAttribute('data-theme', t); else el.removeAttribute('data-theme');
     const oscuro = t === 'dark' || (t !== 'light' && window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches);
     const m = document.querySelector('meta[name="theme-color"]');
-    if (m) m.setAttribute('content', oscuro ? '#0B1C33' : '#1E5FA8');
+    if (m) m.setAttribute('content', oscuro ? '#141414' : '#232323');
   }
   function fijarTema(t) { guardarAjustes({ tema: t }); aplicarTema(t); }
   aplicarTema(ajustes().tema);

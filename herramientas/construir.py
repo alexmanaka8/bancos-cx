@@ -320,7 +320,7 @@ def fuentes_locales(url_css):
 
 
 CABECERA_PWA = '''<link rel="manifest" href="../../manifest.webmanifest">
-<meta name="theme-color" content="#1E5FA8">
+<meta name="theme-color" content="#232323">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Bancos Cx">
