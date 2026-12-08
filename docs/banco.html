@@ -26,16 +26,17 @@
     </header>
     <div id="continuarBox"></div>
     <div class="panel" style="margin-top:14px">
-      <div class="field" id="fSecciones" hidden>
-        <div class="field-head"><h3 id="tituloSecciones">Temas</h3><button type="button" class="linkbtn mini" id="todosSec">Todos</button></div>
+      <details class="field plegable" id="fSecciones" hidden>
+        <summary><h3 id="tituloSecciones">Temas</h3><span class="resumen-sel" id="resumenSec"></span><span class="chev" aria-hidden="true"></span></summary>
+        <div class="field-head"><span class="muted" style="font-size:14px">Desmarca lo que no quieras practicar</span><button type="button" class="linkbtn mini" id="todosSec">Todos</button></div>
         <div class="checklist" id="secciones"></div>
-      </div>
+      </details>
       <div class="field"><h3>Qué preguntas</h3><div class="chips" id="filtro"></div></div>
       <div class="field"><h3>Cuántas</h3><div class="chips" id="cantidad"></div></div>
       <div class="field" style="display:grid;gap:2px">
         <label class="check"><input type="checkbox" id="mezclar" checked> Mezclar el orden</label>
       </div>
-      <button class="btn block" id="empezar" type="button">Empezar</button>
+      <div class="cta-fija"><button class="btn block" id="empezar" type="button">Empezar</button></div>
     </div>
     <p class="muted" style="font-size:14px;margin-top:14px" id="notaClave"></p>
     <div style="margin-top:6px"><button class="linkbtn danger" id="borrar" type="button">Borrar mi progreso en este banco</button></div>
@@ -193,6 +194,8 @@ function renderSetup() {
   if (secsVisibles.length > 1) {
     $('#fSecciones').hidden = false;
     $('#todosSec').textContent = cfg.secs ? 'Marcar todos' : 'Todos marcados';
+    const nSec = cfg.secs ? cfg.secs.size : secsVisibles.length;
+    $('#resumenSec').textContent = cfg.secs ? `${nSec} de ${secsVisibles.length}` : `Todos (${secsVisibles.length})`;
     $('#secciones').innerHTML = secsVisibles.map(([s, n]) => `<label class="ck"><input type="checkbox" data-sec="${esc(s)}" ${!cfg.secs || cfg.secs.has(s) ? 'checked' : ''}><span class="nm">${esc(s)}</span><span class="ct">${n}</span></label>`).join('');
   }
   const nF = Q.filter(q => P.hist[q.id] && P.hist[q.id].last === false).length;
@@ -371,15 +374,17 @@ function renderQ() {
   $('#salir').textContent = sim ? 'Salir' : 'Pausar';
   $('#barra').style.width = `${Object.keys(S.ans).length / S.ids.length * 100}%`;
 
-  let h = '<div class="meta">';
+  const marcada = !!P.flag[q.id];
+  let h = `<div class="qhead"><div class="meta">`;
   if (q.rep) h += `<span class="pill amber">⭐ Alto valor</span>`;
   if (!sim) {
     if (UN_TEMA) h += `<span class="pill">${esc(q.bn)}</span>`;
     else if (grupo(q)) h += `<span class="pill">${esc(grupo(q))}</span>`;
   }
   if (q.mal) h += '<span class="pill warn">⚠ Posible pregunta mal hecha</span>';
-  if (P.flag[q.id]) h += '<span class="pill warn">⚑ marcada</span>';
-  h += `</div><p class="stem">${esc(q.stem)}</p><ol class="opts">`;
+  h += `</div><button type="button" class="marca" data-accion="flag" aria-pressed="${marcada}" title="${sim ? 'Marcar como dudosa' : 'Marcar para repasar'} (M)">` +
+    `<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M6 3h12v18l-6-4.5L6 21z" fill="${marcada ? 'currentColor' : 'none'}" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>` +
+    `<span>${marcada ? 'Marcada' : 'Marcar'}</span></button></div><p class="stem">${esc(q.stem)}</p><ol class="opts">`;
   const corregir = respondida && !sim && !editando && tieneClave(q);
   q.opts.forEach((o, i) => {
     let c = 'opt';
@@ -398,7 +403,7 @@ function renderQ() {
       if (q.why) h += `<p><span class="lbl">Por qué:</span> ${esc(q.why)}</p>` + fuentes(q);
       h += '<p class="muted" style="font-size:14px">Si sabes cuál es la correcta, tócala para guardarla como clave.</p>';
     } else {
-      h += elegida === k ? '<div class="res ok">Correcto</div>' : `<div class="res ko">Incorrecto · la respuesta es ${L[k]}</div>`;
+      h += elegida === k ? '<div class="res ok"><span class="ico" aria-hidden="true">✓</span>¡Correcto!</div>' : `<div class="res ko"><span class="ico" aria-hidden="true">✗</span>Incorrecto · la respuesta es ${L[k]}</div><p class="correcta"><b>${L[k]}.</b> ${esc(q.opts[k])}</p>`;
       if (S.tq && S.tq[q.id]) h += `<p class="muted" style="font-size:13px;margin-top:-4px">Tardaste ${fmtT(S.tq[q.id])}</p>`;
       if (q.why) h += `<p><span class="lbl">Por qué:</span> ${esc(q.why)}</p>`;
       if (verificada(q)) h += fuentes(q);
@@ -411,9 +416,13 @@ function renderQ() {
   h += '<div class="tools">';
   if (respondida && !sim && tieneClave(q) && !editando) h += '<button class="linkbtn" type="button" data-accion="editar">¿La clave está mal? Corregirla</button>';
   if (!sim && B.imgs && B.imgs[q.p - 1]) h += '<button class="linkbtn" type="button" data-accion="foto">Ver el original</button>';
-  h += `<button class="linkbtn" type="button" data-accion="flag">${P.flag[q.id] ? 'Quitar marca ⚑' : sim ? 'Marcar ⚑ (dudosa)' : 'Marcar ⚑ (repasar)'}</button>`;
   h += '</div>';
   $('#tarjeta').innerHTML = h;
+  if (anima && !sim) requestAnimationFrame(() => {   // recién respondida: llevar la vista a la explicación
+    const fb = $('#tarjeta .fb'); if (!fb) return;
+    const r = fb.getBoundingClientRect(), alto = innerHeight - ($('.qnav').offsetHeight || 0);
+    if (r.top > alto - 80) window.scrollTo({ top: scrollY + r.top - $('.qbar').offsetHeight - 110, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+  });
   if (animada !== q.id) { animada = q.id; $('#tarjeta').classList.remove('entra'); void $('#tarjeta').offsetWidth; $('#tarjeta').classList.add('entra'); }
   $('#anterior').disabled = S.i === 0;
   $('#siguiente').textContent = S.i === S.ids.length - 1 ? (sim ? 'Terminar y corregir' : 'Ver resultados') : 'Siguiente';

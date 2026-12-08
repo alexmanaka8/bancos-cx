@@ -7,3 +7,5 @@ herramientas/.cache/
 verificacion/.imagenes/
 verificacion/lotes/
 verificacion/temas/
+# Configuración local de Claude
+.claude/
