@@ -324,7 +324,7 @@ CABECERA_PWA = '''<link rel="manifest" href="../../manifest.webmanifest">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Bancos Cx">
-<link rel="apple-touch-icon" href="../../iconos/apple-touch-icon.png">
+<link rel="apple-touch-icon" href="../../iconos/apple-touch-icon-v2.png">
 <link rel="stylesheet" href="../../comun/integrar.css">
 '''
 BARRA = '<nav class="pwa-barra"><a href="../../index.html">← Menú</a><span id="pwa-titulo"></span></nav>\n'

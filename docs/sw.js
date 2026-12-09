@@ -1,6 +1,6 @@
 // Service worker: guarda la app en el celular para usarla sin internet.
 // Lo genera herramientas/construir.py a partir de sw.plantilla.js: no lo edites a mano.
-const VERSION = '6bbdaea459';
+const VERSION = '4222858c00';
 const CACHE = 'bancos-' + VERSION;
 const BIBLIOTECA = 'bancos-biblioteca';  // páginas de la biblioteca: se guardan al abrirlas
 const ARCHIVOS = [
@@ -38,11 +38,11 @@ const ARCHIVOS = [
  "fuentes/newsreader-4aa9bb70.woff2",
  "fuentes/newsreader-4f36c1be.woff2",
  "fuentes/newsreader-997f7492.woff2",
- "iconos/apple-touch-icon.png",
- "iconos/favicon-64.png",
- "iconos/icono-192.png",
- "iconos/icono-512.png",
- "iconos/icono-maskable-512.png",
+ "iconos/apple-touch-icon-v2.png",
+ "iconos/favicon-64-v2.png",
+ "iconos/icono-192-v2.png",
+ "iconos/icono-512-v2.png",
+ "iconos/icono-maskable-512-v2.png",
  "index.html",
  "manifest.webmanifest"
 ];
