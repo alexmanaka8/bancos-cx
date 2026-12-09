@@ -89,7 +89,9 @@ const SEMANA = params.get('semana');                 // practicar una semana
 const SEMANAS = lista('semanas');                    // examen personalizado por semanas
 const TEMAS_P = lista('temas').concat(lista('tema')); // uno o varios temas
 const REPASO = params.get('repaso');                 // repaso espaciado de hoy
-const REPASO_MAX = 30;                               // máximo de preguntas por sesión de repaso
+const REPASO_MAX = 30;
+const BUSCAR = (params.get('buscar') || '').trim();   // resultados del buscador
+const SOLO = params.get('solo');                     // abrir solo esta pregunta del buscador                               // máximo de preguntas por sesión de repaso
 let CAT = { temas: [], bancos: [] };
 try { CAT = await (await fetch('datos/catalogo.json')).json(); } catch (e) {}
 const nombreTema = Object.fromEntries((CAT.temas || []).map(t => [t.id, t.nombre]));
@@ -98,7 +100,8 @@ const semInfo = n => ((CAT.cronograma || {}).semanas || []).find(s => s.n === +n
 
 // ¿Qué se practica? -> qué temas, con qué nombre, dónde se guarda la sesión y a dónde vuelve
 let MODO = null;   // null = un banco
-if (REPASO) MODO = { temas: [], nombre: 'Repaso de hoy', kicker: 'Repaso espaciado', clave: 'repaso', volver: 'index.html#inicio', repaso: true };
+if (BUSCAR) MODO = { temas: [], nombre: `Búsqueda: “${BUSCAR}”`, kicker: 'Buscador', clave: 'busqueda', volver: 'index.html#buscar/' + encodeURIComponent(BUSCAR), buscar: true };
+else if (REPASO) MODO = { temas: [], nombre: 'Repaso de hoy', kicker: 'Repaso espaciado', clave: 'repaso', volver: 'index.html#inicio', repaso: true };
 else if (SIM) MODO = { temas: temasDeSemana(SIM), nombre: `Simulacro · Semana ${SIM}`, kicker: 'Simulacro semanal', clave: 'simulacro-' + SIM, volver: 'index.html#simulacro', sim: true };
 else if (SEMANA) MODO = { temas: temasDeSemana(SEMANA), nombre: `Semana ${SEMANA}` + (semInfo(SEMANA) ? ' · ' + semInfo(SEMANA).titulo : ''), kicker: 'Practicar por semana', clave: 'semana-' + SEMANA, volver: 'index.html#practicar/semana' };
 else if (SEMANAS.length) MODO = { temas: [...new Set(SEMANAS.flatMap(temasDeSemana))], nombre: 'Examen personalizado', kicker: 'Semanas ' + SEMANAS.join(', '), clave: 'examen', volver: 'index.html#practicar/examen' };
@@ -148,6 +151,7 @@ async function porRepaso(nombre, claveSes) {
 
 try {
   if (MODO && MODO.repaso) [B, P, guardar, HOY_IDS] = await porRepaso(MODO.nombre, MODO.clave);
+  else if (MODO && MODO.buscar) [B, P, guardar] = await porLista(App.buscar(await App.todas(CAT), BUSCAR).map(conId), MODO.nombre, MODO.clave);
   else if (MODO) [B, P, guardar] = await porTemas(MODO.temas, MODO.nombre, MODO.clave);
   else {
     B = await (await fetch('datos/' + encodeURIComponent(ID) + '.json')).json();
@@ -169,7 +173,7 @@ document.title = B.nombre;
 $('#titulo').textContent = B.nombre;
 $('#kicker').textContent = MODO ? MODO.kicker : 'Banco';
 $('#volver').href = MODO ? MODO.volver : 'index.html#bancos';
-const URL_SES = location.pathname.split('/').pop() + '?' + [...params].filter(([k]) => !['continuar', 'auto', 'n', 'f'].includes(k)).map(([k, v]) => k + '=' + encodeURIComponent(v)).join('&');
+const URL_SES = location.pathname.split('/').pop() + '?' + [...params].filter(([k]) => !['continuar', 'auto', 'n', 'f', 'solo'].includes(k)).map(([k, v]) => k + '=' + encodeURIComponent(v)).join('&');
 
 // ---------- configuración ----------
 const cfg = { secs: null, filtro: params.get('f') || 'todas', cant: params.has('n') ? +params.get('n') : 20 };
@@ -636,6 +640,7 @@ if (MODO && MODO.repaso) {
 } else {
   renderSetup();
   if (params.get('continuar') && P.ses) abrir();
+  else if (SOLO && byId[SOLO]) empezar([SOLO]);
   else if (params.get('auto')) $('#empezar').click();
 }
 })();

@@ -70,13 +70,14 @@ def grupos(bancos, suelto=False):
                 e = e - GENERICAS
             items.append((bid, i, e, opciones(q), negativa(q), respuesta(q) if suelto else set()))
     # índice invertido: solo se comparan preguntas que comparten palabras poco frecuentes
+    # (empates ordenados por la palabra, para que el resultado sea igual en cada ejecución)
     frec = {}
     for _, _, e, _, _, _ in items:
         for w in e:
             frec[w] = frec.get(w, 0) + 1
     indice = {}
     for n, (_, _, e, _, _, _) in enumerate(items):
-        for w in sorted(e, key=lambda w: frec[w])[:6]:
+        for w in sorted(e, key=lambda w: (frec[w], w))[:6]:
             indice.setdefault(w, []).append(n)
     padre = list(range(len(items)))
     tipo = {}
@@ -91,9 +92,9 @@ def grupos(bancos, suelto=False):
         if corto and not (suelto and e):
             continue   # enunciado demasiado corto para comparar con seguridad
         cand = set()
-        for w in sorted(e, key=lambda w: frec[w])[:6]:
+        for w in sorted(e, key=lambda w: (frec[w], w))[:6]:
             cand.update(m for m in indice.get(w, []) if m < n)
-        for m in cand:
+        for m in sorted(cand):
             e2, o2, neg2, r2 = items[m][2], items[m][3], items[m][4], items[m][5]
             if corto or len(e2) < 4:
                 # enunciado corto: solo es la misma si el enunciado coincide y las opciones son casi iguales

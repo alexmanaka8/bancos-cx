@@ -1,6 +1,6 @@
 // Service worker: guarda la app en el celular para usarla sin internet.
 // Lo genera herramientas/construir.py a partir de sw.plantilla.js: no lo edites a mano.
-const VERSION = 'e38f9839db';
+const VERSION = '6bbdaea459';
 const CACHE = 'bancos-' + VERSION;
 const BIBLIOTECA = 'bancos-biblioteca';  // páginas de la biblioteca: se guardan al abrirlas
 const ARCHIVOS = [
@@ -25,6 +25,10 @@ const ARCHIVOS = [
  "datos/pretest-2024.json",
  "datos/recopilacion-2021.json",
  "datos/simulacros.json",
+ "flashcards.html",
+ "flashcards/mazos.json",
+ "flashcards/microbiota-antibioticos.webp",
+ "flashcards/quemaduras-injertos.webp",
  "fuentes/fuentes.css",
  "fuentes/ibm-plex-sans-effb1ea2.woff2",
  "fuentes/ibm-plex-sans-f6667783.woff2",

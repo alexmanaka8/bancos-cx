@@ -1,0 +1,69 @@
+{
+ "nota": "Tarjetas escritas a partir de cada lámina (mismo contenido que la imagen).",
+ "mazos": [
+  {
+   "id": "microbiota",
+   "titulo": "Microbiota por sitio anatómico y elección de antibióticos",
+   "sub": "Guía práctica para cirugía (profilaxis y tratamiento empírico)",
+   "img": "flashcards/microbiota-antibioticos.webp",
+   "tarjetas": [
+    {"g": "Por sitio anatómico", "f": "Cabeza y cuello (oral, orofaringe): ¿gérmenes más frecuentes?", "r": "Estreptococos (S. viridans), anaerobios (Bacteroides, Peptostreptococcus) y S. aureus."},
+    {"g": "Por sitio anatómico", "f": "Cabeza y cuello: ¿antibiótico de elección?", "r": "Amoxicilina/ác. clavulánico.\nSi hay alergia a la penicilina: clindamicina."},
+    {"g": "Por sitio anatómico", "f": "Vía respiratoria (tórax, pulmón): ¿gérmenes más frecuentes?", "r": "S. pneumoniae, H. influenzae, S. aureus y gramnegativos (en nosocomiales)."},
+    {"g": "Por sitio anatómico", "f": "Vía respiratoria: ¿antibiótico de elección?", "r": "Cefazolina o ceftriaxona ± macrólido (azitromicina).\nEn grave: piperacilina/tazobactam ± vancomicina."},
+    {"g": "Por sitio anatómico", "f": "Piel y tejidos blandos: ¿gérmenes más frecuentes?", "r": "S. aureus, estreptococos β-hemolíticos y MRSA (según riesgo)."},
+    {"g": "Por sitio anatómico", "f": "Piel y tejidos blandos: ¿antibiótico de elección?", "r": "Cefazolina (no complicada).\nClindamicina o TMP/SMX (sospecha de MRSA).\nVancomicina (infección grave)."},
+    {"g": "Por sitio anatómico", "f": "Abdomen (tracto gastrointestinal): ¿gérmenes más frecuentes?", "r": "Enterobacterias (E. coli, Klebsiella), anaerobios (Bacteroides, Clostridium) y enterococos."},
+    {"g": "Por sitio anatómico", "f": "Abdomen: ¿antibiótico de elección?", "r": "Cefoxitina, o ceftriaxona + metronidazol.\nEn infección grave: piperacilina/tazobactam."},
+    {"g": "Por sitio anatómico", "f": "Vía biliar (vesícula y vías biliares): ¿gérmenes más frecuentes?", "r": "Enterobacterias (E. coli, Klebsiella), enterococos y anaerobios (menos frecuentes)."},
+    {"g": "Por sitio anatómico", "f": "Vía biliar: ¿antibiótico de elección?", "r": "Ceftriaxona + metronidazol.\nEn colangitis grave: piperacilina/tazobactam."},
+    {"g": "Por sitio anatómico", "f": "Tracto urinario (riñón, uréter, vejiga): ¿gérmenes más frecuentes?", "r": "E. coli (el principal), Klebsiella, Proteus y enterococos."},
+    {"g": "Por sitio anatómico", "f": "Tracto urinario: ¿antibiótico de elección?", "r": "Ceftriaxona.\nCiprofloxacino (no complicada).\nPiperacilina/tazobactam (infección complicada)."},
+    {"g": "Por sitio anatómico", "f": "Tracto genital (ginecológico): ¿gérmenes más frecuentes?", "r": "Flora mixta: anaerobios (Bacteroides), E. coli, enterococos y G. vaginalis."},
+    {"g": "Por sitio anatómico", "f": "Tracto genital: ¿antibiótico de elección?", "r": "Cefazolina + metronidazol, o amoxicilina/ác. clavulánico."},
+    {"g": "Por sitio anatómico", "f": "Tracto anorrectal (colon, recto, ano): ¿gérmenes más frecuentes?", "r": "Enterobacterias (E. coli), anaerobios (Bacteroides) y enterococos."},
+    {"g": "Por sitio anatómico", "f": "Tracto anorrectal: ¿antibiótico de elección?", "r": "Ceftriaxona + metronidazol, o cefoxitina.\nEn infección grave: piperacilina/tazobactam."},
+    {"g": "Espectro de cada antibiótico", "f": "Cefazolina: ¿qué cubre?", "r": "Grampositivos (S. aureus, estreptococos)."},
+    {"g": "Espectro de cada antibiótico", "f": "Ceftriaxona: ¿qué cubre?", "r": "Grampositivos y gramnegativos (E. coli, Klebsiella)."},
+    {"g": "Espectro de cada antibiótico", "f": "Cefoxitina: ¿qué cubre?", "r": "Gramnegativos + anaerobios. Uso frecuente en abdomen."},
+    {"g": "Espectro de cada antibiótico", "f": "Amoxicilina/ác. clavulánico: ¿qué cubre?", "r": "Grampositivos, gramnegativos y anaerobios (mordeduras, cabeza y cuello)."},
+    {"g": "Espectro de cada antibiótico", "f": "Clindamicina: ¿qué cubre y cuándo se usa?", "r": "Grampositivos y anaerobios.\nAlergia a penicilinas; infecciones por toxinas."},
+    {"g": "Espectro de cada antibiótico", "f": "Metronidazol: ¿qué cubre?", "r": "Anaerobios (Bacteroides, Clostridium)."},
+    {"g": "Espectro de cada antibiótico", "f": "Piperacilina/tazobactam: ¿qué cubre y cuándo se usa?", "r": "Amplio espectro: grampositivos, gramnegativos y anaerobios.\nInfección grave, intraabdominal."},
+    {"g": "Espectro de cada antibiótico", "f": "Vancomicina: ¿qué cubre?", "r": "Grampositivos, incluido MRSA (infecciones graves o nosocomiales)."},
+    {"g": "Espectro de cada antibiótico", "f": "Ciprofloxacino: ¿qué cubre?", "r": "Gramnegativos (urogenital, según indicación)."},
+    {"g": "Espectro de cada antibiótico", "f": "TMP/SMX (trimetoprim-sulfametoxazol): ¿qué cubre?", "r": "S. aureus (incluido MRSA) y algunos gramnegativos.\nUso en piel y tejidos blandos no complicada."},
+    {"g": "Escenarios quirúrgicos", "f": "Cirugía limpia (p. ej., hernia, tiroides): ¿qué antibiótico?", "r": "Profilaxis: cefazolina IV, dosis única."},
+    {"g": "Escenarios quirúrgicos", "f": "Cirugía limpia-contaminada (ORL, gastrointestinal sin derrame): ¿qué antibiótico?", "r": "Cefazolina + metronidazol, o amoxicilina/ác. clavulánico."},
+    {"g": "Escenarios quirúrgicos", "f": "Cirugía contaminada (trauma > 6 h, perforación, mordedura): ¿qué antibiótico?", "r": "Amoxicilina/ác. clavulánico, o ceftriaxona + metronidazol."},
+    {"g": "Escenarios quirúrgicos", "f": "Cirugía sucia (infección establecida, tejido necrótico): ¿qué antibiótico?", "r": "Piperacilina/tazobactam ± vancomicina (según gravedad y riesgo de MRSA)."}
+   ]
+  },
+  {
+   "id": "quemaduras",
+   "titulo": "Quemaduras: escisión e injertos",
+   "sub": "Cuándo injertar, tipos de injerto y cómo cubrir",
+   "img": "flashcards/quemaduras-injertos.webp",
+   "tarjetas": [
+    {"g": "Cuándo y por qué", "f": "¿Qué quemaduras requieren injerto?", "r": "Las de espesor parcial profundo y las de espesor total: no cicatrizan de forma oportuna sin intervención."},
+    {"g": "Cuándo y por qué", "f": "Principio clave sobre la escara", "r": "«Una escara sin escisión no aporta ninguna ventaja»."},
+    {"g": "Escisión", "f": "¿Qué es la escisión de la quemadura?", "r": "El retiro quirúrgico del tejido quemado no viable para preparar un lecho sano."},
+    {"g": "Escisión", "f": "¿Qué es la escisión tangencial?", "r": "Se retiran capas sucesivas hasta llegar a tejido viable. Conserva tejido sano y mejora el resultado estético."},
+    {"g": "Escisión", "f": "Escisión hasta la fascia: ¿qué es y cuándo se usa?", "r": "Se retira todo el tejido no viable. Se usa en casos extensos o con infección."},
+    {"g": "Tipos de injerto", "f": "Autoinjerto (autólogo): origen, características y uso", "r": "Del propio paciente.\nMejor integración, sin rechazo; puede ser de espesor parcial.\nUso: cobertura definitiva en quemaduras profundas."},
+    {"g": "Tipos de injerto", "f": "Aloinjerto (heteroinjerto): origen, características y uso", "r": "De otra persona (donante cadavérico).\nCobertura temporal: protege el lecho y el autoinjerto; se desprende a los ≈ 21 días.\nUso: cobertura temporal en quemaduras extensas."},
+    {"g": "Tipos de injerto", "f": "Autoinjerto epitelial cultivado: origen, características y uso", "r": "Queratinocitos del propio paciente, cultivados en laboratorio (2–3 semanas).\nLáminas de epidermis con menor resistencia mecánica.\nUso: quemaduras muy extensas (> 80 % de la ASCT) con poca piel donante."},
+    {"g": "Injerto en malla", "f": "¿Qué es el injerto en malla (mesh)?", "r": "Un autoinjerto de espesor parcial con incisiones que permiten expandir su superficie."},
+    {"g": "Injerto en malla", "f": "Malla 1:1, 2:1 y 4:1: ¿cuánto cubre cada una?", "r": "1:1 no se expande.\n2:1 cubre el doble.\n4:1 cubre 4 veces."},
+    {"g": "Según la zona", "f": "Cara y manos (mayor importancia estética): ¿qué injerto?", "r": "Injertos NO mallados: mejor resultado estético."},
+    {"g": "Según la zona", "f": "Tronco y extremidades inferiores (menor importancia estética): ¿qué injerto?", "r": "Se puede usar piel mallada (2:1 o 4:1) para cubrir mayor superficie."},
+    {"g": "Cuándo y cómo cubrir", "f": "Quemadura de ≈ 20–30 % de la ASCT: ¿cómo se cubre?", "r": "En una sola operación, con autoinjerto de espesor parcial."},
+    {"g": "Cuándo y cómo cubrir", "f": "Quemadura masiva (> 80 % de la ASCT): ¿qué se considera?", "r": "Autoinjerto epitelial cultivado."},
+    {"g": "Cuándo y cómo cubrir", "f": "Quemadura extensa con poca piel donante: ¿cómo se cubre?", "r": "Autoinjerto en malla (4:1) + aloinjerto temporal."},
+    {"g": "Cuándo y cómo cubrir", "f": "Estrategia en quemaduras masivas: ¿cuáles son los 3 pasos?", "r": "1. Autoinjerto muy expandido (4:1).\n2. Se cubre con aloinjerto (de cadáver).\n3. A los ≈ 21 días el aloinjerto se desprende y queda el autoinjerto."},
+    {"g": "Fracaso y algoritmo", "f": "Causas de fracaso del injerto", "r": "Hematoma o seroma debajo del injerto.\nFuerzas de cizallamiento (movimiento).\nInfección del lecho.\nEscisión inadecuada (tejido necrótico residual).\nHemostasia deficiente (sangrado)."},
+    {"g": "Fracaso y algoritmo", "f": "Algoritmo de manejo de la quemadura de espesor parcial profundo o total", "r": "Estabilizar al paciente → escisión del tejido no viable (tangencial o hasta la fascia) → lecho viable → cobertura:\n• Autoinjerto (definitivo) si hay piel donante.\n• Autoinjerto en malla (2:1 o 4:1) + aloinjerto temporal si es extensa y la piel es limitada.\n• Autoinjerto epitelial cultivado si > 80 % de la ASCT."}
+   ]
+  }
+ ]
+}

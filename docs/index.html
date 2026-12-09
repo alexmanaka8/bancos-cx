@@ -38,6 +38,13 @@
       </div>
       <div class="meta-box" id="metaBox"></div>
     </header>
+    <form class="buscador" role="search" id="buscador" autocomplete="off">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.5-4.5"/></svg>
+      <input type="search" id="q" placeholder="Buscar preguntas: Ranson, hernia, sepsis…" aria-label="Buscar preguntas" enterkeyhint="search" spellcheck="false">
+      <kbd id="qAtajo" hidden>/</kbd>
+      <button type="button" id="qBorrar" aria-label="Borrar la búsqueda" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    </form>
+    <div id="resultados" aria-live="polite" hidden></div>
     <div class="meta-elegir" id="metaElegir" hidden></div>
     <div class="cuentas" id="cuentas"></div>
     <div id="repasoHoy"></div>
@@ -51,6 +58,7 @@
       <a class="opcion o4" href="#simulacro"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13.5" r="7.5"/><path d="M12 9.5v4l2.5 2M9.5 2.5h5M12 2.5V6"/></svg></span><b>Simulacro</b><small>45 preguntas en 25 minutos</small></a>
     </div>
     <div id="enamAcceso"></div>
+    <a class="atb-acceso fc-acceso" href="flashcards.html"><span class="ico" aria-hidden="true">🗂️</span><span class="cuerpo"><b>Flashcards</b><small>Láminas de repaso y tarjetas para ponerte a prueba</small></span><span class="chev" aria-hidden="true">›</span></a>
     <a class="atb-acceso" href="antibioticos.html"><span class="ico" aria-hidden="true">💊</span><span class="cuerpo"><b>Antibióticos en cirugía</b><small>Profilaxis, tratamiento por enfermedad y buscador</small></span><span class="chev" aria-hidden="true">›</span></a>
     <h2 class="section-title">Tu avance</h2>
     <div class="mini-stats" id="miniStats"><p class="muted">Calculando…</p></div>
@@ -109,6 +117,7 @@
   <section class="vista" id="v-biblioteca" hidden>
     <header class="hero"><div class="kicker">Biblioteca</div><h1>Resúmenes para leer</h1>
       <p>Cada documento queda guardado sin internet después de abrirlo una vez.</p></header>
+    <a class="atb-acceso fc-acceso" href="flashcards.html"><span class="ico" aria-hidden="true">🗂️</span><span class="cuerpo"><b>Flashcards</b><small>Láminas de repaso y tarjetas para ponerte a prueba</small></span><span class="chev" aria-hidden="true">›</span></a>
     <a class="atb-acceso" href="antibioticos.html"><span class="ico" aria-hidden="true">💊</span><span class="cuerpo"><b>Antibióticos en cirugía</b><small>Profilaxis, tratamiento por enfermedad y buscador</small></span><span class="chev" aria-hidden="true">›</span></a>
     <div class="list" id="biblioteca"></div>
     <button class="btn ghost block" id="bajarBiblio" type="button" style="margin-top:12px">Guardar toda la biblioteca para usar sin internet</button>
@@ -194,6 +203,7 @@
   function ir() {
     const [v, sub] = (location.hash.slice(1) || 'inicio').split('/');
     const vista = VISTAS.includes(v) ? v : 'inicio';
+    if (v === 'buscar') { let t = ''; try { t = decodeURIComponent(sub || ''); } catch (e) {} $('#q').value = t; }
     VISTAS.forEach(x => $('#v-' + x).hidden = x !== vista);
     $$('.nav a').forEach(a => a.toggleAttribute('aria-current', a.dataset.ir === vista));
     if (!hechas[vista]) { hechas[vista] = 1; ({ inicio: rInicio, practicar: rPracticar, simulacro: rSimulacro, estadisticas: rEstadisticas, bancos: rBancos, biblioteca: rBiblio })[vista](); }
@@ -203,7 +213,74 @@
       $$('.tabs a').forEach(a => a.setAttribute('aria-selected', a.dataset.sub === s));
     }
     const sec = $('#v-' + vista); sec.classList.remove('entra'); void sec.offsetWidth; sec.classList.add('entra');
+    if (vista === 'inicio') rBuscar();
     window.scrollTo({ top: 0 });
+  }
+
+  // ---------- BUSCADOR ----------
+  const NOMBRE_TEMA = Object.fromEntries(temas.map(t => [t.id, t.nombre]));
+  const EST_TXT = { nueva: 'Sin responder', primera: 'Acertada', fallada: 'Fallada', marcada: 'Marcada' };
+  const estadoDe = Object.fromEntries(E.map(e => [e.q.gid, e.cat4]));
+  let verHasta = 30, ultimo = '';
+  // Resalta las palabras buscadas (las posiciones del texto sin tildes coinciden con las del original)
+  function resaltar(texto, ps) {
+    const n = App.sinTilde(texto), marcas = [];
+    ps.forEach(p => { let i = n.indexOf(p); while (i >= 0) { marcas.push([i, i + p.length]); i = n.indexOf(p, i + p.length); } });
+    marcas.sort((a, b) => a[0] - b[0]);
+    let h = '', ult = 0;
+    marcas.forEach(([a, b]) => { if (a < ult) return; h += esc(texto.slice(ult, a)) + '<mark>' + esc(texto.slice(a, b)) + '</mark>'; ult = b; });
+    return h + esc(texto.slice(ult));
+  }
+  // Un trozo del enunciado alrededor de la primera palabra encontrada; si no está en el enunciado, dice dónde está.
+  function fragmento(q, ps) {
+    const s = q.stem, n = App.sinTilde(s);
+    const pos = ps.map(p => n.indexOf(p)).filter(i => i >= 0);
+    let ini = 0, donde = '';
+    if (pos.length) ini = Math.max(0, Math.min(...pos) - 60);
+    else donde = App.sinTilde((q.opts || []).join(' ')).includes(ps[0]) ? 'En las opciones' : 'En la explicación';
+    if (ini) { const e = s.indexOf(' ', ini); ini = e > 0 && e < ini + 20 ? e + 1 : ini; }
+    let t = s.slice(ini, ini + 170); if (ini + 170 < s.length) t = t.replace(/\s+\S*$/, '').replace(/[.,;:]+$/, '') + '…';
+    return { html: (ini ? '…' : '') + resaltar(t, ps), donde };
+  }
+  function rBuscar() {
+    const texto = $('#q').value.trim(), ps = App.palabras(texto);
+    $('#qBorrar').hidden = !texto;
+    const activa = ps.length > 0;
+    $('#v-inicio').classList.toggle('buscando', activa);
+    $('#resultados').hidden = !activa;
+    const h = activa ? '#buscar/' + encodeURIComponent(texto) : '#inicio';
+    if (location.hash !== h && (activa || location.hash.startsWith('#buscar'))) history.replaceState(null, '', h);
+    if (!activa) { $('#resultados').innerHTML = ''; return; }
+    if (texto !== ultimo) { verHasta = 30; ultimo = texto; }
+    const r = App.buscar(Qs, texto), enc = encodeURIComponent(texto);
+    if (!r.length) {
+      $('#resultados').innerHTML = `<div class="res-vacio"><b>No encontré preguntas con “${esc(texto)}”.</b><span>Prueba con otra palabra o con menos palabras, por ejemplo solo “${esc(ps[0])}”.</span></div>`;
+      return;
+    }
+    const nuevas = r.filter(q => estadoDe[q.gid] === 'nueva').length;
+    $('#resultados').innerHTML = `<div class="res-cab"><p><b>${r.length}</b> ${r.length === 1 ? 'pregunta' : 'preguntas'}${nuevas ? ` · ${nuevas} sin responder` : ''}</p>
+      <a class="btn" href="banco.html?buscar=${enc}">Practicar ${r.length === 1 ? 'esta' : r.length <= 45 ? 'estas ' + r.length : 'estas'}</a></div>
+      <ol class="res-lista">${r.slice(0, verHasta).map(q => {
+        const f = fragmento(q, ps), est = estadoDe[q.gid] || 'nueva';
+        return `<li><a class="res-item" href="banco.html?buscar=${enc}&solo=${encodeURIComponent(q.gid)}">
+          <span class="txt">${f.html}</span>
+          <span class="pie"><span class="est est-${est}">${EST_TXT[est]}</span>${f.donde ? `<span>${f.donde}</span>` : ''}<span>${esc(NOMBRE_TEMA[q.tema] || q.sec || '')}</span><span>${esc(q.bn)}</span></span></a></li>`;
+      }).join('')}</ol>` + (r.length > verHasta ? `<button type="button" class="btn ghost block" id="verMas">Ver ${Math.min(30, r.length - verHasta)} más</button>` : '');
+    const vm = $('#verMas'); if (vm) vm.onclick = () => { verHasta += 30; rBuscar(); };
+  }
+  let espera;
+  $('#q').addEventListener('input', () => { clearTimeout(espera); espera = setTimeout(rBuscar, 140); });
+  $('#buscador').addEventListener('submit', e => { e.preventDefault(); clearTimeout(espera); rBuscar(); $('#q').blur(); });
+  $('#qBorrar').onclick = () => { $('#q').value = ''; rBuscar(); $('#q').focus(); };
+  $('#q').addEventListener('keydown', e => { if (e.key === 'Escape') { $('#q').value = ''; rBuscar(); $('#q').blur(); } });
+  if (matchMedia('(hover:hover) and (pointer:fine)').matches) {
+    $('#qAtajo').hidden = false;
+    document.addEventListener('keydown', e => {
+      if (e.key !== '/' || e.ctrlKey || e.metaKey || e.altKey) return;
+      const t = e.target; if (t && /INPUT|TEXTAREA|SELECT/.test(t.tagName)) return;
+      e.preventDefault(); if (location.hash && !location.hash.startsWith('#inicio') && !location.hash.startsWith('#buscar')) location.hash = '#inicio';
+      $('#q').focus();
+    });
   }
   addEventListener('hashchange', ir);
 

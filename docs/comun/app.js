@@ -212,6 +212,34 @@ const App = (() => {
     return _todas;
   }
 
+  // ---------- buscador ----------
+  // Normaliza letra por letra (sin tildes, en minúsculas) para que las posiciones coincidan con el texto original.
+  const sinTilde = s => String(s ?? '').split('').map(c => { const n = c.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase(); return n.length === 1 ? n : c.toLowerCase(); }).join('');
+  const palabras = texto => [...new Set(sinTilde(texto).split(/[^a-z0-9]+/).filter(w => w.length >= 2))];
+  const _idx = new WeakMap();
+  function indice(q) {
+    let x = _idx.get(q);
+    if (!x) { x = { stem: sinTilde(q.stem), opts: sinTilde((q.opts || []).join(' \n ')), why: sinTilde(q.why) }; _idx.set(q, x); }
+    return x;
+  }
+  // Todas las palabras deben aparecer (en el enunciado, las opciones o la explicación). Primero las que están en el enunciado.
+  // Una sola pregunta por grupo (la misma pregunta en otro banco o con otras palabras).
+  function buscar(qs, texto) {
+    const ps = palabras(texto); if (!ps.length) return [];
+    const out = [], grupos = new Set();
+    qs.forEach(q => {
+      const x = indice(q); let pts = 0;
+      for (const p of ps) {
+        const a = x.stem.includes(p), b = x.opts.includes(p), c = x.why.includes(p);
+        if (!a && !b && !c) return;
+        pts += (a ? 4 : 0) + (b ? 2 : 0) + (c ? 1 : 0);
+      }
+      if (q.g) { if (grupos.has(q.g)) return; grupos.add(q.g); }
+      out.push({ q, pts });
+    });
+    return out.sort((m, n) => n.pts - m.pts).map(r => r.q);
+  }
+
   // ---------- utilidades ----------
   const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const $ = s => document.querySelector(s);
@@ -236,5 +264,5 @@ const App = (() => {
   if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {});
 
   return { cargar, guardar, cargarHtml, resumen, exportar, importar, esc, $, aviso,
-    registro, anotar, ajustes, guardarAjustes, vibrar, fijarTema, aplicarTema, metaEstado, repaso, programas, simulacros, guardarSimulacro, sesiones, semanasDe, semanaActual, dia, todas };
+    registro, anotar, ajustes, guardarAjustes, vibrar, fijarTema, aplicarTema, metaEstado, repaso, programas, simulacros, guardarSimulacro, sesiones, semanasDe, semanaActual, dia, todas, buscar, palabras, sinTilde };
 })();

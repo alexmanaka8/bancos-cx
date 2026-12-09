@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="es"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Flashcards</title>
+<meta name="robots" content="noindex,nofollow">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#232323">
+<script>try{var t=JSON.parse(localStorage.getItem("pwa:ajustes")).tema;if(t==="light"||t==="dark"){document.documentElement.setAttribute("data-theme",t);document.querySelector('meta[name="theme-color"]').content=t==="dark"?"#141414":"#232323"}}catch(e){}</script>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Bancos Cx">
+<link rel="apple-touch-icon" href="iconos/apple-touch-icon.png">
+<link rel="icon" href="iconos/favicon-64.png">
+<link rel="stylesheet" href="fuentes/fuentes.css">
+<link rel="stylesheet" href="comun/app.css">
+<style>
+/* lista de mazos */
+.fc-mazos{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px;margin-top:6px}
+.fc-mazo{display:flex;flex-direction:column;text-decoration:none;color:var(--ink);border-radius:18px;background:var(--surface);border:1px solid var(--line);box-shadow:var(--sombra);overflow:hidden;transition:transform .12s,border-color .15s}
+.fc-mazo:hover{border-color:var(--accent);transform:translateY(-2px)}
+.fc-mazo img{display:block;width:100%;aspect-ratio:3/2;object-fit:cover;background:#fff;border-bottom:1px solid var(--line)}
+.fc-mazo .cuerpo{padding:14px 16px 16px;display:grid;gap:6px}
+.fc-mazo b{font-family:var(--f-display);font-size:20px;line-height:1.2}
+.fc-mazo small{color:var(--muted);font-size:14px}
+.fc-avance{display:flex;align-items:center;gap:10px;font-size:13px;color:var(--muted)}
+.fc-avance .track{flex:1;margin:0}
+/* un mazo */
+.fc-lamina{display:block;width:100%;padding:0;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:#fff;cursor:zoom-in;box-shadow:var(--sombra);position:relative}
+.fc-lamina img{display:block;width:100%;height:auto}
+.fc-lamina span{position:absolute;right:10px;bottom:10px;padding:6px 12px;border-radius:99px;background:rgba(20,20,20,.82);color:#fff;font-size:13px;font-weight:600}
+.fc-acciones{display:grid;gap:10px;margin-top:16px}
+.fc-num{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0 4px}
+.fc-num div{flex:1;min-width:90px;padding:12px;border-radius:14px;background:var(--surface);border:1px solid var(--line);text-align:center}
+.fc-num b{display:block;font-family:var(--f-display);font-size:28px;line-height:1}
+.fc-num span{font-size:13px;color:var(--muted)}
+.fc-num .ok b{color:var(--ok)} .fc-num .ko b{color:var(--bad)}
+/* estudiar */
+.fc-barra{display:flex;align-items:center;gap:10px;margin:4px 0 8px}
+.fc-barra .count{font-family:var(--f-mono);font-size:14px;color:var(--muted);flex:1}
+.fc-escena{perspective:1400px;margin-top:6px}
+.fc-carta{position:relative;width:100%;min-height:min(56vh,440px);border:0;padding:0;background:none;cursor:pointer;color:var(--ink);transform-style:preserve-3d;transition:transform .45s cubic-bezier(.2,.7,.2,1);display:grid}
+.fc-carta.vuelta{transform:rotateY(180deg)}
+.fc-cara{grid-area:1/1;display:flex;flex-direction:column;justify-content:center;gap:14px;padding:26px 22px;border-radius:22px;background:var(--surface);border:1px solid var(--line);box-shadow:var(--sombra);backface-visibility:hidden;-webkit-backface-visibility:hidden;text-align:left}
+.fc-cara.atras{transform:rotateY(180deg);background:var(--surface);border-color:var(--accent);box-shadow:0 0 0 1px var(--accent),var(--sombra)}
+.fc-cara .grupo{font:700 12px var(--f-body);letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+.fc-cara .txt{font-family:var(--f-display);font-size:clamp(22px,5.6vw,30px);line-height:1.25;overflow-wrap:anywhere}
+.fc-cara.atras .txt{font-family:var(--f-body);font-size:clamp(18px,4.6vw,21px);line-height:1.5;white-space:pre-line}
+.fc-cara.delante{justify-content:space-between}
+.fc-cara .preg{font-size:14px;color:var(--muted);line-height:1.4;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.fc-cara .pista{font-size:13px;color:var(--muted);display:flex;align-items:center;gap:6px}
+@media (prefers-reduced-motion: reduce){.fc-carta{transition:none}}
+.fc-botones{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+.fc-botones .btn{min-height:56px;font-size:17px}
+.btn.no{background:var(--bad-soft);color:var(--bad);box-shadow:inset 0 0 0 1.5px var(--bad)}
+.btn.si{background:var(--ok);color:var(--on-ok)}
+.fc-volteo{margin-top:14px}
+.fc-extra{display:flex;justify-content:center;gap:18px;margin-top:6px}
+.visor.zoom img{max-width:none;width:220%}
+.visor img{cursor:zoom-in} .visor.zoom img{cursor:zoom-out}
+.visor{overflow:auto;-webkit-overflow-scrolling:touch;background:#0d0d0d}
+.fc-nota{font-size:13.5px;color:var(--muted);margin-top:18px}
+</style>
+</head><body class="motor">
+<div class="wrap">
+  <main id="vista"><p class="muted">Cargando…</p></main>
+</div>
+<div class="visor" id="visor" hidden>
+  <button class="btn amber cerrar" id="cerrarVisor" type="button">Cerrar</button>
+  <img id="visorImg" alt="">
+</div>
+<script src="comun/app.js"></script>
+<script>
+(async () => {
+  const { esc, $ } = App;
+  let D;
+  try { D = await (await fetch('flashcards/mazos.json')).json(); }
+  catch (e) { $('#vista').innerHTML = '<p>No se pudieron cargar las flashcards.</p>'; return; }
+  // id estable de cada tarjeta (no cambia si se agregan tarjetas nuevas)
+  const hash = s => { let h = 5381; for (let i = 0; i < s.length; i++) h = (h * 33 + s.charCodeAt(i)) | 0; return (h >>> 0).toString(36); };
+  D.mazos.forEach(m => m.tarjetas.forEach(t => { t.id = m.id + ':' + hash(t.f); }));
+  const porId = Object.fromEntries(D.mazos.map(m => [m.id, m]));
+
+  // progreso: pwa:flashcards = { id: { n, ok, last } }
+  const CLAVE = 'pwa:flashcards';
+  const prog = (() => { try { return JSON.parse(localStorage.getItem(CLAVE)) || {}; } catch (e) { return {}; } })();
+  const guardar = () => { try { localStorage.setItem(CLAVE, JSON.stringify(prog)); } catch (e) { App.aviso('No se pudo guardar el avance.'); } };
+  const sabe = t => prog[t.id] && prog[t.id].last === true;
+  const cuenta = m => ({ n: m.tarjetas.length, si: m.tarjetas.filter(sabe).length, no: m.tarjetas.filter(t => prog[t.id] && prog[t.id].last === false).length });
+
+  // ---------- visor de la lámina (tocar = acercar) ----------
+  function verLamina(m) {
+    $('#visorImg').src = m.img; $('#visorImg').alt = m.titulo;
+    $('#visor').classList.remove('zoom'); $('#visor').hidden = false; $('#visor').scrollTop = 0;
+  }
+  $('#visorImg').onclick = () => $('#visor').classList.toggle('zoom');
+  $('#cerrarVisor').onclick = () => { $('#visor').hidden = true; };
+
+  // ---------- pantallas ----------
+  let S = null;   // sesión de estudio
+  function ir() {
+    const [, id, modo] = location.hash.slice(1).split('/');
+    $('#visor').hidden = true;
+    const m = porId[id];
+    if (!m) listaMazos();
+    else if (modo === 'estudiar' && S && S.mazo === m.id) tarjeta();
+    else pantallaMazo(m);
+    window.scrollTo({ top: 0 });
+  }
+  addEventListener('hashchange', ir);
+
+  function listaMazos() {
+    S = null;
+    document.title = 'Flashcards';
+    $('#vista').innerHTML = `<div class="top"><a class="back" href="index.html">← Menú</a></div>
+      <header class="hero" style="padding-top:0"><div class="kicker">Flashcards</div><h1>Repasa con tarjetas</h1>
+      <p>Mira la lámina completa y luego ponte a prueba: lee la pregunta, piensa la respuesta y voltea la tarjeta.</p></header>
+      <div class="fc-mazos">${D.mazos.map(m => { const c = cuenta(m); return `<a class="fc-mazo" href="#m/${m.id}">
+        <img src="${esc(m.img)}" alt="" loading="lazy">
+        <span class="cuerpo"><b>${esc(m.titulo)}</b><small>${c.n} tarjetas</small>
+        <span class="fc-avance"><span class="track"><i class="ok" style="width:${c.si / c.n * 100}%"></i></span>${c.si ? `sabes ${c.si} de ${c.n}` : 'sin empezar'}</span></span></a>`; }).join('')}</div>
+      <p class="fc-nota">Tu avance en las flashcards se guarda en este celular, igual que el de las preguntas.</p>`;
+  }
+
+  function pantallaMazo(m) {
+    S = null;
+    document.title = m.titulo;
+    const c = cuenta(m), pend = c.n - c.si;
+    $('#vista').innerHTML = `<div class="top"><a class="back" href="#">← Flashcards</a></div>
+      <header class="hero" style="padding-top:0"><div class="kicker">Lámina</div><h1>${esc(m.titulo)}</h1><p>${esc(m.sub || '')}</p></header>
+      <button class="fc-lamina" type="button" id="abrirLamina" aria-label="Ver la lámina en grande"><img src="${esc(m.img)}" alt="${esc(m.titulo)}"><span>Ver en grande</span></button>
+      <div class="fc-num"><div><b>${c.n}</b><span>tarjetas</span></div><div class="ok"><b>${c.si}</b><span>ya las sabes</span></div><div class="ko"><b>${c.no}</b><span>por reforzar</span></div></div>
+      <div class="fc-acciones">
+        ${pend && pend < c.n ? `<button class="btn block" type="button" data-empezar="pend">Estudiar las que no sé · ${pend}</button>` : ''}
+        <button class="btn ${pend && pend < c.n ? 'ghost' : ''} block" type="button" data-empezar="todas">Estudiar todas · ${c.n}</button>
+        <label class="check"><input type="checkbox" id="mezclar" checked> Mezclar el orden</label>
+      </div>`;
+    $('#abrirLamina').onclick = () => verLamina(m);
+    $('#vista').querySelectorAll('[data-empezar]').forEach(b => b.onclick = () => {
+      let lista = m.tarjetas.filter(t => b.dataset.empezar === 'todas' || !sabe(t));
+      if ($('#mezclar').checked) lista = mezclar(lista);
+      empezar(m, lista);
+    });
+  }
+  const mezclar = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+
+  function empezar(m, lista) {
+    S = { mazo: m.id, cola: lista.slice(), total: lista.length, hechas: 0, bien: new Set(), mal: new Set(), vuelta: false };
+    if (location.hash === `#m/${m.id}/estudiar`) tarjeta(); else location.hash = `#m/${m.id}/estudiar`;
+  }
+
+  function tarjeta() {
+    const m = porId[S.mazo];
+    if (!S.cola.length) return fin();
+    const t = S.cola[0];
+    const primeras = S.bien.size + S.mal.size;
+    $('#vista').innerHTML = `<div class="qbar"><div class="row"><a class="back" href="#m/${m.id}">Salir</a>
+        <span class="count">${Math.min(primeras + 1, S.total)} / ${S.total}${S.cola.length > S.total - primeras ? ' · repaso' : ''}</span>
+        <span class="score"><span class="v">✓ ${S.bien.size}</span> · <span class="x">✗ ${S.mal.size}</span></span></div>
+        <div class="bar"><i style="width:${primeras / S.total * 100}%"></i></div></div>
+      <div class="fc-escena"><button class="fc-carta ${S.vuelta ? 'vuelta' : ''}" type="button" id="carta" aria-label="Voltear la tarjeta">
+        <span class="fc-cara delante"><span class="grupo">${esc(t.g || m.titulo)}</span><span class="txt">${esc(t.f)}</span><span class="pista">↻ Toca para ver la respuesta</span></span>
+        <span class="fc-cara atras" aria-hidden="${!S.vuelta}"><span class="grupo">Respuesta</span><span class="preg">${esc(t.f)}</span><span class="txt">${esc(t.r)}</span></span>
+      </button></div>
+      <div id="controles"></div>
+      <div class="fc-extra"><button class="linkbtn" type="button" id="lamina">Ver la lámina</button></div>
+      ${matchMedia('(hover:hover) and (pointer:fine)').matches ? '<p class="atajos"><kbd>Espacio</kbd> voltea · <kbd>1</kbd> no lo sabía · <kbd>2</kbd> lo sabía</p>' : ''}`;
+    controles();
+    $('#carta').onclick = voltear;
+    $('#lamina').onclick = () => verLamina(m);
+  }
+  function controles() {
+    $('#controles').innerHTML = S.vuelta
+      ? `<div class="fc-botones"><button class="btn no" type="button" id="no">✗ No lo sabía</button><button class="btn si" type="button" id="si">✓ Lo sabía</button></div>`
+      : `<button class="btn block fc-volteo" type="button" id="ver">Ver la respuesta</button>`;
+    if (S.vuelta) { $('#no').onclick = () => responder(false); $('#si').onclick = () => responder(true); }
+    else $('#ver').onclick = voltear;
+  }
+  function voltear() {
+    S.vuelta = !S.vuelta;
+    $('#carta').classList.toggle('vuelta', S.vuelta);
+    $('#carta .atras').setAttribute('aria-hidden', String(!S.vuelta));
+    controles();
+  }
+  function responder(ok) {
+    const t = S.cola.shift();
+    const primera = !S.bien.has(t.id) && !S.mal.has(t.id);
+    if (primera) (ok ? S.bien : S.mal).add(t.id);
+    const p = prog[t.id] || { n: 0, ok: 0, last: null };
+    p.n++; if (ok) p.ok++; p.last = ok; prog[t.id] = p; guardar();
+    App.vibrar(ok ? 25 : [45, 60, 45]);
+    if (!ok) S.cola.push(t);          // la que no sabías vuelve al final de la ronda
+    S.vuelta = false;
+    tarjeta();
+  }
+  function fin() {
+    const m = porId[S.mazo];
+    const pct = Math.round(S.bien.size / Math.max(1, S.total) * 100);
+    const falladas = m.tarjetas.filter(t => S.mal.has(t.id));
+    $('#vista').innerHTML = `<div class="top"><a class="back" href="#m/${m.id}">← ${esc(m.titulo.split(':')[0])}</a></div>
+      <div class="kicker">Ronda terminada</div>
+      <div class="score-hero"><div class="ring" style="--p:${pct}"><b>${pct}%</b></div>
+        <div><p class="big">${S.bien.size}<span> / ${S.total}</span></p><p class="muted" style="margin:0">las sabías a la primera</p></div></div>
+      <div class="actions">${falladas.length ? `<button class="btn" type="button" id="otraVez">Repasar las ${falladas.length} que no sabía</button>` : ''}
+        <a class="btn ghost" href="#m/${m.id}">Volver a la lámina</a></div>`;
+    const o = $('#otraVez'); if (o) o.onclick = () => empezar(m, mezclar(falladas));
+  }
+
+  // teclado en computadora
+  document.addEventListener('keydown', e => {
+    if (!$('#visor').hidden) { if (e.key === 'Escape') $('#visor').hidden = true; return; }
+    if (!S || !$('#carta') || e.ctrlKey || e.metaKey || e.altKey) return;
+    if (e.key === ' ' || e.key === 'Enter') { if (e.target.tagName === 'BUTTON' && e.target.id !== 'carta') return; e.preventDefault(); voltear(); }
+    else if (S.vuelta && e.key === '1') responder(false);
+    else if (S.vuelta && e.key === '2') responder(true);
+  });
+  ir();
+})();
+</script>
+</body></html>
