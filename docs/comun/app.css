@@ -565,3 +565,7 @@ input,select,textarea{font-size:16px}
 .est-marcada{color:var(--warn)} .est-marcada::before{background:var(--amber)!important}
 .res-vacio{display:grid;gap:4px;padding:18px;border-radius:14px;background:var(--surface);border:1px dashed var(--line)}
 .res-vacio span{color:var(--muted);font-size:15px}
+
+/* ---------- repaso inmediato (no cuenta en estadísticas) ---------- */
+.pill.memoria{background:var(--raised);color:var(--muted);border:1px dashed var(--neutro)}
+.nota-memoria{background:var(--raised);border-left:3px solid var(--accent);border-radius:10px;padding:12px 14px;font-size:14px;line-height:1.5;color:var(--ink);margin:0 0 14px}

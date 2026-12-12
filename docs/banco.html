@@ -236,7 +236,11 @@ $('#empezar').onclick = () => {
   let ids = pool().map(q => q.id);
   if ($('#mezclar').checked) ids = mezclar(ids);
   ids = unaPorGrupo(ids);
-  if (cfg.cant) ids = ids.slice(0, cfg.cant);
+  if (cfg.cant) {   // si no entran todas, primero las que fallaste (y luego se vuelven a mezclar)
+    const fallada = id => P.hist[id] && P.hist[id].last === false ? 0 : 1;
+    ids = ids.map((id, i) => [id, i]).sort((a, b) => fallada(a[0]) - fallada(b[0]) || a[1] - b[1]).map(x => x[0]).slice(0, cfg.cant);
+    if ($('#mezclar').checked) ids = mezclar(ids);
+  }
   if (!$('#mezclar').checked) ids.sort((a, b) => orden[a] - orden[b]);
   empezar(ids);
 };
@@ -284,7 +288,9 @@ function renderSim() {
 // la misma pregunta en otro banco o con otras palabras (campo g): solo una por sesión
 function unaPorGrupo(ids) { const vistos = new Set(); return ids.filter(id => { const g = byId[id] && byId[id].g; if (!g) return true; if (vistos.has(g)) return false; vistos.add(g); return true; }); }
 function mezclar(a) { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
-function empezar(ids) { P.ses = { ids, i: 0, ans: {}, ts: Date.now(), tq: {}, url: URL_SES, nombre: B.nombre }; guardar(); abrir(); }
+// memoria = repaso inmediato de las que acabas de fallar: ya viste la respuesta, así que NO cuenta en tus estadísticas
+// (la pregunta sigue como fallada y vuelve en el repaso de mañana)
+function empezar(ids, memoria) { P.ses = { ids, i: 0, ans: {}, ts: Date.now(), tq: {}, url: URL_SES, nombre: B.nombre }; if (memoria) P.ses.memoria = true; guardar(); abrir(); }
 function abrir() {
   if (P.ses.sim && Date.now() >= P.ses.fin) { corregirSim(); return; }
   mostrar('vQuiz'); cur = { id: null, t0: 0 }; renderQ(); tic();
@@ -380,6 +386,7 @@ function renderQ() {
 
   const marcada = !!P.flag[q.id];
   let h = `<div class="qhead"><div class="meta">`;
+  if (S.memoria) h += `<span class="pill memoria" title="Ya viste la respuesta: esta ronda no cambia tus estadísticas">↻ Repaso inmediato · no cuenta</span>`;
   if (q.rep) h += `<span class="pill amber">⭐ Alto valor</span>`;
   if (!sim) {
     if (UN_TEMA) h += `<span class="pill">${esc(q.bn)}</span>`;
@@ -457,7 +464,7 @@ $('#tarjeta').onclick = e => {
     else if (S.ans[q.id] === undefined) {                  // primera respuesta
       cerrarTiempo();
       S.ans[q.id] = i; fresca = q.id;
-      registrar(q, tieneClave(q) ? i === clave(q) : null, (S.tq || {})[q.id]);
+      if (!S.memoria) registrar(q, tieneClave(q) ? i === clave(q) : null, (S.tq || {})[q.id]);
       if (tieneClave(q)) App.vibrar(i === clave(q) ? 25 : [45, 60, 45]);
     } else if (editando || !tieneClave(q)) {               // fijar la clave a mano
       P.clave[q.id] = i; editando = false;
@@ -572,25 +579,28 @@ function terminar() {
   const falladas = S.ids.filter(id => tieneClave(byId[id]) && S.ans[id] !== undefined && S.ans[id] !== clave(byId[id]));
   const pct = conK.length ? Math.round(bien.length / conK.length * 100) : 0;
   const tTotal = Object.values(S.tq || {}).reduce((a, b) => a + b, 0);
+  const memoria = !!S.memoria;
   P.ses = null; guardar();
   let h = `<div class="top"><a class="back" href="${esc(MODO ? MODO.volver : 'index.html#bancos')}">← Volver</a></div>
-    <div class="kicker">${esc(B.nombre)}</div>
-    <div class="score-hero ${pct >= 70 ? 'celebra' : ''}"><div class="ring" style="--p:${pct}"><b>${pct}%</b></div>
+    <div class="kicker">${esc(B.nombre)}${memoria ? ' · repaso inmediato' : ''}</div>
+    <div class="score-hero ${pct >= 70 && !memoria ? 'celebra' : ''}"><div class="ring" style="--p:${pct}"><b>${pct}%</b></div>
       <div><p class="big">${bien.length}<span> / ${conK.length}</span></p>
       <p class="muted" style="margin:0">aciertos` +
     (resp.length < S.ids.length ? ` · ${S.ids.length - resp.length} sin responder` : '') +
-    (tTotal ? `<br>Tiempo: ${fmtT(tTotal)} · ${fmtT(tTotal / Math.max(1, resp.length))} por pregunta` : '') + '</p></div></div><div class="actions">';
+    (tTotal ? `<br>Tiempo: ${fmtT(tTotal)} · ${fmtT(tTotal / Math.max(1, resp.length))} por pregunta` : '') + '</p></div></div>' +
+    (memoria ? `<p class="nota-memoria">Esta ronda <b>no cuenta</b> en tus estadísticas: ya habías visto las respuestas. Estas preguntas siguen como <b>falladas</b> y vuelven en el <b>Repaso de hoy</b> desde mañana, cuando ya no te acuerdes de memoria.</p>` : '') +
+    '<div class="actions">';
   if (falladas.length) h += `<button class="btn" type="button" id="repasar">Repasar las ${falladas.length} que fallé</button>`;
   if (MODO && MODO.repaso) {
     const quedan = Math.max(0, App.repaso(TODOS).hoy.length);
     if (quedan) h += `<a class="btn amber" href="banco.html?repaso=1">Seguir con el repaso · quedan ${quedan}</a>`;
-    h += `<a class="btn ghost" href="${esc(MODO.volver)}">Volver al inicio</a></div>` + cuandoVuelve(bien, falladas);
+    h += `<a class="btn ghost" href="${esc(MODO.volver)}">Volver al inicio</a></div>` + (memoria ? '' : cuandoVuelve(bien, falladas));
   } else h += '<button class="btn ghost" type="button" id="otra">Nueva práctica</button></div>';
   h += revision(falladas, S.ans, 'Las que fallaste');
   $('#vFin').innerHTML = h;
   mostrar('vFin');
-  if (pct >= 70) fiesta();
-  const rp = $('#repasar'); if (rp) rp.onclick = () => empezar(mezclar(falladas));
+  if (pct >= 70 && !memoria) fiesta();
+  const rp = $('#repasar'); if (rp) rp.onclick = () => empezar(mezclar(falladas), true);
   const ot = $('#otra'); if (ot) ot.onclick = () => { renderSetup(); mostrar('vSetup'); };
 }
 function corregirSim() {
@@ -619,7 +629,7 @@ function corregirSim() {
   $('#vFin').innerHTML = h;
   mostrar('vFin');
   if (pct >= 70) fiesta();
-  const rp = $('#repasar'); if (rp) rp.onclick = () => empezar(mezclar(mal.concat(blanco)));
+  const rp = $('#repasar'); if (rp) rp.onclick = () => empezar(mezclar(mal.concat(blanco)), true);
 }
 
 if (VARIOS) $('#borrar').hidden = true;

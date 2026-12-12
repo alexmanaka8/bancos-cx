@@ -135,6 +135,38 @@ const App = (() => {
     return { meta, hoy, cumplida, racha };
   }
 
+  // ---------- corrección única: respuestas "de memoria" ----------
+  // Antes, "Repasar las que fallé" guardaba esas respuestas como nuevas y una pregunta fallada pasaba a acertada.
+  // Una vez: si una pregunta se falló y luego se acertó en menos de 3 horas, ese acierto se quita
+  // (la pregunta vuelve a quedar fallada y vuelve en el repaso). Ahora el repaso inmediato ya no se guarda.
+  (function corregirMemoria() {
+    const MARCA = PREF + 'corr-memoria';
+    if (localStorage.getItem(MARCA)) return;
+    try {
+      const r = registro(), quitar = new Set(), ultimo = {};
+      r.forEach((x, i) => {
+        const u = ultimo[x[0]];
+        if (x[3] === 1 && u && u[3] === 0 && x[1] - u[1] < 3 * 3600e3) { quitar.add(i); return; }   // el fallo sigue siendo "el último"
+        if (x[3] >= 0) ultimo[x[0]] = x;
+      });
+      if (quitar.size) {
+        const nuevo = r.filter((x, i) => !quitar.has(i)), alm = {};
+        const de = b => alm[b] || (alm[b] = cargar(b));
+        const ult = {}; nuevo.forEach(x => { if (x[3] >= 0) ult[x[0]] = x[3]; });
+        r.forEach((x, i) => {
+          if (!quitar.has(i)) return;
+          const k = x[0].indexOf('|'), d = de(x[0].slice(0, k)), h = d.hist[x[0].slice(k + 1)];
+          if (!h) return;
+          h.n = Math.max(1, h.n - 1); h.ok = Math.max(0, h.ok - 1);
+          if (ult[x[0]] !== undefined) h.last = ult[x[0]] === 1;
+        });
+        Object.entries(alm).forEach(([b, d]) => guardar(b, d));
+        localStorage.setItem(PREF + REG, JSON.stringify(nuevo));
+      }
+      localStorage.setItem(MARCA, String(quitar.size));
+    } catch (e) {}
+  })();
+
   // ---------- repaso espaciado ----------
   // Se calcula solo, a partir de pwa:registro. Racha = aciertos seguidos contando desde la última respuesta.
   // Falló la última -> mañana · racha 1 -> 3 días · 2 -> 7 · 3 -> 14 · 4 o más -> 30.
